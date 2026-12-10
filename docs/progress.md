@@ -66,3 +66,13 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 ### Next
 
 - Phase 1: dataset profile and baseline rule check. This step needs no credentials.
+
+## 2026-12-10 — Phase 1: dataset profile
+
+- Added `scripts/profile_dataset.py` (standard library only). It writes `docs/dataset_profile.md`. Run: `python scripts/profile_dataset.py`.
+- The profile agrees with MASTER_PLAN §3: 43 rows, 7 fields, supplied tiers 3/14/26 (Tier 1/2/3), 20 missing employee estimates, 0 missing GBV, 10 activity rows, 0 duplicate domains.
+- The supplied `current_tier` and the computed §1.1 baseline agree on all 43 rows. The data has no real tier discrepancy, so the discrepancy flag needs a synthetic test case.
+- 16 rows have a provisional Tier 3: the employee estimate is missing and GBV is below $100,000.
+- 7 rows are within ±20% of a threshold (P-007, P-009, P-014, P-019, P-023, P-025, P-030).
+- The parser read all 10 activity texts. "flat" is recorded as 0% growth.
+- Phase 1 open items: `docs/research.md`, the source and classification rubrics, the policy table and the scenario review.
