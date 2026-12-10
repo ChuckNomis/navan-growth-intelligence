@@ -108,3 +108,9 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 - Open for the candidate: absolute usage volume (P-009), travelers equal to the headcount estimate (P-018), the 40% growth threshold, and the near band above a threshold (P-007). Decide and tune on development rows only.
 - Open architecture idea from Codex: build the Phase 3 decision engine as stages (eligibility, one shared tier gate for the initial decision and the revision, follow-up from all signals, derived uncertainty).
 - Phase 1 status: all four tasks done. The exit items exist: `docs/research.md`, the dataset profile, the versioned rubrics and the policy table.
+
+## 2026-12-10 — Policy v1.2 and ADR-004, ADR-005
+
+- ADR-004: the Phase 3 decision engine is built in stages (resolve evidence, one shared tier gate, follow-up from all signals, derived uncertainty).
+- ADR-005: the candidate asked the coding agent to decide the four open policy questions. Policy v1.2 adds P07 (adoption near a threshold), PM01 (travelers at or above the employee estimate) and M05 (near above a threshold). The 40% growth threshold stays, uncalibrated.
+- Deterministic check on the 10 activity rows: P07 applies to P-009, PM01 to P-018. The other 8 rows keep the v1.1 result.

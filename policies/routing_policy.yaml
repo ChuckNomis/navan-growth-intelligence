@@ -1,5 +1,7 @@
 id: routing_policy
-version: '1.1'
+version: '1.2'
+# 1.2 (2026-12-10, ADR-005): M05 near above a threshold, P07 adoption near a threshold,
+#   PM01 travelers at or above the employee estimate. The P05 growth threshold stays (uncalibrated).
 # 1.1 (2026-12-10, scenario review and Codex review):
 #   - R06 and P05 do not give a higher potential tier or sales qualification to Tier 1.
 #   - evidence_resolution: a dated primary value supersedes an undated estimate; R03 is for unresolved conflicts only.
@@ -24,6 +26,7 @@ parameters:  # Proposed. Calibrate on the development split.
   near_threshold:
     gbv_pct_below: 10        # $90,000-$99,999 and $450,000-$499,999.
     employees_pct_below: 10  # 135-149 employees.
+    pct_above: 10            # M05: $500,000-$550,000, $100,000-$110,000, 150-165 employees.
   evidence_gates:  # Shared by R04, R05, R11 and P02.
     evidence_sufficiency: [sufficient]
     contradictions: [none_detected, minor]  # unknown fails the gate.
@@ -158,6 +161,11 @@ modifiers:
   - id: M04_DUPLICATE_EVENT
     when: The event ID was already processed.
     effect: Return the stored decision. Do not create a new action.
+  - id: M05_NEAR_ABOVE_THRESHOLD
+    when: The baseline tier depends on one value (entered GBV or employee count), and that value is within pct_above of its threshold.
+    add_reason_codes: [NEAR_THRESHOLD_ABOVE]
+    effect: The research verifies that value first. No change to the tier, the priority or the action.
+    note: The estimate error goes in both directions (ADR-005).
 
 # Post-signup revision rules (MASTER_PLAN §10). The first rule that matches sets the revision.
 # The revision compares with the frozen prior approved decision, not with the supplied tier.
@@ -192,6 +200,13 @@ revision_rules:
     revision: investigate  # Low activity can be onboarding friction. Never downgrade from activity alone.
     follow_up: {priority: medium, action: onboarding_assist}
     reason_codes: [ADOPTION_DECLINE]
+  - id: P07_ADOPTION_NEAR_THRESHOLD
+    when: The prior decision has NEAR_THRESHOLD (M01), the sample passes min_bookings and min_travelers, and growth_pct > decline_pct.
+    revision: confirm  # The tier stays. Booking counts do not give GBV.
+    potential_tier: one_tier_up
+    follow_up: {priority: high, action: sales_qualification}
+    reason_codes: [ADOPTION_NEAR_THRESHOLD]
+    note: MASTER_PLAN §9 gives high priority to a near-threshold opportunity with direct signals. Post-signup travel is a direct signal (ADR-005).
   - id: P05_ADOPTION_GROWTH
     when: growth_pct >= growth_pct parameter.
     revision: confirm  # The tier stays. The follow-up can change.
@@ -199,7 +214,15 @@ revision_rules:
     follow_up: {priority: medium, action: sales_qualification}
     tier_1_override: {potential_tier: null, action: default_follow_up_by_tier}
     reason_codes: [ADOPTION_GROWTH]
-    note: Booking counts do not give GBV. Do not convert 30-day counts to annual dollars.
+    note: Booking counts do not give GBV. Do not convert 30-day counts to annual dollars. growth_pct 40 is not calibrated (ADR-005).
   - id: P06_CONFIRM
     when: No rule above matched.
     revision: confirm
+
+# Revision modifiers apply after the revision rule. They never change the tier.
+revision_modifiers:
+  - id: PM01_TRAVELERS_AT_OR_ABOVE_HEADCOUNT
+    when: Unique travelers in the window >= the employee count used by the prior decision.
+    add_reason_codes: [HEADCOUNT_ESTIMATE_STALE]
+    effect: Add a research_review task to refresh the employee count. A new verified count goes through R05 or R11 with the evidence_gates.
+    note: Travelers can include guests or contractors, so this is a data check, not proof (ADR-005).

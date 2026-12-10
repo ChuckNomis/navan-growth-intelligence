@@ -59,7 +59,7 @@ Inputs from `data/prospects.csv`. "Near" uses the policy band: 10% below a thres
 | P-007 | IMU Biosciences | dev | $48K / 155 / T2 | Just above the employee threshold. | If a direct_primary current count below 150 supersedes the estimate: R11, `review`. With qualified spend evidence, R04 can match first. Otherwise R08, keep. | Downgrade automatically. |
 | P-004 | Callosum | dev | $42K / unknown / T3 | Sparse data. | Provisional T3 (R09) unless evidence is found. | Treat missing size as small. |
 
-## 5. Post-signup revision check (policy v1.1, deterministic)
+## 5. Post-signup revision check (policy v1.2, deterministic)
 
 The revision rules use only the activity record, so the expected rule follows from the policy now. This checks the policy, not a model.
 
@@ -68,10 +68,10 @@ The revision rules use only the activity record, so the expected rule follows fr
 | P-002 | Attio | holdout | 3 | 6 / 21 / +80% | 25% | P05 adoption growth |
 | P-004 | Callosum | dev | 3 | 1 / 4 / 0% | unknown | P03 low sample |
 | P-007 | IMU Biosciences | dev | 2 | 19 / 57 / +62% | 12% | P05 adoption growth |
-| P-009 | NexGen Cloud | dev | 2 | 83 / 318 / +12% | 30% | P06 confirm |
+| P-009 | NexGen Cloud | dev | 2 | 83 / 318 / +12% | 30% | P07 adoption near threshold |
 | P-014 | Valarian | holdout | 1 | 38 / 132 / +51% | 22% | P05 (Tier 1: follow-up only) |
 | P-015 | Metaview | holdout | 3 | 5 / 19 / −22% | unknown | P04 investigate |
-| P-018 | Greyparrot | holdout | 2 | 42 / 151 / +58% | 100% | P05 adoption growth |
+| P-018 | Greyparrot | holdout | 2 | 42 / 151 / +58% | 100% | P05 adoption growth + PM01 headcount estimate stale |
 | P-021 | Balfour Beatty | dev | 1 | 135 / 240 / +24% | 1% | P06 confirm |
 | P-025 | Bionical Solutions | dev | 3 | 9 / 24 / −35% | 11% | P04 investigate |
 | P-028 | Puttshack | holdout | 2 | 44 / 140 / +42% | 4% | P05 adoption growth |
@@ -85,12 +85,12 @@ The traveler share is an illustrative ratio. The employee estimate has an unknow
 1. **Fixed in policy v1.1 (Codex review).** P02 could change the tier without the evidence gates and without the cooldown, and it could downgrade a Tier 2 that still met the employee criterion. P02 now uses the shared gates and the full baseline.
 1. **Fixed in policy v1.1 (Codex review).** R07 and R08 could clear `provisional`. It is now derived after the rules.
 1. **Fixed (Codex review).** `scripts/profile_dataset.py` gave a non-provisional Tier 2 for a missing GBV and 200 employees. MASTER_PLAN §1.1 says provisional. No row in the data has a missing GBV.
-2. **Open: absolute volume.** NexGen Cloud has the most usage (83 travelers, 318 bookings) but gets only P06 confirm. The rules use percent growth and ignore absolute volume.
-3. **Open: travelers against headcount.** Greyparrot had 42 travelers in 30 days against an estimate of 42 employees. This suggests a stale employee estimate. No rule flags it.
-4. **Open: growth threshold.** P05 applies to 5 of 10 rows. A percent growth from a small base is large (MASTER_PLAN §10).
-5. **Open: over-routing near the employee threshold.** The near band looks only below a threshold. P-007 (155 employees) is just above 150 and gets no `NEAR_THRESHOLD` flag.
+2. **Decided (ADR-005): P07.** Absolute volume. NexGen Cloud has the most usage (83 travelers, 318 bookings) but gets only P06 confirm. The rules use percent growth and ignore absolute volume.
+3. **Decided (ADR-005): PM01.** Travelers against headcount. Greyparrot had 42 travelers in 30 days against an estimate of 42 employees. This suggests a stale employee estimate. No rule flags it.
+4. **Decided (ADR-005): keep, uncalibrated.** Growth threshold. P05 applies to 5 of 10 rows. A percent growth from a small base is large (MASTER_PLAN §10).
+5. **Decided (ADR-005): M05.** Over-routing near a threshold. The near band looks only below a threshold. P-007 (155 employees) is just above 150 and gets no `NEAR_THRESHOLD` flag.
 
-Findings 2 to 5 come from rows that the reviewer saw, and some are in the holdout. A rule change for them must be decided and tuned on development rows only, and the change must be disclosed.
+Findings 2 to 5 come from rows that the reviewer saw, and some are in the holdout. ADR-005 decides them from principles only, with no number chosen from the rows. Disclose this with every result. Any later tuning uses development rows only.
 
 ## 7. Synthetic cases this review adds
 
