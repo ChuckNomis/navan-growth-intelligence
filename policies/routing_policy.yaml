@@ -1,7 +1,14 @@
 id: routing_policy
-version: '1.0'
+version: '1.1'
+# 1.1 (2026-12-10, scenario review and Codex review):
+#   - R06 and P05 do not give a higher potential tier or sales qualification to Tier 1.
+#   - evidence_resolution: a dated primary value supersedes an undated estimate; R03 is for unresolved conflicts only.
+#   - R04 and R05 recompute the full baseline from validated values. New R11 gives review for a lower recomputed tier.
+#   - provisional is derived after the rules. A rule cannot clear it.
+#   - P02 uses the same gates as R04/R05, recomputes the full baseline, and uses the cooldown.
 status: proposed  # MASTER_PLAN §9 and §10. Only the baseline thresholds come from the assignment. All else is a proposal, not Navan policy.
 # The code implements each rule by its ID. Tests refer to the rule IDs.
+# The list order, not the ID number, sets the precedence.
 # The policy engine, not a model, sets recommended_tier, tier_action and follow-up.
 # In the PoC every tier change is advisory and needs human approval.
 
@@ -9,16 +16,40 @@ baseline:  # Assignment rule (MASTER_PLAN §1.1). Tier 1 is checked first.
   tier_1: {gbv_usd_min: 500000}
   tier_2: {gbv_usd_min: 100000, gbv_usd_max_exclusive: 500000, or_employees_min: 150}
   tier_3: all_other
-  missing_values: unknown_not_zero  # A missing value that could lift the tier gives a provisional Tier 3.
+  missing_values: unknown_not_zero
+  provisional_when: A missing value could give a higher tier. Missing GBV gives a provisional Tier 2 or Tier 3. Missing employees gives a provisional Tier 3.
   keep_supplied_and_computed_separate: true  # Flag a difference with reason code TIER_DISCREPANCY. Do not overwrite.
 
 parameters:  # Proposed. Calibrate on the development split.
   near_threshold:
     gbv_pct_below: 10        # $90,000-$99,999 and $450,000-$499,999.
     employees_pct_below: 10  # 135-149 employees.
-  min_evidence_sufficiency_for_tier_change: sufficient
-  max_contradictions_for_tier_change: minor
+  evidence_gates:  # Shared by R04, R05, R11 and P02.
+    evidence_sufficiency: [sufficient]
+    contradictions: [none_detected, minor]  # unknown fails the gate.
+    validated_value: true  # The value comes from a validated Evidence item (ID, excerpt, scope, unit, period, freshness), not from a model label.
   tier_change_needs_human_approval: true
+
+# Applied before the rules (MASTER_PLAN §6.1). Keep every observation in the evidence bundle.
+evidence_resolution:
+  superseded: >-
+    A direct_primary, dated, current and scoped value supersedes the supplied enrichment estimate, which has no date,
+    and any older value. Record the old value and the reason. This is not a contradiction.
+  entered_gbv: >-
+    The entered GBV is the lead's own statement. A validated annual USD booking value supersedes it only through R04 or R11.
+    The entered value stays in the record.
+  unresolved: >-
+    Two comparable sources (same reliability class, both current, same scope) give values that lead to different tiers.
+    This is a material contradiction (R03).
+  recomputed_baseline: The full §1.1 rule, Tier 1 first, with each superseding value in place of the value it supersedes.
+
+# Derived after the rule and the modifiers. A rule can set provisional, but it cannot clear these causes.
+provisional_when:
+  - The baseline is provisional.
+  - evidence_sufficiency is insufficient.
+  - Material evidence is stale (M02).
+  - An unresolved material contradiction exists (R03).
+  - The provider failed (R01) or the entity is uncertain (R02).
 
 default_follow_up_by_tier:  # Normal follow-up when the baseline is supported.
   1: ae_review
@@ -26,13 +57,12 @@ default_follow_up_by_tier:  # Normal follow-up when the baseline is supported.
   3: self_service
 
 # Initial decision rules. The first rule that matches sets the tier action and the follow-up.
-# Rules R06-R09 that also match add their reason codes, so a second signal is not lost.
+# Each rule after the first match that also matches adds its reason codes, so a second signal is not lost.
 initial_rules:
   - id: R01_DEGRADED
     when: The provider timed out, a guardrail blocked the input or output, or the output failed validation after the bounded retry.
     tier_action: keep
     recommended_tier: baseline
-    provisional: true
     follow_up: {priority: low, action: research_review}
     reason_codes: [PROVIDER_UNAVAILABLE]
 
@@ -40,61 +70,62 @@ initial_rules:
     when: The evidence does not confirm that the sources describe the company at the supplied domain.
     tier_action: keep
     recommended_tier: baseline
-    provisional: true
     follow_up: {priority: medium, action: research_review}
     reason_codes: [ENTITY_UNCERTAIN]
 
   - id: R03_MATERIAL_CONFLICT
-    when: contradictions is material, or a direct_primary current count is on the other side of 150 from the supplied estimate.
+    when: An unresolved material contradiction exists (evidence_resolution.unresolved).
     tier_action: review  # If the conflict cannot change the computed tier, use keep.
     recommended_tier: baseline
-    provisional: true
     follow_up: {priority: medium, action: ae_review}
     reason_codes: [CONFLICTING_EVIDENCE]
-    note: A verified count below 150 for a Tier 2 that depends only on employees gives review, never an automatic downgrade.
 
   - id: R04_QUALIFIED_GBV_CROSSING
-    when: Direct, scoped, current evidence of travel spend gives a gbv_band above the baseline band, evidence_sufficiency is sufficient and contradictions is at most minor.
+    when: A validated annual USD booking value supersedes the entered GBV, the recomputed baseline is a higher tier, and the evidence_gates pass.
     tier_action: upgrade
-    recommended_tier: tier_of_supported_band
-    provisional: false
+    recommended_tier: recomputed_baseline
     follow_up: {priority: high, action: ae_review}
     reason_codes: [QUALIFIED_GBV_CROSSING]
     needs_human_approval: true
+    note: The code maps the validated USD value to a tier. The gbv_band label is advisory.
 
   - id: R05_HEADCOUNT_CROSSING
-    when: Baseline is Tier 3, a direct_primary current count for the entity is 150 or more, evidence_sufficiency is sufficient and contradictions is at most minor.
+    when: A validated direct_primary current employee count supersedes the estimate, the recomputed baseline is a higher tier, and the evidence_gates pass.
     tier_action: upgrade
-    recommended_tier: 2
-    provisional: false
+    recommended_tier: recomputed_baseline
     follow_up: {priority: high, action: ae_review}
     reason_codes: [HEADCOUNT_CROSSING]
     needs_human_approval: true
     note: The code reads the count from a validated Evidence value. A model label cannot trigger this rule.
 
+  - id: R11_QUALIFIED_DOWNWARD_CROSSING
+    when: A superseding validated value makes the recomputed baseline a lower tier, and the evidence_gates pass.
+    tier_action: review  # Never downgrade at the initial decision.
+    recommended_tier: baseline
+    follow_up: {priority: medium, action: ae_review}
+    reason_codes: [QUALIFIED_DOWNWARD_CROSSING]
+    note: Example. A Tier 2 that depends only on employees, with a verified count below 150.
+
   - id: R06_QUALIFY_GROWTH
-    when: growth is growing or rapidly_growing, or travel_intensity is high, and no rule above matched.
+    when: baseline in [2, 3] AND (growth in [growing, rapidly_growing] OR travel_intensity == high).
     tier_action: keep
     recommended_tier: baseline
-    potential_tier: one_tier_up  # Null when the baseline is Tier 1.
-    provisional: true
+    potential_tier: one_tier_up
     follow_up: {priority: medium, action: sales_qualification}
     reason_codes: [QUALIFY_GROWTH]
     priority_high_when: Also near a threshold, or growth is rapidly_growing and travel_intensity is high.
 
   - id: R07_HIGH_SUPPORT_NEED
-    when: support_complexity is high and the baseline is Tier 3.
+    when: baseline == 3 AND support_complexity == high.
     tier_action: keep
     recommended_tier: baseline
-    provisional: false
     follow_up: {priority: medium, action: onboarding_assist}
     reason_codes: [HIGH_SUPPORT_NEED]
 
   - id: R08_EMPLOYEE_CRITERION_ONLY
-    when: The baseline is Tier 2 only from the employee criterion and the entered GBV is under $100,000.
+    when: baseline == 2 AND the employee criterion is the only met Tier 2 criterion AND entered GBV < 100000.
     tier_action: keep  # Never downgrade. The tier rule is met.
     recommended_tier: baseline
-    provisional: false
     follow_up: {priority: low, action: onboarding_assist}
     reason_codes: [EMPLOYEE_CRITERION_ONLY]
 
@@ -102,7 +133,6 @@ initial_rules:
     when: The baseline is provisional, or evidence_sufficiency is insufficient.
     tier_action: keep
     recommended_tier: baseline
-    provisional: true
     follow_up: {priority: low, action: research_review}
     reason_codes: [MISSING_HEADCOUNT]  # Or MISSING_GBV. No invented amount, no low-confidence upgrade.
 
@@ -110,7 +140,6 @@ initial_rules:
     when: No rule above matched.
     tier_action: keep
     recommended_tier: baseline
-    provisional: false
     follow_up: {priority: low, action: default_follow_up_by_tier}
     reason_codes: []
 
@@ -131,6 +160,7 @@ modifiers:
     effect: Return the stored decision. Do not create a new action.
 
 # Post-signup revision rules (MASTER_PLAN §10). The first rule that matches sets the revision.
+# The revision compares with the frozen prior approved decision, not with the supplied tier.
 revision_parameters:  # Proposed. Small sample (10 rows). Not calibrated.
   min_bookings: 10
   min_travelers: 3
@@ -141,13 +171,18 @@ revision_parameters:  # Proposed. Small sample (10 rows). Not calibrated.
 revision_rules:
   - id: P01_NO_ACTIVITY_RECORD
     when: No post-signup record exists.
-    revision: none  # Missing is not zero.
+    revision: none  # Missing is not zero. A record with zero activity is not this case.
   - id: P02_QUALIFIED_GBV_CROSSING
-    when: Monetary booking GBV is available, it crosses a tier threshold at an annual rate, and its coverage is known.
-    revision: upgrade  # Or downgrade, with human review.
+    when: >-
+      A validated monetary booking GBV with known coverage gives an annual rate, the recomputed baseline
+      (with verified employees, Tier 1 first) differs from the prior approved tier, the evidence_gates pass,
+      and the last tier change is older than cooldown_days_between_tier_changes.
+    revision: upgrade if the recomputed tier is higher; review if it is lower.
+    otherwise: investigate when a gate or the cooldown fails.
     follow_up: {priority: high, action: ae_review}
     reason_codes: [QUALIFIED_GBV_CROSSING]
     needs_human_approval: true
+    note: A downgrade needs verified lower eligibility on both criteria, a sustained window and human review.
   - id: P03_LOW_SAMPLE
     when: bookings < min_bookings or travelers < min_travelers.
     revision: confirm
@@ -162,6 +197,7 @@ revision_rules:
     revision: confirm  # The tier stays. The follow-up can change.
     potential_tier: one_tier_up
     follow_up: {priority: medium, action: sales_qualification}
+    tier_1_override: {potential_tier: null, action: default_follow_up_by_tier}
     reason_codes: [ADOPTION_GROWTH]
     note: Booking counts do not give GBV. Do not convert 30-day counts to annual dollars.
   - id: P06_CONFIRM

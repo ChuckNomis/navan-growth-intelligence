@@ -1,5 +1,5 @@
 id: gbv_band
-version: '1.0'
+version: '1.1'  # 1.1: direct evidence of a different band selects that band. The label is advisory (routing_policy R04).
 status: proposed  # Calibrate on the development split. Not Navan policy.
 applies_to: initial_assessment
 question: Which current annual gross booking value (GBV) band does the evidence support for this company?
@@ -7,7 +7,9 @@ constraints:
   - Start from the entered GBV. Change the band only when direct, scoped, current evidence of travel spend or booking volume supports a different band.
   - Headcount, funding, revenue and industry benchmarks are proxies. They cannot change the band.
   - Do not state an exact amount that no source gives.
-  - If direct evidence materially contradicts the entered GBV, select unknown.
+  - If direct, scoped, current evidence gives a different band, select that band. The entered GBV stays in the record.
+  - If direct sources disagree with each other about the band, select unknown.
+  - This label is advisory. The policy uses the validated USD value (routing_policy R04).
 choices:
   under_100k: The supported annual GBV is less than $100,000.
   100k_to_under_500k: The supported annual GBV is $100,000 or more and less than $500,000.

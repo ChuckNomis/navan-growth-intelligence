@@ -18,12 +18,14 @@ T1_GBV, T2_GBV, T2_EMP = Decimal(500_000), Decimal(100_000), 150
 
 
 def baseline(gbv, emp):
-    """Return (tier, provisional). Tier 1 first. Missing employees is unknown, not zero."""
+    """Return (tier, provisional). Tier 1 first. Missing is unknown, not zero.
+
+    Provisional means a missing value could give a higher tier (MASTER_PLAN §1.1).
+    """
     if gbv is not None and gbv >= T1_GBV:
         return 1, False
     if (gbv is not None and gbv >= T2_GBV) or (emp is not None and emp >= T2_EMP):
-        return 2, False
-    # Tier 3 only because a missing value could not lift it.
+        return 2, gbv is None  # A missing GBV could still give Tier 1.
     return 3, gbv is None or emp is None
 
 
@@ -34,7 +36,9 @@ assert baseline(Decimal(99_999), 149) == (3, False)
 assert baseline(Decimal(99_999), 150) == (2, False)
 assert baseline(Decimal(100_000), 1) == (2, False)
 assert baseline(Decimal(5_000), None) == (3, True)
-assert baseline(None, 200) == (2, False)
+assert baseline(None, 200) == (2, True)
+assert baseline(None, 20) == (3, True)
+assert baseline(Decimal(120_000), None) == (2, False)
 
 
 def parse_gbv(s):
@@ -129,7 +133,7 @@ def main():
         L += [""]
 
     L += ["## Provisional baselines", "",
-          "Tier 3 only because a value is missing. With a known value, the tier could be higher.", "",
+          "A missing value could give a higher tier. In this data, all are Tier 3 with a missing employee estimate.", "",
           f"Count: **{len(provisional)}**: " + ", ".join(f"{r['id']} {r['name']}" for r in provisional), ""]
 
     L += ["## Near a threshold", "",

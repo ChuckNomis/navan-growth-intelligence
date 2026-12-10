@@ -1,13 +1,14 @@
 id: contradictions
-version: '1.0'
+version: '1.1'  # 1.1: a dated official value that replaces an estimate is a correction, not a contradiction.
 status: proposed  # Calibrate on the development split. Not Navan policy.
 applies_to: initial_assessment
 question: Do the lead inputs and the evidence contradict each other?
 constraints:
   - Keep both items of evidence. Do not average or resolve the conflict silently.
   - A difference in scope (group vs entity) or date can explain a difference. Name the reason.
+  - A dated, current, official value that replaces an undated estimate is a correction, not a contradiction.
 choices:
   none_detected: No contradiction found.
   minor: A contradiction exists, but it cannot change the tier or the follow-up.
-  material: A contradiction can change the tier or the follow-up, for example an employee count on the other side of 150.
+  material: Comparable current sources disagree, and the difference can change the tier or the follow-up, for example two current counts on different sides of 150.
   unknown: The evidence is not sufficient to check for contradictions.

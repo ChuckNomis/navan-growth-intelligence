@@ -93,3 +93,18 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 - A check confirmed that the YAML parses, that the labels match MASTER_PLAN §7 and §8, that the rule IDs are unique, and that the follow-up actions are contract values.
 - Deviation: a new top-level `policies/` folder (ADR-002).
 - Phase 1 open item: the scenario review (expected behaviors, without preassigned outputs).
+
+## 2026-12-10 — Phase 1: scenario review and Codex review
+
+- Added `docs/evaluation.md`: invariants for every row, expected behaviors for 12 named cases (no preset research outputs), a deterministic check of the revision rules on the 10 activity rows, and synthetic cases.
+- Added `scripts/make_split.py` and `evaluations/datasets/split.yaml` v1.0: seed 20261210, stratified by supplied tier, employee estimate present and activity present. 28 development and 15 holdout companies. The output is the same on each run. P-002 Attio is in the holdout.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 4 minutes): 7 findings, all accepted and fixed.
+  - R03 caught a corrected headcount before R05, and a GBV correction before R04. Fixed with `evidence_resolution` (a dated primary value supersedes an undated estimate) and new R11 (`review` for a lower recomputed tier).
+  - P02 had no evidence gates, did not use the cooldown, and could downgrade a Tier 2 that still met the employee criterion. Fixed.
+  - R07 and R08 could clear `provisional`. It is now derived after the rules.
+  - `scripts/profile_dataset.py` gave a non-provisional Tier 2 for missing GBV and 200 employees (MASTER_PLAN §1.1 says provisional). Fixed. The profile counts did not change, because no row has a missing GBV.
+  - Some expectations in `docs/evaluation.md` ignored the rule order. Fixed.
+- Policy is now v1.1. `gbv_band` and `contradictions` rubrics are now v1.1.
+- Open for the candidate: absolute usage volume (P-009), travelers equal to the headcount estimate (P-018), the 40% growth threshold, and the near band above a threshold (P-007). Decide and tune on development rows only.
+- Open architecture idea from Codex: build the Phase 3 decision engine as stages (eligibility, one shared tier gate for the initial decision and the revision, follow-up from all signals, derived uncertainty).
+- Phase 1 status: all four tasks done. The exit items exist: `docs/research.md`, the dataset profile, the versioned rubrics and the policy table.

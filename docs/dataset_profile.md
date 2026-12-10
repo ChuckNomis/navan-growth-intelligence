@@ -32,7 +32,7 @@ Rows where the supplied tier and the computed baseline differ: **0**.
 
 ## Provisional baselines
 
-Tier 3 only because a value is missing. With a known value, the tier could be higher.
+A missing value could give a higher tier. In this data, all are Tier 3 with a missing employee estimate.
 
 Count: **16**: P-004 Callosum, P-006 Healf, P-008 Modo Energy, P-011 Quantum Motion, P-013 Shellworks, P-015 Metaview, P-016 Axle Energy, P-017 Gaussion, P-024 Drinks Wholesale Group, P-026 Retail Merchant Services, P-027 Kellan Group, P-032 Castlebroom Engineering Limited, P-034 Ashley Engineering (Accrington) LLP, P-037 Creiform Ltd, P-040 Precision Engineers (Pontefract) Ltd, P-042 Instinct
 
