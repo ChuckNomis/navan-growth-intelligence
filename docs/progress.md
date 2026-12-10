@@ -76,3 +76,12 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 - 7 rows are within ±20% of a threshold (P-007, P-009, P-014, P-019, P-023, P-025, P-030).
 - The parser read all 10 activity texts. "flat" is recorded as 0% growth.
 - Phase 1 open items: `docs/research.md`, the source and classification rubrics, the policy table and the scenario review.
+
+## 2026-12-10 — Phase 1: research
+
+- Added `docs/research.md`: 16 sources, each marked Verified, Summary or Vendor.
+- Verified: the GBTA BTI 2026 figures (S1), the GBTA x ASTA company benchmark (S2) and the Companies Act 2006 s.411 (S12).
+- Main finding: in S2, 1% more employees goes with 1.10% more T&E spend, and the spend per employee changes by a factor of up to 8.6 between industries. S2 is a U.S. sample.
+- No peer-reviewed lead-scoring weights were found. The system stays rule-based (§8, §9).
+- Gaps: no U.K. per-employee table, no agreed cost per trip, no study of headcount estimate accuracy. The Summary sources must be opened before the presentation uses them.
+- Phase 1 open items: the source and classification rubrics, the policy table and the scenario review.
