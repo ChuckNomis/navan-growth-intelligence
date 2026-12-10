@@ -20,10 +20,44 @@ Record completed milestones, blockers and deviations here (MASTER_PLAN §0).
 
 | Access | Status | Note |
 |--------|--------|------|
-| AWS account | **Blocked** | The CLI `default` profile is the wrong account. The candidate will configure the correct account. Do not run AWS calls until then. |
-| Bedrock model access | **Blocked** | Depends on the AWS account. Check model access and region after the account is set. |
-| Tavily | **Blocked** | `TAVILY_API_KEY` is not set. |
-| Jev | **Blocked** | No key in the environment. The candidate confirmed that Jev access exists. |
+| AWS account | OK | Profile `navan-growth`, region `us-east-1`. `sts get-caller-identity` succeeded. Do not use the `default` profile: it is a different account. |
+| Bedrock model access | Partial | See "Bedrock model check" below. |
+| Tavily | **Blocked** | `TAVILY_API_KEY` is empty in `.env`. |
+| Jev | **Blocked** | `TYPESAFE_API_KEY` is empty in `.env`. The Strands `TypeSafeDecisionModel` reads this name. The candidate confirmed that Jev access exists. |
+
+Local configuration: `.env` (git ignores it) and `.env.example` (placeholders only).
+
+### Bedrock model check (2026-12-10, `us-east-1`)
+
+One Converse call per model: prompt "Reply with the single word OK.", `maxTokens` 16, `temperature` 0. Measured values from the API response.
+
+| Model ID | Result | Tokens in/out | Latency (ms) |
+|----------|--------|---------------|--------------|
+| `amazon.nova-micro-v1:0` | OK | 7 / 2 | 223 |
+| `amazon.nova-lite-v1:0` | OK | 7 / 3 | 340 |
+| `us.anthropic.claude-haiku-4-5-20251001-v1:0` | OK | 14 / 4 | 419 |
+| `openai.gpt-oss-20b-1:0` | Call OK, no text | 74 / 16 | 901 |
+| `us.amazon.ergo-1.0` | OK (`maxTokens` 1024, no `temperature`) | 73 / 37 | 753 |
+| `us.anthropic.claude-haiku-5-5` | **AccessDeniedException** | – | – |
+| `us.openai.gpt-6-luna` | **AccessDeniedException** | – | – |
+
+- `gpt-oss-20b` used all 16 output tokens before it gave text. It is probably a reasoning output. Not checked.
+- `amazon.ergo-1.0` is a reasoning model. It rejects `temperature` (ValidationException). Its reasoning is redacted. With `maxTokens` 16 it gave only reasoning and stopped at `max_tokens`. Price, tool use and structured output: not checked.
+- The denied models say "not available for this account". Access to newer models needs an AWS request.
+- Bedrock also lists OpenAI models (`openai.gpt-*`). This is an option if the project changes to OpenAI (ADR-001).
+
+### Bedrock on-demand prices (2026-12-10, `us-east-1`)
+
+Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`). USD per 1M tokens, standard tier, no cache.
+
+| Model | Input (us. / global) | Output (us. / global) |
+|-------|----------------------|-----------------------|
+| Nova Micro | 0.035 | 0.14 |
+| Nova Lite | 0.06 | 0.24 |
+| Ergo 1.0 | 1.10 / 1.00 | 3.30 / 3.00 |
+| Claude Haiku 4.5 | 1.10 / 1.00 | 5.50 / 5.00 |
+
+- Ergo hidden reasoning tokens are part of `outputTokens` (measured: 16 of 16 tokens in the short test), so the real output cost per answer is higher than the visible text.
 
 ### Deviations
 
