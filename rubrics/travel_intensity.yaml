@@ -1,0 +1,18 @@
+id: travel_intensity
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+question: What business travel intensity does the evidence support?
+constraints:
+  - Do not infer high intensity from funding or headcount alone.
+  - A remote-first statement does not prove low intensity. Offsites and client travel can continue.
+  - A single conference or event is occasional travel, not a run rate.
+choices:
+  low: Current scoped evidence indicates primarily local operations with limited travel.
+  medium: Evidence indicates occasional client, inter-office or conference travel.
+  high: Direct evidence of frequent travel or substantial travel-dependent operations.
+  unknown: Available evidence is insufficient, stale or materially contradictory.
+guidance:
+  - Strong signals are job postings that state a travel requirement, field or site work, and client on-site delivery.
+  - Spend per employee changes by a factor of up to 8.6 between industries (docs/research.md S2). Field and client-facing industries travel more.
+  - More offices or sites is a weak signal (S2: +0.08% T&E for 1% more locations).

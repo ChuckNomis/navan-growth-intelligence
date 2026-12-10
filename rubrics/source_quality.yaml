@@ -1,0 +1,29 @@
+id: source_quality
+version: '1.0'
+status: proposed  # Configurable. Not Navan policy.
+applies_to: evidence_validation
+# The application code applies this rubric to each Evidence item. The classifier does not.
+# Reliability and inference strength are separate: a reliable source can give weak evidence about travel.
+
+reliability:
+  direct_primary: Official and scoped to the entity, for example the company website, an official filing or a company press release.
+  corroborated_independent: Two or more independent reputable reports that do not repeat one announcement.
+  indirect_proxy: A proxy, for example job postings, a company page headcount range or an industry benchmark.
+  weak_unknown: Unknown publisher, unknown scope, stale or conflicted.
+
+inference_strength:
+  direct: The source states the fact for the dimension, for example a travel requirement in a role.
+  proxy: The source gives a related fact, for example headcount for travel spend.
+  none: The source does not support the dimension.
+
+freshness_days:  # Proposed windows. Unknown publication date gives unknown freshness, not current.
+  headcount: 90
+  hiring: 90
+  footprint: 180
+  funding: 365
+  official_filing: latest_financial_year  # Stale if older than the next filing deadline.
+
+rules:
+  - Do not use a company page member count as an exact headcount. Do not use the midpoint of a range as a verified count.
+  - A filed U.K. average employee count (Companies Act 2006 s.411) is direct_primary for the legal entity and its financial year (docs/research.md S12).
+  - If the scope (parent, subsidiary, brand, local entity) is not clear, mark the item weak_unknown and send the entity for review. Do not merge.

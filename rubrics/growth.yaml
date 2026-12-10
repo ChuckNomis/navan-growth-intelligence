@@ -1,0 +1,20 @@
+id: growth
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+horizon_months: [6, 12]  # Proposed horizon.
+question: What growth trajectory does the evidence support for the next 6 to 12 months?
+constraints:
+  - Use only dated evidence. Keep past growth and projected growth separate.
+  - Funding alone gives stable or unknown, not growing.
+  - A count of job postings can include stale or repeated posts. Count distinct current roles.
+  - Do not use post-signup activity.
+choices:
+  declining: Current evidence shows a reduction, for example layoffs, office closures or fewer roles.
+  stable: Evidence shows no material change in size or footprint.
+  growing: At least one current, scoped source shows expansion, for example growth hiring, new offices or new markets.
+  rapidly_growing: Two or more independent, current sources show fast expansion in headcount, markets or offices.
+  unknown: Available evidence is insufficient, stale or materially contradictory.
+guidance:
+  - Growth-hiring postings are a short-term signal (docs/research.md S6, S7). Use the 90-day freshness window in source_quality.yaml.
+  - Venture funding goes with faster growth mostly because investors select fast-growing firms (S8).

@@ -1,0 +1,14 @@
+id: misalignment_risk
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+advisory: true  # The policy engine calculates its own flags. This label never sets the tier.
+question: How likely is it that the baseline tier does not match the company's likely travel spend, growth or support needs?
+constraints:
+  - Answer from the evidence bundle only.
+  - Missing evidence is not evidence of a low tier.
+choices:
+  unlikely: The evidence supports the baseline tier.
+  possible: Some evidence suggests a different tier or a different follow-up, but it is not sufficient.
+  likely: Sufficient evidence suggests a different tier.
+  unknown: Available evidence is insufficient, stale or materially contradictory.

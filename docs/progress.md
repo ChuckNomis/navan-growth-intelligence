@@ -85,3 +85,11 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 - No peer-reviewed lead-scoring weights were found. The system stays rule-based (§8, §9).
 - Gaps: no U.K. per-employee table, no agreed cost per trip, no study of headcount estimate accuracy. The Summary sources must be opened before the presentation uses them.
 - Phase 1 open items: the source and classification rubrics, the policy table and the scenario review.
+
+## 2026-12-10 — Phase 1: rubrics and policy table
+
+- Added `rubrics/`: `gbv_band`, `travel_intensity`, `growth`, `support_complexity`, `evidence_sufficiency`, `misalignment_risk`, `contradictions` (classifier questions) and `source_quality` (applied by the code). All are version 1.0, status proposed.
+- Added `policies/routing_policy.yaml` version 1.0: the baseline rule, 10 initial rules, 4 modifiers and 6 post-signup revision rules.
+- A check confirmed that the YAML parses, that the labels match MASTER_PLAN §7 and §8, that the rule IDs are unique, and that the follow-up actions are contract values.
+- Deviation: a new top-level `policies/` folder (ADR-002).
+- Phase 1 open item: the scenario review (expected behaviors, without preassigned outputs).

@@ -1,0 +1,15 @@
+id: evidence_sufficiency
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+question: Is the evidence sufficient to support a change from the baseline tier or follow-up?
+constraints:
+  - Judge directness, recency, independence, relevance and entity scope.
+  - Two articles that repeat the same announcement are one source, not two.
+  - Search rank is not reliability.
+choices:
+  insufficient: No direct, current, scoped evidence for the dimensions that matter, or the company identity is not confirmed.
+  partial: Some relevant evidence exists, but it is indirect, old, unscoped or from one source only.
+  sufficient: Direct or corroborated, current and scoped evidence supports the material dimensions.
+guidance:
+  - A model's stated confidence is not evidence (docs/research.md S15).

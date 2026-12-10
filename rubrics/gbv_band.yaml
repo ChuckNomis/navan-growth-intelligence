@@ -1,0 +1,18 @@
+id: gbv_band
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+question: Which current annual gross booking value (GBV) band does the evidence support for this company?
+constraints:
+  - Start from the entered GBV. Change the band only when direct, scoped, current evidence of travel spend or booking volume supports a different band.
+  - Headcount, funding, revenue and industry benchmarks are proxies. They cannot change the band.
+  - Do not state an exact amount that no source gives.
+  - If direct evidence materially contradicts the entered GBV, select unknown.
+choices:
+  under_100k: The supported annual GBV is less than $100,000.
+  100k_to_under_500k: The supported annual GBV is $100,000 or more and less than $500,000.
+  500k_plus: The supported annual GBV is $500,000 or more.
+  unknown: The entered GBV is missing or materially contradicted, and no direct evidence gives a band.
+guidance:
+  - Industry spend per employee (docs/research.md S2) can only raise a plausibility question. It is U.S. T&E data, not platform GBV.
+  - A travel budget is not a booking amount.

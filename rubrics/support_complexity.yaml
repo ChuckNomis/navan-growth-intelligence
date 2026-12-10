@@ -1,0 +1,15 @@
+id: support_complexity
+version: '1.0'
+status: proposed  # Calibrate on the development split. Not Navan policy.
+applies_to: initial_assessment
+question: What onboarding and support complexity does the evidence support?
+constraints:
+  - Do not infer complexity from company size alone.
+  - Do not assume any existing Navan setup, travel policy or contract.
+choices:
+  low: One entity, one country and simple operations.
+  medium: Some complexity, for example a few offices, two or more countries, or separate teams that travel.
+  high: Several legal entities or countries, distributed field operations, or a regulated environment that needs specific travel controls.
+  unknown: Available evidence is insufficient, stale or materially contradictory.
+guidance:
+  - Check the scope of each source. A parent group can have more entities than the company that signed up.
