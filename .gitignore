@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets: keep only .env.example in git
+.env
+.env.*
+!.env.example
+
+# Raw run output (commit only sanitized examples)
+artifacts/**/raw/
+*.log
+
+# AWS CDK
+cdk.out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
