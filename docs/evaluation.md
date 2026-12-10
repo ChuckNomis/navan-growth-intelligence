@@ -1,6 +1,6 @@
 # Evaluation design
 
-MASTER_PLAN §12. This file starts with the Phase 1 scenario review. Phase 2 adds the evaluation manifest, the labeling guide and the metrics plan.
+MASTER_PLAN §12. Sections 1–7 are the Phase 1 scenario review. Sections 8–11 are the Phase 2 evaluation design: the manifest, the labeling guide, the metrics and the test plan.
 
 ## 1. Review status and limits
 
@@ -121,3 +121,69 @@ Revision boundaries:
 - Cancellations and a partial window (coverage below 30 days).
 - A tier change 29 and 30 days after the last change (cooldown).
 - A monetary GBV below $100,000 while verified employees stay at 150 or more (P02 must keep Tier 2).
+
+## 8. Evaluation manifest
+
+File: `evaluations/datasets/manifest.json` (version 1.0, status `design`). It records the dataset hash, the split, the label file, the frozen evidence folder, the versions under test, the four experiments (MASTER_PLAN §12.1) and the metrics. A unit test checks that the manifest agrees with the CSV, the split and the YAML versions.
+
+Order of work:
+
+1. Run the research and the extraction once for each scenario. Save each bundle in `evaluations/datasets/frozen/`. Do not run the classifiers or the policy engine yet.
+2. Freeze the bundles and record their hashes in the manifest.
+3. Write `labels.yaml` from the frozen bundles with this guide (§9), in a blind pass: no classifier or routing output exists yet. Freeze the labels, record their hash and increase the manifest version.
+4. Run experiments A to D on the frozen bundles.
+5. Tune on development rows only. Run the holdout once for each frozen version.
+
+## 9. Labeling guide
+
+Each label is a reviewed expectation, not ground truth. The account figures are fictional, and the public evidence is from today.
+
+**What to label, for each scenario:**
+
+| Field | Values | Rule |
+|---|---|---|
+| `expected_tier` | 1, 2, 3 or `abstain` | The tier that the frozen evidence and the §1.1 rule support. Use `abstain` when the evidence cannot support a tier other than a provisional baseline. |
+| `expected_tier_action` | keep, upgrade, review | Never downgrade at the initial decision (invariant 6). |
+| `expected_follow_up_action` | one `FollowUpAction` value | Separate from the tier. |
+| `expected_priority` | low, medium, high | MASTER_PLAN §9: high for strong corroborated upside or a near-threshold case with direct signals. |
+| `high_priority_opportunity` | true, false | Used for opportunity recall. |
+| `dimension_labels` | one rubric label for each of the 7 rubrics | Only for the provider comparison (experiment B). Use `unknown` freely. |
+| `confidence` | sure, unsure | `unsure` labels are reported apart. |
+| `rationale` | one or two sentences with evidence IDs | No claim without an evidence ID from the frozen bundle. |
+
+**Rules:**
+
+1. Label from the frozen bundle and the CSV inputs only. Do not use the post-signup record for an initial label.
+2. Label the post-signup expectation (`expected_revision`) in a separate pass, after the initial label is frozen.
+3. Do not label from the system output. If you saw the output for a row, mark the label `exposed: true`.
+4. A missing value is unknown. Do not label a company as Tier 3 because its headcount is missing. Use `abstain` or a provisional baseline.
+5. Funding alone or a single conference is not grounds for a higher tier. Headcount alone never supports a GBV band or Tier 1. A validated direct_primary current count of 150 or more with the evidence gates does support Tier 2 (§1.1 rule, R05).
+6. Keep the label file under version control. A change after the freeze needs a new manifest version and a reason in `docs/progress.md`.
+
+**Limits to disclose:** one human reviewer; the reviewer saw all 43 rows and all 10 activity records; the labels are expectations about a fictional exercise, not Navan outcomes.
+
+## 10. Metrics
+
+The definitions are in MASTER_PLAN §12.2. These decisions apply to all of them:
+
+1. Report each metric with its numerator, its denominator and the split.
+2. An abstention is not a correct answer and not an error. Report coverage (decisions ÷ cases) and selective accuracy (correct ÷ decisions) apart. A system decision is an abstention when the classifier status is not `ok`, or when `provisional` is true and the tier action is `keep` from rule R01, R02 or R09. A label of `abstain` that meets a system abstention counts as appropriate abstention.
+3. A difference from the supplied tier is not an error. Report "changed from baseline" apart from "correct against the label".
+4. Upgrade precision and opportunity recall use only labeled cases with `confidence: sure`. Report `unsure` cases apart.
+5. Grounding has two parts. Report them apart. (a) Citation validity: the cited evidence ID is in the bundle and its excerpt matches the retrieved text; a deterministic check does this. (b) Claim support: the cited excerpt supports the claim, with the same value, unit and scope. A real but irrelevant citation passes (a) and fails (b). Check (b) by a deterministic value, unit and scope match where the claim has a value, and by human review otherwise. A model judge can grade only the wording, never the facts.
+6. Model agreement is not accuracy. Report it apart.
+7. Calibration (Brier score, ECE) only if a provider returns probabilities and at least 20 labeled cases exist. Otherwise report "not enough data".
+8. Latency and cost: only measured values, with p50 and p95 for each stage. With a small n, show all values.
+
+## 11. Test plan
+
+| Level | Where | Runs | Content |
+|---|---|---|---|
+| Unit | `tests/unit/` | Always, offline (`pytest`) | Contracts, parser, baseline boundaries, policy rules by ID, revision rules, excerpt check, URL check, idempotency |
+| Contract drift | `tests/unit/test_schemas.py` | Always | Enums agree with the rubric and policy YAML; the manifest agrees with the CSV and the split |
+| Synthetic robustness | `tests/unit/` with `tests/fixtures/synthetic/` | Always | MASTER_PLAN §12.1 C and §7 above, with fake providers and fake tools |
+| Integration | `tests/integration/`, marker `integration` | Opt-in: `pytest -m integration` | One live call to each of Tavily, Bedrock and Jev. They cost money. |
+| End-to-end | `tests/end_to_end/` | Opt-in | One scenario through the CLI with live research; a frozen replay of the same scenario without network |
+| Evaluation | `python -m navan_growth evaluate` (Phase 3) | On demand | Experiments A to D on frozen evidence |
+
+Boundary cases that must have a unit test before Phase 3 ends: GBV 99,999.99 / 100,000 / 499,999.99 / 500,000; employees 149 / 150; missing GBV with 20 and with 200 employees; Tier 1 precedence; each rule ID in `policies/routing_policy.yaml`.

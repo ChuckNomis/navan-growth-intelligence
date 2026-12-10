@@ -6,22 +6,31 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository is a home assignment for Navan Growth: "From Signup Signals to Growth Opportunities". The candidate is Nadav Simon.
 
-The repository has no code yet. It has `MASTER_PLAN.md`, `README.md`, `data/prospects.csv` and `docs/assignment/assignment.pdf`.
+Phases 1 and 2 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the classifier interface and rubric loader (`src/navan_growth/classification/interface.py`) and the contract tests. The pipeline (parser, research, classifiers, policy engine, CLI) is Phase 3 and does not exist yet.
 
 `MASTER_PLAN.md` is the source of truth. Read it fully before you start a milestone. This file gives only the rules that you must not break and a map of the plan. When this file and the plan do not agree, the plan is correct. Then update this file.
 
 When you add tooling (`pyproject.toml`, tests, CDK), replace the "Planned commands" section with the real commands.
 
-## Planned commands (not implemented yet)
+## Commands
 
-From `MASTER_PLAN.md` §13. Record the actual syntax when you implement it.
+Implemented:
+
+```bash
+pytest                     # offline unit tests; integration tests are excluded by default
+pip install -e ".[dev,research]"   # research extra: Strands, Tavily (verified on Python 3.14)
+pytest -m integration      # opt-in, costs money: one live Bedrock call (AWS_PROFILE=navan-growth)
+python scripts/profile_dataset.py
+python scripts/make_split.py
+```
+
+Planned (MASTER_PLAN §13). Record the actual syntax when you implement it:
 
 ```bash
 python -m navan_growth run --scenario P-002 --provider shadow --research live
 python -m navan_growth batch --dataset data/prospects.csv --provider shadow
 python -m navan_growth replay --run-id <id> --post-signup
 python -m navan_growth evaluate --manifest evaluations/datasets/manifest.json --research frozen
-pytest
 cdk synth
 ```
 

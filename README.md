@@ -3,7 +3,14 @@
 Home assignment: **From Signup Signals to Growth Opportunities** (AI Solutions Engineer, Growth AI Solutions).
 Candidate: Nadav Simon.
 
-Status: setup only. No code, research or live runs yet.
+Status: Phase 2 (design and contracts) done. No pipeline code and no live runs yet. See `docs/progress.md`.
+
+Run the tests (Python 3.12 or later, `pydantic`, `PyYAML`, `pytest`):
+
+```bash
+pip install -e ".[dev]"
+pytest
+```
 
 ## Files
 

@@ -1,0 +1,45 @@
+{
+  "bundle_id": "synthetic-bundle-0001",
+  "bundle_sha256": "09f1a93c9fe2b1b79617dacf264e417324a02687081213fb59a31c7918cf1f26",
+  "company_id": "example.com",
+  "as_of": "2026-12-10T09:05:00Z",
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_id": "S1",
+      "source_url": "https://example.com/about",
+      "evidence_type": "footprint",
+      "observation": "The company states it has offices in three countries.",
+      "excerpt": "offices in London, Berlin and New York",
+      "value": {"low": "3", "high": "3", "unit": "offices", "period": null},
+      "scope": "entity",
+      "retrieved_at": "2026-12-10T09:02:00Z",
+      "published_at": "2026-11-01",
+      "reliability": "direct_primary",
+      "freshness": "current",
+      "inference_strength": "proxy",
+      "validation_status": "verified"
+    },
+    {
+      "evidence_id": "E2",
+      "source_id": "S2",
+      "source_url": "https://example.com/careers",
+      "evidence_type": "travel",
+      "observation": "A sales role requires frequent client travel.",
+      "excerpt": "travel to client sites up to 50% of the time",
+      "value": null,
+      "scope": "entity",
+      "retrieved_at": "2026-12-10T09:03:00Z",
+      "published_at": null,
+      "reliability": "indirect_proxy",
+      "freshness": "unknown",
+      "inference_strength": "direct",
+      "validation_status": "verified"
+    }
+  ],
+  "missing_fields": ["headcount"],
+  "conflicts": [],
+  "research_completeness": "partial",
+  "provenance": "synthetic_fixture",
+  "research_trace_ref": null
+}

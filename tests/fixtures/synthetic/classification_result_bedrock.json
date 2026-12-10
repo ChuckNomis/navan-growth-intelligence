@@ -1,0 +1,22 @@
+{
+  "provider": "bedrock",
+  "model_id": "synthetic-model-id",
+  "model_version": null,
+  "rubric_versions": {"gbv_band": "1.1", "travel_intensity": "1.0", "growth": "1.0", "support_complexity": "1.0", "evidence_sufficiency": "1.0", "misalignment_risk": "1.0", "contradictions": "1.1"},
+  "prompt_version": "classification@1.0",
+  "evidence_bundle_id": "synthetic-bundle-0001",
+  "evidence_bundle_sha256": "09f1a93c9fe2b1b79617dacf264e417324a02687081213fb59a31c7918cf1f26",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {"label": "under_100k", "evidence_ids": [], "uncertainty": ["Only the entered GBV is known."]},
+    "travel_intensity": {"label": "medium", "evidence_ids": ["E1", "E2"]},
+    "growth": {"label": "unknown", "evidence_ids": [], "uncertainty": ["No dated growth evidence."]},
+    "support_complexity": {"label": "medium", "evidence_ids": ["E1"]},
+    "evidence_sufficiency": {"label": "partial", "evidence_ids": ["E1", "E2"]},
+    "misalignment_risk": {"label": "possible", "evidence_ids": ["E2"]},
+    "contradictions": {"label": "none_detected", "evidence_ids": []}
+  },
+  "warnings": [],
+  "usage": {"input_tokens": null, "output_tokens": null, "latency_ms": null, "cost_usd": null},
+  "explanation_ref": null
+}

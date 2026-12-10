@@ -46,3 +46,59 @@ Each ADR has a status, the context, the decision and the consequences.
   3. *The 40% growth threshold.* Keep it, marked uncalibrated. It changes only the follow-up, so an error costs sales time, not a tier. A new number chosen now would fit the seen rows. Revisit it with development results only.
   4. *Near band above a threshold.* Add M05: reason code `NEAR_THRESHOLD_ABOVE` when the tier depends on one value within 10% above its threshold. The research verifies that value first. It changes no tier, priority or action. Basis: an estimate error goes in both directions.
 - **Consequences:** On the 10 activity rows, P07 applies to P-009 (development) and PM01 to P-018 (holdout). The other rows keep the v1.1 result. Disclose with every result that these rules were written after the reviewer saw the data.
+
+## ADR-006: Step Functions Standard owns the workflow between stages
+
+- **Status:** Accepted (2026-12-10). Phase 2.
+- **Context:** The enrichment has fixed stages (ingest, idempotency, baseline, research, classify, route, persist, emit). Each stage needs its own retry, timeout and fallback, and an audit trail. MASTER_PLAN §5 rejects LangGraph and a multi-agent hierarchy.
+- **Decision:**
+  1. Use Step Functions Standard for the order of the stages, the retries, the Catch fallbacks and the Parallel classifier branches (`docs/architecture.md` §5).
+  2. Each Lambda handler is a thin wrapper around a function in `src/navan_growth/`. The local CLI calls the same functions in the same order.
+  3. The state holds S3 keys and hashes, not page text.
+  4. Standard, not Express: the run takes minutes, and each run needs an execution history for the audit.
+- **Consequences:** The workflow logic stays outside the agent, so a model cannot skip a stage. A local run and an AWS run give the same decision for the same frozen bundle. The Phase 4 deploy needs approval from the candidate. Until then, `cdk synth` is the only AWS proof.
+
+## ADR-007: Strands only for the bounded research step
+
+- **Status:** Accepted (2026-12-10). Phase 2.
+- **Context:** The research must adapt its queries to gaps and contradictions. All other stages are deterministic or a single structured model call.
+- **Decision:**
+  1. Use one Strands agent with two tools: Tavily Search and Tavily Extract. The tools are read-only.
+  2. The code, not the agent, enforces the caps: 6 searches, 8 extracts, 2 follow-up queries, a token cap and 120 s. A tool call after a cap returns an error to the agent.
+  3. The agent returns source IDs and a research summary. It does not return evidence, labels or a tier.
+  4. Extraction and classification are separate structured calls, not agent turns.
+  5. Verify the Strands SDK API, its pinned version and its Python 3.14 support before Phase 3 code. If it does not support 3.14, use a 3.12 or 3.13 virtual environment.
+- **Consequences:** The research trace is small and auditable. An agent error stops at the research stage and gives `research_completeness: failed`, with the baseline as fallback.
+- **Verification (2026-12-10):** `strands-agents==1.69.0`, `strands-agents-evals==1.13.2` and `tavily-python==0.8.5` install and import on Python 3.14.0. They are pinned in `pyproject.toml` (extra `research`). The SDK has a per-call `limits` argument (`turns`, `total_tokens`, `output_tokens`, `structured_output_attempts`). The code sets the caps through it.
+
+## ADR-008: Keep model providers behind one classifier interface
+
+- **Status:** Accepted (2026-12-10). Phase 2. It extends ADR-001.
+- **Context:** The plan compares Bedrock and Jev on the same evidence. ADR-001 keeps an OpenAI change possible. Model IDs and access change: two Bedrock models gave `AccessDeniedException` on 2026-12-10 (`docs/progress.md`).
+- **Decision:**
+  1. All providers implement `Classifier.classify(lead, bundle, rubrics) -> ClassificationResult` (`src/navan_growth/classification/interface.py`).
+  2. The output contract is the same for all providers: rubric labels from the enums, evidence IDs, optional probabilities and usage. A provider never returns a tier.
+  3. Model IDs come from configuration, not from code. Each `ClassificationResult` and `RunManifest` records the model ID.
+  4. A provider failure returns a result with a non-ok status. It does not raise. The policy engine then applies R01.
+  5. A factory chooses the adapters from `ProviderMode` (`bedrock`, `jev`, `shadow`). In `shadow`, only the Bedrock result reaches the policy engine.
+- **Consequences:** A new provider is one adapter and its tests. The contract test checks that the rubric enums agree with the YAML. Provider metadata differs (for example, Jev gives no prompt and no long explanation), so `prompt_version` and `explanation_ref` are optional. The comparison must not pretend that the providers have parity on those fields.
+
+## ADR-009: Classifier adapters on the verified Strands API
+
+- **Status:** Accepted (2026-12-10). Phase 2. From a read of the installed `strands-agents` 1.69.0 source and one live Bedrock call.
+- **Context:** MASTER_PLAN §8 proposes `LLMDecisionModel` for Bedrock and `TypeSafeDecisionModel` for Jev. Both return one answer for each question (a choice or `Uncertain`), latency and usage. `LLMDecisionModel` returns no evidence IDs and no probabilities. `TypeSafeDecisionModel` returns probabilities and confidence for each question, reads `TYPESAFE_API_KEY`, uses model `jev-latest` by default, and has a default minimum confidence of 0.5. Both raise exceptions on failure.
+- **Decision:**
+  1. Bedrock: a Strands `Agent` with `BedrockModel` and `structured_output_model=Assessments`, so that one call returns the labels and the cited evidence IDs (the "documented structured generation" option in §8). A live call on 2026-12-10 returned a valid `Assessments` with Claude Haiku 4.5. Every call sets Strands `limits`.
+  2. Jev: `TypeSafeDecisionModel.ask` with one question for each rubric. The question text and the choices come from the same rubric files (ADR-003). Jev gives no evidence IDs, so its `evidence_ids` stay empty. Do not invent them.
+  3. `unknown` mapping: for a rubric with an `unknown` choice, the adapter removes `unknown` from the choices and allows `Uncertain`. `Uncertain` maps to `unknown`. For `evidence_sufficiency` (no `unknown`), `Uncertain` maps to `insufficient`, the conservative label, with a warning.
+  4. Each adapter catches every exception and returns a `ClassificationResult` with a non-ok status (ADR-008). It does not raise.
+  5. `provider_confidence` and `probabilities` come only from Jev metadata. The Bedrock adapter sets them to None: the live call filled `provider_confidence` with verbal confidence, which is not a probability (MASTER_PLAN §7). Phase 3 can remove the two fields from the Bedrock output schema to save tokens.
+  6. A strict label-parity check (Bedrock through `LLMDecisionModel`) is an optional extra arm for experiment B, not the default.
+- **Consequences:** Bedrock and Jev use the same questions and labels, but the call shapes differ: Bedrock answers all 7 rubrics in one structured call with citations, and Jev answers closed questions. The comparison is at the label level, and the report says so. The Jev choice and question limits (255 choices) are far above our 5 choices.
+
+## ADR-010: Lax type conversion for contracts that a model fills
+
+- **Status:** Accepted (2026-12-10). Phase 2. Found by the live Bedrock test.
+- **Context:** Strands builds structured output with `Model(**tool_input)`, which is Python-mode validation. In strict Python mode, Pydantic refuses `"high"` for an enum and `3` for a `Decimal`. Every answer failed, and Strands sent the error back to the model again and again: 81 calls before the run was stopped.
+- **Decision:** The contracts that a model fills (`Assessments`, `DimensionAssessment`, `ExtractionResult`, `ExtractedObservation`, `ValueRange`) use `ModelOutputModel`: `extra='forbid'`, frozen, but `strict=False`. All other contracts stay strict.
+- **Consequences:** Lax mode only converts types. Unknown fields and labels outside the enums still fail (`test_model_output_contracts_accept_python_mode_from_strands`). The trust checks stay outside the schema: excerpt match, evidence IDs and `result_problems` before routing.

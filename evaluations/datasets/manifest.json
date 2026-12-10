@@ -1,0 +1,108 @@
+{
+  "id": "navan_growth_eval",
+  "version": "1.0",
+  "status": "design",
+  "note": "Phase 2 design. No labels and no results exist yet. Freeze the labels and the evidence before any provider comparison (MASTER_PLAN §12).",
+  "dataset": {
+    "path": "data/prospects.csv",
+    "sha256": "1deb0ae260f62750440f80d3dd0135f3785b19f42c028bd2d4ad0c0bc5a70bdd",
+    "rows": 43,
+    "note": "Fictional account figures, real company names. Supplied tiers are baseline labels, not ground truth."
+  },
+  "split": {
+    "path": "evaluations/datasets/split.yaml",
+    "version": "1.0",
+    "sha256": "767af632d440420c94d5ac97c805749c1e5aaeb2ce0d3b93060422e1b358d7c2"
+  },
+  "labels": {
+    "path": "evaluations/datasets/labels.yaml",
+    "guide": "docs/evaluation.md#9-labeling-guide",
+    "status": "not_created",
+    "reviewers": [
+      "candidate"
+    ],
+    "limitation": "Single human reviewer. The reviewer saw all rows and all activity records.",
+    "abstention_mapping": "A decision counts as an abstention when provisional is true and tier_action is keep with rule R01, R02 or R09, or when the classifier status is not ok. docs/evaluation.md section 10."
+  },
+  "frozen_evidence": {
+    "path": "evaluations/datasets/frozen/",
+    "status": "not_created",
+    "note": "One EvidenceBundle JSON for each scenario, named <scenario_id>.json, with its bundle_sha256. Experiments B to D read these files only.",
+    "hash_rule": "Record each bundle_sha256 here at the freeze. The bundle checks its own digest when it loads (canonical_sha256)."
+  },
+  "synthetic_cases": {
+    "path": "tests/fixtures/synthetic/",
+    "list": "docs/evaluation.md#7-synthetic-cases-this-review-adds",
+    "note": "Synthetic. Never reported as customer outcomes."
+  },
+  "versions_under_test": {
+    "schema": "1.0",
+    "routing_policy": "1.2",
+    "rubrics": {
+      "gbv_band": "1.1",
+      "travel_intensity": "1.0",
+      "growth": "1.0",
+      "support_complexity": "1.0",
+      "evidence_sufficiency": "1.0",
+      "misalignment_risk": "1.0",
+      "contradictions": "1.1",
+      "source_quality": "1.0"
+    },
+    "prompts": "not_created"
+  },
+  "experiments": {
+    "A_routing": {
+      "arms": [
+        "baseline_rules",
+        "enriched_heuristics",
+        "bedrock_hybrid",
+        "jev_hybrid"
+      ],
+      "input": "frozen_evidence (baseline_rules uses the CSV inputs only)",
+      "scenarios": "all 43 if approved, else the exact subset with its denominator"
+    },
+    "B_provider_comparison": {
+      "arms": [
+        "bedrock",
+        "jev"
+      ],
+      "input": "frozen_evidence, same rubric versions",
+      "repeats": 3
+    },
+    "C_robustness": {
+      "input": "synthetic_cases"
+    },
+    "D_post_signup_replay": {
+      "scenarios": [
+        "P-002",
+        "P-004",
+        "P-007",
+        "P-009",
+        "P-014",
+        "P-015",
+        "P-018",
+        "P-021",
+        "P-025",
+        "P-028"
+      ],
+      "rule": "Freeze the initial decision before the replay loads the activity record."
+    }
+  },
+  "metrics": [
+    "routing_accuracy",
+    "under_routing_rate",
+    "over_routing_rate",
+    "confusion_matrix",
+    "upgrade_precision",
+    "opportunity_recall",
+    "follow_up_accuracy",
+    "appropriate_abstention",
+    "grounding",
+    "schema_compliance",
+    "reliability",
+    "model_agreement",
+    "latency_p50_p95",
+    "cost",
+    "confidence_calibration"
+  ]
+}

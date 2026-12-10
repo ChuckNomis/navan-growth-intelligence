@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navan-growth"
+version = "0.1.0"
+description = "Navan Growth home assignment: from signup signals to growth opportunities"
+requires-python = ">=3.12"
+# Pinned to the versions tested on 2026-12-10.
+dependencies = [
+    "pydantic==2.12.5",
+    "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3"]
+# Verified on 2026-12-10 with Python 3.14.0 (ADR-007). Used from Phase 3.
+research = [
+    "strands-agents==1.69.0",
+    "strands-agents-evals==1.13.2",
+    "tavily-python==0.8.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-m 'not integration'"
+markers = ["integration: calls a paid or networked service; opt-in with -m integration"]

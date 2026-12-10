@@ -1,0 +1,41 @@
+{
+  "run_id": "synthetic-run-0001",
+  "scenario_id": "S-001",
+  "created_at": "2026-12-10T09:00:00Z",
+  "code_commit": null,
+  "provider_mode": "shadow",
+  "research_mode": "frozen",
+  "input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "evidence_bundle_sha256": "09f1a93c9fe2b1b79617dacf264e417324a02687081213fb59a31c7918cf1f26",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.2",
+    "model.bedrock": "synthetic-model-id",
+    "prompt.classification": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.travel_intensity": "1.0",
+    "rubric.growth": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.contradictions": "1.1"
+  },
+  "config": {
+    "max_searches": 6,
+    "max_extracts": 8,
+    "max_follow_up_queries": 2
+  },
+  "stage_status": {
+    "ingest": "ok",
+    "baseline": "ok",
+    "research": "skipped",
+    "classify_bedrock": "ok",
+    "classify_jev": "blocked",
+    "route": "ok"
+  },
+  "blocked_reasons": [
+    "classify_jev: Jev access is not configured."
+  ],
+  "usage": {},
+  "elapsed_ms": null
+}

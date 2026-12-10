@@ -1,0 +1,41 @@
+{
+  "decision_id": "synthetic-decision-0001",
+  "version": 1,
+  "event_id": "synthetic-lead-0001",
+  "company_id": "example.com",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "research_review",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E1",
+    "E2"
+  ],
+  "uncertainties": [
+    "Employee count unknown.",
+    "Entered GBV is within 10% of the Tier 2 threshold."
+  ],
+  "reason_codes": [
+    "MISSING_HEADCOUNT",
+    "NEAR_THRESHOLD"
+  ],
+  "rule_ids": [
+    "R09_MISSING_DATA",
+    "M01_NEAR_THRESHOLD"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "bedrock",
+  "status": "ok",
+  "policy_version": "1.2",
+  "decided_at": "2026-12-10T09:06:00Z"
+}
