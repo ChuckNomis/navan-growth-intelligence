@@ -1,0 +1,62 @@
+{
+  "revision_id": "revision-decision-lead-P-002-v1-v2",
+  "previous_decision_id": "decision-lead-P-002-v1",
+  "previous_version": 1,
+  "post_signup_event_id": "post-signup-P-002",
+  "action": "confirm",
+  "new_decision": {
+    "decision_id": "decision-lead-P-002-v1",
+    "version": 2,
+    "event_id": "post-signup-P-002",
+    "company_id": "attio.com",
+    "baseline_tier": 3,
+    "prior_approved_tier": 3,
+    "recommended_tier": 3,
+    "potential_tier": 2,
+    "tier_action": "keep",
+    "follow_up_priority": "medium",
+    "follow_up_action": "sales_qualification",
+    "misalignment_risk": "possible",
+    "supporting_evidence_ids": [],
+    "uncertainties": [
+      "The classifier judged the evidence insufficient."
+    ],
+    "reason_codes": [
+      "ADOPTION_GROWTH"
+    ],
+    "rule_ids": [
+      "P05_ADOPTION_GROWTH"
+    ],
+    "provisional": true,
+    "review_triggers": [
+      "A verified employee count of 150 or more",
+      "A verified annual GBV of 100000 USD or more",
+      "A verified annual GBV of 500000 USD or more"
+    ],
+    "needs_human_approval": false,
+    "previous_decision_id": "decision-lead-P-002-v1",
+    "authoritative_provider": "bedrock",
+    "status": "ok",
+    "policy_version": "1.2",
+    "decided_at": "2027-01-09T18:30:42Z",
+    "last_tier_change_at": null
+  },
+  "changed_fields": [
+    "potential_tier",
+    "follow_up_priority",
+    "follow_up_action"
+  ],
+  "follow_up_changed": true,
+  "reason_codes": [
+    "ADOPTION_GROWTH"
+  ],
+  "rule_ids": [
+    "P05_ADOPTION_GROWTH"
+  ],
+  "new_evidence_ids": [
+    "post-signup-P-002"
+  ],
+  "next_review_at": "2027-02-08T18:30:42Z",
+  "policy_version": "1.2",
+  "revised_at": "2027-01-09T18:30:42Z"
+}

@@ -1,0 +1,99 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.1",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-attio.com-20261210T183119Z",
+  "evidence_bundle_sha256": "97d5fbb4770262b9de5a65cbb09e50431f5517d47fcda8198911dcb0fef401c4",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV of $47,000 (under_100k band) is not corroborated by any direct evidence. E5's headcount of ~200 people contradicts the lead's 24 employees, making proxy-based inference unreliable. No direct spend or booking volume evidence exists. The bundle confirms 'travel' is a missing field."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E6 describes Attio as 'product-led' with a varied customer base, which is a weak signal for travel intensity. E7 mentions AEs and Solutions Engineers, which could indicate client-facing travel, but no direct evidence of travel requirements, frequency, or field operations exists. The bundle explicitly lists 'travel' as missing. No job postings with travel requirements are provided."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E2 mentions '14 open AE roles' but is misattributed (states 'Notion' not Attio) and lacks date/freshness information. E1 references Series C funding but is also misattributed to Granola. E4 states Attio is Series B, but no current hiring, office expansion, or market entry evidence is provided with proper dating. No reliable growth signal can be established."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E4",
+        "E5",
+        "E7"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E4 confirms Attio is a B2B SaaS company. E7 describes a multi-function GTM organization (AEs, Solutions Engineers, onboarding, Customer Success in two tiers, partnerships). E5 indicates ~200 employees. This suggests some organizational complexity, but no evidence of multiple legal entities, countries, or field operations is provided. Scope is limited to entity-level description."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle explicitly lists 'travel' as a missing field. No direct evidence of GBV, travel spend, booking volume, or travel intensity exists for Attio. E4-E8 provide company identity and business model context but no travel-related dimensions. The headcount contradiction (E5 vs. lead) undermines confidence in all proxy-based inferences."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "likely",
+      "evidence_ids": [
+        "E5"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The material headcount contradiction (E5: ~200 vs. lead: 24) suggests the entered GBV of $47,000 may not reflect actual company scale. A company with ~200 employees would typically have substantially higher travel spend than $47,000. The evidence bundle's missing 'travel' field and the entity/attribution issues in E1-E2 prevent confident tier validation."
+      ]
+    },
+    "contradictions": {
+      "label": "material",
+      "evidence_ids": [
+        "E5"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E5 states Attio has 'close to 200 people' but the lead shows estimated_employee_count of 24. This is a material discrepancy (factor of ~8x) that could affect tier assessment. E1 and E2 appear misattributed (reference Granola and Notion, not Attio) and cannot be reconciled with the lead."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 5797,
+    "output_tokens": 1247,
+    "latency_ms": 9048,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -176,3 +176,129 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
   3. Version values could be empty. They must now be non-empty.
   4. The new bundle digest hid the reason in three negative tests. The tests now recompute the digest and check the intended error message.
 - Result: `pytest` gave 64 passed and 1 skipped (the opt-in live test).
+
+## 2026-12-10 — Phase 3, item 1: parser, entity resolution, baseline
+
+- Added `src/navan_growth/ingestion/parsing.py`: it reads the CSV and splits each row into a `LeadSubmitEvent` and a held-back `PostSignupEvent`. Event IDs are `lead-<scenario_id>` and `post-signup-<scenario_id>`. The caller gives the simulated `submitted_at`, because the CSV has no timestamps. The post-signup window is 30 days from `submitted_at`.
+- A row that fails validation goes to an error list. The other rows continue. Bad or unreadable activity text gives a post-signup record with unknown values and the raw text. It never removes or changes the lead.
+- The activity parser accepts only the full grammar of the supplied text. Other text is unknown, not zero.
+- Added `src/navan_growth/ingestion/entity_resolution.py`: canonical domain, and flags for a duplicate domain (not merged, entity match `uncertain`) and a duplicate event (M04). This is an input check only. Research confirms the identity (R02).
+- Added `src/navan_growth/routing/baseline.py`: the §1.1 baseline. It reads the thresholds and the version from `policies/routing_policy.yaml`. `scripts/profile_dataset.py` now uses the package parser and baseline. `docs/dataset_profile.md` did not change.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 3 minutes): 4 findings, all accepted and fixed. An extra CSV field stopped the batch. Bad future text removed a valid lead. `1,50` was read as 150 employees. A loose activity search read `-5 travelers` as 5. Regression tests added.
+- Open from the review: `entity_match` is `confirmed` for a unique domain before research. Codex proposes `uncertain` until research confirms the identity. Decide before the routing engine uses R02.
+- Result: `pytest` gave 108 passed and 1 skipped (the opt-in live test).
+
+## 2026-12-10 — Phase 3, item 5: initial decision engine
+
+- Added `src/navan_growth/routing/decision_engine.py`: `decide(lead, baseline, bundle, result, rubrics, decided_at)` gives version 1 of the `RoutingDecision`. It follows ADR-004: resolve evidence, tier gate, rules R01 to R11 in policy order, then modifiers M01, M02, M03, M05 and the derived fields. The thresholds and parameters come from `policies/routing_policy.yaml` v1.2.
+- M04 (duplicate event) is not in the engine. The idempotency repository returns the stored decision before the engine runs.
+- Entity match change (decided by the candidate): every lead now starts with `entity_match: uncertain`. Only research can set `confirmed`. Until research exists, R02 matches every lead that has a valid classifier result.
+- Contract change: new `EvidenceType.BOOKING_GBV`. Only an annual USD booking value of this type can supersede the entered GBV (R04, R11). `spend` (budget, T&E figure or proxy) never does. The extraction prompt must use the new type.
+- Choices not written in the policy: a value must also have `inference_strength: direct` to supersede an input. `misalignment_risk` is derived as follows. R01 gives `unknown`. R03, R04, R05 and R11 give `likely`. R02, R06, R07, R08 or a near-threshold or discrepancy code gives `possible`. R09 alone gives `unknown`. All other cases give `unlikely`.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 6 minutes): 6 findings, all accepted and fixed with regression tests. A travel budget could trigger R04. The conflict check used the original value of the other field. An older value caused a conflict instead of being superseded. R03 gave `review` when the conflict could not change the tier. Unverified conflict operands reached the decision. Older evidence replaced a newer dated estimate.
+- Open from the review (not fixed): conflicts between `corroborated_independent` values are found only if research records them; M02 uses the classifier's citations as the material evidence; `verified` checks the excerpt, not the extracted number; two values with the same date as a dated estimate do not supersede it, and they are not a conflict. Architecture ideas for later: read the rule order from the YAML; move the tier gate into a helper that P02 can use too.
+- Result: `pytest` gave 149 passed and 1 skipped (the opt-in live test).
+
+## 2026-12-10 — Phase 3, item 6 (part): post-signup revision
+
+- Added `src/navan_growth/feedback/reassessment.py`: `reassess(prior, post, employees, assessments, revised_at)` gives a `DecisionRevision`. It implements the revision rules P01 to P07 in policy order and the modifier PM01.
+- The engine now exposes `evidence_gates_pass`, the shared tier gate (ADR-004). R04, R05, R11 and P02 use the same gate.
+- Contract change: `RoutingDecision.last_tier_change_at`. A tier change must set it to `decided_at`. Each later version copies it, so the cooldown holds after a version that changes only the follow-up.
+- Shortcut: the PoC has no approval store. The revision compares with the prior recommended tier, and a pending recommendation counts as approved. Add an approval store with the CRM review flow.
+- The 10 activity rows give the rules in the `docs/evaluation.md` §5 table. No row changes its tier.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 4 minutes): 5 findings, all accepted and fixed with regression tests. The cooldown was lost after a follow-up-only revision. A PM01 refresh task alone was not recorded. One known low count was ignored when the other count was unknown. Rounding of the annual rate could cross a threshold. A P01 revision could have a date before the prior decision.
+- Open from the review (not fixed): `support_signals` is not used; the next checkpoint is always 30 days after the window; the revision rule order is in code and no test binds it to the YAML order; cancellations and net booking value have no defined meaning yet.
+- Still open in item 6: the local CLI, the per-run artifacts and the HTML report.
+- Result: `pytest` gave 181 passed and 1 skipped (the opt-in live test).
+
+## 2026-12-10 — Phase 3: close the open review items
+
+- Rule order: the engine and the revision now take the precedence from the YAML list order. A test checks that the rule IDs in the code and in the YAML are the same.
+- Added `src/navan_growth/research/validation.py`: `freshness` (from the windows in `rubrics/source_quality.yaml`) and `value_in_excerpt`. The research stage will use the same functions.
+- Engine: a superseding value must have its number in the excerpt and be current at the decision time. Conflicts are now found between `corroborated_independent` (and `indirect_proxy`) values too. A value with the same date as a dated estimate and a different tier is a conflict. M02 uses the cited and the rule evidence and recomputes freshness. A same-tier superseding value is in the supporting IDs. The engine refuses a baseline that does not belong to the lead.
+- Revision: the next review follows the proposed checkpoints at 7, 30, 60 and 90 days after signup.
+- Schemas: a domain label cannot start or end with a hyphen. `booking_gbv_usd` is net of cancellations.
+- ADR-011 records the choices that the policy text does not state: booking GBV type, strict supersession, conflicts, the misalignment risk table, M02 material evidence, cancellations, support signals (not used in v1.2), checkpoints, and the approval shortcut.
+- Still open, by design: the approval store (Phase 4 CRM flow); the research stage must set `entity_match` and the freshness labels.
+- Result: `pytest` gave 196 passed and 1 skipped (the opt-in live test).
+
+### Codex review of the closed items
+
+- Codex (GPT-6.1-Sol, high effort, read-only, about 6 minutes): 7 findings. 6 accepted and fixed with regression tests:
+  1. The excerpt check accepted fragments, dates and signed numbers. It now matches whole number tokens only.
+  2. `booking_gbv` had no freshness window, so an old value could trigger R04. Supersession now needs "current" from a window. `rubrics/source_quality.yaml` v1.1 adds a 365-day `booking_gbv` window; the evaluation manifest records v1.1.
+  3. A future publication date counted as current, and a bundle from after the decision was used. Now unknown freshness, and R01.
+  4. Lower-class conflicts used the original value of the other field. `resolve` is now one path in three steps (Codex architecture idea).
+  6. Checkpoints counted from the window start. `reassess` now takes `signup_at`.
+  7. A recorded conflict stayed after a newer primary value resolved it. Now dropped.
+- Rejected: finding 5 (a new version keeps the `decision_id`). This is the design: the pair `decision_id` and `version` identifies a version (ADR-011 item 11).
+- Also from the gaps: the code checks at load time that R10 is the last initial rule and that P01 and P06 keep their places.
+- Still open, recorded as gaps: the excerpt check does not bind the number to its unit or fact type ("200 bookings" passes for a headcount of 200), so the research stage must check this; ranges and proxies are conflicts only when research records them; the product-event adapter must check coverage and net value.
+- Result: `pytest` gave 206 passed and 1 skipped (the opt-in live test).
+
+## 2026-12-10 — Phase 3, item 4: classifier adapters
+
+- Environment: the earlier research venv was gone. A project `.venv` (Python 3.14.0) now has `pip install -e ".[dev,research]"`: `strands-agents` 1.69.0, `tavily-python` 0.8.5.
+- Added `prompts/classification.md` v1.0 (YAML front matter with the version).
+- Added `src/navan_growth/classification/bedrock.py` (ADR-009 item 1): one Strands `invoke_async` call with `structured_output_model=Assessments` and the Strands `limits`. Model-stated confidence and probabilities are dropped with a warning (ADR-009 item 5).
+- Added `src/navan_growth/classification/jev.py` (ADR-009 items 2 and 3): one `TypeSafeDecisionModel.ask` call, one question for each rubric. `unknown` is not offered; `Uncertain` maps to `unknown`, or to `insufficient` for `evidence_sufficiency`, with a warning. Its distribution is dropped, because it does not contain the mapped label. No evidence IDs.
+- Added `src/navan_growth/classification/factory.py`: `classifiers(mode)` gives (authoritative, shadow). Model IDs come from `BEDROCK_MODEL_ID` and `JEV_MODEL_ID` (default `jev-latest`).
+- Shared in `interface.py`: `render_input` (the same JSON for both providers: no supplied tier, no post-signup data, only verified evidence, only conflicts with verified operands; it checks the bundle digest and company first), `question_text`, `error_status`, `failed_result` and `run_with_deadline` (one total deadline of 30 s, retries included, in a separate event loop thread).
+- Added the opt-in live test `tests/integration/test_classifier_adapters.py` (one Bedrock call and one Jev call on the synthetic bundle).
+- Live run, approved by the candidate (2026-12-10): 2 passed in 8.4 s. Both results passed `result_problems`. The input is the synthetic example.com bundle, not research.
+  - Bedrock, `us.anthropic.claude-haiku-4-5-20251001-v1:0`: status ok, 4,623 input and 864 output tokens, 7,116 ms. About 0.01 USD at the list prices in this log (calculated, not from a bill). It cited E2 for travel intensity and E1 for support complexity.
+  - Jev, `jev-latest` (reported model `jev-1.14.0`): status ok, 2,226 input and 321 output tokens, 685 ms. Cost unknown. It answered `Uncertain` for evidence sufficiency (mapped to `insufficient`, with a warning). Its `provider_confidence` is a separate value, not the top probability (for example 0.98 against 0.99 for `gbv_band`).
+  - The labels agreed on 3 of 7 dimensions (support complexity, evidence sufficiency, contradictions). Jev chose a label where Bedrock chose `unknown` (GBV band, growth, misalignment risk), and Jev gave `high` travel intensity where Bedrock gave `medium`. One synthetic case is not a metric.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 5 minutes): 5 findings, all accepted and fixed with regression tests. No total deadline (botocore and Strands retries could pass 30 s). `asyncio.run` failed inside a running event loop. Conflicts with unverified operands reached the model. A changed bundle reached the providers before the digest check. `MaxTokensReachedException` gave `unavailable`, not `invalid_output`. Also from its gaps: `NoCredentialsError` now gives `not_authorized`.
+- Open from the review (not fixed): a failed call records no latency or partial usage; `guardrail_intervened` is not mapped to `guardrail_blocked` (Phase 4 guardrails); the token budget in `docs/architecture.md` §10 is not checked before the call; the prompt file is read from the repository tree (packaging, Phase 4); the error mapping uses exception names and message text; no test yet proves that a shadow result cannot reach the policy engine (the CLI integration test must do this).
+- Result: `pytest` gave 222 passed and 3 deselected (the opt-in live tests).
+
+## 2026-12-10 — Phase 3, items 2, 3 and 6 (part): research stage and CLI
+
+- Added `src/navan_growth/research/tools.py`: `ResearchSession` wraps Tavily Search and Extract. The code enforces the caps (6 searches, 8 extracted URLs, 120 s), a lock on the budget, and a closed state after the deadline. `check_url` (T4): HTTPS only, no user info, port 443, public addresses only after DNS, no personal profile paths (decoded). Pages are cut at 20,000 characters, and e-mail addresses and phone numbers are redacted before a model or an artifact sees them (T9, a regex only). A Tavily key or quota error blocks every later tool call.
+- Added `src/navan_growth/research/agent.py`: one Strands agent with the two tools, sequential tool execution, Strands `limits` (16 turns, 80,000 tokens) and the 120 s deadline. It returns a summary; the pages stay in the session.
+- Added `src/navan_growth/research/extraction.py`: one structured Bedrock call for each page (`ExtractionResult`), with a budget of 40,000 input and 4,000 output tokens for each lead. The code checks the source ID, matches the excerpt (12 to 300 characters, whitespace, quotes and case only), checks that a value is written in the excerpt, and keeps a headcount or booking GBV value only when the excerpt names that fact. The code, not the model, sets the URL, the dates, the reliability, the freshness and the inference strength. `build_bundle` freezes the bundle and lists the missing material fields. `entity_match` confirms the identity only from a verified official-site identity excerpt that names the company or its domain.
+- Added `prompts/research.md` v1.0 and `prompts/evidence_extraction.md` v1.0.
+- Added the CLI (`src/navan_growth/cli.py`, `python -m navan_growth`): `run` (research `live`, `frozen` or `off`; provider `bedrock`, `jev` or `shadow`) and `replay`. It writes `artifacts/<run_id>/<scenario_id>/` (`manifest.json`, `input.json`, `baseline.json`, `research_trace.json`, `sources.json`, `extraction.json`, `evidence.json`, the assessments, `routing_decision.json`, `post_signup_revision.json`; raw pages in `raw/`, which git ignores). A run is never overwritten. Frozen mode reuses the original decision time. Only the authoritative result routes; a test shows that the Jev labels do not change the decision.
+- **Live run 20261210T181402Z (P-002 Attio, shadow, research live): research blocked.** Tavily refused the key in `.env` (`InvalidAPIKeyError`: "missing or invalid API key"). The key has the right form (53 characters, `tvly-` prefix); a direct one-query check gave the same error. The pipeline fell back as designed: empty bundle, `research_completeness: failed`, Bedrock and Jev both ok on the lead fields only, decision Tier 3 keep, follow-up medium `research_review`, rules R02 and R09. Measured: research agent 5,368 input and 638 output tokens; Bedrock 4,263 and 613 tokens, 4,759 ms; Jev 1,873 and 321 tokens, 745 ms; 13,024 ms end to end. The agent made 4 searches and 6 extracts against the refused key before it stopped; the code now blocks after the first refusal. That run's manifest says `failed` for research; with the current code it is `blocked`. **Blocker:** a valid Tavily key is needed for the Phase 3 exit run.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 8 minutes): 12 findings. 11 accepted and fixed with regression tests, 1 accepted in part:
+  1. A matched excerpt became a typed fact ("500 customers" as 500 employees could give R05). Now excerpt length bounds and a fact-word check for tier-moving values.
+  2. Any model-labeled identity fact confirmed the entity. Now the excerpt must name the company or the domain.
+  3. Concurrent tool calls could pass the extract cap. Now sequential tools and a lock.
+  4. The deadline waited for a running thread. Now a daemon thread; the caller returns at the deadline, and a closed session records nothing later.
+  5. Personal data reached the models and artifacts. Now e-mail and phone redaction and a decoded profile-path check. Partly: names stay; the Phase 4 guardrail PII filter is still needed.
+  6. A reused run ID overwrote artifacts. Now refused.
+  7. No token budget for each lead in extraction. Now a ledger.
+  8. A refused URL kept its credentials in the trace. Now redacted.
+  9. Frozen mode used the current time. Now the original decision time.
+  10. Replay used a resolved headcount that an R01 decision had ignored. Now the input count.
+  11. Missing configuration left a half-written run. Now checked before any write. (Rejected part: R01 for a configuration error. A CLI configuration error stops the run instead.)
+  12. The manifest missed the research models and wrote current prompt versions on frozen runs; the trace status disagreed with the manifest. Fixed.
+- Also from its gaps: a malformed URL no longer raises.
+- Open from the review (not fixed): Tavily fetches pages remotely, so the redirect chain is not checked (T4 holds only for the submitted URL); DNS lookups have no timeout; no code-owned split between the first searches and the 2 follow-up queries (ADR-007 item 2); `possible_conflicts` stays free text and syndicated sources are not merged; replay reads the CSV again and does not store its hash; a failed call loses partial usage; the extracted prompts and full outputs are not stored; a registry source is `indirect_proxy` until it can be linked to the domain. Architecture idea for later: move the run orchestration from `cli.py` into one domain function that the CLI and the Lambda handlers share (ADR-006).
+- Still open in item 6: the HTML report and `batch`/`evaluate` commands.
+- Result: `pytest` gave 255 passed and 3 deselected (the opt-in live tests).
+
+## 2026-12-10 — Phase 3: first live research run (P-002 Attio)
+
+- The candidate replaced the Tavily key. A one-query check passed.
+- Run `20261210T183042Z`, P-002, provider shadow, research live: all stages ok, 47.1 s end to end. The entity is `confirmed` (E4, an identity excerpt from an attio.com blog page that names Attio).
+- Research: 6 searches, 3 extracts, no limit hit. Two search results were refused: `https://tips@builtin.com/...` (Tavily returned a URL with user info; the refusal is correct) and one host that did not resolve.
+- Extraction: 8 items from 3 pages, 7 verified and 1 `excerpt_mismatch`. Two values were dropped because their numbers were not in the excerpts (a $125M figure, and 190 to 210 employees for "close to 200 people"). E1 and E2 (a customer's funding round and "14 open AE roles" on the home page) have scope `unknown` and `weak_unknown` reliability. No page had a publication date, so every item has unknown freshness and none can supersede an input. Missing: footprint, travel.
+- Classifiers: Bedrock: evidence `insufficient`, contradictions `material` and misalignment risk `likely`, both citing E5 ("close to 200 people in the team", against the entered estimate of 24). Jev: `insufficient`, contradictions `material`, 4 of 7 dimensions `Uncertain`.
+- Decision: Tier 3 keep, provisional, follow-up low `research_review`, rule R09 only. Policy v1.2 lets R09 win, and ADR-011 gives `unknown` misalignment risk for R09 alone. The classifiers' `material` contradiction did not raise the follow-up. This is a question for the Phase 5 review of the development set, not a change to make on one row (no tuning to force upgrades).
+- Replay: P05 (adoption growth, +80%): confirm, follow-up changes to medium `sales_qualification`, potential tier filled, next review 2027-02-08 (simulated time).
+- Measured tokens (Claude Haiku 4.5): research 11,524 in and 1,267 out; extraction 10,458 and 1,593; Bedrock classification 5,797 and 1,247 (9,048 ms). Jev 3,354 and 316 (686 ms). Calculated model cost at the list prices in this log: about 0.05 USD. Tavily: about 7 credits (6 basic searches, 3 extracted URLs), about 0.06 USD at 0.008 USD for each credit. Not from a bill.
+- This meets the Phase 3 exit item "at least one real live Bedrock and Tavily run". The readable HTML report is still open.
+
+## 2026-12-10 — Phase 3, item 6: HTML report (Phase 3 done)
+
+- Added `src/navan_growth/report.py`: `report.html` for each scenario, built only from the JSON artifacts in the folder. It computes nothing new. Sections: decision, input and baseline, classifier labels for each provider (authoritative or shadow), the frozen evidence (facts against inference, validation status, conflicts, extraction warnings), research tool calls and sources, the post-signup comparison of version 1 and the revision, and the run record (stage status, measured tokens and latency, versions). It shows no cost. A note says that the account figures are fictional.
+- All text is escaped, because model output and page excerpts are untrusted. Only `http` and `https` URLs become links. Standard library only.
+- CLI: `run` and `replay` write the report. The new `report --run-id <run_id>` writes it again from the stored JSON, with no model or tool call. Reports written for the two stored runs: `20261210T183042Z` (live, replayed) and `20261210T181402Z` (research blocked).
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 4.5 minutes): 5 findings, all accepted and fixed with a regression test. A revision with no new decision (P01 or no change) crashed the report. An R01 decision (no authoritative provider) labeled both providers as shadow; the role now follows the provider mode, and the report says that the decision fell back to the baseline. The count of extraction attempts was labeled as extracted pages. Search errors and trace warnings were not shown. An incomplete scenario folder stopped `report` for the other scenarios; it is now skipped with exit code 1.
+- Codex found no escaping or link problem. Its architecture check: the stateless JSON renderer is the correct shape.
+- Open from the review (not fixed): the report reads raw JSON and does not check the hashes or the links between files; the post-signup input is not stored, so the report shows the revision but not the observed activity; source titles are not shown; there is no `evaluation.json` yet (Phase 5).
+- Deviation from the §13 artifact list: conflicts are in `evidence.json`, not in a separate `conflicts.json`. `batch` and `evaluate` move to Phase 5, because they serve the experiments and a live batch of 43 rows needs approval.
+- Result: `pytest` gave 257 passed and 3 deselected (the opt-in live tests).
+- Phase 3 exit: one real live Bedrock and Tavily run (P-002), a readable report, offline tests pass, no hardcoded recommendations. Next: Phase 4 (AWS integration).

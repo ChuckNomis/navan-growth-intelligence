@@ -1,0 +1,71 @@
+{
+  "run_id": "20261210T183042Z",
+  "scenario_id": "P-002",
+  "created_at": "2026-12-10T18:31:29Z",
+  "code_commit": "a8b55be-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "live",
+  "input_sha256": "5e4801fd6b1538be73173440330e6144638bc1a3f0a0f35408ae3559c99ebf42",
+  "evidence_bundle_sha256": "97d5fbb4770262b9de5a65cbb09e50431f5517d47fcda8198911dcb0fef401c4",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.2",
+    "source_quality": "1.1",
+    "rubric.contradictions": "1.1",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.0",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.bedrock": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0",
+    "prompt.research": "1.0",
+    "prompt.evidence_extraction": "1.0",
+    "model.research": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.extraction": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "config": {
+    "submitted_at": "2026-12-10T18:30:42+00:00",
+    "time_basis": "simulated: run time",
+    "region": "us-east-1",
+    "entity_match": "confirmed",
+    "from_run": null
+  },
+  "stage_status": {
+    "research": "ok",
+    "extraction": "ok",
+    "classify_bedrock": "ok",
+    "classify_jev": "ok",
+    "route": "ok"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "research": {
+      "input_tokens": 11524,
+      "output_tokens": 1267,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "extraction": {
+      "input_tokens": 10458,
+      "output_tokens": 1593,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "classify_bedrock": {
+      "input_tokens": 5797,
+      "output_tokens": 1247,
+      "latency_ms": 9048,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 3354,
+      "output_tokens": 316,
+      "latency_ms": 686,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 47116
+}

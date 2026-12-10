@@ -1,0 +1,88 @@
+{
+  "prompt_version": "1.0",
+  "status": "failed",
+  "searches": 4,
+  "extracts": 6,
+  "summary": "## Research Summary\n\nI was unable to complete the research on Attio due to technical limitations:\n\n**What I Attempted:**\n- Searched for company identity, headcount, funding, and locations using web search\n- Attempted to extract information from the official Attio website and related pages\n\n**What I Found:**\n- No results obtained due to API key errors on web search and failed extraction attempts on the Attio domain\n\n**Gaps and Limitations:**\n- Could not verify company identity, official site, or basic company information\n- Could not determine headcount or employee count\n- Could not identify office locations or headquarters\n- Could not confirm business model or travel requirements\n- Could not assess growth metrics (funding, hiring, expansion)\n- Could not evaluate onboarding complexity or legal entity structure\n\n**Recommendation:**\nThe research could not proceed due to tool access issues. To complete this research, you would need to:\n1. Verify that the web search and extraction tools have proper API credentials\n2. Attempt the research again with working tools\n3. Consider alternative sources if the domain is not accessible",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "search",
+      "query": "Attio CRM headcount employees",
+      "status": "failed",
+      "error": "InvalidAPIKeyError"
+    },
+    {
+      "tool": "search",
+      "query": "Attio company attio.com",
+      "status": "failed",
+      "error": "InvalidAPIKeyError"
+    },
+    {
+      "tool": "search",
+      "query": "Attio funding Series investment",
+      "status": "failed",
+      "error": "InvalidAPIKeyError"
+    },
+    {
+      "tool": "search",
+      "query": "Attio offices locations headquarters",
+      "status": "failed",
+      "error": "InvalidAPIKeyError"
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/about",
+      "source_id": "S2",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/careers",
+      "source_id": "S3",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.attio.com",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.attio.com/about",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.attio.com/company",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "not retrieved",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

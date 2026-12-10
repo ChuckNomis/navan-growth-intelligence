@@ -1,0 +1,187 @@
+"""Evidence extraction and the frozen bundle (MASTER_PLAN §6.1, §7; docs/security.md T2).
+
+One structured Bedrock call for each retrieved page. The model output is untrusted: the code checks the
+source ID and matches the excerpt against the retrieved text. The code, not the model, sets the URL, the
+dates, the reliability, the inference strength and the freshness.
+"""
+
+import re
+import unicodedata
+from collections.abc import Callable
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+from typing import Any
+
+from navan_growth.classification.interface import error_status, load_prompt, run_with_deadline
+from navan_growth.domain.enums import (
+    EntityMatch, EntityScope, EvidenceType, Freshness, InferenceStrength, Reliability, ResearchCompleteness,
+    RetrievalStatus, SourceType, StageStatus, ValidationStatus,
+)
+from navan_growth.domain.schemas import (
+    Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
+)
+from navan_growth.research.tools import ResearchSession
+from navan_growth.research.validation import freshness, value_in_excerpt
+
+PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
+LIMITS = {"turns": 2, "structured_output_attempts": 2, "total_tokens": 20000}  # One page, one bounded retry.
+DEADLINE_S = 60
+# docs/architecture.md §10: 40,000 input and 4,000 output tokens for each lead. Pages after that are skipped.
+BUDGET_INPUT_TOKENS = 40_000
+BUDGET_OUTPUT_TOKENS = 4_000
+EXCERPT_CHARS = (12, 300)  # Shorter matches anything; longer is not a short passage (the prompt says 300).
+# A value that can move a tier must name its fact next to the number, not only in the model's label.
+# shortcut: keyword check, not a parser. "500 customers" fails; an unusual wording fails closed (no value).
+FACT_WORDS = {
+    EvidenceType.HEADCOUNT: re.compile(r"\b(employees?|staff|people|headcount|workforce|team members?|colleagues)\b"),
+    EvidenceType.BOOKING_GBV: re.compile(r"(\$|\busd\b).*\b(travel|booking|bookings)\b|\b(travel|booking|bookings)\b.*(\$|\busd\b)"),
+}
+# A source that states the fact for its own dimension is direct. These types are proxies by definition.
+PROXY_TYPES = {EvidenceType.SPEND, EvidenceType.BUSINESS_MODEL, EvidenceType.OTHER}
+# The dimensions that the policy needs. A missing one is recorded in the bundle (missing is not zero).
+MATERIAL = {"headcount": {EvidenceType.HEADCOUNT}, "travel": {EvidenceType.TRAVEL},
+            "footprint": {EvidenceType.FOOTPRINT}, "growth": {EvidenceType.GROWTH, EvidenceType.HIRING}}
+_QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "–": "-", "—": "-",
+                         " ": " "})
+
+
+@dataclass
+class ExtractionOutcome:
+    evidence: list[Evidence]
+    status: StageStatus
+    prompt_version: str
+    usage: Usage = field(default_factory=Usage)
+    warnings: list[str] = field(default_factory=list)
+    possible_conflicts: list[str] = field(default_factory=list)  # Model text. For review, not a Conflict.
+
+
+def normalize_text(text: str) -> str:
+    """Whitespace, quotes, dashes and case only. No fuzzy match: a changed word fails."""
+    text = unicodedata.normalize("NFKC", text).translate(_QUOTES)
+    return re.sub(r"\s+", " ", text).strip().casefold()
+
+
+def reliability(source: SourceDocument, scope: EntityScope) -> Reliability:
+    """rubrics/source_quality.yaml. A single news article is not corroborated, so it is weak_unknown."""
+    if scope != EntityScope.ENTITY:
+        return Reliability.WEAK_UNKNOWN  # Scope not clear: do not merge (rule 3).
+    if source.scope == EntityScope.ENTITY and source.source_type in (SourceType.OFFICIAL_SITE, SourceType.PRESS_RELEASE):
+        return Reliability.DIRECT_PRIMARY
+    if source.source_type in (SourceType.JOB_POSTING, SourceType.COMPANY_PAGE, SourceType.COMPANY_REGISTRY):
+        # shortcut: a registry is direct_primary for its legal entity, but the code cannot yet link it to the domain.
+        return Reliability.INDIRECT_PROXY
+    return Reliability.WEAK_UNKNOWN
+
+
+def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, evidence_id: str,
+                as_of: datetime) -> tuple[Evidence, list[str]]:
+    warnings = []
+    excerpt = normalize_text(obs.supporting_excerpt)
+    if obs.source_id != source.source_id:
+        status = ValidationStatus.UNKNOWN_SOURCE
+    elif EXCERPT_CHARS[0] <= len(excerpt) <= EXCERPT_CHARS[1] and excerpt in normalize_text(text):
+        status = ValidationStatus.VERIFIED
+    else:
+        status = ValidationStatus.EXCERPT_MISMATCH
+    value = obs.value
+    if value is not None and not (value_in_excerpt(value.low, obs.supporting_excerpt)
+                                  and value_in_excerpt(value.high, obs.supporting_excerpt)):
+        warnings.append(f"{evidence_id}: value {value.low}-{value.high} {value.unit} is not written in the excerpt; dropped")
+        value = None
+    words = FACT_WORDS.get(obs.evidence_type)
+    if value is not None and words is not None and not words.search(excerpt):
+        warnings.append(f"{evidence_id}: the excerpt does not name the {obs.evidence_type.value} fact; value dropped")
+        value = None
+    # A type without a day window stays unknown: the code cannot check a filing calendar yet.
+    fresh = freshness(obs.evidence_type, source.published_at, as_of) or Freshness.UNKNOWN
+    return Evidence(
+        evidence_id=evidence_id, source_id=source.source_id, source_url=source.url, evidence_type=obs.evidence_type,
+        observation=obs.observation, excerpt=obs.supporting_excerpt, value=value, scope=obs.scope,
+        retrieved_at=source.retrieved_at, published_at=source.published_at,
+        reliability=reliability(source, obs.scope),
+        freshness=fresh,
+        inference_strength=InferenceStrength.PROXY if obs.evidence_type in PROXY_TYPES else InferenceStrength.DIRECT,
+        validation_status=status), warnings
+
+
+def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: datetime,
+                     agent_factory: Callable[[str], Any]) -> ExtractionOutcome:
+    """Never raises. A page whose call fails gives no evidence and a warning (docs/architecture.md §9)."""
+    version, system = load_prompt(PROMPT)
+    evidence, warnings, conflicts = [], [], []
+    tokens_in = tokens_out = 0
+    pages = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK]
+    failed = 0
+    for source in pages:
+        if tokens_in >= BUDGET_INPUT_TOKENS or tokens_out >= BUDGET_OUTPUT_TOKENS:
+            failed += 1
+            warnings.append(f"{source.source_id}: skipped, the extraction token budget for this lead is used")
+            continue
+        text = session.contents[source.source_id]
+        prompt = (f"Company: {lead.lead.company_name}\nDomain: {lead.canonical_domain}\n"
+                  f"source_id: {source.source_id}\nURL: {source.url}\n<document>\n{text}\n</document>")
+        try:
+            agent = agent_factory(system)
+            result = run_with_deadline(lambda: agent.invoke_async(
+                prompt, structured_output_model=ExtractionResult, limits=LIMITS), DEADLINE_S)
+        except Exception as error:
+            failed += 1
+            warnings.append(f"{source.source_id}: extraction {error_status(error).value}: {type(error).__name__}")
+            continue
+        usage = result.metrics.accumulated_usage
+        tokens_in += usage.get("inputTokens") or 0
+        tokens_out += usage.get("outputTokens") or 0
+        out = result.structured_output
+        if str(result.stop_reason).startswith("limit_") or not isinstance(out, ExtractionResult):
+            failed += 1
+            warnings.append(f"{source.source_id}: no valid ExtractionResult ({result.stop_reason})")
+            continue
+        conflicts += [f"{source.source_id}: {c}" for c in out.possible_conflicts]
+        for obs in out.observations:
+            item, notes = to_evidence(obs, source, text, f"E{len(evidence) + 1}", as_of)
+            evidence.append(item)
+            warnings += notes
+    if not pages:
+        status = StageStatus.SKIPPED
+    elif failed == len(pages):
+        status = StageStatus.FAILED
+    else:
+        status = StageStatus.DEGRADED if failed else StageStatus.OK
+    return ExtractionOutcome(evidence, status, version, Usage(input_tokens=tokens_in, output_tokens=tokens_out),
+                             warnings, conflicts)
+
+
+def build_bundle(lead: NormalizedLead, evidence: list[Evidence], completeness: ResearchCompleteness,
+                 as_of: datetime, provenance: str, trace_ref: str | None) -> EvidenceBundle:
+    """Freeze the bundle. Every item stays, also the failed ones, for the audit; the stages read only verified items."""
+    verified = {e.evidence_type for e in evidence if e.validation_status == ValidationStatus.VERIFIED}
+    missing = sorted(name for name, kinds in MATERIAL.items() if not kinds & verified)
+    draft = EvidenceBundle.model_construct(
+        bundle_id=f"bundle-{lead.canonical_company_id}-{as_of:%Y%m%dT%H%M%SZ}", bundle_sha256="0" * 64,
+        company_id=lead.canonical_company_id, as_of=as_of, evidence=evidence, missing_fields=missing, conflicts=[],
+        research_completeness=completeness, provenance=provenance, research_trace_ref=trace_ref)
+    return EvidenceBundle.model_validate_json(
+        draft.model_copy(update={"bundle_sha256": draft.compute_sha256()}).model_dump_json())
+
+
+def _names(lead: NormalizedLead) -> set[str]:
+    """The lead's company name (also without a legal suffix) and its domain, normalized."""
+    name = normalize_text(lead.lead.company_name)
+    short = re.sub(r"\b(ltd|limited|llp|plc|inc|llc|gmbh)\.?$", "", name).strip(" ,.")
+    return {n for n in (name, short, lead.canonical_domain) if len(n) >= 3}
+
+
+def entity_match(lead: NormalizedLead, bundle: EvidenceBundle) -> EntityMatch:
+    """Research confirms the identity (R02): a verified identity fact from the official site of the supplied
+    domain whose excerpt names the company or its domain. The model's label alone is not enough.
+
+    Otherwise the match stays as it was. The code never sets `mismatch` by itself: that needs review.
+    shortcut: a name match, not a registry link. A same-name group page on the domain can still confirm.
+    """
+    names = _names(lead)
+    confirmed = any(e.evidence_type == EvidenceType.IDENTITY and e.scope == EntityScope.ENTITY
+                    and e.reliability == Reliability.DIRECT_PRIMARY and e.validation_status == ValidationStatus.VERIFIED
+                    and any(re.search(rf"(?<![\w.]){re.escape(n)}(?![\w])", normalize_text(e.excerpt)) for n in names)
+                    for e in bundle.evidence)
+    return EntityMatch.CONFIRMED if confirmed else lead.entity_match

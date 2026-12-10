@@ -194,7 +194,8 @@ class EvidenceType(StrEnum):
     GROWTH = "growth"
     SUPPORT = "support"
     BUSINESS_MODEL = "business_model"
-    SPEND = "spend"
+    SPEND = "spend"  # A budget, a T&E figure or a proxy. It never supersedes the entered GBV.
+    BOOKING_GBV = "booking_gbv"  # Actual annual booking value. Only this type can supersede the entered GBV (R04, R11).
     OTHER = "other"
 
 

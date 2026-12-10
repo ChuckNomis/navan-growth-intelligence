@@ -1,0 +1,44 @@
+"""Deterministic evidence checks (MASTER_PLAN §6.1, rubrics/source_quality.yaml).
+
+The research stage applies these when it builds the bundle. The decision engine applies them again,
+so a cached bundle cannot keep an old freshness label or an unchecked number.
+"""
+
+import re
+from datetime import date, datetime, timedelta
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+
+import yaml
+
+from navan_growth.domain.enums import EvidenceType, Freshness
+
+# shortcut: reads the rubric from the repository tree, like routing/baseline.py; Phase 4 packaging must ship it.
+_RUBRIC = yaml.safe_load((Path(__file__).resolve().parents[3] / "rubrics" / "source_quality.yaml")
+                         .read_text(encoding="utf-8"))
+SOURCE_QUALITY_VERSION: str = _RUBRIC["version"]
+# Day windows only. "latest_financial_year" needs a filing calendar, so its label stays as research set it.
+WINDOWS = {EvidenceType(k): timedelta(days=v) for k, v in _RUBRIC["freshness_days"].items() if isinstance(v, int)}
+
+# A whole number token: not part of a date, a signed value, a decimal fraction or a longer number.
+_NUMBER = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w,\-/]|\.\d)")
+
+
+def freshness(kind: EvidenceType, published_at: date | None, as_of: datetime) -> Freshness | None:
+    """Freshness at as_of from the rubric window. None: the type has no day window."""
+    if kind not in WINDOWS:
+        return None
+    if published_at is None or published_at > as_of.date():
+        return Freshness.UNKNOWN  # Not current because it was fetched today. A future date is not known yet.
+    return Freshness.STALE if as_of.date() - published_at > WINDOWS[kind] else Freshness.CURRENT
+
+
+def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
+    """The number is written in the excerpt (commas allowed). '1.2 million' does not match 1200000: fail closed."""
+    for whole, fraction in _NUMBER.findall(excerpt):
+        try:
+            if Decimal(whole.replace(",", "") + fraction) == value:
+                return True
+        except InvalidOperation:
+            continue
+    return False

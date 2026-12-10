@@ -1,0 +1,91 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.1",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-attio.com-20261210T181409Z",
+  "evidence_bundle_sha256": "46660f425f4f9139d9ae43f58bb5efc4d050557f5a3695a846efafc6fa438ccf",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV of $47,000 is provided but no direct, scoped, current evidence of travel spend or booking volume exists to validate or change the band; no evidence bundle to support assessment"
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel field missing from evidence bundle; no direct evidence of business travel patterns, job requirements, or operational model"
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence available; growth field is missing from evidence bundle; cannot assess trajectory for next 6-12 months"
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Footprint field missing from evidence bundle; no information on entity count, countries, or operational scope"
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence bundle is empty; research_completeness marked as 'failed'; critical fields missing: footprint, growth, headcount, travel"
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Insufficient evidence to assess whether baseline tier matches company's travel spend, growth, or support needs; empty evidence bundle prevents evaluation"
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence bundle provided to check for contradictions between lead inputs and evidence"
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 4263,
+    "output_tokens": 613,
+    "latency_ms": 4759,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

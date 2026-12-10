@@ -62,7 +62,8 @@ UsdAmount = Annotated[Decimal, Field(ge=0, decimal_places=2)]
 Count = Annotated[int, Field(ge=0)]
 NonEmptyStr = Annotated[str, Field(min_length=1)]
 Sha256 = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
-Domain = Annotated[str, Field(max_length=253, pattern=r"^([a-z0-9-]{1,63}\.)+[a-z]{2,63}$")]
+# A label cannot start or end with a hyphen (RFC 1123). No lookarounds: Pydantic uses the Rust regex engine.
+Domain = Annotated[str, Field(max_length=253, pattern=r"^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$")]
 
 
 class StrictModel(BaseModel):
@@ -369,10 +370,15 @@ class RoutingDecision(StrictModel):
     status: StageStatus
     policy_version: NonEmptyStr
     decided_at: UtcDatetime
+    last_tier_change_at: UtcDatetime | None = None  # For the revision cooldown. Kept through follow-up-only versions.
 
     @model_validator(mode="after")
     def _consistent(self) -> Self:
         _unique(self.supporting_evidence_ids, "supporting_evidence_ids")
+        if self.last_tier_change_at is not None and self.last_tier_change_at > self.decided_at:
+            raise ValueError("last_tier_change_at is after decided_at")
+        if self.tier_action in (TierAction.UPGRADE, TierAction.DOWNGRADE) and self.last_tier_change_at != self.decided_at:
+            raise ValueError("a tier change must set last_tier_change_at to decided_at")
         if (self.version == 1) != (self.prior_approved_tier is None):
             raise ValueError("prior_approved_tier is required after version 1, and only then")
         reference = self.prior_approved_tier if self.prior_approved_tier is not None else self.baseline_tier
@@ -402,7 +408,7 @@ class PostSignupEvent(StrictModel):
     travelers: Count | None
     bookings: Count | None
     growth_pct: Decimal | None  # Days 16-30 against days 1-15. "flat" is 0.
-    booking_gbv_usd: UsdAmount | None  # Not in the supplied data.
+    booking_gbv_usd: UsdAmount | None  # Net of cancellations and refunds, in the window (ADR-011). Not in the supplied data.
     coverage_days: Annotated[int, Field(ge=0, le=366)] | None
     support_signals: list[str] = Field(default_factory=list)
     raw_text: str | None  # The source text, kept for audit.

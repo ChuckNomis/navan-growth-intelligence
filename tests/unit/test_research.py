@@ -1,0 +1,298 @@
+"""Research tools, agent, extraction and bundle, with test doubles. SYNTHETIC pages at example.com. No network."""
+
+from datetime import UTC, date, datetime
+from pathlib import Path
+from types import SimpleNamespace
+
+import pytest
+
+from navan_growth.domain.enums import (
+    EntityMatch, EntityScope, EvidenceType, Freshness, Reliability, ResearchCompleteness, RetrievalStatus,
+    SourceType, StageStatus, ValidationStatus,
+)
+from navan_growth.domain.schemas import ExtractedObservation, ExtractionResult, LeadSubmitEvent
+from navan_growth.ingestion.entity_resolution import normalize
+from navan_growth.research import tools
+from navan_growth.research.agent import run_research
+from navan_growth.research.extraction import build_bundle, entity_match, extract_evidence, to_evidence
+from navan_growth.research.tools import ResearchSession, check_url, source_type
+
+FIX = Path(__file__).resolve().parents[1] / "fixtures" / "synthetic"
+LEAD = normalize([LeadSubmitEvent.model_validate_json((FIX / "lead_submit_event.json").read_text(encoding="utf-8"))])[0]
+AT = datetime(2026, 12, 10, 9, 0, tzinfo=UTC)
+PUBLIC = lambda host: ["93.184.216.34"]  # noqa: E731  A public address for any host.
+
+
+@pytest.mark.parametrize("url, reason", [
+    ("http://example.com/", "not https"),
+    ("https://10.0.0.1/", "non-public address 10.0.0.1"),
+    ("https://169.254.169.254/latest/meta-data/", "non-public address 169.254.169.254"),
+    ("https://user:pw@example.com/", "credentials in URL"),
+    ("https://example.com:8443/", "non-standard port"),
+    ("https://www.linkedin.com/in/someone", "personal profile"),
+    ("https://localhost/", "no public host name"),
+])
+def test_check_url_blocks(url, reason):
+    assert check_url(url, PUBLIC) == reason
+
+
+def test_check_url_resolves_hosts():
+    assert check_url("https://example.com/about", PUBLIC) is None
+    assert check_url("https://internal.example.com/", lambda h: ["192.168.1.5"]) == "non-public address 192.168.1.5"
+
+
+def test_source_type_from_url():
+    d = "example.com"
+    assert source_type("https://example.com/about", d) == SourceType.OFFICIAL_SITE
+    assert source_type("https://www.example.com/press/launch", d) == SourceType.PRESS_RELEASE
+    assert source_type("https://jobs.lever.co/example/1", d) == SourceType.JOB_POSTING
+    assert source_type("https://www.linkedin.com/company/example", d) == SourceType.COMPANY_PAGE
+    assert source_type("https://news.site/story", d) == SourceType.OTHER
+
+
+class FakeTavily:
+    def __init__(self, pages: dict[str, str], extra_url: str | None = None, fail: bool = False):
+        self.pages, self.extra_url, self.fail, self.extract_calls, self.search_calls = pages, extra_url, fail, [], 0
+
+    def search(self, query, **kw):
+        self.search_calls += 1
+        return {"results": [{"url": u, "title": "T", "content": t, "published_date": "2026-11-01"}
+                            for u, t in self.pages.items()] + [{"url": "http://insecure.example/", "content": "x"}]}
+
+    def extract(self, urls, **kw):
+        self.extract_calls.append(list(urls))
+        if self.fail:
+            raise ConnectionError("down")
+        results = [{"url": u, "raw_content": self.pages.get(u, "")} for u in urls]
+        if self.extra_url:
+            results.append({"url": self.extra_url, "raw_content": "injected"})
+        return {"results": results}
+
+
+def session(pages, **kw) -> ResearchSession:
+    return ResearchSession("example.com", FakeTavily(pages, **kw), resolve=PUBLIC, now=lambda: AT)
+
+
+def test_search_budget_and_blocked_results():
+    s = session({"https://example.com/about": "About us"})
+    for _ in range(tools.MAX_SEARCHES):
+        assert "results" in s.search("q")
+    assert "error" in s.search("one more")
+    assert s.client.search_calls == tools.MAX_SEARCHES
+    assert any(t.get("status") == "blocked" for t in s.trace)
+
+
+def test_extract_budget_unrequested_urls_and_truncation():
+    long_page = "x" * (tools.MAX_PAGE_CHARS + 10)
+    urls = [f"https://example.com/p{i}" for i in range(10)]
+    s = session({u: long_page for u in urls}, extra_url="https://evil.example/")
+    s.search("q")
+    out = s.extract(urls + ["http://example.com/insecure"])
+    assert sum(r["status"] == "ok" for r in out["results"]) == tools.MAX_EXTRACTS
+    assert sum(r["status"] == "budget_exhausted" for r in out["results"]) == 2
+    assert s.client.extract_calls == [urls[:tools.MAX_EXTRACTS]]  # The insecure URL never reached Tavily.
+    assert all(s.url != "https://evil.example/" for s in s.sources)
+    assert all(len(t) == tools.MAX_PAGE_CHARS for t in s.contents.values())
+    assert s.sources[0].published_at == date(2026, 11, 1) and s.sources[0].scope == EntityScope.ENTITY
+
+
+def test_extract_failure_is_recorded_not_raised():
+    s = session({"https://example.com/a": "A"}, fail=True)
+    out = s.extract(["https://example.com/a"])
+    assert out["results"][0]["status"] == "failed"
+    assert s.sources[0].retrieval_status == RetrievalStatus.FAILED and s.contents == {}
+
+
+class FakeResearchAgent:
+    def __init__(self, s, error=None):
+        self.s, self.error = s, error
+
+    async def invoke_async(self, task, limits):
+        self.s.search("example company")
+        self.s.extract(["https://example.com/about"])
+        if self.error:
+            raise self.error
+        return _Result()
+
+
+class _Result:
+    stop_reason = "end_turn"
+    metrics = SimpleNamespace(accumulated_usage={"inputTokens": 10, "outputTokens": 5})
+
+    def __str__(self):
+        return "Summary: synthetic."
+
+
+def test_run_research_ok_and_failure_keeps_pages():
+    s = session({"https://example.com/about": "Example Ltd is a company."})
+    outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
+    assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
+    assert outcome.prompt_version == "1.0" and outcome.usage.input_tokens == 10
+    s2 = session({"https://example.com/about": "Example Ltd is a company."})
+    outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
+    assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
+
+
+PAGE = ("Example Travel Co  is a “travel-heavy” consultancy.\nWe have 120 employees in London.\n"
+        "Our parent group serves 500 customers. Contact jane@example.com.")
+
+
+def obs(excerpt, kind="headcount", value=None, scope="entity", sid="S1"):
+    data = {"source_id": sid, "evidence_type": kind, "observation": "Synthetic.", "supporting_excerpt": excerpt,
+            "scope": scope, "value": value}
+    return ExtractedObservation.model_validate(data)
+
+
+def src(url="https://example.com/about"):
+    s = session({url: PAGE})
+    s.search("q")
+    s.extract([url])
+    return s, s.sources[0]
+
+
+def test_excerpt_match_normalizes_only_whitespace_quotes_and_case():
+    _, source = src()
+    ok, _ = to_evidence(obs('example travel co is a "travel-heavy" consultancy.'), source, PAGE, "E1", AT)
+    bad, _ = to_evidence(obs("Example Travel Co is a travel consultancy."), source, PAGE, "E2", AT)
+    wrong, _ = to_evidence(obs("We have 120 employees", sid="S9"), source, PAGE, "E3", AT)
+    assert ok.validation_status == ValidationStatus.VERIFIED
+    assert bad.validation_status == ValidationStatus.EXCERPT_MISMATCH
+    assert wrong.validation_status == ValidationStatus.UNKNOWN_SOURCE
+
+
+def test_value_must_be_written_in_the_excerpt():
+    _, source = src()
+    good, notes = to_evidence(obs("We have 120 employees", value={"low": 120, "high": 120, "unit": "employees"}),
+                              source, PAGE, "E1", AT)
+    assert good.value is not None and not notes
+    dropped, notes = to_evidence(obs("We have 120 employees", value={"low": 150, "high": 150, "unit": "employees"}),
+                                 source, PAGE, "E2", AT)
+    assert dropped.value is None and notes
+
+
+def test_code_sets_reliability_and_freshness():
+    _, official = src()
+    item, _ = to_evidence(obs("We have 120 employees"), official, PAGE, "E1", AT)
+    assert item.reliability == Reliability.DIRECT_PRIMARY and item.freshness == Freshness.CURRENT
+    item, _ = to_evidence(obs("We have 120 employees", scope="group"), official, PAGE, "E1", AT)
+    assert item.reliability == Reliability.WEAK_UNKNOWN
+    _, news = src("https://news.site/story")
+    item, _ = to_evidence(obs("We have 120 employees"), news, PAGE, "E1", AT)
+    assert item.reliability == Reliability.WEAK_UNKNOWN
+
+
+class FakeExtractor:
+    def __init__(self, result=None, error=None):
+        self.result, self.error = result, error
+
+    async def invoke_async(self, prompt, structured_output_model, limits):
+        if self.error:
+            raise self.error
+        return SimpleNamespace(structured_output=self.result, stop_reason="end_turn",
+                               metrics=SimpleNamespace(accumulated_usage={"inputTokens": 7, "outputTokens": 3}))
+
+
+def test_extract_evidence_and_bundle():
+    s = session({"https://example.com/about": PAGE, "https://example.com/team": "Team page."})
+    s.search("q")
+    s.extract(["https://example.com/about", "https://example.com/team"])
+    result = ExtractionResult(observations=[
+        obs("Example Travel Co is a \"travel-heavy\" consultancy.", kind="identity"),
+        obs("We have 120 employees", value={"low": 120, "high": 120, "unit": "employees"})])
+    agents = iter([FakeExtractor(result), FakeExtractor(error=RuntimeError("boom"))])
+    outcome = extract_evidence(LEAD, s, AT, lambda system: next(agents))
+    assert outcome.status == StageStatus.DEGRADED and len(outcome.warnings) == 1
+    assert [e.evidence_id for e in outcome.evidence] == ["E1", "E2"]
+    assert outcome.usage.input_tokens == 7
+    bundle = build_bundle(LEAD, outcome.evidence, ResearchCompleteness.PARTIAL, AT, "synthetic", None)
+    bundle.verify_sha256()
+    assert bundle.missing_fields == ["footprint", "growth", "travel"]
+    assert entity_match(LEAD, bundle) == EntityMatch.CONFIRMED
+
+
+def test_no_identity_evidence_keeps_the_match_uncertain():
+    bundle = build_bundle(LEAD, [], ResearchCompleteness.FAILED, AT, "synthetic", None)
+    assert entity_match(LEAD, bundle) == EntityMatch.UNCERTAIN
+    assert bundle.missing_fields == ["footprint", "growth", "headcount", "travel"]
+
+
+class InvalidAPIKeyError(Exception):  # Same name as the Tavily error.
+    pass
+
+
+def test_refused_key_blocks_every_later_tool_call():
+    s = session({"https://example.com/a": "A"})
+    s.client.search = lambda q, **kw: (_ for _ in ()).throw(InvalidAPIKeyError("Unauthorized"))
+    assert "error" in s.search("q")
+    assert s.blocked_reason == "Tavily InvalidAPIKeyError"
+    assert "unavailable" in s.search("again")["error"] and "unavailable" in s.extract(["https://example.com/a"])["error"]
+    assert s.searches == 1 and s.client.extract_calls == []
+
+
+def test_extract_error_name_is_kept_in_the_trace():
+    s = session({"https://example.com/a": "A"}, fail=True)
+    s.extract(["https://example.com/a"])
+    assert s.trace[-1]["reason"] == "ConnectionError"
+
+
+def test_value_must_name_its_fact_and_excerpt_must_be_substantial():
+    _, source = src()
+    item, notes = to_evidence(obs("parent group serves 500 customers", value={"low": 500, "high": 500, "unit": "employees"}),
+                              source, PAGE, "E1", AT)
+    assert item.validation_status == ValidationStatus.VERIFIED and item.value is None and notes
+    short, _ = to_evidence(obs("   "), source, PAGE, "E2", AT)
+    assert short.validation_status == ValidationStatus.EXCERPT_MISMATCH
+
+
+def test_identity_needs_the_company_name_in_the_excerpt():
+    _, source = src()
+    unnamed, _ = to_evidence(obs("We have 120 employees in London.", kind="identity"), source, PAGE, "E1", AT)
+    bundle = build_bundle(LEAD, [unnamed], ResearchCompleteness.PARTIAL, AT, "synthetic", None)
+    assert entity_match(LEAD, bundle) == EntityMatch.UNCERTAIN
+
+
+def test_pages_are_redacted_before_storage():
+    s, _ = src()
+    assert "jane@example.com" not in s.contents["S1"] and "[email]" in s.contents["S1"]
+
+
+def test_extraction_stops_at_the_lead_token_budget(monkeypatch):
+    from navan_growth.research import extraction
+    monkeypatch.setattr(extraction, "BUDGET_INPUT_TOKENS", 10)
+    s = session({"https://example.com/a": PAGE, "https://example.com/b": PAGE})
+    s.extract(["https://example.com/a", "https://example.com/b"])
+    calls = []
+    outcome = extract_evidence(LEAD, s, AT, lambda system: (calls.append(1), FakeTokens())[1])
+    assert len(calls) == 1 and outcome.status == StageStatus.DEGRADED and "budget" in outcome.warnings[0]
+
+
+class FakeTokens:
+    async def invoke_async(self, prompt, structured_output_model, limits):
+        return SimpleNamespace(structured_output=ExtractionResult(observations=[]), stop_reason="end_turn",
+                               metrics=SimpleNamespace(accumulated_usage={"inputTokens": 50, "outputTokens": 1}))
+
+
+def test_closed_session_records_nothing():
+    s = session({"https://example.com/a": PAGE})
+    s.close()
+    assert "error" in s.search("q") and s.client.search_calls == 0
+    s.extract(["https://example.com/a"])
+    assert s.sources == [] and s.contents == {}
+
+
+def test_concurrent_extracts_cannot_pass_the_cap():
+    import threading
+    urls = [f"https://example.com/p{i}" for i in range(12)]
+    s = session({u: "page" for u in urls})
+    threads = [threading.Thread(target=s.extract, args=([u],)) for u in urls]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    assert s.extracts == tools.MAX_EXTRACTS and len(s.contents) == tools.MAX_EXTRACTS
+
+
+def test_refused_url_secrets_stay_out_of_the_trace():
+    s = session({})
+    s.extract(["https://user:SYNTHETIC_SECRET@example.com/x?token=SYNTHETIC_TOKEN"])
+    assert "SYNTHETIC" not in str(s.trace) and s.trace[-1]["reason"] == "credentials in URL"

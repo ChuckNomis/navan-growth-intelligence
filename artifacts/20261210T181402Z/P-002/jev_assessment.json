@@ -1,0 +1,106 @@
+{
+  "provider": "jev",
+  "model_id": "jev-latest",
+  "model_version": "jev-1.14.0",
+  "rubric_versions": {
+    "contradictions": "1.1",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": null,
+  "evidence_bundle_id": "bundle-attio.com-20261210T181409Z",
+  "evidence_bundle_sha256": "46660f425f4f9139d9ae43f58bb5efc4d050557f5a3695a846efafc6fa438ccf",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": 0.98,
+      "probabilities": {
+        "under_100k": 0.99,
+        "100k_to_under_500k": 0.01,
+        "500k_plus": 0.0
+      },
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "low",
+      "evidence_ids": [],
+      "provider_confidence": 0.74,
+      "probabilities": {
+        "low": 0.83,
+        "medium": 0.17,
+        "high": 0.0
+      },
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "stable",
+      "evidence_ids": [],
+      "provider_confidence": 0.99,
+      "probabilities": {
+        "declining": 0.0,
+        "stable": 0.99,
+        "growing": 0.01,
+        "rapidly_growing": 0.0
+      },
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [],
+      "provider_confidence": 0.85,
+      "probabilities": {
+        "low": 0.9,
+        "medium": 0.08,
+        "high": 0.02
+      },
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": 1.0,
+      "probabilities": {
+        "insufficient": 1.0,
+        "partial": 0.0,
+        "sufficient": 0.0
+      },
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [],
+      "provider_confidence": 0.64,
+      "probabilities": {
+        "unlikely": 0.14,
+        "possible": 0.76,
+        "likely": 0.1
+      },
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": 1.0,
+      "probabilities": {
+        "none_detected": 1.0,
+        "minor": 0.0,
+        "material": 0.0
+      },
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 1873,
+    "output_tokens": 321,
+    "latency_ms": 745,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

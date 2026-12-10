@@ -103,7 +103,8 @@ def test_timestamps_must_be_utc(ts):
     rejects(s.LeadSubmitEvent, raw("lead_submit_event.json"), submitted_at=ts)
 
 
-@pytest.mark.parametrize("domain", ["Example.com", "https://example.com", "example", "exa mple.com"])
+@pytest.mark.parametrize("domain", ["Example.com", "https://example.com", "example", "exa mple.com",
+                                    "-example.com", "example-.com"])
 def test_domain_must_be_canonical(domain):
     rejects(s.LeadSubmitEvent, raw("lead_submit_event.json"), company_domain=domain)
 
@@ -200,6 +201,9 @@ def test_probabilities_must_sum_to_one_and_include_label():
         {"supporting_evidence_ids": ["E1", "E1"]},
         {"rule_ids": []},
         {"reason_codes": ["MADE_UP_CODE"]},
+        # A tier change without its timestamp (the revision cooldown needs it).
+        {"tier_action": "upgrade", "recommended_tier": 2, "needs_human_approval": True},
+        {"last_tier_change_at": "2026-12-11T00:00:00Z"},  # After decided_at.
     ],
 )
 def test_routing_decision_rejects_inconsistent_fields(changes):
@@ -208,7 +212,8 @@ def test_routing_decision_rejects_inconsistent_fields(changes):
 
 def test_upgrade_with_approval_is_valid():
     s.RoutingDecision.model_validate_json(
-        json.dumps(raw("routing_decision.json") | {"tier_action": "upgrade", "recommended_tier": 2, "needs_human_approval": True})
+        json.dumps(raw("routing_decision.json") | {"tier_action": "upgrade", "recommended_tier": 2, "needs_human_approval": True,
+                                                    "last_tier_change_at": "2026-12-10T09:06:00Z"})
     )
 
 

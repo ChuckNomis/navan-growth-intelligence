@@ -1,65 +1,26 @@
 """Write docs/dataset_profile.md from data/prospects.csv (MASTER_PLAN §3, Phase 1).
 
 Run: python scripts/profile_dataset.py
-Standard library only. The baseline rule here is the §1.1 rule; Phase 3 moves it into the package.
+The parser and the §1.1 baseline come from the package (tests/unit/test_ingestion.py).
 """
 import csv
-import re
 import statistics
+import sys
 from collections import Counter
 from decimal import Decimal
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))  # Works without `pip install -e`.
+
+from navan_growth.ingestion.parsing import parse_activity, parse_count as parse_int, parse_gbv
+from navan_growth.routing.baseline import TIER_1_GBV, TIER_2_EMPLOYEES, TIER_2_GBV, compute_tier
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "prospects.csv"
 OUT = ROOT / "docs" / "dataset_profile.md"
 
-T1_GBV, T2_GBV, T2_EMP = Decimal(500_000), Decimal(100_000), 150
-
-
-def baseline(gbv, emp):
-    """Return (tier, provisional). Tier 1 first. Missing is unknown, not zero.
-
-    Provisional means a missing value could give a higher tier (MASTER_PLAN §1.1).
-    """
-    if gbv is not None and gbv >= T1_GBV:
-        return 1, False
-    if (gbv is not None and gbv >= T2_GBV) or (emp is not None and emp >= T2_EMP):
-        return 2, gbv is None  # A missing GBV could still give Tier 1.
-    return 3, gbv is None or emp is None
-
-
-# Boundary self-check (§12.1 C).
-assert baseline(Decimal(499_999), None) == (2, False)
-assert baseline(Decimal(500_000), 10) == (1, False)
-assert baseline(Decimal(99_999), 149) == (3, False)
-assert baseline(Decimal(99_999), 150) == (2, False)
-assert baseline(Decimal(100_000), 1) == (2, False)
-assert baseline(Decimal(5_000), None) == (3, True)
-assert baseline(None, 200) == (2, True)
-assert baseline(None, 20) == (3, True)
-assert baseline(Decimal(120_000), None) == (2, False)
-
-
-def parse_gbv(s):
-    s = s.strip()
-    return Decimal(s.replace("$", "").replace(",", "")) if s else None
-
-
-def parse_int(s):
-    s = s.strip().replace(",", "")
-    return int(s) if s else None
-
-
-ACTIVITY = re.compile(r"(\d+) travelers?; (\d+) bookings?.*?(?:bookings ([+\-−]\d+)%|(flat))")
-
-
-def parse_activity(s):
-    m = ACTIVITY.search(s)
-    if not m:
-        return None
-    growth = 0 if m.group(4) else int(m.group(3).replace("−", "-"))
-    return int(m.group(1)), int(m.group(2)), growth
+T1_GBV, T2_GBV, T2_EMP = TIER_1_GBV, TIER_2_GBV, TIER_2_EMPLOYEES
+baseline = compute_tier
 
 
 def usd(d):
@@ -161,7 +122,7 @@ def main():
           "| ID | Company | Supplied tier | Travelers | Bookings | Growth, days 16–30 vs 1–15 |", "|---|---|---|---|---|---|"]
     for r in with_act:
         t, b, g = r["act"]
-        L.append(f"| {r['id']} | {r['name']} | {r['supplied']} | {t} | {b} | {'0% (flat)' if g == 0 else f'{g:+d}%'} |")
+        L.append(f"| {r['id']} | {r['name']} | {r['supplied']} | {t} | {b} | {'0% (flat)' if g == 0 else f'{int(g):+d}%'} |")
     L += ["", "Booking counts do not give GBV. A percent growth from a small base can be large.", ""]
 
     OUT.write_text("\n".join(L), encoding="utf-8")

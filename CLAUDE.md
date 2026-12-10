@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository is a home assignment for Navan Growth: "From Signup Signals to Growth Opportunities". The candidate is Nadav Simon.
 
-Phases 1 and 2 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the classifier interface and rubric loader (`src/navan_growth/classification/interface.py`) and the contract tests. The pipeline (parser, research, classifiers, policy engine, CLI) is Phase 3 and does not exist yet.
+Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). One live run passed: `artifacts/20261210T183042Z/P-002`. Next: Phase 4 (AWS integration). `batch` and `evaluate` are Phase 5 work.
 
 `MASTER_PLAN.md` is the source of truth. Read it fully before you start a milestone. This file gives only the rules that you must not break and a map of the plan. When this file and the plan do not agree, the plan is correct. Then update this file.
 
@@ -18,18 +18,26 @@ Implemented:
 
 ```bash
 pytest                     # offline unit tests; integration tests are excluded by default
-pip install -e ".[dev,research]"   # research extra: Strands, Tavily (verified on Python 3.14)
+python -m venv .venv; .venv/Scripts/python -m pip install -e ".[dev,research]"   # research extra: Strands, Tavily (verified on Python 3.14)
 pytest -m integration      # opt-in, costs money: one live Bedrock call (AWS_PROFILE=navan-growth)
 python scripts/profile_dataset.py
 python scripts/make_split.py
 ```
 
+CLI (reads `.env`; an exported variable wins):
+
+```bash
+python -m navan_growth run --scenario P-002 --provider shadow --research live   # costs money
+python -m navan_growth run --scenario P-002 --provider bedrock --research frozen --from-run <run_id>
+python -m navan_growth run --scenario P-002 --scenario P-009 --research off   # repeat --scenario for more rows
+python -m navan_growth replay --run-id <run_id>
+python -m navan_growth report --run-id <run_id>   # writes report.html again from the stored JSON; no model call
+```
+
 Planned (MASTER_PLAN §13). Record the actual syntax when you implement it:
 
 ```bash
-python -m navan_growth run --scenario P-002 --provider shadow --research live
 python -m navan_growth batch --dataset data/prospects.csv --provider shadow
-python -m navan_growth replay --run-id <id> --post-signup
 python -m navan_growth evaluate --manifest evaluations/datasets/manifest.json --research frozen
 cdk synth
 ```

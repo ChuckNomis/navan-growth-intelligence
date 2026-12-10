@@ -1,0 +1,119 @@
+{
+  "prompt_version": "1.0",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 3,
+  "summary": "Based on my research, here is the summary:\n\n## Research Summary: Attio\n\n### Identity and Official Site\n**Confirmed:** Attio is a B2B SaaS company with official domain attio.com. Legal name is Attio Ltd., headquartered in London, United Kingdom at 42 St John's Square, 2nd Floor, EC1M 4EA. The company also maintains a registered office in Dover, Delaware, USA (Attio Inc.) for US operations. Founded in 2019 (some sources cite 2017 incorporation, but 2019 as operational founding).\n\n### Business Model\nAttio is an **AI-native CRM platform** designed for go-to-market (GTM) teams. The product is a flexible, customizable CRM that allows teams to build sales systems tailored to their business model rather than adapting to pre-built processes. The platform centralizes customer interactions, product usage data, sales conversations, support tickets, and intent signals. Attio uses AI agents for prospecting and outreach.\n\n### Headcount and Growth\n- **Headcount:** Approximately 130-190 employees (sources vary: 137-160 reported in different databases as of late 2026)\n- **Growth:** Series B company with significant funding trajectory:\n  - Seed (Nov 2021): $7.7M\n  - Series A (2023): $23.5M\n  - Series B (Aug 2025): $52M\n  - **Total funding: ~$116M**\n- **Customer base:** 35,000 companies use the platform; 10,000+ paying customers (as of July 2026)\n\n### Offices and Locations\n- **Primary:** London, United Kingdom (headquarters)\n- **Secondary offices:** Carnforth, England; Dover, Delaware, USA\n- **Total offices:** 3 locations\n- **Geographic spread:** Team distributed across Europe and the US\n- **Work model:** Hybrid (combination of remote and on-site)\n\n### Travel and Field Work Requirements\nJob postings indicate:\n- **Demand Generation/ABM roles** requiring field events and integrated campaigns\n- **Solutions Engineering Manager** roles in San Francisco and other locations\n- **Product Partnerships Lead** role in New York (remote option available)\n- Most roles appear to be office-based or hybrid rather than field-intensive; no evidence of extensive client-site travel requirements in core product roles\n\n### Onboarding and Support Complexity\n- **Countries/Legal entities:** UK (Attio Ltd.) and USA (Attio Inc. in Delaware)\n- **Data residency:** EU-selectable deployment\n- **Compliance:** Published DPA (Data Processing Agreement) and sub-processor list available\n- **Support infrastructure:** Dedicated Help Center with onboarding courses (\"Attio 101\"), Success team for demos and Q&A\n- **Multi-country operations:** Support for European and US operations with appropriate data handling\n\n### Gaps and Contradictions\n1. **Founding date discrepancy:** One source cites incorporation in 2017, but most sources cite 2019 as the founding year. The 2017 date may refer to initial incorporation before operational launch.\n2. **Headcount variance:** Different sources report 130-190 employees; the most recent data (late 2026) suggests ~160 employees.\n3. **Limited detail on:** Specific onboarding complexity for new customers across different countries; extent of professional services requirements; whether field work is required for customer success roles.\n\n### Identity Confidence\n**High confidence.** Attio is clearly identified as a distinct company with its own product, funding, and operations. No confusion with parent companies, subsidiaries, or similarly-named competitors.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "search",
+      "query": "Attio company attio.com",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://attio.com/p/crm-1031-24",
+        "https://attio.com/help/reference/getting-started/what-is-attio",
+        "https://intorus.ai/startups/attio",
+        "https://tracxn.com/d/companies/attio/__zXaorGoGUFFCntq5i6GuYbFjA5y0l4NPgP5t1R3FhXg"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Attio CRM headcount employees",
+      "status": "ok",
+      "urls": [
+        "https://www.captaindata.com/abm/attio",
+        "https://profiles.crustdata.com/company/attio",
+        "https://getleadwave.io/dossier/attio",
+        "https://battlemaps.io/company/attio",
+        "https://attio.com/blog/the-system-that-runs-our-gtm?_bhiiv=opp_507421b2-2d6f-473f-97b3-1a7170177ff2_2d7a5811&bhcl_id=14c0a920-5d39-4705-a133-5ec5736daf3c__"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Attio funding Series investment",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://komo.ai/directory/attio",
+        "https://venturecapital.com/news/funding-events/attio-raises-52m-in-series-b-funding-to-reinvent-crm-for-the-ai-era-v1",
+        "https://siliconvalleyjournals.com/attio-raises-23-5-million-series-a-funding",
+        "https://www.facebook.com/pulse2news/posts/attio-52-million-series-b-secured-to-advance-ai-native-crm-attio-the-ai-driven-c/1419675353492823"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/attio/offices",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Attio offices locations headquarters",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/company/attio/offices",
+        "https://craft.co/attio/locations",
+        "https://graphiq.ai/dossier/attio",
+        "https://www.foresightiq.co/competitive-landscape/attio"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 860
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/help/reference/getting-started/what-is-attio",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1350
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/blog/the-system-that-runs-our-gtm",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 12491
+    },
+    {
+      "tool": "search",
+      "query": "Attio jobs careers travel field work",
+      "status": "ok",
+      "urls": [
+        "https://jobiba.com/company/attio-careers",
+        "https://www.jackandjill.ai/companies/attio",
+        "https://www.builtinnyc.com/company/attio/jobs",
+        "https://newjob.tech/company/attio",
+        "https://builtin.com/company/attio"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://businessmodelcanvastemplate.com/blogs/target-market/attio-target-market",
+      "status": "blocked",
+      "reason": "host does not resolve"
+    },
+    {
+      "tool": "search",
+      "query": "Attio legal entities countries operations",
+      "status": "ok",
+      "urls": [
+        "https://www.foresightiq.co/competitive-landscape/attio",
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://clausebench.com/vendors/attio",
+        "https://europeantechmap.eu/company/attio"
+      ]
+    }
+  ]
+}

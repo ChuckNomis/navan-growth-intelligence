@@ -1,5 +1,6 @@
 id: source_quality
-version: '1.0'
+version: '1.1'
+# 1.1 (2026-12-10, ADR-011): booking_gbv window. An annual figure covers one year.
 status: proposed  # Configurable. Not Navan policy.
 applies_to: evidence_validation
 # The application code applies this rubric to each Evidence item. The classifier does not.
@@ -21,6 +22,7 @@ freshness_days:  # Proposed windows. Unknown publication date gives unknown fres
   hiring: 90
   footprint: 180
   funding: 365
+  booking_gbv: 365
   official_filing: latest_financial_year  # Stale if older than the next filing deadline.
 
 rules:
