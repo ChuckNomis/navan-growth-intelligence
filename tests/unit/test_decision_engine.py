@@ -400,6 +400,62 @@ def test_a_larger_linkedin_range_wins_over_a_smaller_official_count():  # ADR-01
     assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E8"]
 
 
+def test_an_official_maximum_below_150_against_a_count_of_150_or_more_is_a_conflict():
+    """ADR-020, P-025-shaped. SYNTHETIC: LinkedIn 172 and the company's own "fewer than 100 employees"."""
+    cap = ev("E9", "headcount", excerpt="The company employs fewer than 100 employees.", value=None)
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E8", 172, 172, excerpt="Employees Now: 172"), cap])
+    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
+    assert "R05_HEADCOUNT_CROSSING" in d.rule_ids and d.recommended_tier == Tier(3)  # R05 matches, R03 decides.
+    assert set(d.supporting_evidence_ids) >= {"E8", "E9"}
+
+
+@pytest.mark.parametrize("excerpt", [
+    "We have fewer than 200 employees.",          # A maximum is not a known minimum of 200.
+    "Bionical has up to 300 staff across sites.",
+    "We have fewer\nthan 200 employees.",         # A line break inside the phrase.
+])
+def test_a_maximum_is_never_a_count(excerpt):
+    d = run(gbv="47000.00", emp=24, evidence=[ev("E9", "headcount", excerpt=excerpt, value=None)])
+    assert "R05_HEADCOUNT_CROSSING" not in d.rule_ids and d.recommended_tier == Tier(3)
+
+
+@pytest.mark.parametrize("excerpt", ["No fewer than 200 employees work here.", "Not less than 200 employees."])
+def test_a_negated_maximum_is_a_minimum(excerpt):  # ADR-020, Codex review: these are known minimums of 200.
+    d = run(gbv="47000.00", emp=24, evidence=[ev("E9", "headcount", excerpt=excerpt, value=None)])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"
+
+
+def test_a_line_break_in_a_maximum_still_conflicts():
+    cap = ev("E9", "headcount", excerpt="The company employs fewer\nthan 100 employees.", value=None)
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E8", 172, 172, excerpt="Employees Now: 172"), cap])
+    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT"
+
+
+@pytest.mark.parametrize("gbv", ["300000.00", "600000.00"])
+def test_a_maximum_that_cannot_change_the_tier_is_no_conflict(gbv):  # The GBV sets Tier 2 or Tier 1 alone.
+    cap = ev("E9", "headcount", excerpt="The company employs fewer than 100 employees.", value=None)
+    d = run(gbv=gbv, emp=24, evidence=[linkedin("E8", 172, 172, excerpt="Employees Now: 172"), cap])
+    assert "R03_MATERIAL_CONFLICT" not in d.rule_ids and d.tier_action != TierAction.REVIEW
+
+
+def test_a_past_maximum_beside_a_current_count_keeps_the_count():
+    item = ev("E9", "headcount", 700, excerpt="We grew from fewer than 100 employees to over 700 staff.")
+    d = run(gbv="47000.00", emp=24, evidence=[item])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+    d = run(gbv="47000.00", emp=24, evidence=[item, linkedin("E8", 172, 172, excerpt="Employees Now: 172")])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"  # Not a maximum now: no conflict.
+
+
+@pytest.mark.parametrize("cap", [
+    "The company employs fewer than 160 employees.",  # Allows 150 to 159: no conflict.
+    "Up to 150 employees work at the site.",          # Allows 150.
+])
+def test_a_maximum_of_150_or_more_is_no_conflict(cap):
+    items = [linkedin("E8", 172, 172, excerpt="Employees Now: 172"), ev("E9", "headcount", excerpt=cap, value=None)]
+    d = run(gbv="47000.00", emp=24, evidence=items)
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"
+
+
 def test_a_one_side_range_above_a_spanning_range_wins():
     items = [linkedin("E8", 51, 200, reliability="direct_primary", inference_strength="direct",
                       source_url="https://example.com/about"),

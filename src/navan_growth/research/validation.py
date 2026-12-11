@@ -66,10 +66,32 @@ def count_in_excerpt(value: Decimal, excerpt: str) -> bool:
 
 def excerpt_count(excerpt: str) -> Decimal | None:
     """The one headcount written in the excerpt ("grown to 120+ people"), or None if there is none or more than one."""
-    found = {Decimal((a or b).replace(",", "")) for a, b in _COUNT.findall(excerpt)}
+    maximums = {number for number, _ in upper_bounds(excerpt)}  # ADR-020: "fewer than 100 employees" is not a count.
+    found = {Decimal((a or b).replace(",", "")) for a, b in _COUNT.findall(excerpt)} - maximums
     # The same checks as a model value: written as a whole number (not 200.5, not a date), not one end of a range.
     found = {n for n in found if n > 0 and value_in_excerpt(n, excerpt) and not inside_a_range(n, excerpt)}
     return found.pop() if len(found) == 1 else None
+
+
+# ADR-020: a maximum headcount ("fewer than 100 employees"). Strict words exclude N; "up to" includes it.
+# "No fewer than" and "not less than" are minimums: a "no" or "not" before the words cancels the match.
+_UPPER = re.compile(r"(?<!\bno\s)(?<!\bnot\s)\b(fewer\s+than|less\s+than|under|below|up\s+to|no\s+more\s+than)\s+"
+                    r"(\d{1,3}(?:,\d{3})+|\d+)(?![\d,]|\.\d)\s+"
+                    r"(?:full[- ]?time\s+|permanent\s+)?(?:employees|staff|people|team members|colleagues)\b", re.IGNORECASE)
+
+
+def upper_bounds(excerpt: str) -> list[tuple[Decimal, Decimal]]:
+    """Each maximum headcount phrase in the excerpt as (written number, largest headcount it allows)."""
+    out = []
+    for word, n in _UPPER.findall(excerpt):
+        number = Decimal(n.replace(",", ""))
+        out.append((number, number - (0 if " ".join(word.lower().split()) in ("up to", "no more than") else 1)))
+    return out
+
+
+def excerpt_upper_bound(excerpt: str) -> Decimal | None:
+    """The largest headcount that the excerpt allows, or None. Two bounds: the smaller one (fail closed for a gate)."""
+    return min((cap for _, cap in upper_bounds(excerpt)), default=None)
 
 
 def inside_a_range(value: Decimal, excerpt: str) -> bool:

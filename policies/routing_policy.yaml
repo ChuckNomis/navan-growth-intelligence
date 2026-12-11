@@ -1,5 +1,8 @@
 id: routing_policy
-version: '1.5'
+version: '1.6'
+# 1.6 (2026-12-12, ADR-020, candidate decision after live run 20261211T224146Z): a headcount source of the company
+#   that sets a maximum below 150 ("fewer than 100 employees") against a winning count of 150 or more is an R03 conflict
+#   by code, whatever the contradictions label says. A maximum is never a count or a known minimum.
 # 1.5 (2026-12-11, ADR-018, candidate decision after the live batch 20261211T130534Z): every official or LinkedIn
 #   company-page headcount is a known minimum, and the largest one wins. An official value no longer hides a larger
 #   LinkedIn value, and different headcounts are not an R03 conflict. A LinkedIn page whose URL slug is the domain or

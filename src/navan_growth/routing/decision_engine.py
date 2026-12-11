@@ -56,7 +56,8 @@ from navan_growth.domain.schemas import (
 
 from navan_growth.research.tools import effective_scope, on_domain, source_type
 from navan_growth.research.validation import (
-    HEADCOUNT_WORDS, count_in_excerpt, excerpt_count, freshness, inside_a_range, range_in_excerpt, value_in_excerpt)
+    HEADCOUNT_WORDS, count_in_excerpt, excerpt_count, excerpt_upper_bound, freshness, inside_a_range, range_in_excerpt,
+    upper_bounds, value_in_excerpt)
 
 from .baseline import POLICY, POLICY_VERSION, TIER_1_GBV, TIER_2_EMPLOYEES, TIER_2_GBV, baseline, compute_tier
 
@@ -155,17 +156,40 @@ def _headcounts(items: list[Evidence], domain: str, company_name: str) -> list[E
           and e.value is not None
           and e.value.unit.strip().lower() == "employees"
           and HEADCOUNT_WORDS.search(e.excerpt)  # "201 followers" is not a headcount, also in a stored bundle.
+          # ADR-020: the number of "fewer than 200 employees" is a maximum, not a minimum. Other counts in the excerpt stay.
+          and e.value.low not in {number for number, _ in upper_bounds(e.excerpt)}
           and 0 <= e.value.low <= e.value.high
           and e.value.low == e.value.low.to_integral_value() and e.value.high == e.value.high.to_integral_value()
           and (count_in_excerpt(e.value.low, e.excerpt) and not inside_a_range(e.value.low, e.excerpt)
                if e.value.low == e.value.high else range_in_excerpt(e.value.low, e.value.high, e.excerpt))]
-    # ADR-015: an official careers page is a job posting by its URL (indirect_proxy), but its count is still official.
-    # A parked page gives weak_unknown, so it never counts.
-    return [e for e in ok if source_type(e.source_url, domain) == SourceType.COMPANY_PAGE
+    return [e for e in ok if _headcount_source(e, domain)]
+
+
+def _headcount_source(e: Evidence, domain: str) -> bool:
+    """ADR-015: an official careers page is a job posting by its URL (indirect_proxy), but its count is still official.
+    A parked page gives weak_unknown, so it never counts."""
+    return (source_type(e.source_url, domain) == SourceType.COMPANY_PAGE
             or e.inference_strength == InferenceStrength.DIRECT and (
                 e.reliability == Reliability.DIRECT_PRIMARY
                 or e.reliability == Reliability.INDIRECT_PROXY and on_domain(e.source_url, domain)
-                and source_type(e.source_url, domain) == SourceType.JOB_POSTING)]
+                and source_type(e.source_url, domain) == SourceType.JOB_POSTING))
+
+
+def _below_150(items: list[Evidence], domain: str, company_name: str) -> list[tuple[Evidence, Decimal]]:
+    """ADR-020: verified headcount items of the company, from a headcount source, whose excerpt sets a maximum below 150
+    ("employs fewer than 100 employees", P-025). Dates do not matter for headcount (ADR-013), as for the counts.
+    An item that also states 150 or more ("grew from fewer than 100 employees to 700 staff") is not a maximum now.
+    shortcut: the past or present of the maximum is not read; other wordings ("a team of under 100") do not match."""
+    out = []
+    for e in items:
+        if (e.evidence_type != EvidenceType.HEADCOUNT or e.validation_status != ValidationStatus.VERIFIED
+                or effective_scope(e, domain, company_name) != EntityScope.ENTITY or not _headcount_source(e, domain)):
+            continue
+        cap, count = excerpt_upper_bound(e.excerpt), excerpt_count(e.excerpt)
+        large = (count is not None and count >= TIER_2_EMPLOYEES) or (e.value is not None and e.value.high >= TIER_2_EMPLOYEES)
+        if cap is not None and cap < TIER_2_EMPLOYEES and not large:
+            out.append((e, cap))
+    return out
 
 
 def _one_side(e: Evidence) -> bool:
@@ -250,6 +274,17 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
         g = [b for e in ops if e.evidence_type == EvidenceType.BOOKING_GBV and e.value for b in (e.value.low, e.value.high)]
         n = [int(b) for e in ops if e.evidence_type == EvidenceType.HEADCOUNT and e.value for b in (e.value.low, e.value.high)]
         changes = changes or len(_tiers(g or [resolution.gbv], n or [resolution.employees])) > 1
+
+    # D. ADR-020: the winning count is 150 or more, but a source of the company says it is below 150. The largest known
+    # minimum (ADR-018) cannot resolve a maximum, so this is a conflict that changes the tier (R03), whatever the model's
+    # contradictions label says (P-025: LinkedIn 172 and "fewer than 100"; the label changed between runs).
+    # Only when the two values give different tiers: with a GBV that sets the tier, the headcount does not matter.
+    chosen = resolution.employee_evidence
+    if chosen is not None and chosen.value.low >= TIER_2_EMPLOYEES:
+        below = _below_150(bundle.evidence, lead.canonical_domain, lead.lead.company_name)
+        if below and len(_tiers([resolution.gbv], [int(chosen.value.low), int(min(c for _, c in below))])) > 1:
+            ids += [chosen.evidence_id] + [e.evidence_id for e, _ in below]
+            changes = True
     return replace(resolution, conflict_ids=list(dict.fromkeys(ids)), conflict_changes_tier=changes)
 
 
