@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "E2: the count is not next to a headcount word in the excerpt; value dropped",
+    "E3: the excerpt does not name the headcount fact; value dropped",
+    "E9: the count is not next to a headcount word in the excerpt; value dropped",
+    "E10: value 2-2 employees is not written in the excerpt; dropped",
+    "E16: the count is not next to a headcount word in the excerpt; value dropped",
+    "E17: the excerpt does not name the headcount fact; value dropped",
+    "E22: the count is not next to a headcount word in the excerpt; value dropped",
+    "E23: the excerpt does not name the headcount fact; value dropped",
+    "E30: the count is not next to a headcount word in the excerpt; value dropped",
+    "E36: value 5-750 mm diameter is not written in the excerpt; dropped",
+    "E39: value 600-600 mm diameter (maximum) is not written in the excerpt; dropped",
+    "E52: value 132000-180000 USD is not written in the excerpt; dropped",
+    "E53: value 140000-190000 USD is not written in the excerpt; dropped",
+    "E54: value 160000-170000 USD is not written in the excerpt; dropped",
+    "E56: value 1-1 countries is not written in the excerpt; dropped",
+    "E57: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S5: The LinkedIn page reports 0 employees now, while the supplied official-site text says, \u201cWe employ 8 highly skilled employees and have 2 apprentices and trainees ongoing.\u201d The sources differ and the LinkedIn page is not on the supplied domain, so the discrepancy is unresolved.",
+    "S10: The retrieved document appears to concern a different company or job board (Meter) rather than Metsol Engineering; therefore all observations are scoped unknown.",
+    "S11: The job listing identifies Heirloom Carbon, while the supplied company is Metsol Engineering; the listing describes a different business, so observations are scoped unknown.",
+    "S12: The supplied URL is on jobs.lever.co/zeeco, while the supplied company is Metsol Engineering and the official-site text describes a UK subcontract machining company. The document does not establish that it concerns Metsol Engineering; scope is unknown.",
+    "S13: The document appears to describe engineering and science categories associated with a different organization than Metsol Engineering, whose official-site text describes a subcontract machining company. Per scope rules, any observations from this document would have unknown scope."
+  ]
+}

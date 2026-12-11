@@ -1,0 +1,297 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## FintechOS research summary\n\n- **Identity and business:** The supplied domain, **fintechos.com**, is the official site for FintechOS. Its company pages describe a financial-technology software provider whose platform helps banks, insurers and other financial institutions build, launch and manage products. The company\u2019s LinkedIn page was extracted, but the available extract did not provide a verifiable employee-size range.\n- **Locations and scale:** FintechOS\u2019s own 2026 news release names **London, New York and Bucharest**. A job listing describes an Account Director role as **Romania-based, hybrid and in sales**. The available evidence does not establish the full office footprint or the number of legal entities.\n- **Travel relevance:** The business sells to financial institutions, and the sales role is focused on helping those institutions innovate. That suggests potential customer-facing work, but the extracted job material did not confirm travel, field work or client-site visits.\n- **Growth:** A company news page reports **50% ARR growth** and expansion across banking and insurance. Another company release reports **40% year-on-year recurring-revenue growth** and US expansion, but is dated June 2026; treat it as a later-dated company claim rather than independent confirmation. A 2024 funding report surfaced in search, but its extracted page did not provide usable evidence, so funding details remain unverified here.\n- **Gaps and caveats:** Headcount, LinkedIn size range, hiring across countries, travel expectations, and the number of countries and legal entities remain unconfirmed. The extracted LinkedIn page was limited, and the Account Director listing had expired. No clear identity conflict surfaced; the main limitation is incomplete evidence on workforce and operating structure.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/freenow/jobs/7031455",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/boxinc/jobs/7201477",
+        "https://job-boards.greenhouse.io/tekion/jobs/7478760003",
+        "https://job-boards.greenhouse.io/vonage/jobs/8346447002",
+        "https://job-boards.greenhouse.io/intercom/jobs/7522636"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/seedtable_funding-fintech-activity-7508159905623707649-Anke",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company page company size industry locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/fintechos",
+        "https://uk.linkedin.com/company/fintechos",
+        "https://tavily.com/knowledge/company/AgunaULgAob8",
+        "https://akta.pro/company-profiles/0000u2j/fintechos"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/jobs FintechOS careers jobs location travel client site",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/jobs/account-executive-germany"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/jobs/account-executive-germany",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-fintechos-2584186040",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs careers hiring locations Germany London Romania 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechcareers.com/job/21752/account-director-bucharest-2",
+        "https://jobs.bekventures.com/jobs/fintechos",
+        "https://meetfrank.com/company/fintechos",
+        "https://www.glassdoor.com/Location/All-FintechOS-Office-Locations-E2284625.htm"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/fintech-news-update_fintechos-fintech-ai-activity-7508093153841754112-eVsS",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS funding expansion office news 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.finextra.com/company-news/5480/fintechos",
+        "https://businesstalksweekly.com/fintechos-raises-60-million-to-expand-financial-product-management-platform",
+        "https://www.romania-insider.com/romanian-fintechos-secures-funding-accelerate-global-expansion-2024?amp=",
+        "https://www.zawya.com/en/press-release/fintechos-raises-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-653234"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.romania-insider.com/romanian-fintechos-secures-funding-accelerate-global-expansion-2024?amp=",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4504
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com \"60 million\" FintechOS 2024 funding",
+      "status": "ok",
+      "urls": [
+        "https://info.fintechos.com/fintechos-community-tech-preview-2024-agenda",
+        "https://fintechos.com/in-the-news/fintechos-accelerates-global-momentum-with-50-arr-growth-and-rapid-expansion-across-banking-and-insurance",
+        "https://fintechos.com/embedded-finance-strategies-for-credit-unions-regional-banks",
+        "https://fintechos.com/breaking-barriers-with-embedded-lending",
+        "https://fintechos.com/in-the-news/following-the-launch-of-its-agentic-platform-fintechos-surges-to-130-growth-in-the-us-and-reaches-profitability"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/fintechos-accelerates-global-momentum-with-50-arr-growth-and-rapid-expansion-across-banking-and-insurance",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4501
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/following-the-launch-of-its-agentic-platform-fintechos-surges-to-130-growth-in-the-us-and-reaches-profitability",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4871
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/yntrx_fintech-startupfunding-fintechos-activity-7515396239568551936-d3gk",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official locations offices countries legal entities London Bucharest New York",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/fintechos",
+        "https://www.highperformr.ai/company/fintechos",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://www.gartner.com/reviews/product/fintechos-platform"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS job posting travel client visits field work account executive Germany",
+      "status": "ok",
+      "urls": [
+        "https://www.jobsinforex.com/jobs?q=FintechOS&city=Frankfurt+am+Main",
+        "https://builtin.com/job/account-director/7706801",
+        "https://fintechos.com?p=376",
+        "https://uk.indeed.com/q-fintechos-jobs.html",
+        "https://fintechos.com/careers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com?p=376",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13987
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS company employees LinkedIn 201-500 501-1000",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/fintechos/5b9d16431d0000a2c92c0838",
+        "https://prospeo.io/c/fintechos-email-format",
+        "https://www.linkedin.com/company/fintechos",
+        "https://uk.linkedin.com/company/fintechos",
+        "https://fr.linkedin.com/company/fintechos"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://ro.linkedin.com/jobs/view/account-director-at-fintechos-4336240719",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official job Account Director Bucharest travel customer meetings",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechcareers.com/job/21752/account-director-bucharest-2",
+        "https://builtin.com/job/account-director/7706801",
+        "https://www.jobsinforex.com/jobs?q=FintechOS&country=Romania",
+        "https://fintechos.com?p=376"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechcareers.com/job/21752/account-director-bucharest-2",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2730
+    },
+    {
+      "tool": "extract",
+      "url": "https://builtin.com/job/account-director/7706801",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2902
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://info.fintechos.com/fintechos-community-tech-preview-2024-agenda",
+        "https://fintechos.com/embedded-finance-strategies-for-credit-unions-regional-banks",
+        "https://fintechos.com/breaking-barriers-with-embedded-lending"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://info.fintechos.com/fintechos-community-tech-preview-2024-agenda",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4827
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/embedded-finance-strategies-for-credit-unions-regional-banks",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4297
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/breaking-barriers-with-embedded-lending",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7132
+    }
+  ]
+}

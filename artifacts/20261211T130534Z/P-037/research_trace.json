@@ -1,0 +1,268 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Creiform Ltd \u2014 creiform.com\n\n- **Identity:** The official site describes Creiform Ltd as a small, family-run bespoke design and manufacturing business in Rotherham, South Yorkshire, serving customers across the UK (official pages S1\u2013S2). Companies House confirms an active UK private limited company, **CREIFORM LTD**, registered at Unit 22 Century Park, Manvers, Rotherham (S6). This supports the match to the supplied domain.\n- **Business model and travel signals:** The company offers bespoke design and manufacturing, including machining, fabrication and 3D printing, for commercial/industrial and domestic customers; its work includes individually commissioned and project-managed subcontract solutions (S2, S4, S8). The site says it serves the UK, but the sources reviewed do not establish routine field work, client-site visits or travel requirements.\n- **Size and locations:** The official site calls the business small and identifies Rotherham as its base. The extracted LinkedIn company page confirms the company description but did not provide a verifiable employee-size range (S3). No additional office locations were established.\n- **Growth and hiring:** Searches did not surface extracted evidence of current job postings, funding or expansion. Growth therefore remains unverified.\n- **Onboarding/support complexity:** Evidence points to a UK-based operation serving UK customers. No evidence was found of multiple countries or legal entities.\n\n**Gaps and caveats:** No reliable headcount range, hiring activity or travel-specific job evidence was found. LinkedIn extraction was limited, so its size range and location details remain unknown. Avoid confusing Creiform Ltd with similarly named Creaform businesses; the official domain and Companies House record support the Rotherham company identity.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://creiform.com",
+      "status": "ok",
+      "urls": 13
+    },
+    {
+      "tool": "extract",
+      "url": "https://creiform.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1647
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3777
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/creiform-ltd",
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://uk.linkedin.com/company/creiform-ltd",
+        "https://www.businessmagnet.co.uk/company/creiformltd-332710.htm"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:creiform.com careers jobs Creiform travel client site",
+      "status": "ok",
+      "urls": [
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+        "https://www.creiform.com/about",
+        "https://www.creiform.com",
+        "https://www.creiform.com/blog"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd hiring funding expansion office news",
+      "status": "ok",
+      "urls": [
+        "https://profiles.crustdata.com/company/creaform",
+        "https://www.creaform3d.com/en/about-us/press-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom",
+        "https://www.newswire.ca/news-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom-615089983.html",
+        "https://www.design-engineering.com/creaform-looks-to-expand-u-s-presence-with-new-california-facility-1004031527",
+        "https://www.engineering.com/creaform-opens-u-s-office"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd company employees locations business",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://www.businessmagnet.co.uk/company/creiformltd-332710.htm",
+        "https://www.creaform3d.com/fr/about-us/management-team",
+        "https://www.creiform.com/about",
+        "https://leadiq.com/c/creform-corporation/5a1d844424000024005eb769/employee-directory?page=4"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform jobs Greenhouse OR Lever OR Ashby OR Workable",
+      "status": "ok",
+      "urls": [
+        "https://apify.com/jwaiworks/ats-jobs-feed",
+        "https://apify.com/datalantern/ats-jobs",
+        "https://apify.com/contented_catwalk/greenhouse-lever-ashby-jobs",
+        "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://apify.com/intrepid_card/company-jobs-greenhouse-lever-ashby"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/creiform-ltd",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2312
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4951
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1226
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/creiform-ltd \"Company size\" Creiform",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/creiform-ltd",
+        "https://www.linkedin.com/company/creiform-ltd"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd Rotherham Companies House company number",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/12388326",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://www.businessmagnet.co.uk/company/creiformltd-332710.htm",
+        "https://find-and-update.company-information.service.gov.uk/company/12388326/filing-history",
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 750
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12388326/filing-history",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6686
+    },
+    {
+      "tool": "search",
+      "query": "site:creiform.com \"careers\" OR \"jobs\" Creiform Ltd",
+      "status": "ok",
+      "urls": [
+        "https://www.creiform.com/about",
+        "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+        "https://www.creiform.com",
+        "https://www.creiform.com/3d-printing-solutions",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/3d-printing-solutions",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3372
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd Rotherham expansion hiring funding news",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd",
+        "https://www.businessmagnet.co.uk/company/creiformltd-332710.htm",
+        "https://www.linkedin.com/company/creiform-ltd"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4318
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.creiform.com/blog",
+        "https://www.creaform3d.com/en/about-us/press-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom",
+        "https://www.newswire.ca/news-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom-615089983.html",
+        "https://apify.com/jwaiworks/ats-jobs-feed",
+        "https://apify.com/datalantern/ats-jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creaform3d.com/en/about-us/press-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3691
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.newswire.ca/news-releases/creaform-strengthens-its-human-capital-and-unveils-its-new-hr-website-careerscreaform3dcom-615089983.html",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3860
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/jwaiworks/ats-jobs-feed",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13408
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/datalantern/ats-jobs",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4733
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/blog",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1114
+    }
+  ]
+}

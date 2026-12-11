@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E7: value 13-13 languages is not written in the excerpt; dropped",
+    "E12: value 2015-2015 year is not written in the excerpt; dropped",
+    "E15: value 20-20 USD is not written in the excerpt; dropped",
+    "E16: value 1-1 offices is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E27: value 2015-2015 year is not written in the excerpt; dropped",
+    "E44: value 1-1 countries is not written in the excerpt; dropped",
+    "E45: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 1-1 countries is not written in the excerpt; dropped",
+    "E54: value 2015-2015 year is not written in the excerpt; dropped",
+    "E55: value 1-1 offices is not written in the excerpt; dropped",
+    "E66: value 2015-2015 year is not written in the excerpt; dropped",
+    "E79: value 0-4 machines is not written in the excerpt; dropped",
+    "E93: value 0-2 licenses per location is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, company office/country footprint, funding, annual travel booking value, or company travel activity is stated in the supplied document.",
+    "S3: No distinct open roles or role locations are listed in the supplied careers document.",
+    "S6: The page contains no distinct open role titles or locations, so no hiring or country-footprint items can be extracted.",
+    "S10: The document does not state a numeric employee headcount, travel activity, travel spend, funding, or annual travel booking value.",
+    "S12: Pricing amounts are not stated; the plans show \u201cTBH per month.\u201d",
+    "S13: No fixed price or numeric pricing amount is stated.",
+    "S14: No employee headcount, hiring roles, office/country footprint, funding, travel, spend, or annual travel booking value is stated."
+  ]
+}

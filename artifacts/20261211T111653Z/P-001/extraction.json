@@ -1,0 +1,23 @@
+{
+  "prompt_version": "1.1",
+  "status": "degraded",
+  "warnings": [
+    "E12: value 13-13 USD million is not written in the excerpt; dropped",
+    "E19: the count is not next to a headcount word in the excerpt; value dropped",
+    "E25: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 80-90 percent is not written in the excerpt; dropped",
+    "S8: skipped, the extraction token budget for this lead is used",
+    "S9: skipped, the extraction token budget for this lead is used",
+    "S10: skipped, the extraction token budget for this lead is used",
+    "S11: skipped, the extraction token budget for this lead is used",
+    "S12: skipped, the extraction token budget for this lead is used",
+    "S13: skipped, the extraction token budget for this lead is used",
+    "S14: skipped, the extraction token budget for this lead is used"
+  ],
+  "possible_conflicts": [
+    "S1: The document mentions specific performance metrics (e.g., 'Average resolution rate improvement in 3 months') but the actual numerical values are not provided in the text",
+    "S1: The copyright year shows '\u00a9 2026' which appears to be a future date and may indicate a template error",
+    "S2: Multiple funding amounts mentioned in press headlines: $13M, \u20ac11M, and \u00a32.8m - these may refer to different funding rounds or the same round reported in different currencies, but the document does not clarify",
+    "S4: The LinkedIn profile shows 0 employees, which may be incomplete or outdated data rather than reflecting the actual current state of the company"
+  ]
+}

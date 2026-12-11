@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261211T200825Z",
+  "evidence_bundle_sha256": "ccdea9700eb06956c454a89228cca1a8a98a6ac2c1f65c740f90f8efc1731c3d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $28,000, but no direct, scoped evidence of company annual travel spend or booking volume supports confirming or changing its band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "low",
+      "evidence_ids": [
+        "E14",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "These are company statements about weekly London meetups, not quantified travel spend or evidence of travel outside the local area."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E38",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Revenue growth indicates past growth, not a dated, current 6–12 month trajectory; the source dates are not provided, and no current growth-hiring roles are identified."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E5",
+        "E71",
+        "E72",
+        "E73",
+        "E74",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Regulated financial-services operations and explicit security/compliance controls imply specialized support needs; evidence does not establish multiple company entities or countries."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E14",
+        "E35",
+        "E38",
+        "E55",
+        "E62",
+        "E63",
+        "E71",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant but largely lacks publication dates, and there is no direct current annual travel-spend evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E14",
+        "E35",
+        "E38",
+        "E55",
+        "E62",
+        "E63",
+        "E71",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV is unsupported by travel-spend evidence; hiring across the UK, expansion into the U.S. and regulated operations could affect needs, but do not establish a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E6",
+        "E19",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The headcount evidence exceeds the supplied estimate and is treated as a correction under the rubric, not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17038,
+    "output_tokens": 436,
+    "latency_ms": 5047,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

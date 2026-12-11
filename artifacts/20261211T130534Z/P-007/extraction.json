@@ -1,0 +1,14 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E5: value 3-3 programmes is not written in the excerpt; dropped",
+    "E20: value 100000000-100000000 datapoints is not written in the excerpt; dropped",
+    "E22: value 1-1 offices is not written in the excerpt; dropped",
+    "E32: value 1-1 location is not written in the excerpt; dropped",
+    "E34: value 47000-54000 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S11: The supplied document identifies MELIO HEALTHCARE LIMITED, while the company and domain supplied are IMU Biosciences; the official-site text describes HD Immunology. The document therefore appears to concern a different entity, so all observations are scoped unknown."
+  ]
+}

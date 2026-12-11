@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-agbarr.co.uk-20261211T133503Z",
+  "evidence_bundle_sha256": "22036659274a061e115ee1fe271a6881b824016a095b1b8619bb01fe43c03e06",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $250,000, but the bundle provides no direct, scoped evidence of annual travel spend or booking volume to verify or change that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes frequency or volume of employee business travel. Sites, UK operations and sales roles are not sufficient to establish a travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E82",
+        "E104",
+        "E42",
+        "E45",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Available operating indicators span expansion and contraction, while the evidence is not sufficiently dated or specific to establish the next 6–12 months trajectory; financial growth does not establish growth in company size or footprint."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E79",
+        "E80",
+        "E81"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company evidence indicates multiple UK hubs/sites and exports, but does not establish multiple legal entities, operational travel controls or the full onboarding setup."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E82",
+        "E79",
+        "E80",
+        "E81",
+        "E42",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle has relevant primary company evidence on footprint and business performance, but no direct travel-spend or travel-frequency evidence, and its freshness metadata is unknown."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E79",
+        "E80",
+        "E81",
+        "E82",
+        "E42",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Several hubs and a business footprint spanning the UK and export markets, alongside expansion and contraction signals, could affect support needs; there is no direct travel evidence to establish a different baseline."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E82",
+        "E79",
+        "E80",
+        "E90"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No lead inputs materially conflict with evidence. The four hubs and five sites in FY25/26 versus nine UK locations in the older FY2024 report are dated footprint changes or scope differences, not a direct contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 22994,
+    "output_tokens": 461,
+    "latency_ms": 3537,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

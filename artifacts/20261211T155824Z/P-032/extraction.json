@@ -1,0 +1,14 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity"
+  ],
+  "possible_conflicts": [
+    "S6: The retrieved page is on ape10.com, not the supplied company domain, and describes a manufacturer of complex machined parts for aerospace, military, automation and semiconductor industries. The official-site text describes Castlebroom Engineering Limited as a family-owned precision machining business. The page may describe a different business; no observations are attributed to Castlebroom.",
+    "S7: The supplied document is a BRPH job posting, while the supplied official-site text describes Castlebroom Engineering Limited as a precision machining business. The document therefore appears to concern a different company; no observations are recorded.",
+    "S8: The supplied document describes BRPH, an architecture, engineering, and construction company, while the official-site text describes Castlebroom Engineering Limited, a precision machining business. The document is off-domain and appears to concern a different company, so the observation scope is unknown.",
+    "S9: The retrieved job-board document is for BBPOS Limited and describes payment-device manufacturing, whereas the supplied official-site text describes Castlebroom Engineering Limited as a precision machining business. The document therefore does not establish facts about the supplied company.",
+    "S10: The supplied job listing is for Brindley Engineering and describes a refinery/process-manufacturing role in Rosemount, Minnesota, while the official-site text describes Castlebroom Engineering Limited as a UK precision-machining business. The listing does not establish facts about Castlebroom."
+  ]
+}

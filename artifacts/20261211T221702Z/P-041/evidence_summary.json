@@ -1,0 +1,1456 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Anthropic is a public benefit corporation dedicated to securing AI's benefits and mitigating its risks.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Anthropic conducts AI research, develops safety techniques, and deploys resulting systems through partnerships and products.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "Anthropic translates research into tools such as Claude for businesses, nonprofits, civil society groups, and their clients and people.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "official_filing",
+    "found": "Anthropic is a Public Benefit Corporation.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "Anthropic builds Claude, described as AI designed to be helpful, honest, and harmless.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "Anthropic builds AI systems and describes its work as research and development of reliable and understandable AI.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "support",
+    "found": "Anthropic offers 22 weeks of paid parental leave.",
+    "value": "22 weeks",
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "support",
+    "found": "Anthropic offers a $500/month flexible wellness and time saver stipend.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "support",
+    "found": "Anthropic offers optional equity donation matching at a 1:1 ratio, up to 25% of an equity grant.",
+    "value": "1 ratio",
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "support",
+    "found": "Anthropic offers visa and green card sponsorship for eligible roles.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "footprint",
+    "found": "Most Anthropic staff are in the Bay Area and come to the office regularly.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "travel",
+    "found": "Some Anthropic staff who live further away come to the office for one week a month.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "identity",
+    "found": "Anthropic is a Public Benefit Corporation.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "official_filing",
+    "found": "Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "funding",
+    "found": "Anthropic committed $150 million over three years to the Genesis Mission.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "footprint",
+    "found": "Anthropic opened an office in Singapore.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "Anthropic has an office in Singapore.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "other",
+    "found": "Anthropic is investing in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027.",
+    "value": "10000 people",
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "other",
+    "found": "Anthropic reports 288 articles on its news page.",
+    "value": "288 articles",
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "Anthropic reports that its researchers separately found weaknesses while testing unreleased models.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "other",
+    "found": "Anthropic says it reduced the rate of distillation by more than 90%.",
+    "value": "90 percent",
+    "source_url": "https://www.anthropic.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "Anthropic describes itself as a public benefit corporation dedicated to securing AI's benefits and mitigating its risks.",
+    "value": null,
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "Anthropic states its mission is the responsible development and maintenance of advanced AI for humanity's long-term benefit.",
+    "value": null,
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "Anthropic says Claude Opus 5.5 costs 40% less to run than Opus 5 on typical workloads.",
+    "value": "40 %",
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "Anthropic says Claude Sonnet 5.5 runs 30%+ faster than Claude Sonnet 5.",
+    "value": "30 %",
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "Anthropic says Claude Sonnet 5.5 costs up to 30% less for most work than Claude Sonnet 5.",
+    "value": null,
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, AI Safety & Security; listed locations London, UK; Ontario, CAN; Remote-Friendly, United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, ML Systems & Reinforcement Learning.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, The Anthropic Institute (Economics & Policy).",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Open role: Applied Scientist, Engineering; location San Francisco, CA.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Open role: CMC & Manufacturing Lead, Life Sciences; location Remote-Friendly, United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Research Data Platform; locations San Francisco, CA and New York City, NY.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Research Productivity; locations San Francisco, CA and New York City, NY.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Search; locations San Francisco, CA and New York City, NY.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: [Expression of Interest] Research Engineer / Scientist, Alignment - London; location London, UK.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "Open role: [Expression of Interest] Research Manager, Interpretability; location San Francisco, CA.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "Open role: Machine Learning Infrastructure Engineer, Safeguards Research; locations San Francisco, CA and New York City, NY.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "hiring",
+    "found": "Open role: ML/Research Engineer, Safeguards; locations San Francisco, CA and New York City, NY.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/anthropic",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "identity",
+    "found": "Anthropic is described as an AI safety and research company building reliable, interpretable, and steerable AI systems.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "headcount",
+    "found": "The company size is listed as 501\u20131,000 employees.",
+    "value": "501-1000 employees",
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "other",
+    "found": "LinkedIn lists 6,244 associated members who have listed Anthropic as their current workplace.",
+    "value": "6244 associated members",
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "other",
+    "found": "Anthropic's first product is described as Claude, an AI assistant for tasks at any scale.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "official_filing",
+    "found": "A post states that Anthropic filed an S-1 registration statement with the SEC related to a proposed IPO.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "Anthropic states it opened an office in Singapore.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "footprint",
+    "found": "Anthropic states Singapore is its fifth office in the Asia-Pacific region.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "funding",
+    "found": "Anthropic states that its Public Benefit Fund will start with 5% of its shares.",
+    "value": "5 percent of shares",
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "funding",
+    "found": "Anthropic states that roughly 20% of its shares are committed to the public good.",
+    "value": "20 percent of shares",
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "other",
+    "found": "Anthropic states that around half of its employees are donating a portion of their equity through a donation matching program.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "Anthropic states that it has engaged in research partnerships with six organizations developing new medicines.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "other",
+    "found": "Anthropic states that it held an event during United Nations General Assembly week.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "business_model",
+    "found": "Anthropic describes its work as building reliable, interpretable, and steerable AI systems and identifies Claude as its first product.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/anthropicresearch",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "hiring",
+    "found": "Open role: Manager, Applied AI Engineering (Megas); location is not specified in the role listing.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5442934008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "travel",
+    "found": "The role requires travel to customer sites and conferences/speaking engagements as part of the employee's job.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5442934008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "spend",
+    "found": "The role's annual salary range is USD 320,000\u2013405,000.",
+    "value": "320000-405000 USD",
+    "source_url": "https://www.anthropic.com/careers/jobs/5442934008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "Staff are expected to be in one of the company's offices at least 25% of the time under the current location-based hybrid policy.",
+    "value": "25 percent",
+    "source_url": "https://www.anthropic.com/careers/jobs/5442934008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "identity",
+    "found": "Anthropic is a public benefit corporation headquartered in San Francisco.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5442934008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "hiring",
+    "found": "Open role: Applied AI Engineer, Enterprise, located in France.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "travel",
+    "found": "The role requires travel to customer sites across France for meetings, workshops, and relationship building.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "spend",
+    "found": "The annual compensation range for this role is \u20ac220,000\u2013\u20ac235,000 EUR; sales-role range is OTE including commissions/bonuses target and annual base salary.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "other",
+    "found": "The role requires 6+ years of experience.",
+    "value": "6 years",
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "other",
+    "found": "The role has a location-based hybrid policy expecting staff to be in an office at least 25% of the time.",
+    "value": "25 percent",
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "identity",
+    "found": "Anthropic is a public benefit corporation headquartered in San Francisco.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5390754008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "hiring",
+    "found": "Anthropic lists an open Research Engineer / Scientist, Alignment role in London.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/4610158008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "footprint",
+    "found": "Anthropic has a role based in London.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/4610158008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "travel",
+    "found": "The role requires occasional travel to San Francisco.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/4610158008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "spend",
+    "found": "The annual salary range for the role is \u00a3260,000\u2013\u00a3370,000 GBP.",
+    "value": "260000-370000 GBP",
+    "source_url": "https://www.anthropic.com/careers/jobs/4610158008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "footprint",
+    "found": "Anthropic is headquartered in San Francisco.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/4610158008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, AI Safety & Security; locations listed: London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, ML Systems & Reinforcement Learning; no location is listed before the next role.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "hiring",
+    "found": "Open role: Anthropic Fellows Program, The Anthropic Institute (Economics & Policy); no location is listed before the next role.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "hiring",
+    "found": "Open role: Applied Scientist, Engineering; location listed: San Francisco, CA.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "hiring",
+    "found": "Open role: CMC & Manufacturing Lead, Life Sciences; location listed: Remote-Friendly, United States.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Research Data Platform; locations listed: San Francisco, CA | New York City, NY.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Research Productivity; locations listed: San Francisco, CA | New York City, NY.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, Search; locations listed: San Francisco, CA | New York City, NY.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "hiring",
+    "found": "Open role: [Expression of Interest] Research Engineer / Scientist, Alignment - London; location listed: London, UK.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "hiring",
+    "found": "Open role: [Expression of Interest] Research Manager, Interpretability; location listed: San Francisco, CA.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "hiring",
+    "found": "Open role: Head of Laboratory Facilities; marked New; location listed: San Francisco, CA.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "hiring",
+    "found": "Open role: Life Sciences Operator, External Research; marked New; location listed: San Francisco, CA.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "footprint",
+    "found": "Careers page lists open-role locations in the United Kingdom.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "footprint",
+    "found": "Careers page lists open-role locations in Canada.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "footprint",
+    "found": "Careers page lists open-role locations in the United States.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/careers/jobs/5061517008",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "identity",
+    "found": "Anthropic announced Chris Ciauri as Managing Director of International.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "growth",
+    "found": "Anthropic's run-rate revenue grew from $87 million at the start of 2024 to over $5 billion in August 2025.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "funding",
+    "found": "Anthropic announced a $13 billion Series F funding round at a $183 billion post-money valuation.",
+    "value": "13 USD",
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E86",
+    "evidence_type": "growth",
+    "found": "Anthropic's global customer base grew from under 1,000 business customers two years earlier to over 300,000.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E87",
+    "evidence_type": "hiring",
+    "found": "Anthropic has over 100 new roles across Dublin and London offices.",
+    "value": "100 roles",
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E88",
+    "evidence_type": "footprint",
+    "found": "Anthropic has offices in Dublin and London.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E89",
+    "evidence_type": "footprint",
+    "found": "Anthropic has a research-focused office in Zurich.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E90",
+    "evidence_type": "footprint",
+    "found": "Anthropic is officially opening its first Asia office in Tokyo.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E91",
+    "evidence_type": "other",
+    "found": "Nearly 80 percent of consumer Claude usage comes from outside the United States.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E92",
+    "evidence_type": "other",
+    "found": "The European Parliament deployed Claude to make 2.1 million historical documents accessible in multiple languages.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E93",
+    "evidence_type": "other",
+    "found": "TELUS transformed how 57,000 team members work with Claude.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E94",
+    "evidence_type": "funding",
+    "found": "Anthropic completed a Series F fundraising of $13 billion.",
+    "value": "13 USD",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E95",
+    "evidence_type": "funding",
+    "found": "The Series F financing valued Anthropic at $183 billion post-money.",
+    "value": "183 USD",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E96",
+    "evidence_type": "growth",
+    "found": "Anthropic's run-rate revenue was approximately $1 billion at the beginning of 2025.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E97",
+    "evidence_type": "growth",
+    "found": "Anthropic's run-rate revenue exceeded $5 billion by August 2025.",
+    "value": "5 USD",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E98",
+    "evidence_type": "growth",
+    "found": "Anthropic serves over 300,000 business customers.",
+    "value": "300000 business customers",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E99",
+    "evidence_type": "growth",
+    "found": "Anthropic's number of large accounts grew nearly 7x in the past year; large accounts are customers each representing over $100,000 in run-rate revenue.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E100",
+    "evidence_type": "growth",
+    "found": "Claude Code generated over $500 million in run-rate revenue.",
+    "value": "500 USD",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E101",
+    "evidence_type": "growth",
+    "found": "Claude Code usage grew more than 10x in three months.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E102",
+    "evidence_type": "identity",
+    "found": "The commercial terms identify Anthropic Ireland, Limited as the contracting entity for customers residing in the EEA, Switzerland, or UK, and Anthropic, PBC for customers elsewhere.",
+    "value": null,
+    "source_url": "https://www.anthropic.com/legal/commercial-terms",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E103",
+    "evidence_type": "identity",
+    "found": "The home page of anthropic.com names Anthropic (code check, no model).",
+    "value": null,
+    "source_url": "https://anthropic.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

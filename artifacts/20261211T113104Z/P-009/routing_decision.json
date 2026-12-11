@@ -1,0 +1,38 @@
+{
+  "decision_id": "decision-lead-P-009-v1",
+  "version": 1,
+  "event_id": "lead-P-009",
+  "company_id": "nexgencloud.com",
+  "baseline_tier": 2,
+  "prior_approved_tier": null,
+  "recommended_tier": 2,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "research_review",
+  "misalignment_risk": "unknown",
+  "supporting_evidence_ids": [],
+  "uncertainties": [
+    "No valid classifier result. The decision is the baseline.",
+    "An input is within the near band below a tier threshold."
+  ],
+  "reason_codes": [
+    "PROVIDER_UNAVAILABLE",
+    "NEAR_THRESHOLD"
+  ],
+  "rule_ids": [
+    "R01_DEGRADED",
+    "M01_NEAR_THRESHOLD"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": null,
+  "status": "degraded",
+  "policy_version": "1.4",
+  "decided_at": "2026-12-11T11:35:57Z",
+  "last_tier_change_at": null
+}

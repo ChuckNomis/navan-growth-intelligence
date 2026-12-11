@@ -1,0 +1,199 @@
+{
+  "prompt_version": "1.3",
+  "status": "degraded",
+  "searches": 5,
+  "extracts": 11,
+  "summary": null,
+  "warnings": [
+    "research agent invalid_output: MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception"
+  ],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://cloudnc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15726
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3216
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2667
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/newsroom",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 681
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/10273467",
+        "https://tavily.com/knowledge/company/O39FLmCz7GcI",
+        "https://getleadwave.io/dossier/cloudnc",
+        "https://www.tamtam.ai/c/cloudnc",
+        "https://www.oneroadmap.io/funded-startups/cloudnc"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/jobs OR site:jobs.lever.co/cloudnc OR site:boards.greenhouse.io/cloudnc OR site:jobs.ashbyhq.com CloudNC careers jobs travel customer site field service",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/jobs",
+        "https://4dayweek.io/company/cloudnc",
+        "https://jobs.ashbyhq.com/crusoe/1c6ebf8b-03b9-46a5-b617-ffadaa77e1a1",
+        "https://jobs.ashbyhq.com/vultr/5bfa9a41-fb77-40df-aa6a-23b339d11cb5"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/grishinrobotics_cloudnc-just-raised-20-million-and-is-hiring-activity-7503873259558481921-GuDr",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC office expansion hiring funding 2024 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/O39FLmCz7GcI",
+        "https://seedtable.com/companies/cloudnc",
+        "https://www.seedtable.com/startups/CloudNC-BWKVDVR",
+        "https://app.fundz.net/fundings/cloud-nc-funding-round-series-b-059d38"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/wrahim_london-manufacturing-software-company-cloudnc-activity-7503370135877926912-4r6e",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC company locations offices employees manufacturing software funding official",
+      "status": "ok",
+      "urls": [
+        "https://www.machinery-market.co.uk/news/32569/CloudNC-raises-USD45-million-to-deliver-%E2%80%98autonomous-manufacturing",
+        "https://builtin.com/company/cloudnc",
+        "https://startups.eithealth.eu/companies/cloudnc_1",
+        "https://startupintros.com/orgs/cloudnc"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC job posting applications engineer customer travel CNC",
+      "status": "ok",
+      "urls": [
+        "https://www.learn4good.com/jobs/fullerton/california/engineering/5071534716/e",
+        "https://hirecnc.com/job/cnc-applications-engineer-swiss-cnc-citizen-cincom-miyano-51684",
+        "https://www.asc-connections.com/job-details/machine-tools-application-engineer-in-engineering-manufacturing-technology-jobs-1697803",
+        "https://joblookup.com/us/job/cnc-applications-engineer-job-in-charlotte-nc?index=30c62f58~10",
+        "https://wellfound.com/jobs/5206377-cnc-application-engineer-associate"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/10273467",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9355
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/jobs",
+        "https://jobs.ashbyhq.com/crusoe/1c6ebf8b-03b9-46a5-b617-ffadaa77e1a1",
+        "https://jobs.ashbyhq.com/vultr/5bfa9a41-fb77-40df-aa6a-23b339d11cb5",
+        "https://www.learn4good.com/jobs/fullerton/california/engineering/5071534716/e",
+        "https://www.asc-connections.com/job-details/machine-tools-application-engineer-in-engineering-manufacturing-technology-jobs-1697803",
+        "https://wellfound.com/jobs/5206377-cnc-application-engineer-associate"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/jobs",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2849
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/crusoe/1c6ebf8b-03b9-46a5-b617-ffadaa77e1a1",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8383
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/vultr/5bfa9a41-fb77-40df-aa6a-23b339d11cb5",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://wellfound.com/jobs/5206377-cnc-application-engineer-associate",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6656
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.learn4good.com/jobs/fullerton/california/engineering/5071534716/e",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.asc-connections.com/job-details/machine-tools-application-engineer-in-engineering-manufacturing-technology-jobs-1697803",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

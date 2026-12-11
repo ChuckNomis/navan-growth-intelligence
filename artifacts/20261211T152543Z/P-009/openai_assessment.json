@@ -1,0 +1,136 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261211T131514Z",
+  "evidence_bundle_sha256": "ddfaf60fa5fb962edf4f20e14b2f3d4b6c0192941660829e64a953db5aeaffce",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $460,000, but no current direct, scoped travel-spend or booking-volume evidence validates it or supports a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E88",
+        "E89",
+        "E90"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates event-related travel but does not establish frequency or an ongoing travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E62",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and infrastructure expansion indicators exist, but evidence does not establish a defensible next-6-to-12-month growth trajectory; some expansion statements are undated or plans."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E7",
+        "E44",
+        "E53",
+        "E54",
+        "E61",
+        "E86",
+        "E87"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple countries, distributed locations and specialized infrastructure/support are evidenced, but the operational scope of the locations may not fully represent employee onboarding complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E6",
+        "E7",
+        "E11",
+        "E24",
+        "E29",
+        "E31",
+        "E32",
+        "E54",
+        "E86",
+        "E88"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend evidence; several sources have unknown publication dates, and evidence for trajectory and travel intensity is incomplete."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E29",
+        "E31",
+        "E32",
+        "E53",
+        "E54",
+        "E86",
+        "E87"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence suggests potentially greater support complexity and some event travel, but does not establish spend or a tier-changing travel run rate."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied employee estimate (280) differs from the LinkedIn Employees Now count (117); per the rubric, company-page member counts are corrections, not contradictions. No material lead/evidence conflict is otherwise established."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18644,
+    "output_tokens": 468,
+    "latency_ms": 5746,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

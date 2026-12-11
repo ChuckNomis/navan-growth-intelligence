@@ -1,0 +1,25 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E7: value 1-1 offices is not written in the excerpt; dropped",
+    "E17: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E20: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E27: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E34: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E40: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E44: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E49: value 1-1 countries is not written in the excerpt; dropped",
+    "E50: value 100000000-100000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S2: The document does not state any distinct open roles, employee headcount, office locations, business travel, funding, or other quantified company facts.",
+    "S3: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role listings or other extractable company facts.",
+    "S4: The document does not list specific open roles or provide a count of open roles.",
+    "S4: The document does not state a business-travel figure, travel budget, or annual travel booking value.",
+    "S6: No employee headcount, hiring, business travel, funding, spend, or annual travel booking value is stated.",
+    "S12: The document presents one general-interest expression-of-interest role, not a specific open position; no additional distinct open roles are stated."
+  ]
+}

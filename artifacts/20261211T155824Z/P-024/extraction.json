@@ -1,0 +1,16 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "E4: value 3-3 locations is not written in the excerpt; dropped",
+    "E9: value 3-3 locations is not written in the excerpt; dropped",
+    "E11: value 8001-999999999 products is not written in the excerpt; dropped",
+    "E16: value 2022-2022 year is not written in the excerpt; dropped",
+    "E32: value 2-2 locations is not written in the excerpt; dropped",
+    "S1: the home page does not name Drinks Wholesale Group"
+  ],
+  "possible_conflicts": [
+    "S2: The supplied LinkedIn URL names \u201celbrook-cash-&-carry-limited,\u201d while the page content identifies \u201cDrinks Wholesale Group\u201d; the supplied official-site text only presents Southall and Mitcham location choices, so the relationship between the LinkedIn page and the supplied-domain company is unclear.",
+    "S3: The article lists Mitcham, Southall and Croydon as bases, while the supplied official-site text presents only Southall and Mitcham environments; the materials do not clarify whether Croydon is a location or whether the sources describe the same entity."
+  ]
+}

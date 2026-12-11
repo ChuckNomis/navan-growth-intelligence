@@ -1,0 +1,248 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 5,
+  "extracts": 14,
+  "summary": "## IMU Biosciences \u2014 research summary\n\n- **Identity and business:** The supplied domain, **imubiosciences.com**, is the company\u2019s official site. IMU describes a high-resolution immune-profiling and analytics platform that combines systems-level profiling with AI/ML. Its work includes research collaborations and clinical programmes. The extracted LinkedIn company page describes the same business. *(Official site pages supplied in the prompt; LinkedIn extract S6; official news extract S12.)*\n- **Headcount:** LinkedIn lists a **company-size range of 11\u201350 employees**. This is a range, not an exact headcount. The LinkedIn page extract did not provide a separately verifiable employee count.\n- **Locations and direct travel signals:** The extracted open roles are based in **London**: Scientist II \u2013 Molecular Biology is full-time and on-site; Corporate Counsel is full-time and hybrid. These postings indicate a London-based lab and office presence, but do not establish routine travel requirements. The company\u2019s UK Biobank collaboration and participation in a UK research consortium show work with external research and healthcare partners, but the extracted evidence does not say that employees travel to partner sites. *(Job extracts S7\u2013S8; official news extracts S12\u2013S13.)*\n- **Growth:** An official June 2026 announcement says the company brought its Series A to **over $53 million** through an oversubscribed financing round, with proceeds intended to support operational expansion, clinical-platform infrastructure and clinical programmes. An earlier official announcement describes expansion of the leadership team. *(Official news extracts S11 and S14.)*\n- **Onboarding and support complexity:** The evidence points to a UK-centred operation, with London roles and UK research partnerships. The sources reviewed do **not** establish multiple offices, countries of operation, or multiple legal entities. The company\u2019s work with external partners may involve coordination, but the available evidence does not quantify that complexity.\n\n**Gaps and caveats:** I found no extracted evidence of offices outside London, international hiring, or routine employee travel. The LinkedIn page extract did not expose its full company details. The funding announcement is dated June 2026, which is later than the stated current date of December 2026 but should be treated as a reported company announcement, not independently verified here. No material identity doubt emerged; a search result used a different LinkedIn URL while displaying the IMU name, so I relied on the extracted `linkedin.com/company/imubiosciences` page instead.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://imubiosciences.com",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4915
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1383
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 882
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8817
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/immunic-therapeutics",
+        "https://jobs.ashbyhq.com/AION%20Biosciences"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 420
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/melio-health",
+        "https://uk.linkedin.com/company/imubiosciences",
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://www.linkedin.com/company/imubiosciences",
+        "https://app.airframe.ai/product/imubiosciences-com"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/imubiosciences",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2529
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/imubiosciences IMU Biosciences jobs location field travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences/3f39ac1e-87fb-4481-9ded-6be735f17b22",
+        "https://jobs.ashbyhq.com/imubiosciences/3162f062-fe31-4028-962b-d65a860f0323",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/imubiosciences"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6429
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4170
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3f39ac1e-87fb-4481-9ded-6be735f17b22",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162f062-fe31-4028-962b-d65a860f0323",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences funding expansion office hiring 2024 2025 press release",
+      "status": "ok",
+      "urls": [
+        "https://afterraise.com/company/imu-biosciences",
+        "https://dealroom.co/companies/imu-1",
+        "https://seedtable.com/companies/imu-biosciences",
+        "https://www.businesswire.com/news/home/20260602319250/en/IMU-Biosciences-announces-oversubscribed-financing-round-bringing-its-Series-A-to-over-%2453M-as-it-accelerates-its-work-to-decode-the-immune-system-with-unprecedented-resolution-and-scale-to-transform-how-we-understand-diagnose-and-treat-disease",
+        "https://www.finsmes.com/2026/06/imu-biosciences-raises-additional-capital-series-a-funding-reaches-over-53m.html"
+      ],
+      "published_dates": [
+        "Sat, 28 Nov 2026 00:00:00 GMT",
+        null,
+        null,
+        "Tue, 02 Jun 2026 08:00:00 GMT",
+        "Tue, 02 Jun 2026 14:28:15 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "site:imubiosciences.com/news IMU Biosciences funding 2024 Molten Ventures office London",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+        "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+        "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+        "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer"
+      ],
+      "published_dates": [
+        "Mon, 01 Jun 2026 00:00:00 GMT",
+        "Mon, 19 Oct 2026 00:00:00 GMT",
+        "Mon, 16 Mar 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8363
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7370
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3001
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3622
+    }
+  ]
+}

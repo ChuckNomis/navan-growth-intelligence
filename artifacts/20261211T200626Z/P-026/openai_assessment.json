@@ -1,0 +1,96 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261211T203527Z",
+  "evidence_bundle_sha256": "e5a942fcb8466b14f4d0d6506c920d7ad0d60930420b376b59241ec35fc019e3",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but entity match is uncertain and the bundle has no direct current evidence of the company's own annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes payment products, not the company's own business travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 'fast-growing' description is undated and indirect; no dated current expansion evidence supports a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E10",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A UK address/headquarters is reported, but there is no sufficient scoped evidence establishing the company's operating entities, countries, teams, or support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is explicitly uncertain, and the bundle contains no direct current evidence for travel spend, intensity, growth, or operational complexity sufficient to support changing the baseline."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The baseline cannot be reliably compared with likely travel spend, growth, or support needs given uncertain entity match and missing direct travel evidence."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is uncertain and there is no direct scoped annual travel-spend evidence to check the entered GBV for contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11314,
+    "output_tokens": 344,
+    "latency_ms": 2732,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

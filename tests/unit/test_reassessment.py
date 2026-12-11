@@ -83,8 +83,9 @@ def test_csv_activity_rows_follow_the_evaluation_table():
 
 
 def test_p05_keeps_tier_and_changes_follow_up():
-    rev = reassess(prior(), post(), None, None, LATER)  # 12 travelers, 40 bookings, +45%.
+    rev = reassess(prior(rule_evidence={"R09_MISSING_DATA": ["E1"]}), post(), None, None, LATER)  # 12 travelers, 40 bookings, +45%.
     assert rev.rule_ids == ["P07_ADOPTION_NEAR_THRESHOLD"]  # The fixture prior has NEAR_THRESHOLD: P07 comes first.
+    assert rev.new_decision.rule_evidence == {}  # ADR-021: the initial rules no longer matched.
     assert rev.new_decision.follow_up_priority == FollowUpPriority.HIGH
     rev = reassess(prior(reason_codes=["MISSING_HEADCOUNT"]), post(), None, None, LATER)
     assert rev.rule_ids == ["P05_ADOPTION_GROWTH"] and rev.action == RevisionAction.CONFIRM

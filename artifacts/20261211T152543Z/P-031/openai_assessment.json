@@ -1,0 +1,112 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-thomas-brown-engineering.co.uk-20261211T133632Z",
+  "evidence_bundle_sha256": "81e46ee12f39653d5278616d8d7d5b6230267f1df5868be31ac0fb53ff51607a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $12,000, but the bundle has no direct current annual travel-spend or booking-volume evidence to corroborate or materially refute it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E18",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two event attendances are documented, but they do not establish frequency or a run rate; other travel signals are not current-dated."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E25",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth statements and recruitment evidence are undated, so they cannot establish the trajectory for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One UK base is evidenced and quality approvals are noted, but there is not enough current operational evidence to establish onboarding/support complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E9",
+        "E13",
+        "E35",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity and some footprint, size-range, and hiring evidence exist, but travel spend and intensity are not directly established; several sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Available evidence does not establish likely travel spend, intensity, or current growth sufficiently to judge baseline misalignment."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied estimate of 18 employees is within the company-page range of 11–50; no conflicting GBV or comparable travel-spend value is present."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12209,
+    "output_tokens": 391,
+    "latency_ms": 4352,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

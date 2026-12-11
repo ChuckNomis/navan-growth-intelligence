@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ageas.co.uk-20261211T132744Z",
+  "evidence_bundle_sha256": "730775c427ec567263257522f7fb7f808695fc488bec57a6bbfbd8e0cf2a6f43",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $140,000, but no direct current evidence of travel spend or booking volume validates it or supports changing the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No current scoped evidence describes business travel frequency or travel-dependent operations; the bundle identifies travel as missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E26",
+        "E35",
+        "E36",
+        "E37",
+        "E56",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Acquisition, integration, and partnership signals are not dated sufficiently in the evidence records to establish a 6–12 month trajectory; no active job openings is not conclusive."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E6",
+        "E10",
+        "E47",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates multiple named legal entities and regulation, but their relevance to the signup entity’s onboarding scope and needed travel controls is not established; no adequate operational scope evidence."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E6",
+        "E9",
+        "E10",
+        "E26",
+        "E35",
+        "E36",
+        "E37"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business-context evidence exists, but it is largely undated or indirect and lacks direct travel spend, travel-frequency, and current scoped growth evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct travel-spend or travel-intensity evidence establishes whether the baseline tier/follow-up aligns with likely needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E6",
+        "E9",
+        "E10",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit comparable evidence conflicts with the lead inputs; group-level Ageas UK material is distinct in scope from Ageas Retail Limited."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12443,
+    "output_tokens": 421,
+    "latency_ms": 3117,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,109 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T211559Z",
+  "evidence_bundle_sha256": "e15d8f7f81b054e45d6c1d358f1f322302ab14a317a1b14d681dea0b2ca41e46",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E28",
+        "E38",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E12",
+        "E13",
+        "E21",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E45",
+        "E47",
+        "E49",
+        "E53",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E45",
+        "E49",
+        "E53",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15391,
+    "output_tokens": 193,
+    "latency_ms": 1643,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

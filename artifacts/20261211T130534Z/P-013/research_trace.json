@@ -1,0 +1,277 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Shellworks \u2014 shellworks.com\n\n- **Identity and business:** Shellworks is a London-based materials and packaging company. Its official site describes VIVOMER, a plastic-free material made through fermentation, and presents packaging products for brands. Its FAQ describes the company as a full-stack team spanning material science, design and manufacturing. This supports a business-to-business packaging and materials model. [Official site, already extracted; FAQ S7; catalogue S9]\n- **Headcount and locations:** The LinkedIn company page at `linkedin.com/company/shellworks` was extracted, but the page did not return usable company-size or location details. Search results showed an 11\u201350 employee range, but that is snippet-only and not verified from the extracted page, so I\u2019m not treating it as confirmed. The official job board lists roles in London; no other office locations were confirmed. [S2, S3]\n- **Travel requirements:** Shellworks\u2019 job board showed seven openings when extracted. A Senior NPI Engineer posting specifies London, 70% onsite work and 30% travel globally to manufacturers, including China. This is direct evidence of travel tied to manufacturing and supplier work. [S3, S4]\n- **Growth and funding:** Phoenix Court reported a $6.2 million raise in May 2022, with the company planning to scale operations and hire across operations, science and product. A 2026 financing announcement from Goodwin reports a $15 million Series A. These indicate funding and scale-up activity, though the sources do not establish current hiring growth beyond the job-board snapshot. [S6, S10]\n- **Onboarding and support complexity:** The confirmed footprint is London-based, with international manufacturer travel in at least one role. The sources reviewed did not establish multiple offices, countries of operation, or multiple legal entities.\n\n**Gaps and caveats:** LinkedIn extraction did not provide usable size or location data, and the employee range remains unverified. I found no reliable evidence here on legal-entity count or a broader international office footprint. No material identity doubt surfaced: the extracted company page and official site align with Shellworks\u2019 VIVOMER packaging business.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://shellworks.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6620
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks shellworks.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://profiles.crustdata.com/company/shellworks",
+        "https://www.linkedin.com/company/the-shellworks",
+        "https://tavily.com/knowledge/company/0VQWRYPfzxQV",
+        "https://www.linkedin.com/company/shell-works",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/employee-directory?page=3"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Shellworks packaging London",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/earthfolk",
+        "https://www.linkedin.com/company/shellworks",
+        "https://www.linkedin.com/company/custom-packaging-london",
+        "https://www.linkedin.com/company/london-bio-packaging",
+        "https://www.linkedin.com/company/east-london-packaging-supplies-ltd"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://apify.com/atomo-studio/company-careers-jobs",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks careers jobs Greenhouse Lever Ashby Workable",
+      "status": "ok",
+      "urls": [
+        "https://apify.com/heyitsgautham/career-site-jobs-scraper/examples/internships-greenhouse-lever",
+        "https://jobreach.app/guides/greenhouse-lever-ashby-jobs",
+        "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby",
+        "https://apify.com/deepbreath87/company-careers-jobs-watcher"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/sustainable-packaging-news_shellworks-raises-15-million-to-scale-vivomer-activity-7434964166106529792-XGpk",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/datapile-co_uk-startup-shellworks-activity-7436780620405538816-Ko79",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks hiring expansion funding office news packaging company",
+      "status": "ok",
+      "urls": [
+        "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+        "https://beautymatter.com/articles/biotech-start-up-shellworks-secures-6-2-million-in-seed-funding",
+        "https://www.packagingnews.co.uk/news/environment/biotech-startup-raises-6-2m-plastic-free-compostable-packaging-25-05-2022"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.com careers jobs Shellworks field travel client",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team",
+        "https://shellworks.com",
+        "https://shellworks.com/faq",
+        "https://www.shellworks.com",
+        "https://shellworks.com/catalogue"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks company employees headcount locations legal entities",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/shellworks/__xN0TgRd678-iXqcZH1XenZ0k8iD4IfnSXYzYCvmkzrg",
+        "https://tavily.com/knowledge/company/0VQWRYPfzxQV",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/employee-directory?page=3",
+        "https://graphiq.ai/dossier/shellworks",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/employee-directory"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/datapile-co_uk-startup-shellworks-activity-7436780620405538816-Ko79",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks packaging company funding investment news",
+      "status": "ok",
+      "urls": [
+        "https://www.sustainabilitymea.com/uks-shellworks-secures-us15m-series-a-to-scale-plastic-free-packaging-from-waste-and-microbes",
+        "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+        "https://www.packnode.org/en/sustainability/shellworks-raises-15m-scale-vivomer-plastic-free-packaging",
+        "https://www.startupresearcher.com/news/shellworks-secures-usd15-million-to-scale-plastic-free-packaging"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks job posting engineer sales customer site travel",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs",
+        "https://builtin.com/job/manufacturing-design-engineer/11888279",
+        "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+        "https://shellworks.teamtailor.com/jobs/8781704-npi-engineer-injection-moulding",
+        "https://builtin.com/job/manufacturing-development-engineer/9436277"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/shellworks",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2713
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 426
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6155
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/8781704-npi-engineer-injection-moulding",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4971
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7145
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/faq",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17938
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/team",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3374
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/catalogue",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14806
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2171
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/the-shellworks",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/shellworks \"11-50 employees\" London Shellworks",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/shellworks",
+        "https://www.linkedin.com/company/shellworks",
+        "https://www.linkedin.com/company/shellworks-ltd"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://apify.com/heyitsgautham/career-site-jobs-scraper/examples/internships-greenhouse-lever",
+        "https://jobreach.app/guides/greenhouse-lever-ashby-jobs",
+        "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/heyitsgautham/career-site-jobs-scraper/examples/internships-greenhouse-lever",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1927
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobreach.app/guides/greenhouse-lever-ashby-jobs",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6783
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1849
+    }
+  ]
+}

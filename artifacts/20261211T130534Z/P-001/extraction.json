@@ -1,0 +1,17 @@
+{
+  "prompt_version": "1.2",
+  "status": "degraded",
+  "warnings": [
+    "E4: value 10000-10000 USD is not written in the excerpt; dropped",
+    "E11: value 2024-2024 year is not written in the excerpt; dropped",
+    "E27: value 13-13 USD is not written in the excerpt; dropped",
+    "E55: value 2-2 offices is not written in the excerpt; dropped",
+    "E56: value 26-26 USD is not written in the excerpt; dropped",
+    "E57: value 26-26 USD is not written in the excerpt; dropped",
+    "E60: value 9000000-9000000 guardrail runs is not written in the excerpt; dropped",
+    "S14: extraction invalid_output: MaxTokensReachedException"
+  ],
+  "possible_conflicts": [
+    "S3: The page says the team tries to meet weekly in central London, while its FAQ says the team gets together in London once or twice a week. These statements differ in frequency wording."
+  ]
+}

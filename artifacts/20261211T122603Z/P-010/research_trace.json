@@ -1,0 +1,229 @@
+{
+  "prompt_version": "1.3",
+  "status": "degraded",
+  "searches": 5,
+  "extracts": 14,
+  "summary": null,
+  "warnings": [
+    "research agent invalid_output: MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception"
+  ],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://qargo.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.qargo.com",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7907
+    },
+    {
+      "tool": "search",
+      "query": "Qargo qargo.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/immodealio",
+        "https://www.linkedin.com/company/qargo-coffee",
+        "https://qa.linkedin.com/company/qargo-for-car-brokerage",
+        "https://graphiq.ai/dossier/qargo",
+        "https://careers.qargo.com/request_removal"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:qargo.com careers jobs Qargo travel customer site implementation",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/7311890-customer-onboarding-manager-france",
+        "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+        "https://careers.qargo.com/jobs/6447028-customer-onboarding-manager",
+        "https://careers.qargo.com/jobs.rss",
+        "https://careers.qargo.com/jobs/8304401-customer-onboarding-manager-uk"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo logistics software funding expansion offices hiring news",
+      "status": "ok",
+      "urls": [
+        "https://techfundingnews.com/qargo-raises-33m-to-accelerate-ai-logistics-transformation",
+        "https://www.balderton.com/news/qargo-raises-11-million-to-build-the-all-in-one-platform-to-streamline-the-logistics-industry",
+        "https://ventureburn.com/qargo-raises-33m",
+        "https://www.marriottharrison.com/balderton-backs-qargo-digitising-the-logistics-industry",
+        "https://app.fundz.net/fundings/qargo-funding-round-series-b-2b68f0"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo jobs Greenhouse Lever Ashby Workable",
+      "status": "ok",
+      "urls": [
+        "https://aigate.me/en/library/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://apify.com/openbrief/company-career-site-jobs",
+        "https://apify.com/intrepid_card/company-jobs-greenhouse-lever-ashby",
+        "https://glever.co"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo company legal entities countries offices",
+      "status": "ok",
+      "urls": [
+        "https://startuply.vc/startup/qargo-50j9yv",
+        "https://www.qargo.com/privacy-notice",
+        "https://www.qargo.com/us/privacy-notice",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco",
+        "https://graphiq.ai/dossier/qargo"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/7311890-customer-onboarding-manager-france",
+        "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+        "https://careers.qargo.com/jobs/6447028-customer-onboarding-manager",
+        "https://careers.qargo.com/jobs.rss",
+        "https://careers.qargo.com/jobs/8304401-customer-onboarding-manager-uk",
+        "https://careers.qargo.com/request_removal",
+        "https://www.qargo.com/privacy-notice",
+        "https://www.qargo.com/us/privacy-notice",
+        "https://www.linkedin.com/company/immodealio",
+        "https://aigate.me/en/library/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://apify.com/openbrief/company-career-site-jobs",
+        "https://apify.com/intrepid_card/company-jobs-greenhouse-lever-ashby"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3560
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs.rss",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/privacy-notice",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9008
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/us/privacy-notice",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11250
+    },
+    {
+      "tool": "extract",
+      "url": "https://aigate.me/en/library/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 902
+    },
+    {
+      "tool": "extract",
+      "url": "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7245
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/openbrief/company-career-site-jobs",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11058
+    },
+    {
+      "tool": "extract",
+      "url": "https://apify.com/intrepid_card/company-jobs-greenhouse-lever-ashby",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5666
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/request_removal",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1845
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/7311890-customer-onboarding-manager-france",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/6447028-customer-onboarding-manager",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8304401-customer-onboarding-manager-uk",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/immodealio",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

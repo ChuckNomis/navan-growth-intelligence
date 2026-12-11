@@ -1,0 +1,325 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## CloudNC research summary\n\n- **Identity and business:** The supplied domain, **cloudnc.com**, is CloudNC\u2019s official site. CloudNC describes itself as a manufacturing-technology company; its CAM Assist product uses AI to accelerate CAM programming for CNC machining. The LinkedIn company page identifies the industry as Software Development and headquarters as London, England. [Official site, previously extracted; LinkedIn company page, extracted]\n- **Headcount:** LinkedIn lists a company-size range of **51\u2013200 employees**. This is a range, not an exact headcount. [LinkedIn company page, extracted]\n- **Locations and growth:** CloudNC announced opening a Shanghai office to support Chinese manufacturers, and said CAM Assist was used by more than 1,000 machine shops worldwide. Its 2022 announcement reported a **$45 million Series B**; a later company announcement reported **$20 million in new investment** to support product and market growth. In 2024, it announced a partnership to expand software-engineering capacity. [Official company announcements, extracted]\n- **Hiring and travel signals:** The careers search surfaced roles in the **UK** and **United States**, including a US-based remote Onboarding & Support Manager role. A third-party listing for a US CAM Programmer described preparing parts and technical demonstrations, but extraction failed, so it is not reliable evidence here. The available extracted evidence does not establish routine employee travel or client-site work.\n- **Onboarding/support complexity:** The US support role and Shanghai office suggest activity across multiple countries, but the evidence reviewed does not establish the number of legal entities or a complete country footprint.\n\n**Gaps and caveats:** The LinkedIn page was extractable, but the evidence available here does not provide a verified exact headcount. Current role details and travel expectations remain unclear; the careers page was already extracted before this research, and the third-party job listing could not be extracted. No identity doubt surfaced: the official domain, company announcements, and LinkedIn page consistently refer to CloudNC.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://cloudnc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15726
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3216
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2667
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/newsroom",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 681
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/caylent/jobs/5499977004",
+        "https://job-boards.greenhouse.io/caylent/jobs/5733413004",
+        "https://job-boards.greenhouse.io/caylent/jobs/5691232004?gh_src=e0c235874us",
+        "https://job-boards.greenhouse.io/caylent/jobs/5765768004",
+        "https://job-boards.greenhouse.io/caylent/jobs/5654946004?gh_src=2a05b0c64us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company CloudNC company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://fr.linkedin.com/company/cloudnc",
+        "https://ec.linkedin.com/company/cloudnc",
+        "https://uk.linkedin.com/company/cloudnc",
+        "https://bo.linkedin.com/company/cloudnc",
+        "https://www.linkedin.com/company/cloudcompany-ca"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/cloudnc",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC careers jobs open roles location country site:cloudnc.com OR site:jobs.ashbyhq.com OR site:boards.greenhouse.io OR site:jobs.lever.co",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/jobs",
+        "https://www.cloudnc.com/blog/is-cnc-machining-a-good-career",
+        "https://www.cloudnc.com/zh/blog/cloudnc-certified-as-great-place-to-work",
+        "https://www.cloudnc.com/ko/blog/employee-benefits-thanksben"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 09 Nov 2023 00:00:00 GMT",
+        "Mon, 21 Aug 2023 00:00:00 GMT",
+        "Fri, 14 Apr 2023 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/careers",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3596
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.cloudnc.com/careers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/careers \"UK\" \"Software Engineer\" CloudNC job",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://cloudnc.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC LinkedIn company size employees locations industry",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/10273467",
+        "https://tavily.com/knowledge/company/O39FLmCz7GcI",
+        "https://www.tamtam.ai/c/cloudnc",
+        "https://www.ukii.uk/ecosystem/profile/cloudnc",
+        "https://getleadwave.io/dossier/cloudnc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/10273467",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9355
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/news CloudNC funding expansion office 2024 2025 hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+        "https://www.cloudnc.com/news-room/dealmakers-podcast",
+        "https://www.cloudnc.com/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+        "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+        "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers"
+      ],
+      "published_dates": [
+        "Wed, 09 Sep 2026 00:00:00 GMT",
+        null,
+        "Tue, 27 Feb 2024 00:00:00 GMT",
+        "Tue, 21 Jun 2022 00:00:00 GMT",
+        "Thu, 07 May 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5262
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2334
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6555
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2838
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"office\" CloudNC London Cambridge Shanghai locations company",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+        "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/ja/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/de/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/it/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/cam-programmer-solidcam-at-cloudnc-4314114464",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC job posting travel customer site field travel CAM Assist engineer",
+      "status": "ok",
+      "urls": [
+        "https://jobgether.com/offer/6ad7c197a8fae18ba2d40db4-cam-programmer-us",
+        "https://builtin.com/company/cloudnc/jobs",
+        "https://simplify.jobs/p/df3f63c0-7b91-479b-9e61-9786abd948a3/Software-Engineer",
+        "https://himalayas.app/companies/cloudnc/jobs/cam-programmer-mastercam"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 30 Jul 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobgether.com/offer/6ad7c197a8fae18ba2d40db4-cam-programmer-us",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"CAM Programmer\" \"travel\" CloudNC",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/blog/what-is-cam-software",
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/blog/struggling-to-find-good-cam-programmers-heres-how-ai-can-help-your-team-do-more-with-less",
+        "https://www.cloudnc.com/news-room/cam-assist-software-release",
+        "https://www.cloudnc.com"
+      ],
+      "published_dates": [
+        "Tue, 02 Jun 2026 00:00:00 GMT",
+        null,
+        "Tue, 20 May 2025 00:00:00 GMT",
+        "Wed, 05 Jul 2023 00:00:00 GMT",
+        "Tue, 28 Jan 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/jobs",
+        "https://www.cloudnc.com/news-room/dealmakers-podcast"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/jobs",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2849
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/dealmakers-podcast",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 700
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E6: value 5-5 generation is not written in the excerpt; dropped",
+    "E15: value 1-1 countries is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S8: no valid ExtractionResult (limit_turns)",
+    "E40: value 1600-1600 square metres is not written in the excerpt; dropped",
+    "E41: value 300-300 square metres is not written in the excerpt; dropped",
+    "E63: value 1-1 countries is not written in the excerpt; dropped",
+    "E64: value 145000-208000 GBP is not written in the excerpt; dropped",
+    "E66: value 75000000-75000000 USD is not written in the excerpt; dropped",
+    "E67: value 94000000-94000000 USD is not written in the excerpt; dropped",
+    "E74: value 3-3 off-sites is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S13: The job-board listing describes tem and its energy transaction business, while the official_site text describes Ackerman Engineering Ltd as a Dorset precision sheet-metal and light-fabrication company. The supplied document therefore does not establish facts about Ackerman Engineering Ltd.",
+    "S14: The document describes Enode, an energy software company, while the official-site text describes Ackerman Engineering Ltd, a precision sheet metal and light fabrication company."
+  ],
+  "missing_information": [
+    "S1: The document announces current vacancies but provides no role titles or locations; no hiring items can be extracted from this page.",
+    "S1: No employee headcount, travel, spend, funding, or annual travel booking value is stated.",
+    "S2: No employee headcount, open job titles, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: No numeric headcount, investment budget, or annual travel booking value is stated.",
+    "S3: The apprenticeship item does not specify distinct open roles or locations.",
+    "S4: No specific current vacancies or open role titles are listed; the page only mentions apprenticeship training.",
+    "S6: No headcount, hiring, business travel, travel spend, annual travel booking value, funding, or revenue figures are stated.",
+    "S7: The document does not state whether the Junior Contracts Engineer role is currently open or closed.",
+    "S7: No headcount, travel frequency, travel spend, or annual travel booking value is stated.",
+    "S10: Incorporation date, accounts dates, and confirmation statement dates are obscured as [phone] in the supplied document.",
+    "S11: The filing-history page lists accounts filings but does not provide the accounts' financial figures, employee count, travel activity, or travel spend.",
+    "S12: The supplied document contains no factual company observations beyond navigation labels and a BEMA footer; it does not establish Ackerman Engineering Ltd's identity, headcount, hiring, footprint, funding, travel, growth, support, business model, spend, or booking value.",
+    "S13: The supplied job-board document is for tem, a different business from Ackerman Engineering Ltd as described in the official_site text; no Ackerman-specific facts can be established from this document.",
+    "S13: No staff business travel, travel spend, or annual travel booking value is stated.",
+    "S14: The supplied job document is for Enode, not Ackerman Engineering Ltd; no Ackerman-specific facts are established by this document."
+  ]
+}

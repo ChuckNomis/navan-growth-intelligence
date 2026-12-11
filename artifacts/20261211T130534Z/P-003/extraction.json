@@ -1,0 +1,33 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E1: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E11: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E15: value 140-140 USD is not written in the excerpt; dropped",
+    "E16: value 60-60 USD is not written in the excerpt; dropped",
+    "E20: value 140-140 USD is not written in the excerpt; dropped",
+    "E26: value 1-1 offices is not written in the excerpt; dropped",
+    "E42: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E43: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E44: value 2-2 offices is not written in the excerpt; dropped",
+    "E45: value 31-31 countries is not written in the excerpt; dropped",
+    "E46: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E49: value 140-140 USD is not written in the excerpt; dropped",
+    "E50: value 2-2 offices is not written in the excerpt; dropped",
+    "E52: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E53: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E55: value 2-2 offices is not written in the excerpt; dropped",
+    "E56: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E63: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E64: value 2-2 offices is not written in the excerpt; dropped",
+    "E69: value 2-2 offices is not written in the excerpt; dropped",
+    "E70: value 140000000-140000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S9: The supplied official-site text says the company has over 100 billion novel genes discovered, while the job posting says BaseData has over 10B genes collected. These statements may refer to different measures or datasets; the document does not reconcile them.",
+    "S10: The supplied official-site text says the dataset contains over 100 billion novel genes, while the job posting says BaseData has over 10 billion genes. These are different stated figures and may refer to different dataset descriptions or versions.",
+    "S12: The job posting says BaseData has over 10B genes, while the supplied official-site text says over 100 billion novel genes discovered. These statements may refer to different measures or dataset descriptions; the document does not clarify.",
+    "S13: The supplied official_site text says Basecamp Research has over 100 billion novel genes discovered, while the job posting describes BaseData as having over 10B genes collected. These are differently worded claims and may refer to different measures; the document does not reconcile them."
+  ]
+}

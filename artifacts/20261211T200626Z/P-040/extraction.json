@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 1961-1961 year is not written in the excerpt; dropped",
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S3: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown",
+    "S4: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown",
+    "E48: value 3-3 days per week is not written in the excerpt; dropped",
+    "E50: value 2001-2001 year is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S8: The job posting is for Observable Space in Los Angeles, California, while the supplied company is Precision Engineers (Pontefract) Ltd and the official-site text describes a Pontefract engineering business; the posting appears to concern a different company, so its facts are scoped unknown.",
+    "S9: The supplied Indeed page is not on precisioneng.co.uk and its detailed job posting is for HARIBO, whereas the official-site text describes Precision's engineering services; the HARIBO role and salary should not be attributed to Precision Engineers (Pontefract) Ltd.",
+    "S10: The document describes Infinitesima, a semiconductor metrology company, while the official-site text describes Precision as an engineering services and machinery business. The document is for a different company, so its observations have unknown scope."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S4: The filing history lists additional filings not individually extracted, including confirmation statements, accounts, appointments, cessations, and satisfactions of charges.",
+    "S7: The document contains one distinct open role.",
+    "S7: The supplied document describes Fab2, while the official-site text describes Precision Engineers (Pontefract) Ltd; the relationship between them is not established.",
+    "S9: The supplied page contains multiple job listings, but the excerpted document does not provide a complete set of distinct role titles and locations for all listings.",
+    "S9: No company-specific hiring, employee headcount, business travel, travel spend, or annual travel booking value for Precision Engineers (Pontefract) Ltd is established by this document.",
+    "S10: The retrieved document is an Infinitesima job advert, not a page about Precision Engineers (Pontefract) Ltd at precisioneng.co.uk; no facts about the supplied company are established."
+  ]
+}

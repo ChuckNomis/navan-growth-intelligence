@@ -1,0 +1,117 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ashleyengineering.co.uk-20261211T133848Z",
+  "evidence_bundle_sha256": "05c9e01fcf60af8d6e42e99f55a12e5b32eb30a98d06a55e58fa153bd03379f4",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $30,000, but no direct evidence of current travel spend or booking volume is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E7",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One UK manufacturing facility and the manufacturing business model do not establish travel frequency; travel evidence is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The acquisition/expansion announcement has no publication date or established current-period timing, so it cannot support a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E6",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates a single UK facility and ISO 9001 accreditation, but does not establish onboarding/support requirements or whether regulated travel controls apply."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4",
+        "E6",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint are supported by scoped company evidence, but travel is missing, dated growth evidence is absent, and no direct GBV evidence supports changing the baseline."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Available evidence does not establish likely travel spend, growth trajectory, or support needs sufficiently to assess baseline alignment."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4",
+        "E16",
+        "E18",
+        "E20",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting supplied lead estimate or comparable current annual booking value appears; the reported five employees does not conflict with a missing lead headcount estimate."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9932,
+    "output_tokens": 393,
+    "latency_ms": 3330,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

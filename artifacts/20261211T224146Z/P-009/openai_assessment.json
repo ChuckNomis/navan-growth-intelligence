@@ -1,0 +1,116 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261211T224440Z",
+  "evidence_bundle_sha256": "f5b531d2452a1b520f0704bdd0b8e0f6fa470ea5aba8397c3c22fbf0fa88e5d6",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Only the entered GBV ($460,000) is available; no direct current evidence of company travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E22",
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is indirect and dated/unclear, and shows events rather than a travel run rate; no direct evidence of frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E122",
+        "E123",
+        "E124"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current dated expansion plans for GPU/data-centre capacity demonstrate company expansion but do not directly establish employee growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E72",
+        "E121",
+        "E123",
+        "E126"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Infrastructure deployment footprint across multiple countries and SOC 2 are relevant complexity indicators, though these are not travel-program details."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E122",
+        "E123",
+        "E124",
+        "E126",
+        "E72"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports expansion and operational complexity but lacks direct current travel-spend evidence, and travel-intensity evidence is weak."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E122",
+        "E123",
+        "E124",
+        "E126"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion and multinational infrastructure may indicate needs not captured by baseline, but travel spend and travel requirements are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No material comparable disagreement identified; the entered GBV has no direct evidence to validate or contradict it."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 21192,
+    "output_tokens": 377,
+    "latency_ms": 3374,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,288 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## FintechOS research summary\n\n- **Identity:** The supplied domain, **fintechos.com**, is FintechOS, a financial-technology software company. Its LinkedIn company page describes a platform for financial product operations serving banks, insurers, credit unions and building societies. The LinkedIn page was extractable, but the returned text did not expose its company-size range or locations.\n- **Headcount:** No reliable, extracted source established an exact current headcount or a LinkedIn size range. The 2021 company funding announcement said FintechOS planned to add 120 people; that is a historical hiring plan, not a current employee count.\n- **Business model and travel signals:** FintechOS sells a platform to financial institutions and supports implementation and adoption. Its team page describes Customer Success working with institutions on implementation and scaling. A job listing for a Forward Deployed Engineer and roles in customer success/solutions suggest customer-facing delivery work, but the extracted evidence did **not** establish required travel or routine client-site work.\n- **Locations and growth:** A 2024 funding announcement from investor GapMinder says the financing would support U.S. expansion and deepen the European client base. A 2024 news report identifies bases in London, New York and Bucharest. The 2021 company announcement also described international expansion and planned new offices. These sources indicate expansion activity, but do not confirm the current office footprint.\n- **Funding:** The 2021 company announcement reported a $60 million Series B. GapMinder\u2019s 2024 announcement reported a further $60 million Series B+ round. A 2026 GapMinder result described $28 million in combined equity and debt financing for U.S. expansion; the extracted page supports that claim, though it is a later-dated update.\n- **Onboarding/support complexity:** The company serves financial institutions across multiple regions, and its 2024 funding update points to U.S. and European expansion. This suggests cross-border customer delivery, but the research did not establish the number of countries served, legal entities, or a definitive current office list.\n\n**Gaps and caveats:** Current headcount, LinkedIn size range, confirmed travel requirements, and the company\u2019s legal-entity/country structure remain unverified. The LinkedIn page was extractable but did not provide the needed size/location details in the returned text. No material identity doubt surfaced; the evidence consistently concerns FintechOS at the supplied domain.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/thesaasnews_fintechos-raises-28m-in-funding-activity-7508112453998751744-_p8X",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company page fintechos.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/fintechos",
+        "https://uk.linkedin.com/company/fintechos",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://tavily.com/knowledge/company/AgunaULgAob8"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.lever.co FintechOS jobs travel client site field",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/field-ai/3a115140-cbee-4d96-b61d-7403596b77ca",
+        "https://jobs.lever.co/field-ai/3b1e57b4-1342-43d7-9106-d96db4a81b57?ref=dronejobs",
+        "https://jobs.lever.co/field-ai/3b1e57b4-1342-43d7-9106-d96db4a81b57",
+        "https://jobs.lever.co/field-ai/94897802-d3d0-4d3f-b5bb-5b2869663605",
+        "https://jobs.lever.co/field-ai/d8dac549-3af1-434a-a799-b2c27b80a7d4"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS careers jobs Greenhouse Ashby Workable implementation consultant travel",
+      "status": "ok",
+      "urls": [
+        "https://scoutify.com/companies/fintechos",
+        "https://builtin.com/company/fintechos/jobs",
+        "https://reefapi.com/ats-jobs-api",
+        "https://jobs.bekventures.com/jobs/fintechos",
+        "https://dev.to/hay_equipos/how-to-get-all-open-jobs-from-greenhouse-lever-and-ashby-career-pages-4gc4"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS office expansion hiring funding 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+        "https://hubbis.com/news/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion",
+        "https://www.zawya.com/en/press-release/fintechos-raises-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-653234",
+        "https://www.uktech.news/news/revolut-investor-backs-london-based-fintechos-with-43m-series-b-funding-20210420",
+        "https://www.hollandfintech.com/2021/04/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com FintechOS offices countries legal entities locations",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/privacy-policy",
+        "https://fintechos.com/about-us",
+        "https://docs.fintechos.com/RN/FintechOS%20Release%20Notes.pdf",
+        "https://docs.fintechos.com/Studio/22.1/UserGuide/FintechOS%20Studio%2022.1%20User%20Guide.pdf",
+        "https://docs.fintechos.com/Studio/24.4/UserGuide/FintechOS%20Studio%2024.4%20User%20Guide.pdf"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS annual report employees headcount 2024",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/fintech-os/employees",
+        "https://research.crustdata.com/company/fintechos",
+        "https://tavily.com/knowledge/company/AgunaULgAob8",
+        "https://getleadwave.io/dossier/fintechos",
+        "https://leadiq.com/c/fintechos/5b9d16431d0000a2c92c0838/employee-directory?page=4"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/forward-deployed-technical-consultant-banking-insurance-at-fintechos-4488168430",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS job posting implementation consultant customer travel",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/job/vice-president-customer-success-solutions/12184677",
+        "https://builtin.com/job/presales-consultant-cee/6367716",
+        "https://inside.fintechos.com/teams",
+        "https://fintechos.com/careers"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/startup-eu-official_london-based-fintechos-raises-28-million-activity-7508043723352657920-NRXB",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS funding expansion office London New York Bucharest official",
+      "status": "ok",
+      "urls": [
+        "https://www.eubiznews.com/article/fintechos-raises-24-million-to-fuel-us-expansion-signaling-opportuniti-ecltu",
+        "https://www.thecaptable.co.uk/article/fintechos-raises-28m-from-existing-investors-and-santander-as-the-london-fintech-turns-profitable",
+        "https://gapminder.vc/fintechos-secures-28-million-in-new-financing-to-accelerate-u-s-expansion-following-return-to-profitability",
+        "https://businesscloud.co.uk/news/molten-ventures-leads-47m-round-into-fintech"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11219
+    },
+    {
+      "tool": "extract",
+      "url": "https://inside.fintechos.com/teams",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4166
+    },
+    {
+      "tool": "extract",
+      "url": "https://builtin.com/job/vice-president-customer-success-solutions/12184677",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11336
+    },
+    {
+      "tool": "extract",
+      "url": "https://builtin.com/company/fintechos/jobs",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 525
+    },
+    {
+      "tool": "extract",
+      "url": "https://gapminder.vc/fintechos-secures-28-million-in-new-financing-to-accelerate-u-s-expansion-following-return-to-profitability",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8492
+    },
+    {
+      "tool": "extract",
+      "url": "https://businesscloud.co.uk/news/molten-ventures-leads-47m-round-into-fintech",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2807
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/jobs FintechOS \"travel\" consultant",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/jobs/account-executive-germany"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official 2024 funding $ fintechos press release 47 million",
+      "status": "ok",
+      "urls": [
+        "https://app.dealroom.co/news/feed/fintechos-secures-54m-in-2024-funding",
+        "https://gapminder.vc/fintechos-secures-60-million-in-series-b-to-simplify-core-systems-modernization-the-latest-funding-round-enables-fintechos-to-accelerate-global-expansion-making-core-modernization-more-accessible",
+        "https://startuply.vc/startup/fintechos-hsjv4r",
+        "https://www.eu-startups.com/2024/05/london-based-fintechos-bags-e55-4-million-to-simplify-core-systems-modernization-for-the-financial-services-industry",
+        "https://insurance-edge.net/2024/05/30/funding-fintechos-secures-60m-in-series-b-round"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS legal entities countries offices official privacy group companies",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/jobs/account-executive-germany",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://fintechos.com/privacy-policy",
+        "https://docs.fintechos.com/RN/FintechOS%20Release%20Notes.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 933
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/privacy-policy",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13047
+    },
+    {
+      "tool": "extract",
+      "url": "https://docs.fintechos.com/RN/FintechOS%20Release%20Notes.pdf",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19907
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/jobs/account-executive-germany",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    }
+  ]
+}

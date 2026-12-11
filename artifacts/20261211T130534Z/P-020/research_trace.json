@@ -1,0 +1,302 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## HIVED (hived.space) \u2014 research summary\n\n- **Identity:** The official site and extracted LinkedIn company page identify HIVED as an AI-powered, all-electric parcel-delivery business serving ecommerce. UK Companies House confirms **HIVED LTD** is active, registered in London at 1A Old Nichol Street. This supports the match to the supplied domain.\n- **Headcount:** The LinkedIn page was extracted, but the returned text did not provide a company-size range or employee count. No verified headcount found.\n- **Locations and growth:** HIVED\u2019s official announcement says its network expanded beyond London to eight new locations. Its 2025 year-in-review also reports opening a Hayes depot in West London. The official site announced a **$42 million Series B**, led by NordicNinja, with participation from existing investors.\n- **Business model and travel signals:** The company operates a parcel-delivery network for ecommerce. Extracted Ashby postings show London-based, on-site operations roles and a hybrid London HQ engineering role. These indicate substantial depot and driver-facing operations, but the reviewed evidence does not establish routine employee travel to client sites or field travel.\n- **Onboarding/support complexity:** Evidence points to UK operations and expansion across UK locations. I found no evidence in the reviewed sources of multiple countries or legal entities; Companies House confirms one active UK company, HIVED LTD.\n\n**Gaps:** No verified headcount range, detailed office/depot list, or clear evidence about employee travel requirements beyond on-site operations work. No identity contradiction surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://hived.space",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.hived.space",
+      "status": "ok",
+      "urls": 19
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 786
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1171
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15468
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/gpcWhqX4lvhb",
+        "https://www.highperformr.ai/company/hived-space",
+        "https://rocketreach.co/andrew-baker-email_5903803",
+        "https://uk.linkedin.com/company/hived-space",
+        "https://rocketreach.co/james-thomson-email_568621145"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com HIVED hived.space jobs travel field operations",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://jobs.ashbyhq.com/hived/d6e380f4-7f04-4202-b848-1811911db499",
+        "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+        "https://jobs.ashbyhq.com/hived/8dfdf634-43dc-4138-b2a9-cc260f73c59b",
+        "https://jobs.ashbyhq.com/hived/bfdcc47c-4816-421b-abdf-3b98d9c619d8"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "HIVED delivery company expansion funding offices hiring news 2025",
+      "status": "ok",
+      "urls": [
+        "https://startupintros.com/orgs/hived",
+        "https://www.distillintelligence.com/news/hived",
+        "https://ukpostcode.org/content/hived-raises-42-million-to-scale-zero-emission-delivery-network",
+        "https://retailtechinnovationhub.com/home/2025/10/29/parcel-delivery-company-hived-moves-beyond-london-with-expansion-into-eight-cities-and-towns",
+        "https://www.eu-startups.com/2025/07/future-of-parcel-delivery-london-based-delivery-service-hived-raises-e35-6-million-to-expand-its-all-electric-ecommerce-native-network"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://hived.space/blog/how-monica-vinader-achieved-its-highest-global-delivery-nps-with-hived",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space HIVED locations countries legal entities",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/employee-spotlight-isabel-fuell",
+        "https://www.hived.space/blog/holiday-shopping-has-gone-digital-what-does-that-mean-for-retailers"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/driver-operations-coordinator-at-hived-4345936293",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "HIVED careers job postings driver operations client sites travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.planet-a.com/companies/hived/jobs/64114359-driver-operations-coordinator",
+        "https://meetfrank.com/jobs/hived/driver-operations-coordinator",
+        "https://jobs.elementalimpact.com/companies/hived/jobs/77068144-senior-operations-coordinator",
+        "https://jobs.planet-a.com/companies/hived/jobs/65298896-operations-manager-day"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "HIVED company funding expansion London delivery 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://ean-network.com/hived-secures-42m-to-bring-greener-deliveries-to-more-uk-cities",
+        "https://www.ctol.digital/news/uk-startup-hived-raises-42-million-to-expand-electric-delivery-network-nationwide",
+        "https://www.thebaehq.com/news/hived-raises-31m-electric-ai-parcel-delivery-nationwide",
+        "https://parsers.vc/startup/hived.space",
+        "https://www.distillintelligence.com/news/hived"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/hived-space",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5759
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/d6e380f4-7f04-4202-b848-1811911db499",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5616
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7792
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5356
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7667
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space/blog HIVED Series B funding 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+        "https://hived.space/blog",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://www.hived.space/blog/hived-announces-new-investment",
+        "https://www.hived.space/blog/announcing-hiveds-12-4m-series-a"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "HIVED Ltd Companies House company number registered office",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/13493813",
+        "https://www.companiesintheuk.co.uk/ltd/hived-1",
+        "https://seedtable.com/companies/hived",
+        "https://jars.lt/en/company/uk/13493813-hived-ltd",
+        "https://www.sondedata.com/company/13493813"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/driver-operations-coordinator-at-hived-4345859672",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/driver-operations-coordinator-at-hived-4345878513",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "HIVED delivery jobs Ashby driver operations coordinator London on-site",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://jobs.ashbyhq.com/hived/3a476589-01e3-41dd-b187-e72e91ccc8e6",
+        "https://talents.studysmarter.co.uk/companies/hived/driver-operations-coordinator-on%E2%80%91site-with-high-impact-24939565"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "HIVED 2025 Series B official press release NordicNinja",
+      "status": "ok",
+      "urls": [
+        "https://www.haynesboone.com/news/press-releases/nordicninja-hived-fundraising",
+        "https://nordicninja.com/hived",
+        "https://www.uktechnews.info/2025/07/03/hived-secures-31-million-series-b-investment-led-by-nordicninja",
+        "https://o.parsers.vc/fund/nordicninja.com",
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "HIVED employees company size LinkedIn 11-50 51-200",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3729
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13493813",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 744
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/employee-spotlight-isabel-fuell",
+        "https://www.hived.space/blog/holiday-shopping-has-gone-digital-what-does-that-mean-for-retailers",
+        "https://hived.space/blog"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/blog",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 19423
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/employee-spotlight-isabel-fuell",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8358
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/holiday-shopping-has-gone-digital-what-does-that-mean-for-retailers",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8897
+    }
+  ]
+}

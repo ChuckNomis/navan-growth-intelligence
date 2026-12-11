@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E3: value 20-20 times is not written in the excerpt; dropped",
+    "E12: value 100000000000-100000000000 USD is not written in the excerpt; dropped",
+    "E13: value 25000000-25000000 end-customers is not written in the excerpt; dropped",
+    "E16: value 28000000-28000000 USD is not written in the excerpt; dropped",
+    "E26: value 4-4 offices is not written in the excerpt; dropped",
+    "S6: no valid ExtractionResult (limit_turns)",
+    "E46: value 4-4 offices is not written in the excerpt; dropped",
+    "E52: value 1.1-1.1 EUR is not written in the excerpt; dropped",
+    "E54: value 8-10 EUR is not written in the excerpt; dropped",
+    "E57: value 3-3 territories is not written in the excerpt; dropped",
+    "E61: value 1.1-1.1 EUR is not written in the excerpt; dropped",
+    "E63: value 8-10 EUR is not written in the excerpt; dropped",
+    "E67: value 3-3 territories is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring, office footprint, funding, official filing, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S2: The document does not state employee headcount, staff business-travel activity, travel spend, or annual travel booking value.",
+    "S2: The $100B+ figure is described as across AUM and GWP; the document does not specify a currency.",
+    "S3: The page shows 3 distinct open roles; additional roles may be available through \u201cLoad More.\u201d",
+    "S4: The document does not state business travel by FintechOS staff, travel spend, or annual travel booking value.",
+    "S5: No employee headcount, hiring roles, office or country footprint, funding, staff business-travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S14: The document mentions Openings but provides no distinct open role titles or locations for open roles.",
+    "S14: No numeric headcount, hiring details, travel, spend, or booking value is stated."
+  ]
+}

@@ -1,0 +1,356 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Castlebroom Engineering is a family-owned engineering business trading since 1985.",
+    "value": "1985 year",
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company provides precision CNC machining, including milling, turning, small-batch parts, prototypes, and custom-machined parts.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company supplies subcontract machining and breakdown-parts repairs to clients across the UK.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company supplies a range of industries, including motor vehicle, construction, printing, and food.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company describes its engineering services as serving East Anglia and Suffolk.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "headcount",
+    "found": "The document reports 2 employees.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "business_model",
+    "found": "The company is described as a family-owned business providing production facilities for large and small batches, including one-off products.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "Companies House identifies the company as CASTLEBROOM ENGINEERING LIMITED, company number 01877409, with active status and private limited company type.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is manufacture of other fabricated metal products n.e.c. (SIC 25990).",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "official_filing",
+    "found": "The register lists 11 registered charges: 1 outstanding, 0 part satisfied, and 10 satisfied.",
+    "value": "11 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "business_model",
+    "found": "Castlebroom Engineering provides precision engineering machining capabilities, including large-capacity milling, turning, and CNC machinery, to support customers across UK precision engineering.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "Castlebroom Engineering Ltd is a family-owned precision engineering business.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "The company provides precision machining, including milling, turning, small-batch machined parts, bespoke machine parts, prototype engineering, and custom machined parts.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "business_model",
+    "found": "The company supplies subcontract machining and breakdown-parts repairs to clients across the UK.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The company serves clients across the UK.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "hiring",
+    "found": "BRPH has an open Senior Mechanical Engineer role; the excerpt does not state a location.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/brph/jobs/4369112009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "An open Mechanical Engineer role is advertised by BBPOS Limited; the document does not state a location.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "The document describes BBPOS as a manufacturer and supplier of mobile and smart point-of-sale hardware, software, and infrastructure; this is a different business from Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "The document states that BBPOS is part of Stripe\u2019s Terminal business following an acquisition in March 2022; this concerns BBPOS/Stripe, not Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "Open Project Engineer role located full-time at a client site in Rosemount, Minnesota; the document describes Brindley Engineering, not Castlebroom Engineering Limited, so entity scope is unknown.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "spend",
+    "found": "Advertised annual pay range for the Project Engineer role at Brindley Engineering; scope is unknown relative to Castlebroom Engineering Limited.",
+    "value": "90000-125000 USD",
+    "source_url": "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "identity",
+    "found": "The home page of castlebroom.co.uk names Castlebroom Engineering Limited (code check, no model).",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

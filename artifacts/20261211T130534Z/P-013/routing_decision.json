@@ -1,0 +1,46 @@
+{
+  "decision_id": "decision-lead-P-013-v1",
+  "version": 1,
+  "event_id": "lead-P-013",
+  "company_id": "shellworks.com",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": 2,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E21",
+    "E6",
+    "E40",
+    "E11"
+  ],
+  "uncertainties": [
+    "The employee count is unknown."
+  ],
+  "reason_codes": [
+    "MISSING_HEADCOUNT",
+    "QUALIFY_GROWTH",
+    "HIGH_SUPPORT_NEED"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "R07_HIGH_SUPPORT_NEED",
+    "R09_MISSING_DATA"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.4",
+  "decided_at": "2026-12-11T13:19:39Z",
+  "last_tier_change_at": null
+}

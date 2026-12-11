@@ -1,0 +1,103 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-agbarr.co.uk-20261211T203705Z",
+  "evidence_bundle_sha256": "75137a983ffb4c6c4c695079cba6b97cc63b00e80fd4b7e612c537b5f0adcffd",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, current evidence of annual travel spend or booking volume; entered GBV is not independently corroborated."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes frequency or run rate of employee travel; sites and export markets are only proxies."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E71",
+        "E80"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current revenue growth and acquisitions indicate past/current business expansion, but do not establish trajectory over the next 6 to 12 months; no current growth hiring evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E25",
+        "E26",
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates multiple UK sites and hubs, but does not establish legal-entity structure or operational travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E25",
+        "E26",
+        "E27",
+        "E71"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and evidence covers company footprint and historical business growth, but direct travel-spend, travel-intensity and relevant forward growth evidence is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Without direct travel-spend or travel-intensity evidence, the baseline tier's fit cannot be assessed."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit conflicts are listed, but available evidence does not directly verify or contradict the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18520,
+    "output_tokens": 341,
+    "latency_ms": 2930,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

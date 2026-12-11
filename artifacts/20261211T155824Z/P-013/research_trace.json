@@ -1,0 +1,302 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Shellworks \u2014 shellworks.com\n\n- **Identity and business:** The official site and extracted team page identify Shellworks as a materials-innovation company developing VIVOMER, a plastic-free material for packaging and consumer goods. Its FAQ describes working with brands on packaging applications. This indicates a business-to-business model, though the sources reviewed do not detail its full commercial arrangements. [S1, S2, S4]\n- **Location and legal entity:** The UK Companies House record confirms **SHELLWORKS GROUP LTD** is active and lists its registered office at Unit 2, Crusaders Industrial Estate, 167 Hermitage Road, London. This establishes a UK legal entity and registered address, not necessarily every operating site. [S5]\n- **Team and headcount:** The extracted LinkedIn company page describes Shellworks\u2019 material-innovation business, but the retrieved page text did not provide a verifiable employee-size range. The team page names staff across materials, operations, engineering, manufacturing, commercial and sustainability functions, but does not establish a reliable total headcount. [S2, S3]\n- **Travel and operating footprint:** The reviewed extracted sources did not establish field-work or client-site travel requirements, additional offices, or countries of operation. No relevant Shellworks job posting was verified.\n- **Growth and complexity:** Search results surfaced reports of a $15 million Series A, but no primary funding announcement was extracted, so this remains unverified. The evidence reviewed confirms one UK legal entity; it does not establish whether there are other entities or country-specific onboarding requirements.\n\n**Gaps and caveats:** Headcount, hiring, funding, additional locations, and direct travel requirements remain unconfirmed. Search results included conflicting LinkedIn URLs and third-party company profiles; the extracted `/company/shellworks` page was used, but its text did not resolve the size-range question.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://shellworks.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6620
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+        "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101",
+        "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4666844101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4880269101"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/team",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.com Shellworks about team careers locations jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.shellworks.com",
+        "https://shellworks.com/team",
+        "https://www.shellworks.com/cookie-policy",
+        "https://www.shellworks.com/team"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.shellworks.com/team",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6050
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks LinkedIn company page shellworks.com company size",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0VQWRYPfzxQV",
+        "https://www.linkedin.com/company/the-shellworks",
+        "https://www.linkedin.com/company/shellworks",
+        "https://profiles.crustdata.com/company/shellworks",
+        "https://startupintros.com/orgs/shellworks"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/shellworks",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2713
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com Shellworks OR site:boards.greenhouse.io Shellworks OR site:jobs.lever.co Shellworks OR site:apply.workable.com Shellworks jobs",
+      "status": "ok",
+      "urls": [
+        "https://boards.greenhouse.io/lotusworks/jobs/4666433101",
+        "https://boards.greenhouse.io/lotusworks/jobs/4584960101",
+        "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+        "https://boards.greenhouse.io/interworks/jobs/4599572006",
+        "https://jobs.ashbyhq.com/whatnot?gh_src=S32+job+board"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/job/senior-npi-engineer-injection-moulding/12521468",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/insiyajafferjee_shellworks-is-hiring-a-chief-of-staff-role-activity-7498325157896343552-Hco0",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks careers jobs London hiring 2025 2026 Vivomer",
+      "status": "ok",
+      "urls": [
+        "https://rivalsense.co/intel/shellworks",
+        "https://profiles.crustdata.com/company/shellworks",
+        "https://bebee.com/gb/companies/shellworks"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/tech-funding-news_plastic-without-plastic-shellworks-15m-activity-7434985380548018176-2L9j",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks Vivomer funding investment expansion facility London 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.founderstoday.news/london-based-shellworks-raises-15-million",
+        "https://blog.mean.ceo/startup-news-15m-funding-boosts-shellworks-vivomer-plastic-alternative-2026",
+        "https://www.greenqueen.com.hk/shellworks-vivomer-funding-plastic-free-sustainable-packaging",
+        "https://startuprise.co.uk/shellworks-secures-15m-to-expand-sustainable-plastic-alternative-vivomer"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/team",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.com Shellworks funding Series A 2026 press",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team",
+        "https://www.shellworks.com/team",
+        "https://shellworks.com/faq",
+        "https://www.shellworks.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/faq",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17938
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks company London office manufacturing site Shellworks Group Ltd locations",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/shellworks",
+        "https://www.cbinsights.com/company/shellworks",
+        "https://www.neverbounce.com/company/the-shellworks/536948694",
+        "https://www.zoominfo.com/c/the-shellworks/536948694",
+        "https://tracxn.com/d/companies/shellworks/__xN0TgRd678-iXqcZH1XenZ0k8iD4IfnSXYzYCvmkzrg"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks official company legal entity Shellworks Group Ltd Companies House",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/shellworks-inc",
+        "https://find-and-update.company-information.service.gov.uk/company/12131588",
+        "https://tracxn.com/d/companies/shellworks/__xN0TgRd678-iXqcZH1XenZ0k8iD4IfnSXYzYCvmkzrg",
+        "https://www.formationdata.co.uk/company/shellworks-limited-06347527",
+        "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 967
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks Vivomer customer brands clients packaging official Shellworks",
+      "status": "ok",
+      "urls": [
+        "https://www.packagingeurope.com/collection-points-established-for-shellworks-plant-based-compostable-packs",
+        "https://shellworks.com/faq",
+        "https://techfundingnews.com/shellworks-15m-series-a-vivomer-plastic-alternative",
+        "https://newatlas.com/materials/eco-friendly-plastic-vivomer-shellworks",
+        "https://mygroupltd.com/news/mygroup-and-shellworks-collaborate-on-take-back-to-give-vivomer-packaging-a-recovery-route-at-scale"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.shellworks.com/cookie-policy",
+        "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+        "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101",
+        "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4666844101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4880269101",
+        "https://boards.greenhouse.io/lotusworks/jobs/4666433101",
+        "https://boards.greenhouse.io/lotusworks/jobs/4584960101",
+        "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3071
+    },
+    {
+      "tool": "extract",
+      "url": "https://boards.greenhouse.io/lotusworks/jobs/4584960101",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8224
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8224
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8224
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 953
+    },
+    {
+      "tool": "extract",
+      "url": "https://boards.greenhouse.io/lotusworks/jobs/4666433101",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8284
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.shellworks.com/cookie-policy",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/helsing/jobs/4666844101",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/helsing/jobs/4880269101",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

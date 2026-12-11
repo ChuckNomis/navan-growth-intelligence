@@ -1,0 +1,873 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The supplied domain presents the company as Ageas and offers insurance products.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "Ageas states that over four million customers trust it to protect their cars, homes, and travel.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "Ageas offers car, home, van, travel, and pet insurance.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "support",
+    "found": "Ageas provides a 24-hour emergency claims helpline.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "support",
+    "found": "Ageas offers online policy management and claims support.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "Ageas states it won Personal Lines Insurer of the Year at the British Insurance Awards 2026.",
+    "value": null,
+    "source_url": "https://ageas.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The company describes its people as based across the UK.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/our-offices",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The company identifies its head office as being in Eastleigh, Hampshire.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/our-offices",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "footprint",
+    "found": "The page lists offices in Bournemouth, Eastleigh, Gloucester, London, Glasgow, and Manchester.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/our-offices",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "support",
+    "found": "The company describes Smart Working as allowing flexibility in work location and hours, including remote working.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/our-offices",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "hiring",
+    "found": "The careers page states that there are no active job openings.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/search-results",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "The Underwriting team works with Distribution to explore opportunities and maintain profitable, competitive products.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "growth",
+    "found": "The Underwriting team reports writing over \u00a31.2 billion in Gross Written Premium (GWP).",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "growth",
+    "found": "The Underwriting team reports a sub-95% Combined Operating Ratio (COR).",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "The team developed product offerings through direct-to-customer and broker-distributed channels.",
+    "value": null,
+    "source_url": "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Ageas UK, a UK personal-lines insurer; the supplied official-site text describes Ageas insurance products, but the document is off-domain, so scope is unknown.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "headcount",
+    "found": "LinkedIn reports 1,887 employees for the profile; scope is unknown because the source is off-domain.",
+    "value": "1887 employees",
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The profile lists headquarters in Eastleigh, Hampshire, United Kingdom; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "growth",
+    "found": "The document says Ageas UK acquired esure Group and the motor and home underwriting arm of Saga (AICL) in 2025.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "growth",
+    "found": "The document reports more than 7 million customers.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "other",
+    "found": "The document says Ageas UK is part of an international group headquartered in Brussels.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The document states that Ageas UK has been a certified Top Employer in the UK for five consecutive years, 2022 through 2026.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The document says the company dates its history back 200 years.",
+    "value": "200 years",
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "The document lists an Annual Conference 2026 and says it is less than two weeks away; it does not establish staff attendance or travel.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ageasuk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "identity",
+    "found": "Ageas UK is integrating esure after completing its acquisition.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "growth",
+    "found": "Ageas UK says the integration is intended to drive future growth.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "The announced unified business combines Ageas\u2019s broker and partnerships expertise, esure\u2019s direct-to-consumer strength, and Saga\u2019s over-50s market understanding.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "identity",
+    "found": "The newly appointed Executive Team is to report to Ant Middle.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "identity",
+    "found": "Adam Beckett is named Managing Director \u2013 Broker & Partnerships.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "identity",
+    "found": "Alan MacEwan is named Chief Customer & Operations Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "identity",
+    "found": "Andy Burton is named Interim Chief Technology Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "identity",
+    "found": "Caroline Smith is named Chief People Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "Helen Cooper is named Chief Risk Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "identity",
+    "found": "Jonathan Price is named Chief Financial Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "identity",
+    "found": "Peter Martin-Simon is named CEO esure & Managing Director \u2013 Direct.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "Stephen Linklater is named Chief Claims Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "identity",
+    "found": "Thomas Quirke is named Chief Underwriting Officer.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "identity",
+    "found": "Adam Clarke becomes Managing Director of the Saga partnership, leading transfer of its motor and home insurance business to Ageas.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "identity",
+    "found": "Dave Hudson continues as Chief Transformation Officer, supporting the integration programme.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "The announced changes are subject to regulatory approval expected early in 2026.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "other",
+    "found": "Until transition arrangements are agreed, the business continues under current Ageas UK and esure leadership and governance structures.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "official_filing",
+    "found": "Ageas Retail Limited has a Directors' Annual Report for 2025 listed on the supplied domain.",
+    "value": "2025 year",
+    "source_url": "https://www.ageas.co.uk/important-information/report-and-accounts",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "official_filing",
+    "found": "Ageas Retail Limited has a Directors' Annual Report for 2024 listed on the supplied domain.",
+    "value": "2024 year",
+    "source_url": "https://www.ageas.co.uk/important-information/report-and-accounts",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "identity",
+    "found": "Ageas UK is the company announcing the sale of its Commercial lines business.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "business_model",
+    "found": "Ageas UK says it is focusing on growing its intermediated Personal lines business.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "growth",
+    "found": "Ageas UK says it modestly grew in Commercial lines over the last couple of years.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "headcount",
+    "found": "Around 100 Ageas employees working predominantly on Commercial lines underwriting and broker relationship management services will transfer to AXA.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "Ageas employees transferring to AXA will remain based at Ageas\u2019s Gloucester office.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "identity",
+    "found": "Ageas UK is identified as the company recognized as a certified Top Employer for 2026.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-top-employer-2026",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "growth",
+    "found": "Ageas UK is described as one of the top ten employers in the UK.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-top-employer-2026",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "growth",
+    "found": "Ageas UK maintained its certification for the fifth consecutive year and its top ten position for the second year.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-top-employer-2026",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "identity",
+    "found": "Ageas UK is part of the Ageas group.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "identity",
+    "found": "Ageas UK brings together insurance brands including Ageas, Rias, esure, Sheilas\u2019 Wheels and First Alternative, and partners with Saga.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "growth",
+    "found": "The Ageas UK brands and partners deliver insurance solutions to nearly seven million customers; the page gives a customer count of 6.9m as of December 2025.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "identity",
+    "found": "Ageas UK traces its roots back to 1824.",
+    "value": "1824 year",
+    "source_url": "https://www.ageas.co.uk/about-ageas",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "identity",
+    "found": "Ageas UK describes itself as one of the largest car and home insurers in the UK.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "hiring",
+    "found": "Ageas says it recruits at all levels and invites candidates to view current opportunities on its careers page; no distinct open roles are listed in this document.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas/work-with-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "support",
+    "found": "Ageas offers a work experience programme for people still at school who are interested in an insurance career.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/about-ageas/work-with-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "business_model",
+    "found": "Ageas has appointed Yoga to its private car, van panel, and home insurance offering, and Yoga Lite launched with Ageas.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases?page=5",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "growth",
+    "found": "Ageas UK began integrating esure after completing its acquisition.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases?page=5",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "growth",
+    "found": "Ageas UK stated that it intends to leverage combined scale, technology, and innovation to drive future growth.",
+    "value": null,
+    "source_url": "https://www.ageas.co.uk/press-releases?page=5",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "other",
+    "found": "Ageas UK and YouGov research reported that 19% of people believe it is justifiable not to disclose the full truth on an insurance application; the figure was 21% among people with motor insurance.",
+    "value": "19 %",
+    "source_url": "https://www.ageas.co.uk/press-releases?page=5",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

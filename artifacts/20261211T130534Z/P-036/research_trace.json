@@ -1,0 +1,275 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Metsol Engineering \u2014 research summary\n\n- **Identity:** The supplied domain is the official site for Metsol Engineering CNC, a West Midlands precision-engineering and subcontract-machining business. Its site describes one-off and small-batch parts and work for oil and gas customers in the UK and internationally (official pages S1\u2013S2, S5\u2013S6).\n- **Headcount:** The company\u2019s services page states **8 skilled employees plus 2 apprentices/trainees** (S6). The extracted LinkedIn page for \u201cMetsol Engineering CNC\u201d lists West Bromwich as headquarters and **0 LinkedIn members** (S3); that is not an official headcount and conflicts with the company\u2019s own figure. A separate LinkedIn page, \u201cMETSOL ENGINEERING LTD,\u201d reports 4 employees and Walsall, but its identity match to the supplied domain is uncertain (S4).\n- **Locations:** The company describes itself as West Midlands-based. LinkedIn lists West Bromwich; Companies House records for METSOL ENGINEERING CNC LIMITED show a registered-office address in Aldridge, Walsall, and a filing-history address change (S3, S7\u2013S8). These records do not establish a current operating-office footprint.\n- **Business model and travel:** Evidence points to B2B subcontract precision machining, including oil-and-gas components. The site mentions international customers, but the sources reviewed do not establish employee travel, field work, client-site duties, or travel requirements in job postings.\n- **Growth and complexity:** The about page describes workforce growth and apprenticeships (S2), and the services page gives the current stated staffing figure (S6). No verified funding, recent expansion, or hiring campaign was found. The evidence reviewed suggests a UK-centered operation; it does not establish multiple countries of operation or legal entities.\n\n**Gaps and caveats:** No relevant job posting or independent news about expansion or funding was found. Companies House search results identify METSOL ENGINEERING CNC LIMITED as dissolved, while the website and LinkedIn page present an active business; the relationship between the website business and that legal entity is unclear. The separate \u201cMETSOL ENGINEERING LTD\u201d LinkedIn page may refer to a different or related entity, so its figures should not be attributed confidently to the supplied-domain company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "search",
+      "query": "metsolengineering.co.uk about careers locations",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/services",
+        "https://www.metsolengineering.co.uk/services/roll-forming"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://metsolengineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 966
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2428
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metasol",
+        "https://www.linkedin.com/company/metsol-solar-engineering",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.linkedin.com/company/metsol-engineering-ltd",
+        "https://tavily.com/knowledge/company/ODML6qbuyXSK"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:metsolengineering.co.uk careers jobs Metsol Engineering engineer travel client site",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/services",
+        "https://www.metsolengineering.co.uk/services/roll-forming"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering UK expansion hiring funding office news",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/services",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://engineering-jobs.theiet.org/article/which-uk-engineering-firms-have-been-expanding-their-job-roles-in-2024-",
+        "https://find-and-update.company-information.service.gov.uk/company/13160564"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering Ltd Companies House employees locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-ltd",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://tavily.com/knowledge/company/iMjii3dwf6oQ",
+        "https://find-and-update.company-information.service.gov.uk/company/14306873/officers",
+        "https://www.metsolengineering.co.uk/about-us"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering jobs engineer field service travel",
+      "status": "ok",
+      "urls": [
+        "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html",
+        "https://www.indeed.com/q-field-service-engineer-germany-jobs.html",
+        "https://www.indeed.com/q-electrical-field-service-engineer-jobs.html",
+        "https://www.ziprecruiter.com/Jobs/Travel-Field-Service-Engineer",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering offices locations UK",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://west-midlands.findbiz.co.uk/locality/west-bromwich/engineers.html",
+        "https://find-and-update.company-information.service.gov.uk/company/13160564",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.metsolengineering.co.uk/services/oil"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering company LinkedIn employees industry",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-ltd",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.linkedin.com/company/metasol",
+        "https://www.linkedin.com/company/metsol-ltd.",
+        "https://tavily.com/knowledge/company/vw4JkbnbGYDA"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering news engineering UK",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.linkedin.com/company/metsol-engineering-ltd"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 265
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/metsol-engineering-ltd",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 119
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services/oil",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1378
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 917
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1381
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk/company/13160564 METSOL ENGINEERING CNC LIMITED registered office",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/13160564",
+        "https://find-and-update.company-information.service.gov.uk/company/13160564/filing-history"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13160564/filing-history",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2502
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/services/roll-forming",
+        "https://engineering-jobs.theiet.org/article/which-uk-engineering-firms-have-been-expanding-their-job-roles-in-2024-",
+        "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html",
+        "https://www.indeed.com/q-field-service-engineer-germany-jobs.html",
+        "https://www.indeed.com/q-electrical-field-service-engineer-jobs.html",
+        "https://www.ziprecruiter.com/Jobs/Travel-Field-Service-Engineer"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services/roll-forming",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 898
+    },
+    {
+      "tool": "extract",
+      "url": "https://engineering-jobs.theiet.org/article/which-uk-engineering-firms-have-been-expanding-their-job-roles-in-2024-",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2969
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8350
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-field-service-engineer-germany-jobs.html",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14894
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-electrical-field-service-engineer-jobs.html",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8919
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ziprecruiter.com/Jobs/Travel-Field-Service-Engineer",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4521
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E9: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 1-1 countries is not written in the excerpt; dropped",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "E26: value 1-1 weeks is not written in the excerpt; dropped",
+    "E48: value 420-1900 GBP is not written in the excerpt; dropped",
+    "E49: value 2-6 markets is not written in the excerpt; dropped",
+    "E53: value 2020-2020 year is not written in the excerpt; dropped",
+    "E58: value 4-4 countries is not written in the excerpt; dropped",
+    "E77: value 1-1 countries is not written in the excerpt; dropped",
+    "E80: value 3-3 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S2: The LinkedIn profile describes a logistics operator headquartered in S\u00e3o Paulo, Brazil, while the official-site text describes Qargo as an intelligent Transportation Management System built for US logistics; this may be a different company with a similar name."
+  ],
+  "missing_information": [
+    "S1: No company headcount, hiring, office footprint, funding, business-travel, travel-spend, or annual travel booking value is stated.",
+    "S2: The document does not establish that this LinkedIn profile is the company at qargo.com; the profile describes a freight and package transportation business headquartered in S\u00e3o Paulo, while the official-site text describes Qargo as a Transportation Management System.",
+    "S3: The page lists 9 open roles; no additional roles are shown in the supplied document.",
+    "S14: The supplied document contains no open job roles or role locations, so hiring and country-footprint items cannot be extracted.",
+    "S14: No company headcount, travel, spend, booking value, funding, or other requested business facts are stated."
+  ]
+}

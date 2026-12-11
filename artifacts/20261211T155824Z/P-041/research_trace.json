@@ -1,0 +1,233 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## Anthropic (anthropic.com) \u2014 research summary\n\n- **Identity and business:** The supplied domain is Anthropic\u2019s official site. Its company page describes an AI research company building reliable, interpretable, and steerable AI systems. LinkedIn identifies the company as **Anthropic**, in **Research Services**, and lists its size as **501\u20131,000 employees**\u2014a range, not an exact headcount. The extracted LinkedIn page is `linkedin.com/company/anthropicresearch` (S6).\n- **Locations and growth:** Anthropic\u2019s official announcement says Sydney would become its fourth Asia-Pacific office, alongside Tokyo, Bengaluru, and Seoul (S10). Its international leadership announcement and current job listings also indicate international expansion and hiring (S12, S14). The extracted job-board page lists roles in multiple locations, including London, Ontario, and the United States (S7\u2013S9).\n- **Travel and customer-facing work:** A current Manager, Forward Deployed Engineering posting describes work with customer engagements and building repeatable delivery practices (S13). The job listings also explicitly mark some roles \u201cTravel-Required\u201d (S14), evidence of direct travel requirements for at least some positions.\n- **Funding:** Anthropic\u2019s official announcement reports a **$13 billion Series F** at a **$183 billion post-money valuation** (S11).\n\n**Gaps and caveats:** The LinkedIn page was extractable, but its size is only a broad range; it does not establish an exact workforce count. The extracted evidence does not fully map all offices, legal entities, or countries of operation, nor does it establish travel expectations across the workforce. The job-board extraction confirms a large, geographically distributed set of openings, but the available evidence does not provide a complete country-by-country role inventory. No identity conflict was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://anthropic.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/company",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6567
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7803
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 16596
+    },
+    {
+      "tool": "extract",
+      "url": "https://anthropic.com",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1230
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/4966474008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/4915128008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5011703008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5248983008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/4951364008"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/anthropic"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/anthropic",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3471
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic LinkedIn company page company size industry locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/49NlR6zHvu8c",
+        "https://www.linkedin.com/company/anthropic-courses",
+        "https://gb.linkedin.com/company/anthropicresearch",
+        "https://talent.thecolorwave.org/companies/anthropic",
+        "https://apify.com/consummate_mandala/linkedin-company-scraper"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/anthropicresearch",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7831
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/careers Anthropic jobs travel client site field work London Tokyo Dublin Singapore 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/careers/jobs?e45d281a_page=2&office=4011228008&weekdayJdUid=931925",
+        "https://www.anthropic.com/careers/jobs",
+        "https://www.anthropic.com/careers/jobs/4974037008",
+        "https://www.anthropic.com/careers/jobs/5015941008",
+        "https://www.anthropic.com/careers/jobs/5033502008"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/4974037008",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3544
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5015941008",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3544
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5033502008",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3454
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic official office expansion offices London Dublin Tokyo Singapore 2025 2026 press release",
+      "status": "ok",
+      "urls": [
+        "https://dev.to/alifar/anthropic-opens-singapore-office-as-its-fifth-asia-pacific-location-with-operations-expected-in-3o8n",
+        "https://scalevise.com/resources/anthropic-singapore-office-fifth-apac-location",
+        "https://shattered.io/anthropic-singapore-office-fifth-asia-pacific-dale-finlay-asean",
+        "https://www.implicator.ai/anthropic-expands-london-office-as-openai-locks-in-544-seat-uk-hub",
+        "https://www.instagram.com/p/DdVVatDE4Tm"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/news Anthropic office London Tokyo Bengaluru Seoul Sydney expansion 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+        "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific?utm_cta=build-summit-homepage-takeover%3Fwtime",
+        "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific?ct=9564",
+        "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific?utm_=",
+        "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific?cat=BYOB%3Fref%3Dallthingsai.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2877
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/news Anthropic funding valuation 2025 Series F official funding",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+        "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+        "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+        "https://www.anthropic.com/news/series-h",
+        "https://www.anthropic.com/news/enterprise-ai-services-company"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4530
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6330
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/careers/jobs \"Travel-Required\" Anthropic customer onsite forward deployed engineer",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/careers/jobs/5385634008",
+        "https://www.anthropic.com/careers/jobs/4985877008",
+        "https://www.anthropic.com/careers/jobs/4985920008",
+        "https://www.anthropic.com/careers/jobs/5057258008",
+        "https://www.anthropic.com/careers/jobs/5025591008"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5385634008",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9430
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/4985920008",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4521
+    }
+  ]
+}

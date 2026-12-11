@@ -1,0 +1,110 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-qargo.com-20261211T201807Z",
+  "evidence_bundle_sha256": "153696ffefc2fad27d01121561160193b0734b52818d55b558b3748e5d48d150",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E31",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E17",
+        "E29",
+        "E45",
+        "E74",
+        "E25"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E30",
+        "E33",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E17",
+        "E25",
+        "E30",
+        "E31",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No current, direct annual travel-spend or booking-volume evidence supports changing the entered GBV.",
+        "Footprint and travel indicators exist, but current support needs and operational complexity are not fully established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E17",
+        "E25",
+        "E30",
+        "E31",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel and expansion signals could indicate needs beyond the baseline, but no direct annual booking value or corroborated spend evidence establishes a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable current annual booking values or scoped headcount observations are supplied to compare with the lead inputs."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14136,
+    "output_tokens": 277,
+    "latency_ms": 2669,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,104 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ackermanengineering.co.uk-20261211T134015Z",
+  "evidence_bundle_sha256": "c5f06d0bc270cd5ff68c65329412d663199bcfc7512c89b7f1596af295a32ba2",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E10",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E4",
+        "E26",
+        "E43",
+        "E44",
+        "E45",
+        "E75"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E17",
+        "E18",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E10",
+        "E11",
+        "E17",
+        "E18",
+        "E59",
+        "E60",
+        "E61",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16426,
+    "output_tokens": 180,
+    "latency_ms": 1760,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

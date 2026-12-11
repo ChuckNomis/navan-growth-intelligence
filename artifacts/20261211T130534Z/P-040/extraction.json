@@ -1,0 +1,13 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E2: value 1961-1961 year is not written in the excerpt; dropped",
+    "E8: the excerpt does not name the headcount fact; value dropped",
+    "S3: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown",
+    "S4: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown"
+  ],
+  "possible_conflicts": [
+    "S7: The retrieved page is for Precision Engineering LLC, while the supplied company is Precision Engineers (Pontefract) Ltd; the supplied official-site text describes a different engineering business, so the retrieved page's facts cannot be attributed to the supplied entity."
+  ]
+}

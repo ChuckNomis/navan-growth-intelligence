@@ -1,0 +1,237 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 13,
+  "summary": "## IMU Biosciences \u2014 research summary\n\n- **Identity:** The supplied domain is the official site for IMU Biosciences, a UK biotechnology company focused on high-resolution immune profiling and precision medicine. Its LinkedIn company page describes an AI/ML-enabled immune-profiling platform (S5); the official science and programmes pages describe the platform and clinical-development programmes (S7\u2013S8).\n- **Size:** LinkedIn extraction did not provide a verifiable employee-size range, so I can\u2019t report one from the extracted page. Third-party search results gave inconsistent estimates and are not a reliable substitute.\n- **Locations and legal structure:** The company\u2019s public footprint points to London. UK Companies House records show active entities named **MELIO HEALTH UK LIMITED** and **MELIO HEALTHCARE LIMITED** (S9\u2013S10). These records do not establish the full legal-entity structure or whether either is the operating entity for the IMU brand. No evidence gathered here establishes offices or operations in other countries.\n- **Business model and travel relevance:** IMU works with clinical research groups, pharma, biotech and diagnostics companies, and develops immune-profiling programmes with clinical applications. Its current extracted Ashby posting is for a full-time, **on-site** Scientist II \u2013 Molecular Biology role in London, in Lab Research & Development (S6). This supports a laboratory-based operating model; the evidence reviewed does not establish routine employee travel or field/client-site work.\n- **Growth:** A January 2024 funding announcement reports a \u00a311.5 million Series A round (S11). The official careers page lists open positions (already extracted by the code), and the Ashby posting provides a concrete example of hiring. I found no extracted primary evidence of a new office or international expansion.\n\n**Gaps and caveats:** LinkedIn\u2019s extracted page did not yield a usable size range; no reliable headcount was established. Evidence on travel requirements, office footprint beyond London, and the relationship among the IMU brand and the two registered Melio entities remains limited. No material doubt about the domain-to-company identity surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://imubiosciences.com",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1980
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 882
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8817
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/about-us",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4273
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/melio-health",
+        "https://uk.linkedin.com/company/imubiosciences",
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://rocketlist.ai/companies/imu-biosciences",
+        "https://theorg.com/org/imu-biosciences"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:imubiosciences.com jobs IMU Biosciences careers scientist field travel",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/careers",
+        "https://imubiosciences.com",
+        "https://imubiosciences.com/our-programmes",
+        "https://imubiosciences.com/news/our-founders-story",
+        "https://imubiosciences.com/our-science"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences funding expansion office hiring news",
+      "status": "ok",
+      "urls": [
+        "https://afterraise.com/company/imu-biosciences",
+        "https://seedtable.com/companies/imu-biosciences",
+        "https://profiles.crustdata.com/company/imu-biosciences",
+        "https://www.mapco.ai/company/imu-biosciences",
+        "https://www.fundz.net/fundings/imu-biosciences-funding-round-9bf56a"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences company employees headcount Cambridge UK",
+      "status": "ok",
+      "urls": [
+        "https://profiles.crustdata.com/company/imu-biosciences",
+        "https://pitchbook.com/profiles/company/432627-67",
+        "https://rocketlist.ai/companies/imu-biosciences",
+        "https://dealroom.co/companies/imu-1",
+        "https://telescoped.com/company/imu-biosciences"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences job posting scientist London Cambridge Greenhouse Lever",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/imu-biosciences/london/scientist-i-27541599",
+        "https://talents.studysmarter.co.uk/companies/imu-biosciences/city-of-london/scientist-i-28175607",
+        "https://www.theohub.global/jobs/external/cmucretwz00d8l9041st4jb1q",
+        "https://bebee.com/gb/companies/imu-biosciences",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences locations office legal entity countries",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://akta.pro/company-profiles/000289w/imu-biosciences",
+        "https://pitchbook.com/profiles/company/432627-67",
+        "https://www.life-sciences-europe.com/organisation/melio-healh-ltd-imu-biosciences-group-2020-london-2001-52394.html",
+        "https://app.dealroom.co/companies/imu_1"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/imubiosciences",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2529
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6429
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/our-programmes",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1462
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/our-science",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1032
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Melio Health\" IMU Biosciences",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/12557915",
+        "https://find-and-update.company-information.service.gov.uk/company/11881827",
+        "https://find-and-update.company-information.service.gov.uk/company/16497996",
+        "https://find-and-update.company-information.service.gov.uk/company/12557915/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/15471040"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12557915",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 671
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11881827",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 691
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences \u00a311.5m Series A official press release 2024",
+      "status": "ok",
+      "urls": [
+        "https://theaiinsider.tech/2024/02/02/imu-biosciences-secures-11-5m-in-series-a-funding-to-revolutionise-immune-powered-precision-medicine",
+        "https://www.life-sciences-europe.com/news/imu-biosciences-melio-health-healh-ltd-group-molten-2001-122689.html",
+        "https://www.pharmtech.com/view/imu-biosciences-raises-millions-in-series-a-funding-round",
+        "https://www.biospace.com/imu-biosciences-secures-11-5-million-in-series-a-funding-to-revolutionise-immune-powered-precision-medicine",
+        "https://finance.yahoo.com/news/imu-biosciences-secures-11-5-080000518.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.biospace.com/imu-biosciences-secures-11-5-million-in-series-a-funding-to-revolutionise-immune-powered-precision-medicine",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8502
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/news/our-founders-story",
+        "https://www.theohub.global/jobs/external/cmucretwz00d8l9041st4jb1q"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/our-founders-story",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4981
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.theohub.global/jobs/external/cmucretwz00d8l9041st4jb1q",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5226
+    }
+  ]
+}

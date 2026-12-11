@@ -1,0 +1,260 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Thomas Brown Engineering Ltd\n\n- **Identity:** The supplied domain is the official site for Thomas Brown Engineering Ltd, a Huddersfield-based subcontract precision-machining company. The company says it was established in 1982 and is family-run. Companies House lists an active Thomas Brown Engineering Limited at Crosland Moor Mills, Oldfield Street, Huddersfield (company no. 05083015). Sources: official site (already extracted), company history (S10), Companies House (S12).\n- **Headcount:** LinkedIn\u2019s extracted company page reports **11\u201350 employees** and identifies the industry as Industrial Machinery Manufacturing. This is a range, not an exact headcount. (S7)\n- **Locations and business model:** The company operates from its Huddersfield premises and supplies precision-machined components to customers across the UK. The official site describes a subcontract machining service. Evidence reviewed does not establish additional offices or international locations. (S2, S4, S6)\n- **Travel requirements:** No extracted job posting or company source reviewed establishes routine employee travel, field work, or client-site duties. A third-party listing for a CNC Miller/Machinist places the role in Huddersfield, but does not provide strong evidence of travel requirements. (S8)\n- **Growth:** The company history describes team and workshop growth, including moving to its current premises in 1990. A 2019 company news item reports investment in CNC technology to target aerospace work. These indicate past expansion and investment, but do not establish current hiring or recent funding. (S10, S11)\n- **Onboarding/support complexity:** Available evidence points to a UK-based operation with one identified site. No evidence reviewed establishes multiple countries or legal entities.\n\n**Gaps and caveats:** Current headcount, active hiring, and any travel expectations remain unverified. The LinkedIn page was extractable, but its employee range is not an official headcount. No identity conflict was found; the Companies House record and official site align on the company and Huddersfield location.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/news",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 711
+    },
+    {
+      "tool": "extract",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1976
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/disguisetechnologiesltd/jobs/4761642101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/company/epYPRjhYGugq7VfHDVVBa4/jobs-at-caleb-and-brown-pty-ltd",
+        "https://apply.workable.com/caleb-and-brown-pty-ltd?lng=en",
+        "https://jobs.ashbyhq.com/skin-analytics",
+        "https://jobs.workable.com/company/iV1PWSYLWZ8zmw4ZXtHJux/jobs-at-venu-engineering-services-pvt-ltd"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk Thomas Brown Engineering Ltd about careers locations jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/our-community",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/precision-machining",
+        "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-team",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 820
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9262
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-community",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2108
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2639
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd LinkedIn company page Huddersfield",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://uk.linkedin.com/company/thomasbrownengineering",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9316
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk/jobs OR site:thomas-brown-engineering.co.uk/careers Thomas Brown Engineering vacancies CNC engineer",
+      "status": "ok",
+      "urls": []
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering\" Huddersfield jobs CNC machinist vacancy",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/thomas-brown-engineering/cnc-miller-cnc-machinist-59537268",
+        "https://uk.jobeka.com/job-49035633057",
+        "https://www.cncdirectory.co.uk/listings/thomas-brown-engineering-limited",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://talents.studysmarter.co.uk/companies/thomas-brown-engineering/cnc-miller-cnc-machinist-59537268",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5915
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.jobeka.com/job-49035633057",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Huddersfield Companies House employees expansion investment news",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.huddersfieldunlimited.co.uk/thomas-brown-engineering-is-the-business-of-the-month",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-history",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4040
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2441
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Thomas Brown Engineering Limited\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/05083015",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/more",
+        "https://find-and-update.company-information.service.gov.uk/company/SC749120"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 786
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05083015/filing-history",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2156
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk \"CNC Miller\" \"Huddersfield\" careers",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/precision-machining",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+        "https://www.thomas-brown-engineering.co.uk/our-community"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/company/epYPRjhYGugq7VfHDVVBa4/jobs-at-caleb-and-brown-pty-ltd"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/company/epYPRjhYGugq7VfHDVVBa4/jobs-at-caleb-and-brown-pty-ltd",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2026
+    }
+  ]
+}

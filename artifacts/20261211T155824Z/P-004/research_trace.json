@@ -1,0 +1,245 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## Callosum (callosum.com)\n\n- **Identity:** The domain belongs to **Callosum Technologies Ltd**, a UK private limited company. Its official site describes an AI infrastructure business focused on coordinating AI workloads across different models and chip architectures. Companies House lists the company as active, incorporated in 2025, with a registered office in London. Sources: official site (already extracted), [Companies House](https://find-and-update.company-information.service.gov.uk/company/16646869) (S13).\n- **Headcount and locations:** I found no reliable extracted source establishing an exact headcount or a LinkedIn size range for this company. The company\u2019s job listings and an extracted role place work in **London**; the role is full-time and on-site. I found no evidence of other operating offices. Sources: Ashby role (S10\u2013S11); Atomico job listing (S9).\n- **Travel requirements:** The extracted postings are engineering roles based on-site in London. They do not establish routine travel, field work, or client-site visits.\n- **Growth:** The company announced a **$10.25 million** funding round led by Plural, with UK government support also reported. Its careers listings show hiring for technical roles, indicating growth, though the available evidence does not establish hiring volume. Sources: official funding post (S8); extracted news report (S12); Ashby postings (S10\u2013S11).\n- **Onboarding and support complexity:** Evidence points to a UK company and London-based roles. I found no evidence of multiple countries of operation or multiple legal entities relevant to the business.\n\n**Gaps and identity caution:** The LinkedIn result for \u201cCallosum\u201d that I could extract is a different Canadian market-research company, so I have not used its employee information. Other search results also surfaced unrelated Callosum businesses. The company-specific LinkedIn page for Callosum Technologies was not verified, and the available sources do not establish headcount, international offices, or travel frequency.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://callosum.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2444
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com/join-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1444
+    },
+    {
+      "tool": "search",
+      "query": "Callosum jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001",
+        "https://jobs.ashbyhq.com/callosum/f9320fa7-829e-4483-b5b9-393170e943e5",
+        "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+        "https://jobs.ashbyhq.com/callosum/2e9b3645-074e-48bf-9edb-c04efdfd95d7",
+        "https://jobs.ashbyhq.com/callosum/13f515fd-21f6-4e5b-a0a8-a69407ef3262"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "Callosum callosum.com company LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://ca.linkedin.com/company/callosum-marketing",
+        "https://tavily.com/knowledge/company/F4hZvlWl8Cub",
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://www.linkedin.com/company/callosum-partners",
+        "https://careers.atomico.com/companies/callosum-2"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ca.linkedin.com/company/callosum-marketing",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2721
+    },
+    {
+      "tool": "search",
+      "query": "site:callosum.com Callosum office London hiring jobs travel client site",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/terms-of-service",
+        "https://www.callosum.com/blog/sov-ai-investment",
+        "https://www.callosum.com/privacy-policy",
+        "https://www.callosum.com/blog/introducing-callosum",
+        "https://www.callosum.com/blog/callosum-raises-10-million-in-funding"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/terms-of-service",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2248
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/sov-ai-investment",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1883
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/introducing-callosum",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4025
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 368
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies London jobs careers hiring 2026 AI engineer job posting",
+      "status": "ok",
+      "urls": [
+        "https://www.theantijobboard.com/startups/companies/callosum",
+        "https://talents.studysmarter.co.uk/companies/callosum-technologies-ltd/london/heterogeneous-ai-infrastructure-engineer-31581927",
+        "https://bebee.com/gb/companies/callosum/jobs",
+        "https://www.sovereignai.gov.uk/portfolio-careers",
+        "https://careers.atomico.com/companies/callosum-2/jobs/102268627-senior-software-engineer-member-of-technical-staff"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.atomico.com/companies/callosum-2/jobs/102268627-senior-software-engineer-member-of-technical-staff",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4721
+    },
+    {
+      "tool": "search",
+      "query": "site:callosum.com/jobs OR site:jobs.ashbyhq.com/callosum Callosum London role travel customer site",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum",
+        "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893/application",
+        "https://jobs.ashbyhq.com/callosum/13f515fd-21f6-4e5b-a0a8-a69407ef3262",
+        "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+        "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893/application",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 802
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5408
+    },
+    {
+      "tool": "search_result",
+      "url": "http://thenextweb.com/news/callosum-raises-10-25-million-to-challenge-entrenched-ai-compute-models",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies Ltd London company employees funding $10.25 million Plural official",
+      "status": "ok",
+      "urls": [
+        "https://thenextweb.com/news/callosum-raises-10-25-million-to-challenge-entrenched-ai-compute-models",
+        "https://app.fundz.net/fundings/callosum-funding-round-7fbeee",
+        "https://www.estvca.ee/news/plural-leads-callosum-s-usd10-25m-pre-seed-funding-round",
+        "https://megadeal.blog/2026/08/23/uk-callosum-seed-100m"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://thenextweb.com/news/callosum-raises-10-25-million-to-challenge-entrenched-ai-compute-models",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2423
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies Ltd Companies House registered office company number",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/16646869",
+        "https://www.identeco.co.uk/search/company/16646869/CALLOSUM_TECHNOLOGIES_LTD",
+        "https://companieshousecyprus.com/company/pa-callosum-holdings-technologies-ltd-he335893",
+        "https://find-and-update.company-information.service.gov.uk/company/16076949/filing-history",
+        "https://www.preqin.com/data/profile/asset/callosum-technologies-ltd-/791260"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16646869",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 699
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/privacy-policy"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/privacy-policy",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2015
+    }
+  ]
+}

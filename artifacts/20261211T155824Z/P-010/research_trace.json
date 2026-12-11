@@ -1,0 +1,278 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Qargo (qargo.com) \u2014 research summary\n\n- **Identity and business:** The official site and careers pages identify Qargo as a cloud-based SaaS transport management platform for transport and logistics companies. Its software supports workflows from order entry through invoicing. The LinkedIn page found for the company is **Qargo TMS** (`linkedin.com/company/qargo-tms`), consistent with the domain and business.\n- **Headcount:** The LinkedIn page extraction did not provide a usable company-size range or employee count. No reliable company-level headcount was established.\n- **Locations and growth:** Official job postings describe Qargo as based in **Ghent, London and Chicago**, and refer to expansion across Europe, the UK and the US. Qargo\u2019s official December 2025 Series B announcement says it raised **$33 million**, quadrupled its customer base, increased revenue fivefold and expanded from two to six European logistics markets in 18 months.\n- **Travel and customer work:** The Netherlands Customer Onboarding Manager posting explicitly calls for **regular weekly travel to customers**. Other postings describe customer onboarding and integration work, while the Events Manager role includes travel across Europe, the UK and US. These indicate direct travel needs for some roles, not necessarily for the whole workforce.\n- **Onboarding and support complexity:** The customer-onboarding postings describe guiding customers through transitions to Qargo\u2019s platform. The six-market expansion suggests a growing cross-border operating footprint, but the sources reviewed do not establish the countries served in detail, legal-entity count or support structure.\n- **Gaps and caveats:** No verified headcount range, complete office list, or legal-entity information was found. The LinkedIn page was extractable but did not yield usable size details. A third-party funding report also surfaced, but the growth and funding points above rely on Qargo\u2019s own announcement. No material identity doubt emerged.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://qargo.com",
+      "status": "ok",
+      "urls": 5
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4996
+    },
+    {
+      "tool": "search",
+      "query": "Qargo jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/quarks-tech",
+        "https://job-boards.greenhouse.io/quberesearchandtechnologies",
+        "https://jobs.ashbyhq.com/aegis-ai/fb650abc-d7f1-42a8-af6b-5d38d7cd3642",
+        "https://jobs.ashbyhq.com/kong",
+        "https://jobs.ashbyhq.com/gravityclimate"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:qargo.com Qargo about team offices careers jobs countries logistics software",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com",
+        "https://careers.qargo.com/jobs/5598974-junior-software-engineer",
+        "https://careers.qargo.com/jobs/8381562-integration-engineer-chicago",
+        "https://careers.qargo.com/jobs/8636280-solutions-engineer-germany",
+        "https://careers.qargo.com/jobs/7462825-business-development-manager-chicago"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4697
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8381562-integration-engineer-chicago",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5789
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8636280-solutions-engineer-germany",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4529
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/7462825-business-development-manager-chicago",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3476
+    },
+    {
+      "tool": "search",
+      "query": "Qargo LinkedIn company page qargo.com company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/immodealio",
+        "https://br.linkedin.com/company/qargo",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco",
+        "https://www.tamtam.ai/c/qargo-tms",
+        "https://qa.linkedin.com/company/qargo-for-car-brokerage"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/handtrans_handtrans-qargo-tms-activity-7495454785827938305-pfhG",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/adriaancoppens_four-years-ago-we-started-qargo-with-the-activity-7386404396248571904-t-vI",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/adriaancoppens_its-not-only-our-goal-to-deliver-a-great-activity-6988432519767453697-Bs-G",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/qargo-tms_exciting-day-at-qargo-were-welcoming-activity-7393935589286445056-UgRQ",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/qargo-tms Qargo TMS",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/qargo-tms"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/qargo-tms",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2894
+    },
+    {
+      "tool": "search",
+      "query": "site:qargo.com/news Qargo funding expansion office 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://qargo.com/news",
+        "https://www.qargo.com/news",
+        "https://www.qargo.com/news/page/2",
+        "https://www.qargo.com/news/page/5",
+        "https://www.qargo.com/news/page/6"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS funding Series A office Chicago London Ghent expansion official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.startupmag.co.uk/funding/qargo-raised-12000000",
+        "https://www.finsmes.com/2024/06/qargo-raises-e12m-in-series-a-funding.html",
+        "https://marketingreport.one/news/ghent-based-qargo-raises-12m-to-build-an-all-in-one-platform-to-streamline-the-logistics-industry.html",
+        "https://startuply.vc/article/qargo-is-rewiring-europe-s-road-freight-back-office-from-a-ghent-server-room-9z0zg1",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.finsmes.com/2024/06/qargo-raises-e12m-in-series-a-funding.html",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2688
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS 2025 funding Sofina December 2025 official Qargo",
+      "status": "ok",
+      "urls": [
+        "https://www.qargo.com/us/post/series-b-funding",
+        "https://www.qargo.com/post/series-b-funding",
+        "https://www.qargo.com/nl/post/serie-b-financiering",
+        "https://www.uktechnews.info/2025/12/11/qargo-secures-24-6-million-series-b-investment-led-by-sofina",
+        "https://parsers.vc/startup/qargo.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/post/series-b-funding",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5876
+    },
+    {
+      "tool": "search",
+      "query": "site:careers.qargo.com/jobs Qargo travel customer site onsite field travel job",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+        "https://careers.qargo.com/jobs/8354554-customer-onboarding-manager-nl",
+        "https://careers.qargo.com/jobs/8485353-events-manager",
+        "https://careers.qargo.com/jobs?location_id=732950",
+        "https://careers.qargo.com/jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8354554-customer-onboarding-manager-nl",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3710
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3560
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8485353-events-manager",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4685
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS offices locations countries legal entities Qargo Tech Ltd Belgium",
+      "status": "ok",
+      "urls": [
+        "https://www.airframe.ai/product/qargo-com/analysis",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco",
+        "https://uk.linkedin.com/company/qargo-tms",
+        "https://craft.co/qargo-tech/executives",
+        "https://careers.qargo.com/jobs/7162193-business-development-manager-belgium"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/7162193-business-development-manager-belgium",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/5598974-junior-software-engineer",
+        "https://qargo.com/news"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/5598974-junior-software-engineer",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4161
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo.com/news",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1407
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E2: value 1-1 offices is not written in the excerpt; dropped",
+    "E6: value 1000000-1000000 GBP is not written in the excerpt; dropped",
+    "S6: no valid ExtractionResult (limit_turns)",
+    "E21: value 1-1 GBP is not written in the excerpt; dropped",
+    "E26: value 1-1 facilities is not written in the excerpt; dropped",
+    "S1: the home page does not name Ashley Engineering (Accrington) LLP"
+  ],
+  "possible_conflicts": [
+    "S13: The supplied official-site text describes Ashley Engineering as a UK manufacturing business, while the retrieved document describes Ashley Digital as an e-commerce business behind Ashley Furniture Industries.",
+    "S14: The supplied domain's official-site text describes Ashley Engineering as a UK manufacturing business, while the retrieved job posting describes Ashley Digital and Ashley Furniture Industries, a different business."
+  ],
+  "missing_information": [
+    "S5: No headcount, hiring, travel, spend, funding, or booking value information is stated.",
+    "S8: The incorporation date and accounts/confirmation statement dates are redacted as [phone].",
+    "S10: No employee headcount, hiring, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S13: The document is a job posting for Ashley Digital, not Ashley Engineering (Accrington) LLP; its relationship to the supplied company is not established.",
+    "S13: The role's location is not stated in the supplied document.",
+    "S14: The supplied document is for Ashley Digital, not Ashley Engineering (Accrington) LLP; its role and company facts cannot be attributed to the supplied company.",
+    "S14: The open role's location is not stated, so no country footprint item can be extracted."
+  ]
+}

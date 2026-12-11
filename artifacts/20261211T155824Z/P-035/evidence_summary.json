@@ -1,0 +1,948 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Ackerman Engineering Ltd is a subcontract precision sheet metal work and light fabrications company.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "identity",
+    "found": "The company is described as a 5th-generation family-owned company established in Bridport in 1885.",
+    "value": "1885 year",
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company fabricates subcontract precision sheet metal components and fabrications for customers including OEMs and other sectors.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The company is based in Dorset, UK, and was established in Bridport.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "hiring",
+    "found": "The company states that it is recruiting and directs visitors to current vacancies; no specific role is listed in the supplied document.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "The company is Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "business_model",
+    "found": "The company provides sheet metal components and fabricated assemblies through contract engineering.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The company is located in Bridport, Dorset, United Kingdom.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "official_filing",
+    "found": "The company states it is registered in England and gives company number 01263820.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "The company is Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "The company is a family-run subcontract sheet metal fabrication company based in the South West of England.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The company is located in Bridport, Dorset, England.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The company runs sheet metal fabrication training apprenticeships.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "spend",
+    "found": "The company has a 5-year rolling equipment investment programme; no budget amount is stated.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "hiring",
+    "found": "The company invites applications for an engineering apprenticeship; no specific open role is listed.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "business_model",
+    "found": "The company runs sheet metal work training apprenticeships.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The company lists an address in Bridport, Dorset, England.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "official_filing",
+    "found": "The company states that it is registered in England and gives company number 01263820.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "identity",
+    "found": "LinkedIn document identifies Ackerman Engineering Limited as a subcontract sheet metal fabricator.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "headcount",
+    "found": "The document reports 7 employees.",
+    "value": "7 employees",
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 7 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "Open role: Junior Contracts Engineer, Bridport, England.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "footprint",
+    "found": "The open role is located in England.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "Headquarters are in Bridport, Dorset, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "business_model",
+    "found": "The company is described as a subcontract sheet metal fabricator.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "identity",
+    "found": "The company is Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s current premises are located on Bridport\u2019s business park at Gore Cross.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "The company moved to a purpose-built industrial unit in St Andrews Road.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "business_model",
+    "found": "The company provides sheet metal work and fabrication services.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "business_model",
+    "found": "The company introduced CO2 laser cutting to complement existing pressing facilities.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "official_filing",
+    "found": "The company is registered in England.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "The company number is 01263820.",
+    "value": "1263820 company number",
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "The company was founded in 1885 in Bridport.",
+    "value": "1885 year",
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The company introduced a five-year rolling equipment investment program.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "New premises were built in 2006.",
+    "value": "2006 year",
+    "source_url": "https://ackermanengineering.co.uk/company-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "The finishing facilities cover approximately 360 square metres within the main factory unit.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "business_model",
+    "found": "The company offers subcontract finishing as a standalone service in the South West.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "Delivery facilities for the subcontract finishing service operate in Cornwall, Devon, Somerset, Dorset, Hampshire and Wiltshire.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: unknown",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "official_filing",
+    "found": "The company states it is registered in England and gives company number 01263820.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "identity",
+    "found": "The registered company is ACKERMAN ENGINEERING LIMITED, company number 01263820.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "The registered office is in Bridport, Dorset, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is manufacture of other fabricated metal products n.e.c.",
+    "value": "25990 SIC code",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "official_filing",
+    "found": "The register lists 10 registered charges, of which 3 are outstanding, 0 part satisfied, and 7 satisfied.",
+    "value": "10 registered charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "Ackerman Engineering Ltd is a subcontract precision sheet metal work and light fabrications company.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "identity",
+    "found": "The company is a 5th-generation family-owned business established in Bridport in 1885.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "business_model",
+    "found": "The company provides subcontract precision sheet metal components and fabrications to customers across the UK, Europe, and beyond.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "hiring",
+    "found": "The company states that it is recruiting and directs visitors to current vacancies.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "footprint",
+    "found": "The company address is in Bridport, Dorset, United Kingdom.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "official_filing",
+    "found": "The company is registered in England with company number 01263820.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "identity",
+    "found": "Endole identifies Ackerman Engineering Limited as an active private limited company incorporated on 18 June 1976, with registered office in Bridport, Dorset.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as a private limited company, company number 01263820, with active status.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "headcount",
+    "found": "The company has 34 employees for the period ended 30 June 2025.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "footprint",
+    "found": "The company has two owned freehold land and property assets.",
+    "value": "2 properties",
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "business_model",
+    "found": "The company is classified as manufacturing other fabricated metal products not elsewhere classified (SIC 25990).",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "official_filing",
+    "found": "Accounts for the period 1 July to 30 June 2025 were submitted; the accounts type is Total Exemption Full.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "The company reported cash in bank of \u00a3678.49K for the period ended 30 June 2025.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "other",
+    "found": "The company reported total assets of \u00a32.84M for the period ended 30 June 2025.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "other",
+    "found": "The company reported total liabilities of \u00a3564.27K for the period ended 30 June 2025.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "other",
+    "found": "The company reported net assets of \u00a32.28M for the period ended 30 June 2025.",
+    "value": null,
+    "source_url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Ackerman Engineering Ltd.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/accreditations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "business_model",
+    "found": "The company manufactures and assembles sheet metal and welded fabrications, including laser cutting and finishing with electropowder coating.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/accreditations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "The company states that its quality management system is compliant with ISO9001.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/accreditations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "footprint",
+    "found": "The company lists an address in Bridport, Dorset, England.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/accreditations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "official_filing",
+    "found": "The company states that it is registered in England and gives company number 01263820.",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk/accreditations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "identity",
+    "found": "The home page of ackermanengineering.co.uk names Ackerman Engineering Ltd (code check, no model).",
+    "value": null,
+    "source_url": "https://ackermanengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

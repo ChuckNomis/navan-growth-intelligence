@@ -1,0 +1,50 @@
+{
+  "decision_id": "decision-lead-P-001-v1",
+  "version": 1,
+  "event_id": "lead-P-001",
+  "company_id": "gradient-labs.ai",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": 2,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E10",
+    "E11",
+    "E27",
+    "E30",
+    "E3",
+    "E20",
+    "E43",
+    "E45",
+    "E46"
+  ],
+  "uncertainties": [
+    "The classifier judged the evidence insufficient."
+  ],
+  "reason_codes": [
+    "QUALIFY_GROWTH",
+    "HIGH_SUPPORT_NEED"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "R07_HIGH_SUPPORT_NEED",
+    "R09_MISSING_DATA"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "bedrock",
+  "status": "ok",
+  "policy_version": "1.4",
+  "decided_at": "2026-12-11T11:18:34Z",
+  "last_tier_change_at": null
+}

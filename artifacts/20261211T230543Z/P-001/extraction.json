@@ -1,0 +1,22 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 10000-10000 USD is not written in the excerpt; dropped",
+    "E7: value 41-999999 employees is not written in the excerpt; dropped",
+    "E14: value 1-2 times per week is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E18: value 1-1 countries is not written in the excerpt; dropped",
+    "S9: the LinkedIn slug matches the lead; scope unknown set to entity"
+  ],
+  "possible_conflicts": [
+    "S2: Press headlines list different funding figures and currencies ($13M, \u20ac11M, and \u00a32.8m), but the document does not reconcile them."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open roles, office or country footprint, business travel, funding, annual travel booking value, or budget/T&E figure is stated.",
+    "S1: The page includes several performance and customer outcome labels without numerical values.",
+    "S2: The document does not state a specific founding year, exact employee count, or precise Series A amount.",
+    "S3: No open job titles or role locations are listed in the supplied document.",
+    "S3: The 'At a glance' section lists Founded, Humans, AI Agents, and Users helped without values."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E19: value 2-2 offices is not written in the excerpt; dropped",
+    "E20: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 1-1 countries is not written in the excerpt; dropped",
+    "E36: value 1-1 countries is not written in the excerpt; dropped",
+    "E37: value 1-1 countries is not written in the excerpt; dropped",
+    "E38: value 1-1 countries is not written in the excerpt; dropped",
+    "E51: value 1-1 countries is not written in the excerpt; dropped",
+    "E52: value 1-1 countries is not written in the excerpt; dropped",
+    "E53: value 1-1 countries is not written in the excerpt; dropped",
+    "E54: value 1-1 countries is not written in the excerpt; dropped",
+    "E57: the excerpt does not name the headcount fact; value dropped",
+    "E58: value 1-1 offices is not written in the excerpt; dropped",
+    "E59: value 1-1 offices is not written in the excerpt; dropped",
+    "E66: value 1-1 offices is not written in the excerpt; dropped",
+    "E67: value 1-1 offices is not written in the excerpt; dropped",
+    "E68: value 1-1 offices is not written in the excerpt; dropped",
+    "E93: value 1-1 countries is not written in the excerpt; dropped",
+    "E94: value 1-1 countries is not written in the excerpt; dropped",
+    "E95: value 1-1 countries is not written in the excerpt; dropped",
+    "E96: value 1-1 countries is not written in the excerpt; dropped",
+    "E98: value 1-1 countries is not written in the excerpt; dropped",
+    "E99: value 1-1 countries is not written in the excerpt; dropped",
+    "E103: value 34-34 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S1: The page says the infrastructure is in Europe and Canada, but also describes the company as EU-sovereign; it does not specify the exact locations or explain how Canadian infrastructure relates to that description."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, business-travel activity, travel spend, annual travel booking value, funding, or quantified growth figures are stated.",
+    "S2: The document says multiple jobs are available on the careers webpage but does not provide role titles or locations, so distinct open roles cannot be extracted.",
+    "S2: No numeric headcount, hiring count, office count, travel activity, spend, or annual travel booking value is stated.",
+    "S3: The page shows an \u201cOpen Positions\u201d heading but provides no role titles or locations for open positions.",
+    "S4: The page lists 24 distinct open roles; only 12 hiring items are included due to the 12-role limit.",
+    "S5: The page states 33 jobs, but only 12 distinct open roles are listed here due to the 12-role limit.",
+    "S6: The hiring posts do not provide role titles or locations, so distinct open roles and country footprints from open roles cannot be extracted.",
+    "S6: The profile lists 51\u2013200 employees and 120 associated members; these are different measures and do not establish an exact employee count.",
+    "S7: The document lists upcoming events but does not state that NexGen Cloud staff will attend; the events are described as exhibiting.",
+    "S9: No employee headcount, staff business travel, office count, or annual travel booking value is stated.",
+    "S10: The document lists more than 12 distinct open roles; only 12 hiring items are returned. Total distinct roles listed: 34.",
+    "S11: The document does not confirm whether NexGen Cloud staff will attend the listed events; therefore, no business-travel observation is established.",
+    "S11: No employee headcount, hiring roles, travel spend, or annual travel booking value is stated."
+  ]
+}

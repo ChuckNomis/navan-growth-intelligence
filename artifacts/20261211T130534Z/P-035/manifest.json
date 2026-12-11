@@ -1,0 +1,72 @@
+{
+  "run_id": "20261211T130534Z",
+  "scenario_id": "P-035",
+  "created_at": "2026-12-11T13:40:19Z",
+  "code_commit": "ecff803-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "live",
+  "input_sha256": "30be6b97408780be3799f0c3e72ffc7dd3909045dc6e3b01dc4feafab3e47113",
+  "evidence_bundle_sha256": "c5f06d0bc270cd5ff68c65329412d663199bcfc7512c89b7f1596af295a32ba2",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.4",
+    "source_quality": "1.3",
+    "rubric.contradictions": "1.3",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.0",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.openai": "gpt-6-luna",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0",
+    "prompt.research": "1.3",
+    "prompt.evidence_extraction": "1.2",
+    "model.research": "openai:gpt-6-luna",
+    "model.extraction": "openai:gpt-6-luna"
+  },
+  "config": {
+    "submitted_at": "2026-12-11T13:05:34+00:00",
+    "time_basis": "simulated: run time",
+    "region": "us-east-1",
+    "model_provider": "openai",
+    "entity_match": "confirmed",
+    "from_run": null
+  },
+  "stage_status": {
+    "research": "ok",
+    "extraction": "ok",
+    "classify_openai": "ok",
+    "classify_jev": "ok",
+    "route": "ok"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "research": {
+      "input_tokens": 25978,
+      "output_tokens": 817,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "extraction": {
+      "input_tokens": 22235,
+      "output_tokens": 5760,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "classify_openai": {
+      "input_tokens": 15417,
+      "output_tokens": 405,
+      "latency_ms": 3733,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 16303,
+      "output_tokens": 321,
+      "latency_ms": 662,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 86698
+}

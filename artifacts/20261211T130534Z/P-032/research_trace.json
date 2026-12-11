@@ -1,0 +1,196 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 6,
+  "summary": "### Research summary \u2014 Castlebroom Engineering Limited\n\n- **Identity:** The supplied domain, castlebroom.co.uk, is the official site for Castlebroom Engineering Ltd. Companies House identifies **CASTLEBROOM ENGINEERING LIMITED**, company number **01877409**, as active, with its registered office at Unit 10, Farthing Road Industrial Estate, Ipswich, Suffolk. The company says it is family-owned and has traded since 1985. [Official site, S5; Companies House, S3]\n- **Business and travel relevance:** It provides subcontract precision machining, including CNC milling and turning, and repairs breakdown parts. Its site says it serves customers across the UK and supplies industries including motor vehicle, construction, printing and food. This indicates a UK-wide customer base, but the sources reviewed do not establish that employees regularly travel to client sites. [S4; S5]\n- **Locations and scale:** The evidence points to one Ipswich operating/registered location. LinkedIn\u2019s company page was found and extracted, but the extract did not provide a usable employee-size range. No reliable company headcount was established.\n- **Growth and complexity:** I found no substantiated evidence of recent expansion, hiring or funding. The available evidence indicates a UK-based company; no additional countries or legal entities were established.\n\n**Gaps and caveats:** No relevant job postings or verified headcount were found, so direct employee travel requirements remain unclear. A third-party company-data result used the variant \u201cCapco - Castle Broom Engineering Ltd\u201d; the official domain and Companies House record support the supplied company identity, and I have not treated that variant as a separate entity.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://castlebroom.co.uk",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://castlebroom.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1719
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://www.linkedin.com/company/castlebroom-engineering-limited",
+        "https://www.linkedin.com/company/castlebrow-limited",
+        "https://uk.linkedin.com/company/acutech-precision-engineering-ltd",
+        "https://www.linkedin.com/company/castle-engineering-ltd"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk careers jobs Castlebroom Engineering",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering Limited\" employees office locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://www.yell.com/biz/castlebroom-engineering-ltd-ipswich-5855744",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://ie.globaldatabase.com/company/castlebrowne-civil-engineering-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering\" hiring expansion funding news",
+      "status": "ok",
+      "urls": [
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://www.linkedin.com/company/castlebrowne-civil-engineering",
+        "https://www.castlebs.co.uk/news/management-buyout-confirmed-forward-order-books-hit-all-time-high",
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering Limited\" Companies House",
+      "status": "ok",
+      "urls": [
+        "https://aybarion.com/c/gb/castlebroom-engineering-limited-gb_ch.01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/charges",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering\" job engineer field site travel",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://www.fieldengineer.com/engineers/field-engineer",
+        "https://www.indeed.com/q-field-integration-engineer-jobs.html",
+        "https://www.indeed.com/career-advice/finding-a-job/what-is-site-engineer"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 710
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 765
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1959
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk \"customers\" \"UK\" Castlebroom engineering sectors",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering Limited\" accounts employees turnover 2025",
+      "status": "ok",
+      "urls": [
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering\" Ipswich expansion investment machinery",
+      "status": "ok",
+      "urls": [
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9",
+        "https://aybarion.com/c/gb/castlebroom-engineering-limited-gb_ch.01877409",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://www.approvedbusiness.co.uk/companies/castlebroom-engineering-ltd/reviews",
+        "https://uk.linkedin.com/company/acutech-precision-engineering-ltd"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/cnc-machinist-at-cybercoders-4351702000",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"Castlebroom Engineering\" jobs Ipswich machinist vacancy",
+      "status": "ok",
+      "urls": [
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9",
+        "https://www.yell.com/biz/castlebroom-engineering-ltd-ipswich-5855744",
+        "https://www.europages.co.uk/companies/city-ipswich/engineering.html",
+        "https://www.castlebroom.co.uk"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.castlebroom.co.uk",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2122
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.indeed.com/q-field-integration-engineer-jobs.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-field-integration-engineer-jobs.html",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9773
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "E23: value 1-1 location is not written in the excerpt; dropped",
+    "E30: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E36: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E41: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E47: value 1-1 countries is not written in the excerpt; dropped",
+    "E50: value 100000000-100000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The LinkedIn document describes a market research company headquartered in Montreal, while the supplied official-site text describes an AI and compute company; the document is off-domain, so all observations are scoped unknown.",
+    "S13: The document concerns CALLOSUM TECHNOLOGIES LTD, while the supplied official-site text describes Callosum as an AI and compute company; the document does not establish that the registered company is the same entity as the company at callosum.com."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261211T163646Z",
+  "evidence_bundle_sha256": "199762de6d18df273d504bf2c7b37d5bc004d191607f38b6e48b29321a5aba51",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but no direct annual travel-spend or booking-volume evidence validates it or supplies an alternative band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence directly describes the company's own frequency or volume of business travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion, contraction, or stable footprint; the undated 'fast-growing' description is not sufficient."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows a UK address and ordinary customer support, but does not establish the company's entity, country, or operational complexity for onboarding."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E17",
+        "E18",
+        "E19",
+        "E1",
+        "E9",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and one UK address are supported, but there is no direct travel-spend, travel-intensity, or dated growth evidence; same-name LinkedIn profiles report different headcounts and entity scope is unclear."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel-spend, travel intensity, growth and support complexity are not sufficiently evidenced to assess whether the baseline tier or follow-up is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E9",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two same-name LinkedIn profiles report 176 versus 1 employee; the bundle does not establish whether these are comparable company scopes, so the discrepancy cannot be classified confidently under the headcount rules."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 7759,
+    "output_tokens": 374,
+    "latency_ms": 5014,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

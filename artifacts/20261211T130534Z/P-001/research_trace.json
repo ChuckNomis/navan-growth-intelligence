@@ -1,0 +1,284 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Gradient Labs \u2014 research summary\n\n- **Identity:** The supplied domain, **gradient-labs.ai**, belongs to Gradient Labs, a London-based AI company focused on customer operations for financial services. Companies House identifies **GRADIENT LABS LIMITED** (company no. 14864752) as an active UK private limited company, with a London registered office. This supports the match to the supplied domain and distinguishes it from similarly named businesses.\n- **Business model and travel relevance:** The company describes a platform of specialist AI agents for financial-services operations, including lending, disputes and KYC. Search results surfaced Ashby postings for **AI Agent Onboarding**, **Member of Technical Staff**, and **Enterprise Account Executive**. The postings describe end-to-end customer implementation, working directly with enterprise customers, and selling to financial-services firms. These roles suggest customer-facing work, but the job pages could not be extracted, so their details are not verified evidence here.\n- **Headcount:** The extracted LinkedIn company page identifies Gradient Labs as a financial-services conversational-AI company and lists customers, but the extract did not provide a company-size range or employee count. Search results showed \u201c57 employees,\u201d but that was a snippet and is not treated as verified evidence. **Headcount remains unconfirmed.**\n- **Locations:** The company\u2019s official material identifies London as its headquarters and refers to a New York office. Its official post about establishing a US presence supports expansion beyond the UK. The official careers page (already extracted by the code) says the team works remotely by default and aims to meet weekly in central London. No evidence reviewed establishes additional offices or multiple legal entities.\n- **Growth:** Official company posts announce a **$13 million Series A** and a later increase of the Series A to **$26 million**, with new and returning investors. This is evidence of financing and growth investment; the reviewed sources do not establish current hiring volume.\n- **Onboarding and support complexity:** The product serves financial-services customers, and the surfaced onboarding role indicates customer integrations and implementation work. That points to potentially involved enterprise onboarding, but the job page could not be extracted. Evidence reviewed supports a UK legal entity and London/New York presence; it does not establish operations across multiple countries or a complex group structure.\n\n**Gaps and caveats:** LinkedIn extraction provided no usable size range; the Ashby job pages failed to extract, so role details are based on search results and remain unverified. The official sources reviewed do not clarify the New York office\u2019s legal or operational status. No material identity contradiction was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://gradient-labs.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5157
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5651
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs LinkedIn company page gradient-labs.ai company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://getlatka.com/companies/gradient-labs.ai/team",
+        "https://uk.linkedin.com/company/gradientlabs",
+        "https://profiles.crustdata.com/company/gradient-labs",
+        "https://www.linkedin.com/company/gradient-labs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com OR site:boards.greenhouse.io OR site:jobs.lever.co OR site:apply.workable.com \"Gradient Labs\" jobs travel client",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/gradient-labs/74e5ee88-2373-4db4-a52b-c82bd6c8fcbe",
+        "https://jobs.ashbyhq.com/gradient-labs/ec4d7c77-9bc6-411f-8393-e33fc356d308",
+        "https://jobs.ashbyhq.com/gradient-labs/7266ec07-cab9-4488-b792-214ba87b1e39",
+        "https://jobs.ashbyhq.com/gradient-labs/d7e5e7b0-3443-4587-bb95-fcf7b89acf96",
+        "https://jobs.ashbyhq.com/gradient-labs/40301259-bcb2-48a3-8a7b-de3cd331a7c5"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs funding hiring office expansion news 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/gradient-labs",
+        "https://profiles.crustdata.com/company/gradient-labs",
+        "https://presentofai.com/spotlight/gradient-labs.ai",
+        "https://www.seedtable.com/startups/Gradient_Labs-89PXN54",
+        "https://dealroom.co/companies/gradient-labs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs company locations offices countries legal entity",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/gradient-labs",
+        "https://graphiq.ai/dossier/gradient-labs",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://tracxn.com/d/companies/gradient-labs/__ZmHMurh5g4nNgHfKAMANcsluQ4G2uLilYCCsDFtK6hk",
+        "https://www.cbinsights.com/company/gradient-labs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI company business model customers financial services official",
+      "status": "ok",
+      "urls": [
+        "https://akta.pro/company-profiles/00009dt/gradient-labs",
+        "https://gradient-labs.ai/guides/ada-vs-gradient-labs",
+        "https://www.eesel.ai/blog/gradient-labs",
+        "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+        "https://www.menlotimes.com/post/gradient-labs-raises-26-million-to-build-specialist-ai-agents-for-finance"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs Companies House UK registration",
+      "status": "ok",
+      "urls": [
+        "https://pomanda.com/company/14864752/gradient-labs-limited",
+        "https://tero.capital/companies/14864752",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://www.scalablepod.it/en/startup/gradient-labs",
+        "https://www.formationdata.co.uk/company/new-gradient-ltd-sc638857"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/gradientlabs",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2541
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/gradient-labs/ec4d7c77-9bc6-411f-8393-e33fc356d308",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/gradient-labs/d7e5e7b0-3443-4587-bb95-fcf7b89acf96",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/gradient-labs/40301259-bcb2-48a3-8a7b-de3cd331a7c5",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/gradient-labs/7266ec07-cab9-4488-b792-214ba87b1e39",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:gradient-labs.ai/blog OR site:gradient-labs.ai \"raised\" Gradient Labs $26M $13M",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/blog/the-10k-ai-customer-service-challenge",
+        "https://gradient-labs.ai/blog/series-a-announcement",
+        "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+        "https://gradient-labs.ai/blog",
+        "https://gradient-labs.ai/blog/six-lessons-from-building-gradient-labs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk/company/14864752 Gradient Labs Limited",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/14864752",
+        "https://find-and-update.company-information.service.gov.uk/company/14864752/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/14864752/more",
+        "https://find-and-update.company-information.service.gov.uk/company/14864752/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/14864752/filing-history?page=1"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:gradient-labs.ai \"Singapore\" OR \"London\" office Gradient Labs",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/llms/latest",
+        "https://gradient-labs.ai/blog/we-re-gradient-labs",
+        "https://gradient-labs.ai/blog/we-ve-landed-across-the-pond",
+        "https://gradient-labs.ai/about",
+        "https://gradient-labs.ai/careers"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs $13 million Series A official press release 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.seedtable.com/funding-round/Gradient_Labs_Series_A_Round%2C_July_2025-NAVAVBB",
+        "https://app.fundz.net/fundings/gradient-labs-funding-round-series-a-1c16c5",
+        "https://o.parsers.vc/startup/gradient-labs.ai",
+        "https://gradient-labs.ai/about",
+        "https://startupintros.com/news/2025-07-01-gradient-labs-series-a"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs hiring jobs customer onboarding enterprise travel onsite",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs office expansion Singapore hiring 2025",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs LinkedIn company gradientlabs employees 11-50",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/blog/series-a-announcement",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6828
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7192
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/blog/we-ve-landed-across-the-pond",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4516
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/14864752",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 633
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/llms/latest",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4301
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/guides/ada-vs-gradient-labs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/guides/ada-vs-gradient-labs",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 16468
+    }
+  ]
+}

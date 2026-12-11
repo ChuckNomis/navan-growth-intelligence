@@ -1,0 +1,107 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-castlebroom.co.uk-20261211T164232Z",
+  "evidence_bundle_sha256": "cf0ed10d950c462f714c7456ebf664af94284c6cc5b70ef15443e2f60504f5f9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current evidence of annual travel spend or booking volume; entered GBV is not supported by bundle evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E5",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide service footprint is not evidence of frequency of business travel; travel field is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of current expansion or contraction."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E8",
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows Ipswich location but does not establish number of entities, countries, teams, or operational support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E7",
+        "E8",
+        "E10",
+        "E11",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and some entity-level operating context are supported, but material travel spend, intensity, growth, and support needs are not directly established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Insufficient evidence on travel spend, travel intensity, growth, or support requirements to assess whether the baseline is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is no stated employee estimate or travel-spend evidence in the supplied lead to compare; absence of contradictory evidence does not establish none detected."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 6670,
+    "output_tokens": 339,
+    "latency_ms": 3036,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

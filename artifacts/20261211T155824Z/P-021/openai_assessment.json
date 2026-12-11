@@ -1,0 +1,126 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T162649Z",
+  "evidence_bundle_sha256": "929f7b08fc6af9dc04f97a42b0a794695ef4369dc4e174112c2589630577ae26",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is not supported by direct annual travel-spend or booking-volume evidence; revenue, contract values and headcount are proxies."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E3"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence says some roles require travel and references project-supporting offices, but does not establish frequency or a company-wide run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E17",
+        "E43",
+        "E44",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion signals exist, but their publication/currentness dates are unavailable; evidence bundle retrieval dates do not establish the 90-day freshness requirement."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E3",
+        "E16",
+        "E27",
+        "E40",
+        "E64",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Some evidence describes parent, subsidiary or group scope, while legal-entity and travel-policy arrangements for the lead entity are not detailed."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E15",
+        "E16",
+        "E43",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant entity-level and operational evidence exists, but travel-spend evidence is absent and key material sources lack publication dates or established freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E3"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel requirements and project operations could imply needs beyond a baseline, but frequency and actual booking spend are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E19",
+        "E10",
+        "E11",
+        "E42",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Different employee counts appear, but the rubric treats company headcount counts as known minima rather than contradictions; the group count may also differ in scope. No direct booking-spend conflict is present."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16467,
+    "output_tokens": 429,
+    "latency_ms": 5004,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-creiform.com-20261211T134349Z",
+  "evidence_bundle_sha256": "e816de57cfa80d12b2f7f1c7add0d68f9b15301a519456cd2fa20c2c249818c5",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $8,500, but no direct evidence of current annual travel spend or booking volume validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E6",
+        "E28",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes a UK-serving manufacturing business based near Rotherham, but gives no evidence of travel frequency or travel-dependent operations; travel field is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E24",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 2026 projects post does not establish expansion, and the 2025 accounts filing gives no growth measure. No sufficient dated trajectory evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E6",
+        "E8",
+        "E11",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A single stated base and small family-run description support a simple footprint, but the sources do not definitively enumerate all entities or operating locations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E6",
+        "E8",
+        "E28",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and basic footprint/business model are well evidenced, but direct travel-spend, travel-intensity, and growth evidence is absent or insufficient."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct travel-spend, travel-intensity, or adequate growth evidence allows assessment of whether baseline needs are mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E6",
+        "E8",
+        "E13",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No material conflict is shown. The company website describes it as small and family-run (E8), while LinkedIn reports one employee (E13); this is consistent, not contradictory. The unrelated parent-scoped sales statement E65 is not evidence about Creiform Ltd."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12942,
+    "output_tokens": 438,
+    "latency_ms": 3341,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

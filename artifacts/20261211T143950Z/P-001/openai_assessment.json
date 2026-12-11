@@ -1,0 +1,122 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261211T130714Z",
+  "evidence_bundle_sha256": "b051fa0826a52ca57cea689039d658d95e7d964ae4da18b1874f584e4abba15d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $28,000, but no direct, current booking-volume or travel-spend evidence supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E44",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Weekly London meetings indicate routine local gathering, not necessarily business travel; the Las Vegas event is a single event in 2025, not a current travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E28",
+        "E37",
+        "E42",
+        "E43",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion, hiring and revenue-growth statements are not dated sufficiently to establish current 6–12 month trajectory; the 20+ customer count has no date."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E47",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Regulated financial-services focus and London/New York footprint suggest potential complexity, but evidence does not establish operational entities, travel controls or actual onboarding requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E14",
+        "E28",
+        "E37",
+        "E55",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity is confirmed and relevant operational/growth signals exist, but material travel-spend evidence is absent and several sources lack publication dates."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E7",
+        "E22",
+        "E28",
+        "E37",
+        "E55",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion, sizeable customer operations and a two-office footprint could affect needs, but there is no direct travel-spend evidence to establish that the entered baseline is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E7",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied 21 employee estimate differs from company-reported 40+ and LinkedIn Employees Now 57, but rubric treats company headcount sources as corrections/known minimums, not contradictions. No comparable direct GBV evidence exists to test against the entered value."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13365,
+    "output_tokens": 459,
+    "latency_ms": 6171,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

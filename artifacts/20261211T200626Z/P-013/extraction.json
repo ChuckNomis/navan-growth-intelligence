@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E5: value 3-3 regions is not written in the excerpt; dropped",
+    "E17: value 1-1 countries is not written in the excerpt; dropped",
+    "E18: value 34000-40000 GBP is not written in the excerpt; dropped",
+    "E19: value 34000-40000 GBP is not written in the excerpt; dropped",
+    "E51: value 6-6 years is not written in the excerpt; dropped",
+    "E56: value 40000-50000 GBP is not written in the excerpt; dropped",
+    "E58: value 3-5 years is not written in the excerpt; dropped",
+    "S1: the home page does not name Shellworks"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied document is a Companies House filing-history page, not on shellworks.com. It identifies a UK company and names Shellworks Inc as a person with significant control; the official-site text describes Shellworks' VIVOMER product. The supplied text alone does not establish whether the filing entity is the same business as the company at shellworks.com."
+  ],
+  "missing_information": [
+    "S3: The page states 7 jobs and lists all 7 roles shown; no additional roles are indicated.",
+    "S4: The listing is no longer accepting applications; no other open roles are stated in the supplied document.",
+    "S4: The funding excerpt states \u201c6.2Mn\u201d but does not specify a currency, so no monetary value is assigned.",
+    "S4: The document is hosted on a third-party job site, and the supplied official-site text describes Shellworks\u2019 materials business but does not independently verify the job listing\u2019s claims.",
+    "S5: The incorporation date, accounts dates, and confirmation statement dates are shown as [phone] in the supplied document and cannot be extracted.",
+    "S5: The document does not establish whether SHELLWORKS GROUP LTD is the company operating the business described on shellworks.com.",
+    "S6: The filing-history document does not state employee headcount, hiring, business travel, travel spend, annual travel booking value, or funding amounts.",
+    "S12: The supplied document is an external job-board page, and the official-site text describes VIVOMER products; the relationship between the job-board employer and the company at shellworks.com is not established, so observations are scoped unknown.",
+    "S12: No numeric value is stated for the shipped product count; the document says \u201cmillions.\u201d",
+    "S13: No headcount, hiring, office or country footprint, funding, travel, spend, or annual travel booking value is stated."
+  ]
+}

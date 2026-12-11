@@ -1,0 +1,103 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-callosum.com-20261211T131018Z",
+  "evidence_bundle_sha256": "bd846883ccbe997fc12fb7768bbd29796efd6e6fe28b3043aa30ffaa725e9a8c",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000, but there is no direct, current evidence of annual travel spend or booking volume to validate or change the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle identifies no direct evidence of business travel frequency or travel-dependent operations; travel is listed as missing."
+      ]
+    },
+    "growth": {
+      "label": "stable",
+      "evidence_ids": [
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 12-week open-role count was flat, which is a limited short-term indicator and does not establish a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence does not establish the entity's operational footprint, legal-entity structure, or travel-related support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E6",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some hiring/headcount evidence exist, but there is no direct current travel-spend evidence, and key travel and support dimensions remain unsubstantiated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Without evidence on travel spend, intensity, or support needs, the baseline's fit cannot be assessed."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E5",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No material conflict was found; the 38 employee member count and the separate estimate of 28 are both entity headcount indications and are treated as known minimums under the rubric."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8171,
+    "output_tokens": 367,
+    "latency_ms": 2660,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

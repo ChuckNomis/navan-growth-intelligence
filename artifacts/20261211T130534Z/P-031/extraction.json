@@ -1,0 +1,15 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E22: value 2-2 employees is not written in the excerpt; dropped",
+    "E29: value 80-80 mm bar size is not written in the excerpt; dropped",
+    "E30: value 32-32 mm bar size is not written in the excerpt; dropped",
+    "E41: value 3-3 employees is not written in the excerpt; dropped",
+    "E46: value 85000-98000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The document lists ISO9001:2015 and AS9100D in the overview, but its Specialties section lists ISO 9001:2008 and AS9100C.",
+    "S11: The retrieved Indeed job listing concerns Sartorius and other employers, not Thomas Brown Engineering Ltd; the official-site text describes a precision machining company in Huddersfield, West Yorkshire."
+  ]
+}

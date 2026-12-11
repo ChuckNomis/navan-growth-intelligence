@@ -1,0 +1,27 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E19: value 1-1 week is not written in the excerpt; dropped",
+    "E27: value 2-2 employees is not written in the excerpt; dropped",
+    "E30: value 40-40 years is not written in the excerpt; dropped",
+    "E34: value 80-80 mm bar size is not written in the excerpt; dropped",
+    "E35: value 32-32 mm bar size is not written in the excerpt; dropped",
+    "E75: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S13: The supplied job-board document identifies Skin Analytics Ltd, while the supplied company and official-site text identify Thomas Brown Engineering Ltd, a precision machining company."
+  ],
+  "missing_information": [
+    "S2: No employee headcount, open roles, company footprint, funding, travel by company staff, travel spend, or annual travel booking value is stated.",
+    "S5: No current employee headcount is stated.",
+    "S5: No business travel, travel spend, or annual travel booking value is stated.",
+    "S7: The vacancy page does not state the role's location, so no country-specific footprint can be extracted.",
+    "S8: The incorporation date, accounts dates, and confirmation statement dates are obscured as [phone] in the supplied document.",
+    "S9: The hiring post describes two role types but does not provide a location or confirm whether either role remains open; the document does not provide a distinct open-role listing with role title and location.",
+    "S10: No employee headcount, specific open roles, travel activity, or travel spend amount is stated.",
+    "S11: No employee headcount, hiring, business travel, office footprint, funding, spend, or annual travel booking value is stated.",
+    "S13: The supplied document is for Skin Analytics Ltd, not Thomas Brown Engineering Ltd; it lists 5 open positions, all attributed to Skin Analytics Ltd.",
+    "S13: The document does not establish any hiring, footprint, or other facts for Thomas Brown Engineering Ltd."
+  ]
+}

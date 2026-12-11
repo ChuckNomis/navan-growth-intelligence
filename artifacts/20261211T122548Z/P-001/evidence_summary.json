@@ -1,0 +1,1159 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs provides an agent harness system for automating frontline and back-office journeys in regulated operations, with a context engine for continuous improvement.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company offers a 15% resolution rate uplift guarantee in the first month or provides $10,000 compensation.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "support",
+    "found": "Gradient Labs operates in regulated finance sectors including banking, payments, crypto, lending and insurance.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "Rohan Basu is identified as Global Head of Operations at Wise, a customer of Gradient Labs.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "Gradient Labs integrates with multiple platforms including Twilio, Intercom, Zendesk, Salesforce, Google Cloud Marketplace, Freshdesk, Slack, Plaid, Front, Notion, Linear, Anthropic, OpenAI, ElevenLabs, Talkdesk, Helpscout, Hubspot, and WhatsApp.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is building AI agents that provide specialist support for customer operations in financial services",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "identity",
+    "found": "Dimitri Masin is Co Founder & CEO of Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "identity",
+    "found": "Danai Antoniou is Co Founder & Chief Scientist of Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Neal Lathia is Co Founder & CTO of Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "Gradient Labs has grown to over 40 employees",
+    "value": "40 employees",
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 40 < 150; the tier stays Tier 3"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "funding",
+    "found": "Gradient Labs secured a Series A round in 2025",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "funding",
+    "found": "Gradient Labs raised $13 million in Series A funding",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "Gradient Labs' flagship AI agent achieved customer satisfaction scores of up to 98%",
+    "value": "98 percent",
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "Dimitri Masin was Monzo's 20th employee and led a data team of 100+",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "other",
+    "found": "The founding team spent 14 months developing Gradient Labs in stealth before launch",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "identity",
+    "found": "Dimitri Masin is Co Founder & CEO of Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "Danai Antoniou is Co Founder & Chief Scientist of Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "headcount",
+    "found": "Dimitri Masin led a data team of 100+ employees at Monzo",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "Gradient Labs operates in London and is open to hiring across the UK",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "support",
+    "found": "Gradient Labs offers 25 paid days off plus 20 optional days of unpaid holiday each year",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is a company that creates digital tools, products, and narratives for the web, iOS, and physical environments.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/gradient-labs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is classified as an IT Services and IT Consulting company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/gradient-labs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is privately held.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/gradient-labs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "Gradient Labs is headquartered in Pittsburgh, PA, United States.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/gradient-labs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "headcount",
+    "found": "Gradient Labs currently has 0 employees listed on LinkedIn.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/gradient-labs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "funding",
+    "found": "Gradient Labs raised $26 million in Series A funding",
+    "value": "26 USD million",
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "Gradient Labs was founded in 2023",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "identity",
+    "found": "Gradient Labs co-founders are Neal Lathia and Danai Antoniou",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "growth",
+    "found": "Gradient Labs revenue grew 900% over the last year",
+    "value": "900 percent",
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "support",
+    "found": "Gradient Labs agents help over 32 million end users",
+    "value": "32 million end users",
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs offers a performance guarantee where customers get their money back if deployment doesn't meet agreed specifications",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "Gradient Labs customers include Wise, LHV, Stash, Plum, Zego, Yonder, Pockit, Nala, Current, and Rho",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "Gradient Labs customer satisfaction scores reach up to 98%",
+    "value": "98 percent CSAT",
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "Gradient Labs agents achieve 80-90% resolution rate",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs runs customer operations for financial services companies including Wise, Current, and Pockit",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "growth",
+    "found": "Gradient Labs resolves 80\u201390% of conversations in mature deployments",
+    "value": "80-90 percent",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "growth",
+    "found": "Gradient Labs achieves 60% resolution rate from day one",
+    "value": "60 percent",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "support",
+    "found": "Gradient Labs achieved a 70% resolution rate at Pockit",
+    "value": "70 percent",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "support",
+    "found": "Gradient Labs achieved a 98.6% quality assurance score at Plum",
+    "value": "98.6 percent",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "support",
+    "found": "Gradient Labs achieved 84% CSAT at a digital bank at scale",
+    "value": "84 percent",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "support",
+    "found": "Gradient Labs handles 33,000 AI voice calls a month at SteadyPay",
+    "value": "33000 calls per month",
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs runs customer operations for Wise, Current, Pockit, SteadyPay, Zego, Plum, and Morse",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "identity",
+    "found": "Gradient Labs was founded by the team that built UK neobank Monzo's data organisation under FCA regulation",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "Gradient Labs has SOC 2 Type II, GDPR, signed DPAs, zero-day retention with core model providers, independently pen-tested; 20+ FS guardrails covering FCA Consumer Duty, Reg F, and the EU AI Act",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "Gradient Labs deploys live in 4\u20136 weeks with an FS-native delivery team",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is an AI-native customer operations platform for financial services",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs runs frontline support, proactive outreach, and back-office work including disputes, collections, and KYC through specialist agents",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "support",
+    "found": "Gradient Labs has more than 20 financial services guardrails that run on every turn",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "identity",
+    "found": "Gradient Labs customers include Wise, Pockit, Zego, and some of the largest, most regulated financial institutions in Europe",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "identity",
+    "found": "Gradient Labs founders ran Monzo's data organisation, growing it past 120 people under FCA supervision",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "growth",
+    "found": "Gradient Labs agents make more than 100,000 outbound voice calls a month across customers",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "support",
+    "found": "Gradient Labs achieves 60% resolution from day one, with 80-90% in mature deployments",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "support",
+    "found": "Gradient Labs has SOC 2 Type II certification",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs prices per resolution with a deployment guarantee",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "support",
+    "found": "Gradient Labs deployment time is 4-6 weeks with an AI delivery team running the migration",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "identity",
+    "found": "Gradient Labs is an AI-native customer operations platform for financial services, founded in 2023 and headquartered in London with a New York office.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "Gradient Labs has offices in London and New York.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "identity",
+    "found": "Gradient Labs' leadership was founded by former Monzo AI and data leadership, including Dimitri Masin (CEO), Neal Lathia (CTO), and Danai Antoniou (Chief Scientist).",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "funding",
+    "found": "Gradient Labs raised $26M in Series A funding led by Octopus Ventures and CommerzVentures, with follow-on backing from Redpoint Ventures and Exceptional Capital.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "support",
+    "found": "Gradient Labs serves 20+ active customers in production across retail banking, remittances, lending, insurance, savings, and pensions.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "other",
+    "found": "Gradient Labs' voice agent handles 100,000+ voice calls a month across lending customers, anchored by SteadyPay.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "other",
+    "found": "Gradient Labs served 500,000+ customers at a European digital bank with 9 million guardrail runs and a 98% QA score.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "other",
+    "found": "Gradient Labs achieves 60% resolution rate on day one, scaling to 80-90% in mature deployments.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "Gradient Labs achieves 80%+ CSAT across all deployments, reaching 98% in top deployments.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "other",
+    "found": "Gradient Labs' agents achieve 16% higher CSAT than human agents at Zego.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/llms/latest",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "UK firms reported 898,877 complaints about banking and credit card products in the first half of 2026, up 4.8% on the previous six months, according to the FCA",
+    "value": "898877 complaints",
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "other",
+    "found": "At a digital bank, the AI agent resolved over 280,000 conversations at a 98% quality assurance score",
+    "value": "280000 conversations",
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "other",
+    "found": "At a digital bank, the AI agent's card replacement procedure ran 10,000 times in under a year with no human touch",
+    "value": "10000 card replacements",
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "other",
+    "found": "At a digital bank, finance-specific guardrails have run over 9 million times, checking every reply before it reaches a customer",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs provides AI agents that handle customer support and back-office work for banks, lenders, and fintechs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "identity",
+    "found": "Elizabeth Shew is listed as leading Brand and Advocacy at Gradient Labs",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "other",
+    "found": "Gradient Labs is a company that provides AI agents for customer operations in financial services, handling customer support and back-office work for banks, lenders, and fintechs.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "business_model",
+    "found": "Gradient Labs' AI agents are designed to work across three connected surfaces of customer operations: frontline support, back-office case work, and outbound contact.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "support",
+    "found": "Gradient Labs has deployed AI agents at Pockit, a UK neobank, which achieved a 70% increase in resolution rate and 80% improvement in CSAT within six months.",
+    "value": "70-80 percent improvement",
+    "source_url": "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "other",
+    "found": "Gradient Labs' AI agents are designed to handle customer operations in compliance with financial services regulations including FCA Consumer Duty, EU AI Act, Reg E, FDCPA, and GDPR.",
+    "value": null,
+    "source_url": "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "hiring",
+    "found": "Gradient Labs has open positions for Senior Advisor Health Analytics, Senior Client Executive, Assistant Controller, Technical Operations Manager, Senior Product Manager, and Senior QA Data Engineer",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/gradientai/jobs/7826343003",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "footprint",
+    "found": "Gradient Labs has operations in Boston and offers remote positions",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/gradientai/jobs/7826343003",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "hiring",
+    "found": "Gradient AI has 3 open roles as of December 10",
+    "value": "3 open roles",
+    "source_url": "https://roletrackr.com/jobs/gradient-ai",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "footprint",
+    "found": "Gradient AI has a presence in Boston, MA",
+    "value": null,
+    "source_url": "https://roletrackr.com/jobs/gradient-ai",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "hiring",
+    "found": "Gradient AI has 6 open job positions across multiple departments including Client Support, Finance, Information Technology, Product Management, and Tech & Development.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/gradientai/jobs/7663257003",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "footprint",
+    "found": "Gradient AI has office locations in Boston and offers remote positions.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/gradientai/jobs/7663257003",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "identity",
+    "found": "The home page of gradient-labs.ai names Gradient Labs (code check, no model).",
+    "value": null,
+    "source_url": "https://gradient-labs.ai",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-precisioneng.co.uk-20261211T165320Z",
+  "evidence_bundle_sha256": "54956062e2b7b1c4c3ab7ad261abf812fcf5a3b2670b0a928f59ad9e5c5f7057",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $24,000, but there is no direct evidence of current annual travel spend or booking volume to validate or change that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E4",
+        "E5",
+        "E17",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Engineering services and machinery repair suggest possible site/client activity but do not establish frequency or travel intensity; travel evidence is explicitly missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of growth or decline is provided."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E16"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A UK location is identified and most work is described as in-house, but evidence does not establish the full operating footprint, legal-entity structure, or travel operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E16"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and business model are supported by primary-source material, but material dimensions including travel, headcount and current growth lack direct evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Without direct travel-spend, travel-intensity, growth or operational-complexity evidence, there is insufficient basis to assess whether the baseline tier/follow-up is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicts are listed, but the bundle lacks direct travel evidence needed to check the entered GBV against current travel spend or booking volume."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 6056,
+    "output_tokens": 372,
+    "latency_ms": 5212,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

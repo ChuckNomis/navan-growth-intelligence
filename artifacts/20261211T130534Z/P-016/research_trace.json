@@ -1,0 +1,268 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Axle Energy \u2014 axle.energy\n\n- **Identity and business:** The official site and LinkedIn page identify Axle Energy as a London-based energy-flexibility company. It says its platform optimises EVs, batteries and heat pumps in electricity markets. LinkedIn lists the industry as Software Development and the company as privately held. The UK Companies House record confirms **AXLE ENERGY LIMITED**, an active private limited company, company number **14633671**, registered in London.\n- **Size:** LinkedIn extraction did not provide a company-size range or employee count. I could not verify headcount from the primary sources retrieved.\n- **Locations and operating footprint:** London is the confirmed headquarters/registered-office location. An official Ashby posting for **International Expansion \u2013 France** lists France, Lyon and Paris as locations and remote work. This indicates active international expansion, but does not establish offices or legal entities in France.\n- **Business model and travel needs:** The company describes a platform serving energy assets and electricity markets. The France expansion role is commercial and focused on international growth, suggesting market-facing work; the extracted posting does not establish travel frequency or client-site requirements. A Customer Support posting appeared in search, but extraction failed, so its duties could not be verified.\n- **Growth:** Axle\u2019s official blog announced a **$25 million Series A on July 8, 2026**, led by Energize Capital, with continued participation from Accel, Picus Capital and Eka. The France expansion role is further evidence of growth activity.\n- **Onboarding/support and complexity:** The support role\u2019s details were not retrievable. France hiring suggests cross-border commercial activity, but the evidence does not confirm the number of countries served, legal entities, or the complexity of customer onboarding.\n\n**Gaps and caveats:** Headcount, LinkedIn size range, travel expectations, support-role responsibilities, and the company\u2019s country/entity footprint remain unverified. The LinkedIn page extraction succeeded but did not expose size data. No identity contradiction surfaced; the official domain, LinkedIn page and Companies House record are consistent with Axle Energy.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://axle.energy",
+      "status": "ok",
+      "urls": 15
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 928
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2218
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/about",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1227
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/axle-energy",
+        "https://uk.linkedin.com/company/axle-energy",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk",
+        "https://www.landed.jobs/companies/axle-energy"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com Axle Energy jobs travel field client",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/axle-careers/b8618c5a-8c31-4ab9-8191-583396684bf9",
+        "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+        "https://jobs.ashbyhq.com/axle-careers",
+        "https://jobs.ashbyhq.com/axleinsure",
+        "https://jobs.ashbyhq.com/axle-health"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy funding expansion hiring office locations news",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/axle-energy",
+        "https://rolecount.com/companies/axle-energy",
+        "https://rejobs.org/en/renewable-energy-jobs/165191-international-expansion-axle-energy-london-united-kingdom",
+        "https://crustdata.com/profiles/company/axle-energy",
+        "https://jobs.ashbyhq.com/axle-careers/81c40f9c-fa26-4ab1-a267-35fbdb800be6"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy company employees offices countries legal entities",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/axle-energy/__JUa7eOe2E8Ry_8SneT--A59X9Hv1UvyvxDS7SIFZAP8",
+        "https://www.reveliolabs.com/companies/axle-energy/employees",
+        "https://www.thecompanycheck.com/company/b/axle-energy/jtg3hwkjcrgfxk52w",
+        "https://pitchbook.com/profiles/company/529163-38",
+        "https://seedtable.com/companies/axle-energy"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy job posting customer site travel engineer",
+      "status": "ok",
+      "urls": [
+        "https://workingreen.jobs/offers/site-reliability-engineer-at-axle-energy-frederick-md",
+        "https://rejobs.org/en/renewable-energy-jobs/114612-customer-support-part-time-axle-energy",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk",
+        "https://www.hirebase.org/company/axle-energy/jobs",
+        "https://www.landed.jobs/companies/axle-energy"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/axle-energy",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2302
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/b8618c5a-8c31-4ab9-8191-583396684bf9",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4396
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/81c40f9c-fa26-4ab1-a267-35fbdb800be6",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:axle.energy/news Axle Energy funding 2025 2026 expansion",
+      "status": "ok",
+      "urls": []
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy Ltd Companies House registered office company number",
+      "status": "ok",
+      "urls": [
+        "https://www.sondedata.com/company/14633671",
+        "https://www.companiesintheuk.co.uk/ltd/axle-energy",
+        "https://find-and-update.company-information.service.gov.uk/company/14633671",
+        "https://www.identeco.co.uk/search/company/14633671/AXLE_ENERGY_LIMITED",
+        "https://sponsorlicensechecker.uk/sponsors/axle-energy-ltd"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/axle-careers \"customer\" \"support\" Axle Energy",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/axle-careers/177dcddb-7942-4388-8a38-424620ffa41d",
+        "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+        "https://jobs.ashbyhq.com/axle-careers/f786e59f-2be9-4da2-ae78-074debe738d1",
+        "https://jobs.ashbyhq.com/axle-careers/4d0a102b-7086-4af1-a216-bf3d66bcafd1",
+        "https://jobs.ashbyhq.com/axle-careers"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy Series A official press release funding Accel 2025",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/axle-energy/funding-rounds/series-a-2026-07",
+        "https://app.dealroom.co/news/feed/accel-backs-axle-energy-s-25m-series-a-led-by-energize-capital",
+        "https://pulse2.com/axle-energy-raises-25-million-series-a-to-expand-distributed-energy-platform",
+        "https://www.axle.energy/blog/announcing-our-series-a",
+        "https://www.finsmes.com/2026/07/axle-energy-raises-25m-in-series-a-funding.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/blog/announcing-our-series-a",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1821
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/14633671",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 651
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/177dcddb-7942-4388-8a38-424620ffa41d",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/axle-energy \"11-50 employees\" Axle Energy",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/axle-energy"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/axle-energy",
+        "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+        "https://jobs.ashbyhq.com/axle-careers",
+        "https://jobs.ashbyhq.com/axleinsure",
+        "https://jobs.ashbyhq.com/axle-health"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4493
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axleinsure",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-health",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1271
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.landed.jobs/companies/axle-energy",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8114
+    }
+  ]
+}

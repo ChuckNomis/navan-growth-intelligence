@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-axle.energy-20261211T202251Z",
+  "evidence_bundle_sha256": "c755aefcff4bf3f639234fe576f03ea561855b35fbc80bec90708e10ed10caa8",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $46,000, but no direct current evidence of annual travel bookings or travel spend supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E11",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Retreat evidence indicates occasional travel only; no broader travel run rate is stated.",
+        "Source freshness is unknown."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E56",
+        "E61",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two open roles are evidenced, but neither has an observed_open_on date or a publication date to establish currentness under the stated 90-day window.",
+        "No dated, current trajectory is established."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E36",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence spans UK and France for partnership operations, but does not establish whether those are offices, legal entities, or materially complex employee operations.",
+        "Source freshness is unknown."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E21",
+        "E22",
+        "E36",
+        "E56",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant entity evidence exists, but annual travel spend and intensity run rate are not directly established, and dated/current growth evidence is lacking."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11",
+        "E21",
+        "E22",
+        "E36",
+        "E56",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence indicates a different GBV band; occasional retreats, an employee count proxy and cross-market partnership presence may imply follow-up considerations but do not establish materially different travel spend or needs."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit conflicting lead/evidence values are recorded, but there is no direct travel-spend evidence to test the entered GBV for material contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16638,
+    "output_tokens": 417,
+    "latency_ms": 3227,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

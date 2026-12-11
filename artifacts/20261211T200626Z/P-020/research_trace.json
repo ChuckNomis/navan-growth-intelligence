@@ -1,0 +1,276 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## HIVED (hived.space)\n\n- **Identity and business:** The official site and LinkedIn page identify HIVED as an ecommerce parcel-delivery company. Its model combines delivery services for retailers with an all-electric, technology-enabled network. The LinkedIn page extraction confirmed the company identity, but did not provide usable company-size or location details.\n- **Scale and locations:** HIVED\u2019s official 2023 year-in-review says it more than doubled headcount that year and had **more than 1,000 people**, including drivers and depot staff. That is a dated company-reported figure, not a current headcount. Official announcements describe expansion beyond London to eight new locations and a West London depot; the 2025 review also reports a Hayes depot. Extracted Ashby postings show on-site operations roles in **London and Southampton**. The available evidence points to a UK operating footprint.\n- **Direct travel requirements:** The on-site depot operations roles and the delivery-network business indicate substantial location-based work. The reviewed evidence does not establish routine business travel for office-based roles or travel to client sites.\n- **Growth and funding:** HIVED announced a **$42 million Series B**. Its official materials also describe geographic expansion and increased depot capacity. These support a picture of growth, though the sources reviewed do not establish current hiring volume.\n- **Onboarding and support complexity:** Evidence supports operations across multiple UK locations. It does not establish multiple countries or legal entities, so cross-border or multi-entity complexity remains unclear.\n\n**Gaps and caveats:** No reliable current headcount or LinkedIn size range was available from the extracted LinkedIn page. The job evidence is limited to a small sample of roles, and the 2023 headcount figure may no longer reflect current scale. No identity contradiction surfaced; the evidence consistently concerns HIVED at hived.space.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://hived.space",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4476
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1171
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13890
+    },
+    {
+      "tool": "search",
+      "query": "HIVED jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/101d5bc3-462c-4aea-97e8-9fb1cd33ff06",
+        "https://jobs.ashbyhq.com/hived/5828c069-aff1-417f-bdec-a217b5eadfe7",
+        "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+        "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+        "https://jobs.ashbyhq.com/hived/b5c2fde7-b058-4e95-9dda-b17d103a184c"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Mon, 02 Nov 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/gpcWhqX4lvhb",
+        "https://www.linkedin.com/company/hived-space",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://uk.linkedin.com/company/hived-space",
+        "https://www.highperformr.ai/company/hived-space"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 30 Oct 2025 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/hived-space",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6859
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space careers HIVED jobs driver operations London field travel client sites",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+        "https://www.hived.space/blog/from-driver-to-hq",
+        "https://www.hived.space/blog/hiveds-2023-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+        "https://www.hived.space/blog/3-years-on-looking-back-at-our-graduate-scheme"
+      ],
+      "published_dates": [
+        "Thu, 03 Jul 2025 00:00:00 GMT",
+        null,
+        "Wed, 20 Dec 2023 00:00:00 GMT",
+        "Thu, 01 May 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3729
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2480
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hiveds-2023-year-in-review",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4207
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/hived-space HIVED \"employees\" company size",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/hived-space",
+        "https://www.linkedin.com/company/hived-space"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/hived-space",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space/blog HIVED expansion cities locations UK 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://hived.space/blog",
+        "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+        "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot"
+      ],
+      "published_dates": [
+        "Thu, 18 Dec 2025 00:00:00 GMT",
+        "Thu, 30 Oct 2025 00:00:00 GMT",
+        null,
+        "Tue, 11 Feb 2025 00:00:00 GMT",
+        "Thu, 01 May 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7667
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5356
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space jobs UK operations driver careers hiring 2026",
+      "status": "ok",
+      "urls": [
+        "https://jobs.elementalimpact.com/companies/hived/jobs/77068145-senior-operations-coordinator",
+        "https://jobs.elementalimpact.com/companies/hived/jobs/77068144-senior-operations-coordinator",
+        "https://www.landed.jobs/companies/hived",
+        "https://www.theantijobboard.com/startups/companies/hived",
+        "https://jobs.planet-a.com/companies/hived/jobs/77068144-senior-operations-coordinator"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/hived HIVED jobs London Bristol Southampton",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/3a476589-01e3-41dd-b187-e72e91ccc8e6",
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+        "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+        "https://jobs.ashbyhq.com/hived/edf34ac6-6541-4639-a6b7-2a41139f50f5"
+      ],
+      "published_dates": [
+        "Thu, 22 Oct 2026 20:00:00 GMT",
+        null,
+        null,
+        "Mon, 02 Nov 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/3a476589-01e3-41dd-b187-e72e91ccc8e6",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5578
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5759
+    }
+  ]
+}

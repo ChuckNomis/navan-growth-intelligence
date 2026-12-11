@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## CloudNC research summary\n\n- **Identity and business:** The supplied domain, **cloudnc.com**, is CloudNC\u2019s official site. The company describes itself as a manufacturing-technology business developing AI software for CNC machining, including CAM Assist. Its model includes software for machine shops and manufacturers; its official pricing page describes shop plans and guided onboarding. The company also operates a manufacturing facility.\n- **Headcount:** LinkedIn\u2019s extracted company page lists **51\u2013200 employees** (a range, not an exact headcount). The page identifies the industry as Software Development and the location as London, England. This is LinkedIn\u2019s company-page information, not a verified payroll count.\n- **Offices and locations:** CloudNC\u2019s official contact information identifies a London office and a Chelmsford factory. Companies House confirms **CLOUDNC LTD**, an active UK private limited company, with its registered office in Chelmsford. The official careers page lists UK roles; the evidence reviewed does not establish a broader set of company offices.\n- **Business model and travel signals:** The product is software sold to manufacturing customers, with sales, support and onboarding functions indicated on the official site. CloudNC also has its own factory, so its work spans software and physical manufacturing. I found no extracted job-posting evidence specifying regular travel, field work or customer-site visits; direct employee travel requirements therefore remain unclear.\n- **Growth:** Official company news reports a **$20 million investment** led by Nimble Ventures to support wider CAM Assist adoption, growth in existing and new markets, and new products. A separate official announcement reports a **$45 million Series B in 2022**. Official news also describes expansion of the Chelmsford facility\u2019s equipment and capacity. These indicate investment and operational/product growth, but do not establish current hiring scale.\n- **Onboarding and support complexity:** The official site indicates customer support and guided onboarding, and the product serves manufacturing customers. The evidence gathered confirms a UK legal entity and UK locations, but does not establish the number of legal entities or countries in which CloudNC operates.\n\n**Gaps and caveats:** The LinkedIn page was extractable, but I did not obtain extracted job-posting details or evidence of role-specific travel. The available evidence does not resolve international office/entity footprint or quantify current hiring. No material identity doubt: the official domain, LinkedIn company page and UK registry record consistently point to CloudNC.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://cloudnc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15726
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3216
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2667
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/newsroom",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 681
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/canonical/jobs/2456563",
+        "https://job-boards.greenhouse.io/gleanwork/jobs/4709327005",
+        "https://job-boards.greenhouse.io/nexgencloud",
+        "https://jobs.ashbyhq.com/crusoe",
+        "https://jobs.ashbyhq.com/lambda/343099e6-adec-4933-83e4-ad57d0510305"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company CloudNC company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/cloudnc",
+        "https://www.linkedin.com/company/10273467",
+        "https://www.linkedin.com/company/bnf-capital-limited",
+        "https://www.linkedin.com/company/maki-precision-machining",
+        "https://www.linkedin.com/company/smartnc-yazilim"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/cloudnc",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/cloudnc-jobs-worldwide",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC jobs careers open roles locations travel customer site field engineer",
+      "status": "ok",
+      "urls": [
+        "https://4dayweek.io/company/cloudnc",
+        "https://www.cloudnc.com/careers",
+        "https://jobgether.com/remote-jobs/company-cloudnc",
+        "https://wfh.team/companies/cloudnc"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/jobs OR site:jobs.lever.co/cloudnc OR site:boards.greenhouse.io/cloudnc CloudNC job",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/jobs",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2849
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC official office locations London Chelmsford US office company",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/pt/contact",
+        "https://www.cloudnc.com/az/blog/cloudnc-achieves-soc-2-type-ii-compliance",
+        "https://craft.co/cloud-nc/executives",
+        "https://www.cloudnc.com/zh/contact",
+        "https://www.cloudnc.com/ko/contact"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/pt/contact",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 427
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/grishinrobotics_cloudnc-just-raised-20-million-and-is-hiring-activity-7503873259558481921-GuDr",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/wrahim_london-manufacturing-software-company-cloudnc-activity-7503370135877926912-4r6e",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC funding expansion office hiring 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://app.fundz.net/fundings/cloud-nc-funding-round-series-b-059d38",
+        "https://startuprise.co.uk/cloudnc-raises-e17-2-mn",
+        "https://seedtable.com/companies/cloudnc"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/news CloudNC funding 2024 2025 investment expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+        "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+        "https://www.cloudnc.com/newsroom?9af6b9c1_page=4",
+        "https://www.cloudnc.com/newsroom?2c5a4d16_page=4",
+        "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5262
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6555
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3837
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"Software Engineer\" \"UK\" CloudNC careers job description",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+        "https://www.cloudnc.com/hi/about-us",
+        "https://www.cloudnc.com/ko/blog/cloudnc-the-engineer",
+        "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2700
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.cloudnc.com/pricing",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"travel\" \"CloudNC\" job customer site careers",
+      "status": "ok",
+      "urls": [
+        "https://cloudnc.com/careers",
+        "https://www.cloudnc.com/jobs",
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/pricing"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC company number legal entities countries subsidiaries official registry",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/cloudnc/__P7pB3p7dAcJSVre3T84JsxNBUUQjmJcnkeTWo-2GpD0",
+        "https://seedtable.com/companies/cloudnc",
+        "https://find-and-update.company-information.service.gov.uk/company/09821257",
+        "https://www.companiesintheuk.co.uk/ltd/cloudnc",
+        "https://www.companycompass.co.uk/company/09821257/cloudnc-ltd/companies-house-data"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 759
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+        "https://www.cloudnc.com/hi/about-us"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/hi/about-us",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3780
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3245
+    }
+  ]
+}

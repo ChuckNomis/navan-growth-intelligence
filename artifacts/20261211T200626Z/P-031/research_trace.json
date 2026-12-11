@@ -1,0 +1,342 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Thomas Brown Engineering Ltd \u2014 research summary\n\n- **Identity:** The supplied domain belongs to Thomas Brown Engineering Ltd, an independent, family-run subcontract precision-machining business established in 1982. Its official site describes CNC turning and milling and says it serves customers across the UK. Companies House confirms an active private limited company, number **05083015**, with a registered office at Crosland Moor Mills, Oldfield Street, Huddersfield.\n- **Headcount:** LinkedIn lists **11\u201350 employees**\u2014a range, not an exact headcount. The company\u2019s vacancies page describes a loyal team; no verified exact employee count was found.\n- **Locations:** Evidence points to one operating base in Huddersfield, West Yorkshire. The company says it serves Yorkshire, the Midlands, the South East and the wider UK; these are service areas, not evidence of additional offices.\n- **Business model and travel needs:** It manufactures precision components for business customers. A CNC machinist vacancy sought to expand the team, but the posting could not be extracted. Available evidence emphasizes workshop-based manufacturing; I found no extracted evidence of routine field work, client-site visits or travel requirements in roles.\n- **Growth:** The company\u2019s history says it moved to its current premises in 1990 and continued investing in CNC machinery. An official 2019 news item reports investment in CNC technology to target the aerospace sector. A vacancy also indicated team expansion, though its posting was not extractable. No recent funding or new-office evidence was found.\n- **Onboarding/support complexity:** The evidence indicates a UK-based operation and UK customer reach. No evidence of overseas offices, multiple operating countries or complex international legal-entity structure was found.\n\n**Gaps and caveats:** LinkedIn extraction succeeded and supports the company identity, industry, Huddersfield location and employee-size range. The job-posting extraction failed, so role details and hiring timing remain unverified. The official site and Companies House evidence align; no material identity doubt or contradiction surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1976
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/news",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 711
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/disguisetechnologiesltd/jobs/4761642101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/caleb-and-brown-pty-ltd?lng=en",
+        "https://jobs.ashbyhq.com/skin-analytics",
+        "https://jobs.workable.com/company/epYPRjhYGugq7VfHDVVBa4/jobs-at-caleb-and-brown-pty-ltd",
+        "https://jobs.workable.com/company/iV1PWSYLWZ8zmw4ZXtHJux/jobs-at-venu-engineering-services-pvt-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering Ltd\" LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/thomasbrownengineering",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/thomasbrownengineering",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2470
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk careers jobs \"Thomas Brown Engineering\"",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/inspection-and-quality",
+        "https://www.thomas-brown-engineering.co.uk/international-federation-of-robotics-report"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 02 Apr 2026 22:23:57 GMT",
+        null,
+        "Thu, 18 May 2023 15:27:59 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering\" Huddersfield jobs hiring 2025 OR 2026",
+      "status": "ok",
+      "urls": [
+        "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+        "https://uk.jobeka.com/job-49640173442",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.motorsportjobs.com/en/jobs/thomas-brown-engineering/huddersfield",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering\" expansion investment new facility Huddersfield",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.huddersfieldunlimited.co.uk/thomas-brown-engineering-is-the-business-of-the-month",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ],
+      "published_dates": [
+        "Sun, 17 Feb 2019 15:59:48 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-history",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4040
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2441
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk \"careers\" OR \"vacancy\" OR \"machinist\"",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/vacancies",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.thomas-brown-engineering.co.uk/inspection-and-quality"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 02 Apr 2026 22:23:57 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/vacancies",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1227
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Companies House company number registered office",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/05083015",
+        "https://companycheck.co.uk/company/05083015/THOMAS-BROWN-ENGINEERING-LIMITED/companies-house-data",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://tracxn.com/d/legal-entities/united-kingdom/thomas-brown-engineering-limited/__Y_3v6s8eApUQe6ds9cP0Cp38mhd9ZM1CLosNac8w2MU",
+        "https://find-and-update.company-information.service.gov.uk/company/SC749120"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Tue, 09 Jun 2026 00:00:00 GMT",
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 786
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering\" \"CNC\" job Huddersfield 2024 machinist",
+      "status": "ok",
+      "urls": [
+        "https://uk.jobeka.com/job-49597512716",
+        "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+        "https://uk.jobeka.com/job-49035633057",
+        "https://uk.jobeka.com/job-46811710659",
+        "https://uk.jobeka.com/job-49234825008"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd number of employees LinkedIn 11-50 locations countries",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://uk.linkedin.com/company/thomasbrownengineering",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://rocketreach.co/thomas-brown-engineering-limited-it-department_b454e1cafc922b62"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 02 Apr 2026 22:23:57 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9316
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/inspection-and-quality",
+        "https://www.thomas-brown-engineering.co.uk/international-federation-of-robotics-report",
+        "https://apply.workable.com/caleb-and-brown-pty-ltd?lng=en",
+        "https://jobs.ashbyhq.com/skin-analytics"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-team",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 820
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/inspection-and-quality",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1414
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/international-federation-of-robotics-report",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1013
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/skin-analytics",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 742
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/caleb-and-brown-pty-ltd?lng=en",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

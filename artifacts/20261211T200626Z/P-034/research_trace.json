@@ -1,0 +1,378 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Ashley Engineering (Accrington) LLP \u2014 research summary\n\n- **Identity:** The supplied domain is the official site for Ashley Engineering, a UK manufacturer offering die casting, CNC machining, finishing, tooling and assembly. Companies House identifies the legal entity as **ASHLEY ENGINEERING (ACCRINGTON) LLP**, company number **OC344733**, with active status. The official site and registry support the match.\n- **Headcount:** The extracted LinkedIn company page reports **5 employees now**. This is a member count, not an official headcount; the page did not provide a company-size range. A recent local business article reports **11 employees**, so the available figures conflict and may reflect different dates or definitions.\n- **Location:** The official contact page lists Stonebridge Mill, Stonebridge Lane, Oswaldtwistle, Accrington, Lancashire, BB5 3HX, UK. The company appears to operate from one UK site; no other offices or countries were evidenced.\n- **Business model and travel:** The company manufactures components and provides related production services to manufacturers. The evidence points to a facility-based operation, but I found no extracted job postings or evidence of field work, client-site visits, or routine employee travel.\n- **Growth:** Lancashire Business View reports a **\u00a31 million expansion** involving acquisition of neighbouring Stonebridge Mill, intended to increase operational capacity. The article also reports 11 employees. I found no verified funding announcement or hiring evidence.\n- **Onboarding/support complexity:** Evidence indicates a UK-based LLP and a single UK operating location. No evidence was found of multiple countries, international offices, or multiple legal entities.\n\n**Gaps and caveats:** No relevant job postings or role-country evidence surfaced. LinkedIn\u2019s extracted page gave a current employee count but no size range. The 5-versus-11 employee figures are unresolved; the expansion report suggests growth, but does not establish current headcount.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://ashleyengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.ashleyengineering.co.uk",
+      "status": "ok",
+      "urls": 15
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/news",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 667
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2712
+    },
+    {
+      "tool": "extract",
+      "url": "https://ashleyengineering.co.uk",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2805
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering (Accrington) LLP jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/ashby/d573471b-2005-482c-9fbf-d1df9550cb57",
+        "https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b",
+        "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+        "https://jobs.ashbyhq.com/oscilar/5a3a39ea-161f-4efc-ada9-4556009e3363",
+        "https://jobs.ashbyhq.com/ashby"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 26 Nov 2026 10:00:00 GMT",
+        "Thu, 13 Nov 2025 00:00:00 GMT",
+        "Tue, 17 Nov 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"Ashley Engineering\" Accrington",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/ashdale-engineeringuk",
+        "https://uk.linkedin.com/company/ashley-power-ltd",
+        "https://uk.linkedin.com/company/ashland-engineering-ltd",
+        "https://uk.linkedin.com/company/easy-trim-roofing-&-construction-products",
+        "https://uk.linkedin.com/company/ashill-precision-engineering-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Ashley Engineering (Accrington) LLP\" employees jobs",
+      "status": "ok",
+      "urls": [
+        "https://rocketreach.co/ashley-engineering-accrington-llp-management_b7a8f2cac53ba59b",
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733/officers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ashley-engineering-accrington-llp",
+      "status": "failed",
+      "error": "BadRequestError"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington LLP LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+        "https://www.linkedin.com/company/ashleyengineer"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 119
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/wp-content/uploads/2017/03/Founder-PowderCoaterVacancy.pdf",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/our-services",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:ashleyengineering.co.uk careers jobs Ashley Engineering Accrington",
+      "status": "ok",
+      "urls": [
+        "https://www.ashleyengineering.co.uk/contact",
+        "https://www.ashleyengineering.co.uk"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 28 Aug 2026 20:36:30 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/pressure-die-casting",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington LLP jobs hiring die casting engineer",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://www.engnet.co.za/c/f.aspx/ASH035"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington expansion investment hiring news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+        "https://www.facebook.com/AmazingAccrington/posts/ashley-engineering-is-entering-an-exciting-new-phase-of-growth-with-the-acquisit/1667069625418178",
+        "https://www.instagram.com/p/DWZV1kWiVoO",
+        "https://www.lancashirebusinessview.co.uk/latest-news-and-features/ashley-engineering-announces-major-ps1m-expansion-with-acquisition-of-historic-stonebridge-mill-6432",
+        "https://finance.yahoo.com/news/ashley-investing-80m-expansion-500-010100315.html"
+      ],
+      "published_dates": [
+        "Fri, 27 Mar 2026 16:42:11 GMT",
+        "Fri, 27 Mar 2026 17:16:50 GMT",
+        "Fri, 27 Mar 2026 17:17:33 GMT",
+        "Fri, 27 Mar 2026 16:42:00 GMT",
+        "Thu, 18 Jul 2024 01:01:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.lancashirebusinessview.co.uk/latest-news-and-features/ashley-engineering-announces-major-ps1m-expansion-with-acquisition-of-historic-stonebridge-mill-6432",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3448
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4745
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk/company/OC344733 Ashley Engineering Accrington LLP",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733/officers"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 695
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/contact",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 147
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/pressure-die-casting",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington LLP manufacturing customers UK die casting careers",
+      "status": "ok",
+      "urls": [
+        "https://www.engnet.co.za/c/f.aspx/ASH035",
+        "https://www.ashleyengineering.co.uk",
+        "https://www.linkedin.com/company/ashleyengineer"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 28 Aug 2026 20:36:30 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.engnet.co.za/c/f.aspx/ASH035",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/ashby/d573471b-2005-482c-9fbf-d1df9550cb57",
+        "https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b",
+        "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+        "https://jobs.ashbyhq.com/oscilar/5a3a39ea-161f-4efc-ada9-4556009e3363",
+        "https://jobs.ashbyhq.com/ashby"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/ashby/d573471b-2005-482c-9fbf-d1df9550cb57",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7489
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17496
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/oscilar/5a3a39ea-161f-4efc-ada9-4556009e3363",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6218
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/ashby",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 19279
+    }
+  ]
+}

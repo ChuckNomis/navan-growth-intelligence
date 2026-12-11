@@ -1,0 +1,777 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The supplied-domain news page identifies the company as Ashley Engineering.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "Ashley Engineering reports an expansion involving acquisition of historic Stonebridge Mill.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "other",
+    "found": "The headline states an expansion amount of \u00a31m, but does not specify what the amount represents.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering is described as a family-run UK manufacturer.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "The company was established in 1961.",
+    "value": "1961 year",
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "footprint",
+    "found": "The company is based at Stonebridge Mill in Oswaldtwistle, Lancashire.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "business_model",
+    "found": "The company provides die casting, CNC machining, tool design and manufacture, plastic injection moulding, powder coating, assembly and finishing.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "business_model",
+    "found": "The company serves businesses across aerospace and defence, automotive, construction, electrical and lighting, pumps and valves, and food and beverage sectors.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "growth",
+    "found": "The company reports expansion of its operations at Stonebridge Mill.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering provides die casting, machining, tooling, powder coating, injection moulding and assembly from its Lancashire manufacturing facility.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "footprint",
+    "found": "The company states it has one UK manufacturing facility.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The manufacturing facility is in Lancashire.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "growth",
+    "found": "Ashley Engineering reports over 60 years of engineering experience.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "support",
+    "found": "The company is accredited to ISO 9001.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "The company supplies components and manufacturing solutions to a range of industries.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The company offers alloy wheel refurbishment and powder coating in Oswaldtwistle.",
+    "value": null,
+    "source_url": "https://ashleyengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Ashley Engineering (Accrington) LLP.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The company contact address is in the UK.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering offers integrated manufacturing and engineering capabilities, including die casting, CNC machining and finishing, tool design and manufacture, powder coating, plastic injection moulding, and assembly operations.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/surface-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "footprint",
+    "found": "Ashley Engineering operates a manufacturing facility in Lancashire.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/surface-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "growth",
+    "found": "Ashley Engineering states it has more than 60 years of experience in die casting.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/surface-finishing",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as Ashley Engineering (Accrington) LLP.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "headcount",
+    "found": "The page reports 5 employees.",
+    "value": "5 employees",
+    "source_url": "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 5 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "The page lists headquarters in Accrington, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering provides manufacturing solutions including die casting, machining, tooling, powder coating, injection moulding, and assembly.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "The company states it operates one UK manufacturing facility.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "The company states it has over 60 years of engineering experience.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "The company states it is accredited to ISO 9001.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The company identifies its manufacturing facility as being in Lancashire, UK.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "footprint",
+    "found": "The company offers alloy wheel refurbishment and powder coating in Oswaldtwistle.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/vacancies",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "identity",
+    "found": "The registered company is ASHLEY ENGINEERING (ACCRINGTON) LLP, company number OC344733, and is an active limited liability partnership.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Accrington, Lancashire, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering provides manufacturing and engineering capabilities from a Lancashire facility.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering offers integrated manufacturing services including tooling, component manufacture, machining, finishing, and final assembly.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides aluminium and zinc pressure die casting and gravity die casting.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides in-house CNC machining and finishing.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides tool design, manufacture, maintenance, and modification.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides plastic injection moulding.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides assembly and secondary operations, machining, finishing, and powder coating.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "Ashley Engineering states it has more than 60 years of experience in die casting.",
+    "value": "60 years",
+    "source_url": "https://www.ashleyengineering.co.uk/tool-room",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides manufacturing services for aerospace and defence customers, including manufactured components and quality/traceability processes.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering supports automotive customers with repeatable component manufacturing and multiple in-house processes.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering manufactures components for electrical and lighting industries, with casting, machining, coating, finishing and assembly capabilities.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering manufactures components for construction applications.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering manufactures components for pumps, valves and associated equipment using casting and precision machining.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering provides manufacturing support to businesses supplying equipment and components to the food and beverage sector.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering works with customers to understand project requirements and recommend manufacturing solutions; capabilities may cover multiple production stages.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/industries",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "funding",
+    "found": "A \u00a31m expansion project is planned for Ashley Engineering, including acquisition of Stonebridge Mill.",
+    "value": null,
+    "source_url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "footprint",
+    "found": "Ashley Engineering acquired neighbouring Stonebridge Mill, expanding its operational footprint in the Oswaldtwistle area.",
+    "value": null,
+    "source_url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering is described as an independent family-owned and run business established in 1961.",
+    "value": "1961 year",
+    "source_url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering offers zinc and aluminium diecastings, bespoke tool design and manufacture, and in-house finishing facilities, serving automotive, defence, rail and aerospace industries.",
+    "value": null,
+    "source_url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "funding",
+    "found": "Ashley Engineering's Stonebridge Mill expansion project is stated to be \u00a31m.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "Ashley Engineering acquired neighbouring Stonebridge Mill, expanding its operational footprint in the Oswaldtwistle area.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "business_model",
+    "found": "Ashley Engineering offers zinc and aluminium diecastings, bespoke tool design and manufacture, and in-house finishing facilities, serving automotive, defence, rail and aerospace industries.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "identity",
+    "found": "Ashley Engineering is described as an independent family-owned and run business established in 1961.",
+    "value": null,
+    "source_url": "https://www.ashleyengineering.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

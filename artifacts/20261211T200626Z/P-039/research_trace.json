@@ -1,0 +1,346 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Research summary \u2014 J.E.M. Precision Engineering Ltd\n\n- **Identity:** The supplied domain is the official site for J.E.M. Precision Engineering Ltd. The site describes a small subcontract machine shop in Taunton, Somerset, established in 1999. Companies House confirms an active UK private limited company, **JEM PRECISION ENGINEERING LIMITED**, company number **03782703**, with a registered office at Unit 2, The Estate Yard, Shoreditch, Taunton, Somerset, TA3 7BH.\n- **Business and travel:** The company makes precision-engineered components. The available job-search result was for a CNC machinist role in Watford and could not be extracted, so it is not reliable evidence about this company\u2019s hiring or travel needs. I found no extracted evidence of field work, client-site travel, or travel requirements in its roles.\n- **Headcount and locations:** The official site characterizes the business as small and identifies its Taunton operation. A third-party supplier listing reports six staff, but I found no authoritative exact headcount. LinkedIn results were inconsistent: one page for \u201cJEM ENGINEERING LTD\u201d showed Watford and five employees, while another page using the exact company name showed Taunton and two employees. Neither is dependable enough to treat as a verified company headcount.\n- **Growth and complexity:** The company\u2019s establishment date is evidence of longevity, but I found no verified recent expansion, funding, or hiring news. Evidence points to a UK operation; I found no evidence of multiple countries or legal entities.\n\n**Gaps and identity caution:** LinkedIn and job-search results appear to mix this company with similarly named businesses, including a Watford-based entity. The Companies House record and official site align on the Taunton company, but the LinkedIn headcount and the Watford job result should not be attributed to it.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://jemprecisionengineeringltd.co.uk",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://jemprecisionengineeringltd.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 984
+    },
+    {
+      "tool": "search",
+      "query": "J.E.M. Precision Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+        "https://jobs.ashbyhq.com/machinaengineering/699eddf3-c1ae-42f0-8dcf-54f05ef43404",
+        "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+        "https://jobs.ashbyhq.com/rennscotmfg/14b8b409-4098-42b9-9e7d-031b0f2499de",
+        "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"J.E.M. Precision Engineering Ltd\" LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/WIaK4VXIhvMT",
+        "https://tavily.com/knowledge/company/JkMibmHhb6hz",
+        "https://www.linkedin.com/company/jem-engineering",
+        "https://find-and-update.company-information.service.gov.uk/company/03782703",
+        "https://find-and-update.company-information.service.gov.uk/company/14848144"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"JEM PRECISION ENGINEERING LIMITED\" UK Watford",
+      "status": "ok",
+      "urls": [
+        "https://ca.linkedin.com/company/jem-precision-ltd",
+        "https://www.linkedin.com/company/jem-engineering",
+        "https://uk.linkedin.com/company/jemtech-uk-ltd",
+        "https://nl.linkedin.com/company/jp-precision-engineering",
+        "https://uk.linkedin.com/company/international-precision-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"J.E.M. Precision Engineering\" Watford jobs careers",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/JkMibmHhb6hz",
+        "https://www.linkedin.com/company/jem-engineering-ltd",
+        "https://thebigjobsite.com/details/A2960EE2658192AF63F56888F2ABAC24/cnc-machine-operator---cnc-machinist--precision-engineering",
+        "https://thebigjobsite.com/details/604B93DE7354B3571305E481FB95574A/cnc-machine-operator---cnc-machinist--precision-engineering",
+        "https://www.thebigjobsite.com/details/38DB1607A7AAF58A5B95607475B794AF/cnc-machine-operator---cnc-machinist--precision-engineering"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/jem-engineering-ltd",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 273
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 641
+    },
+    {
+      "tool": "extract",
+      "url": "https://thebigjobsite.com/details/A2960EE2658192AF63F56888F2ABAC24/cnc-machine-operator---cnc-machinist--precision-engineering",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://companycheck.co.uk/company/03782703/JEM-PRECISION-ENGINEERING-LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "\"JEM Precision Engineering Limited\" \"The Estate Yard\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/03782703",
+        "https://companycheck.co.uk/company/03782703/JEM-PRECISION-ENGINEERING-LIMITED/companies-house-data",
+        "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+        "https://find-and-update.company-information.service.gov.uk/company/03782703/officers"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Jem Precision Engineering Ltd\" Taunton CNC machining official",
+      "status": "ok",
+      "urls": [
+        "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+        "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd/taunton/cnc-machine-operator-setter-miller-35470107",
+        "https://tavily.com/knowledge/company/JkMibmHhb6hz",
+        "https://www.jemprecisionengineeringltd.co.uk",
+        "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"J.E.M. Precision Engineering\" Taunton hiring expansion funding news",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd/taunton/cnc-machine-operator-setter-miller-35470107",
+        "https://www.linkedin.com/company/jem-precision-engineering-limited",
+        "https://tavily.com/knowledge/company/JkMibmHhb6hz",
+        "https://www.insidermedia.com/news/south-west/precision-engineering-firm-secures-200k-funding-for-next-growth-stage-this-investment-gives-us-the-confidence-and-resources-to-take-the-next-step",
+        "https://precisionengineering.com/blog/workforce-training-program"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 17 Sep 2026 06:00:00 GMT",
+        "Thu, 07 Nov 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"JEM PRECISION ENGINEERING LIMITED\" Taunton",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/rustic-hound",
+        "https://uk.linkedin.com/company/mindfulnessuk-com",
+        "https://www.linkedin.com/company/emond-plumbing-&-heating-inc-",
+        "https://www.linkedin.com/company/onyx-civils-ltd-real",
+        "https://www.linkedin.com/company/kiwa-australia-and-new-zealand"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Jem precision engineering ltd\" \"CNC Machine Operator\" Taunton job",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd/taunton/cnc-machine-operator-setter-miller-35470107",
+        "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+        "https://tavily.com/knowledge/company/JkMibmHhb6hz",
+        "https://www.indeed.com/q-cnc-l-taunton,-ma-jobs.html",
+        "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/jem-precision-engineering-limited",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 235
+    },
+    {
+      "tool": "extract",
+      "url": "https://talents.studysmarter.co.uk/companies/jem-precision-engineering-ltd/taunton/cnc-machine-operator-setter-miller-35470107",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk/company/03782703 JEM Precision Engineering accounts employees",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/03782703/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/03782703",
+        "https://find-and-update.company-information.service.gov.uk/company/03782703/filing-history?page=3"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+        "https://jobs.ashbyhq.com/machinaengineering/699eddf3-c1ae-42f0-8dcf-54f05ef43404",
+        "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+        "https://jobs.ashbyhq.com/rennscotmfg/14b8b409-4098-42b9-9e7d-031b0f2499de",
+        "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+        "https://thebigjobsite.com/details/604B93DE7354B3571305E481FB95574A/cnc-machine-operator---cnc-machinist--precision-engineering",
+        "https://www.thebigjobsite.com/details/38DB1607A7AAF58A5B95607475B794AF/cnc-machine-operator---cnc-machinist--precision-engineering",
+        "https://www.indeed.com/q-cnc-l-taunton,-ma-jobs.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9424
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5849
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5157
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/machinaengineering/699eddf3-c1ae-42f0-8dcf-54f05ef43404",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/rennscotmfg/14b8b409-4098-42b9-9e7d-031b0f2499de",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://thebigjobsite.com/details/604B93DE7354B3571305E481FB95574A/cnc-machine-operator---cnc-machinist--precision-engineering",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thebigjobsite.com/details/38DB1607A7AAF58A5B95607475B794AF/cnc-machine-operator---cnc-machinist--precision-engineering",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-cnc-l-taunton,-ma-jobs.html",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T132619Z",
+  "evidence_bundle_sha256": "a74660d11f265b180590dd8cb2f2aec63c37a276db095aeb531dfc0e60cfaadd",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV has no direct, current evidence of annual travel spend or booking volume; cited financial and operational measures are not travel GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E38",
+        "E39",
+        "E41",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel requirements are stated only for some roles; onsite project work and multinational operations do not establish frequent travel or a quantified run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E46",
+        "E47",
+        "E48",
+        "E107"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes workforce growth and planned hiring, but publication dates/freshness are unspecified and the evidence does not establish a precise next-6-to-12-month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E39",
+        "E45",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports multinational, project-based operations, but does not enumerate legal entities or specific travel-control requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E38",
+        "E39",
+        "E46",
+        "E47",
+        "E49",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend or booking-volume evidence; several sources lack publication dates and freshness is marked unknown."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E2",
+        "E38",
+        "E39",
+        "E46",
+        "E47",
+        "E49",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International, project-based operations and workforce expansion may imply needs beyond the baseline, but annual travel spend and frequency are unsubstantiated."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27",
+        "E28",
+        "E49",
+        "E94"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Different headcount figures are not contradictions under the rubric; no comparable conflicting annual travel-spend values appear."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 20618,
+    "output_tokens": 421,
+    "latency_ms": 3291,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

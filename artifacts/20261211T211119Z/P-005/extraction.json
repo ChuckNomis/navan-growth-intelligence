@@ -1,0 +1,38 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 20-20 times is not written in the excerpt; dropped",
+    "E13: value 100000000000-100000000000 USD is not written in the excerpt; dropped",
+    "E14: value 25000000-25000000 end-customers is not written in the excerpt; dropped",
+    "E17: value 28000000-28000000 USD is not written in the excerpt; dropped",
+    "E38: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E45: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 1-1 countries is not written in the excerpt; dropped",
+    "E64: value 2017-2017 year is not written in the excerpt; dropped",
+    "E70: value 3-3 offices is not written in the excerpt; dropped",
+    "E71: value 28-28 USD is not written in the excerpt; dropped",
+    "E75: value 4-4 offices is not written in the excerpt; dropped",
+    "E85: value 4-4 offices is not written in the excerpt; dropped",
+    "E87: value 48-48 marathon edition is not written in the excerpt; dropped",
+    "E90: value 50-51 organizations is not written in the excerpt; dropped",
+    "E91: value 50-51 clients is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, official filing, staff business travel, travel spend, or annual travel booking value is stated in the document.",
+    "S1: The document does not provide exact numeric values for 'Thousands' of customer claims.",
+    "S2: The document does not state employee headcount, staff business-travel activity, travel spend, or annual travel booking value.",
+    "S3: The page includes \u201cLoad More,\u201d so additional open roles may exist beyond the three listed; the total number of roles is not stated.",
+    "S6: The job listings do not explicitly state whether the roles are open or closed; role titles are not included in the short listing-label excerpts.",
+    "S6: No numeric headcount, office count, or annual travel booking value is stated.",
+    "S7: The job listing does not provide a role location, so no country footprint can be extracted.",
+    "S7: The document does not state the total number of open roles.",
+    "S8: The document does not state employee headcount, open roles, business travel by staff, travel spend, annual travel booking value, or funding.",
+    "S9: The document does not state employee headcount, hiring roles, business travel, travel spend, or annual travel booking value.",
+    "S9: The $100 billion figure is stated across AUM and GWP; the document does not provide a breakdown or clarify whether it represents assets under management, gross written premium, or both.",
+    "S10: The document states deployment in more than 20 markets, but does not provide an exact numeric market count.",
+    "S14: The supplied document contains no open-role title or location, despite the URL referring to a careers opening; no hiring or country-footprint items can be extracted from the document."
+  ]
+}

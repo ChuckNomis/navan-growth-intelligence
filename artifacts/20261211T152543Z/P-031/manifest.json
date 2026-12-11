@@ -1,0 +1,55 @@
+{
+  "run_id": "20261211T152543Z",
+  "scenario_id": "P-031",
+  "created_at": "2026-12-11T15:27:27Z",
+  "code_commit": "ecff803-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "frozen",
+  "input_sha256": "8d8ef7b8c56a41b8eba02df6f627819f41d299d360af0e383cec3c161f0e9da9",
+  "evidence_bundle_sha256": "81e46ee12f39653d5278616d8d7d5b6230267f1df5868be31ac0fb53ff51607a",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.5",
+    "source_quality": "1.4",
+    "rubric.contradictions": "1.4",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.1",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.openai": "gpt-6-luna",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0"
+  },
+  "config": {
+    "submitted_at": "2026-12-11T13:05:34+00:00",
+    "time_basis": "frozen: original run",
+    "region": "us-east-1",
+    "model_provider": "openai",
+    "entity_match": "confirmed",
+    "from_run": "20261211T130534Z"
+  },
+  "stage_status": {
+    "research": "skipped",
+    "classify_openai": "ok",
+    "classify_jev": "ok",
+    "route": "ok"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "classify_openai": {
+      "input_tokens": 12209,
+      "output_tokens": 391,
+      "latency_ms": 4352,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 12470,
+      "output_tokens": 321,
+      "latency_ms": 621,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 5018
+}

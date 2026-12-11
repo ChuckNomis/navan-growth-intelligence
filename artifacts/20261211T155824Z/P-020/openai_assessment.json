@@ -1,0 +1,123 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261211T162454Z",
+  "evidence_bundle_sha256": "eaa79500654c72639b9d5b49863ea4960d7a14c140e04f3bffa4f251a939bcd2",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000, but no evidence directly establishes current annual travel spend or booking volume; operational scale and funding are only proxies."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E38",
+        "E39",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Fleet and logistics operations describe parcel delivery, not staff business travel; no direct evidence of staff travel frequency or spend."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E36",
+        "E43",
+        "E53",
+        "E67"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current open roles are observed, but neither establishes growth hiring; footprint expansions are undated in the bundle, so the 6–12 month trajectory cannot be determined."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E22",
+        "E52",
+        "E53",
+        "E54",
+        "E67",
+        "E73",
+        "E82",
+        "E83"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows UK operating and delivery locations, but does not establish the company's legal-entity structure, staff travel footprint, or onboarding requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E36",
+        "E43",
+        "E53",
+        "E67",
+        "E72"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity and some operational/hiring evidence are supported, but the material dimensions lack direct current scoped evidence, particularly GBV, staff travel, and current support requirements."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence does not establish likely travel spend, staff travel intensity, or support needs sufficiently to compare against a baseline tier or follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E20",
+        "E29",
+        "E59",
+        "E90"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead headcount estimate (286) differs from an official site count (>150) and LinkedIn member count (201), but these are headcount corrections/minimums under the rubric, not contradictions. The stale/undated 120+ count is also not a comparable current value. No direct annual travel-spend evidence conflicts with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 20768,
+    "output_tokens": 477,
+    "latency_ms": 4875,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

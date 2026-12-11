@@ -1,0 +1,38 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S5: no valid ExtractionResult (limit_turns)",
+    "E19: the count is not next to a headcount word in the excerpt; value dropped",
+    "E20: value 3-3 countries is not written in the excerpt; dropped",
+    "E22: value 18.4-18.4 GBP billion is not written in the excerpt; dropped",
+    "E23: value 10015-10015 GBP million is not written in the excerpt; dropped",
+    "E24: value 289-289 GBP million is not written in the excerpt; dropped",
+    "E25: value 1.3-1.3 GBP billion is not written in the excerpt; dropped",
+    "E27: value 105-106 million hours is not written in the excerpt; dropped",
+    "E30: value 7.3-7.4 percent is not written in the excerpt; dropped",
+    "E36: value 19.5-19.5 GBP billion is not written in the excerpt; dropped",
+    "E43: value 2-2 countries is not written in the excerpt; dropped",
+    "E49: value 4-4 countries is not written in the excerpt; dropped",
+    "E55: value 14000-14000 employees is not written in the excerpt; dropped",
+    "E56: the count is not next to a headcount word in the excerpt; value dropped",
+    "E57: value 2000-2000 employees is not written in the excerpt; dropped",
+    "E58: the count is not next to a headcount word in the excerpt; value dropped",
+    "E65: the count is not next to a headcount word in the excerpt; value dropped",
+    "E67: the count is not next to a headcount word in the excerpt; value dropped",
+    "E69: the count is not next to a headcount word in the excerpt; value dropped",
+    "E73: value 8-8 weeks is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The document gives two different employee figures: 27,000 in the company description and 15,182 under Employees Now.",
+    "S13: The document gives UK workforce figures of approximately 14,000 at the end of 2025 and a group-wide headcount of around 26,000, which refer to different scopes and are not directly comparable.",
+    "S13: The document states both that early-career talent accounts for approximately 9% of the UK workforce and that it accounts for 9% of the workforce in apprenticeship, graduate and sponsored student roles; the latter is not explicitly scoped to the UK."
+  ],
+  "missing_information": [
+    "S3: The supplied document contains no job listings or distinct open roles, so hiring roles and role-country footprint cannot be extracted.",
+    "S3: No headcount, travel, spend, booking value, or other quantified company facts are stated.",
+    "S8: No distinct open roles, role locations, employee headcount, office count, or quantified travel information is provided in the supplied document.",
+    "S14: No distinct open job roles with specific titles and locations are listed in the document."
+  ]
+}

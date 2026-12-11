@@ -1,0 +1,264 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Ackerman Engineering Ltd \u2014 research summary\n\n- **Identity:** The supplied domain is the official site of Ackerman Engineering Ltd, a Bridport-based subcontract precision sheet-metal fabricator. Companies House identifies **ACKERMAN ENGINEERING LIMITED**, company number **01263820**, as active, with its registered office at Corbin Way, Gore Cross Business Park, Bridport. The company\u2019s history page traces its origins in Bridport to 1885.\n- **Headcount:** The extracted LinkedIn company page lists the company size as **11\u201350 employees** (a range). It also reports **7 \u201cEmployees Now\u201d**; that is a LinkedIn member count, not an official headcount. The two figures are not directly comparable.\n- **Locations and operations:** The company describes purpose-built, freehold premises in Dorset, with a 1,600 m\u00b2 production area and secure yard. It says it serves customers throughout the UK and beyond. Evidence found points to one main Bridport site; no additional offices were established.\n- **Business model and travel:** Its work is end-to-end sheet-metal fabrication, including CAD/CAM, laser cutting, fabrication and finishing. The available evidence emphasizes production at its own facility and customer partnerships. I found no extracted job posting or other evidence establishing routine employee travel, field work or client-site work.\n- **Growth and complexity:** Company history and capacity material describe reinvestment, new premises built in 2006, and land for possible same-site expansion. The search did not establish current hiring scale, recent funding, multiple countries of operation or multiple legal entities. No job posting was verified.\n\n**Gaps and caveats:** LinkedIn extraction succeeded, but the search did not surface a verified job posting or recent independent evidence of expansion or hiring. The company\u2019s UK-and-beyond customer reach does not by itself establish overseas offices or travel requirements. No material identity doubt surfaced; similarly named US companies are distinct.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://ackermanengineering.co.uk",
+      "status": "ok",
+      "urls": 17
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1392
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/news",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1120
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/about-us",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1443
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 597
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/ackerman-engineering-limited",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://uk.linkedin.com/company/ackerman-engineering-limited",
+        "https://www.linkedin.com/company/ackerman-engineering-inc-",
+        "https://www.datanyze.com/companies/ackerman-engineering/352522795"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:ackermanengineering.co.uk Ackerman Engineering locations office projects site work careers engineer travel",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/accreditations",
+        "https://ackermanengineering.co.uk/capacity",
+        "https://ackermanengineering.co.uk/company-history",
+        "https://ackermanengineering.co.uk/our-services",
+        "https://ackermanengineering.co.uk/about-us"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd jobs engineer field service client sites UK",
+      "status": "ok",
+      "urls": [
+        "https://www.ackerman-eng.com",
+        "https://ackermanengineering.co.uk/about-us",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://open.endole.co.uk/insight/brand/365460-ackerman-engineering-ltd",
+        "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd expansion hiring funding news",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/celebrating-our-history",
+        "https://ackermanengineering.co.uk/company-history",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://ackerman-eng.com",
+        "https://ackermanengineering.co.uk/covid-19-ackerman-are-open"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://companycheck.co.uk/company/01263820/ACKERMAN-ENGINEERING-LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd Companies House employees registered office",
+      "status": "ok",
+      "urls": [
+        "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820",
+        "https://open.endole.co.uk/insight/brand/365460-ackerman-engineering-ltd",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820/filing-history?page=3"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd careers jobs Greenhouse Lever Workable",
+      "status": "ok",
+      "urls": [
+        "https://aeiconsulting.com/careers",
+        "https://ackermanengineering.co.uk/about-us",
+        "https://ackermanengineering.co.uk",
+        "https://www.ackerman-eng.com",
+        "https://bebee.com/gb/companies/ackerman-engineering-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd offices locations engineering",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/ackerman-engineering-limited",
+        "https://uk.linkedin.com/company/ackerman-engineering-limited",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://open.endole.co.uk/insight/brand/365460-ackerman-engineering-ltd",
+        "https://www.linkedin.com/company/ackerman-engineering-inc-"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd company size employees",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/ackerman-engineering-limited",
+        "https://www.linkedin.com/company/ackerman-engineering-limited",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://www.zoominfo.com/c/ackerman-engineering-ltd/459884",
+        "https://www.zoominfo.com/c/ackerman-engineering-inc/352522795"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/ackerman-engineering-limited",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1529
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/capacity",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4694
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/company-history",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2469
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/our-services",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 909
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/celebrating-our-history",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2070
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 750
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01263820/filing-history?page=3",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2115
+    },
+    {
+      "tool": "search",
+      "query": "site:ackermanengineering.co.uk \"vacancies\" Ackerman Engineering engineer",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+        "https://ackermanengineering.co.uk",
+        "https://ackermanengineering.co.uk/about-us",
+        "https://ackermanengineering.co.uk/company-history",
+        "https://ackermanengineering.co.uk/celebrating-our-history"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/accreditations",
+        "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+        "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.indeed.com/q-field-service-mechanical-engineer-jobs.html",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8350
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/accreditations",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2875
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1717
+    }
+  ]
+}

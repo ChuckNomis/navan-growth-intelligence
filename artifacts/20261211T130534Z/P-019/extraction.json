@@ -1,0 +1,18 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E10: value 2015-2015 year is not written in the excerpt; dropped",
+    "E17: value 20-20 USD is not written in the excerpt; dropped",
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "E22: the excerpt does not name the headcount fact; value dropped",
+    "E28: value 2015-2015 year is not written in the excerpt; dropped",
+    "E41: value 43-46 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S5: The document gives a company-size range of 51\u2013200 employees and separately reports 101 associated LinkedIn members; these are different measures and are not necessarily contradictory.",
+    "S5: The document lists one London location while also describing a factory in Chelmsford; the listed location count may not represent all company sites.",
+    "S7: The supplied document is a Crusoe job posting, while the supplied company is CloudNC and the official-site text describes CloudNC's CAM Assist product. The document therefore does not establish facts about CloudNC.",
+    "S9: The supplied document concerns NC Software Solutions (NCSS) and its NCTransform product, whereas the official-site text concerns CloudNC and CAM Assist. Because the document is off-domain and describes a different company/product, all observations are scoped unknown."
+  ]
+}

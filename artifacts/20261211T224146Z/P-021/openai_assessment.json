@@ -1,0 +1,126 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T224758Z",
+  "evidence_bundle_sha256": "62fcd58ebe6e71481dab1e95df051abc91af8d6abbecb2daf7433767f436353d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $620,000, but no direct, scoped, current evidence of annual travel spend or booking volume validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Examples describe employee project commutes and rotations, not company-wide booking frequency or a quantified run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E69",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The workforce increase is a current forward plan; the revenue-growth item is scoped to a group and does not establish rapid growth across the company."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E9",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E85"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence supports operations across multiple countries and infrastructure delivery, but does not enumerate legal entities or travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E43",
+        "E44",
+        "E45",
+        "E69",
+        "E9",
+        "E28",
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Material evidence for travel spend and intensity at company-wide booking level is absent; multiple operating dimensions are supported, but not all are direct or current."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E43",
+        "E44",
+        "E45",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel-intensive project work and planned workforce growth could imply needs different from baseline, but no direct booking-spend evidence establishes a tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E79",
+        "E17",
+        "E18",
+        "E27",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures vary, but comparable company headcounts are treated as known minimums under the rubric, not contradictions; no direct annual booking values conflict."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 23397,
+    "output_tokens": 424,
+    "latency_ms": 3580,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

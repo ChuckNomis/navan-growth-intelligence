@@ -1,0 +1,15 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E2: value 2-2 countries is not written in the excerpt; dropped",
+    "E18: value 1-1 countries is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S4: The listing gives a salary range of \u00a335,000 to \u00a339,800 a year, while the job description specifies a \u00a335,000 annual basic salary plus a \u00a3400 monthly car allowance and fuel card.",
+    "S12: The page is a Workable search-results page listing jobs at other employers (including Beam AI, Degura GmbH, RevStar, and others), not Bionical Solutions. Its Germany search/location labels should not be attributed to Bionical Solutions.",
+    "S13: The job-board document is not on the supplied company domain, and the listed roles include payer sales, credentialing, billing, and AI positions; without official-site text, it is unclear whether these roles belong to Bionical Solutions or a different business."
+  ]
+}

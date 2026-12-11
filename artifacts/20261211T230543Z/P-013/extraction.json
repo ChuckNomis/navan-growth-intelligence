@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E12: value 50-62 GBP is not written in the excerpt; dropped",
+    "E13: value 15-15 USD is not written in the excerpt; dropped",
+    "E37: value 21-21 USD is not written in the excerpt; dropped",
+    "E43: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E49: value 1.5-2 x conventional plastic cost is not written in the excerpt; dropped",
+    "E51: value -20-120 \u00b0C is not written in the excerpt; dropped",
+    "E59: value 2019-2019 year is not written in the excerpt; dropped",
+    "E65: value 34-34 employees is not written in the excerpt; dropped",
+    "S1: the home page does not name Shellworks"
+  ],
+  "possible_conflicts": [
+    "S9: The document reports $21Mn raised to date and separately mentions $15 million in Series A funding; it does not clarify whether the Series A amount is included in the total."
+  ],
+  "missing_information": [
+    "S3: The supplied document is on a third-party careers domain, not shellworks.com; the company and role scope cannot be confirmed against the supplied official-site text.",
+    "S4: The page states 7 jobs and lists all 7 shown; no additional roles are indicated.",
+    "S4: The supplied document is on a domain marked as not the supplied company domain, and the official-site text does not establish that this job board is for the same business; company scope is unknown.",
+    "S5: The source is hosted on a third-party careers domain, and the supplied official-site text does not establish that this job listing is for the same Shellworks entity; scope is therefore unknown.",
+    "S5: The document does not state a numeric value for the number of products shipped.",
+    "S8: The incorporation date, accounts dates, and confirmation statement dates are shown as [phone] in the supplied document.",
+    "S8: The supplied document does not state employee headcount, hiring, staff travel, funding amount, spend, or annual travel booking value.",
+    "S10: No employee headcount is stated.",
+    "S10: No staff business travel, travel budget, or annual travel booking value is stated.",
+    "S12: The document does not state a numeric value for the number of parts produced; \u201ceight million\u201d is written out, so no numeric value is recorded.",
+    "S13: No headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated."
+  ]
+}

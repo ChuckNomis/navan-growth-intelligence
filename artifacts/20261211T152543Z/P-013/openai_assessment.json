@@ -1,0 +1,125 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261211T131936Z",
+  "evidence_bundle_sha256": "9cf9fedf9569398d1117abdb29d8bfd5359b9d412b1838175cbfb921fb8ca736",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $24,000, but no direct current evidence reports annual travel spend or booking volume; manufacturing/order volumes are not travel bookings."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 30% global travel requirement is stated for one role and does not quantify company-wide travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E20",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current openings exist, but the evidence does not establish growth hiring rather than replacement; the shipment-volume statement is undated as a trend for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple manufacturing countries indicate operational footprint, but legal-entity structure and specific onboarding requirements are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant evidence supports travel requirements and multi-country manufacturing footprint, but current annual travel spend and forward growth are not established; several sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence suggests travel and cross-border operational needs that may differ from the baseline, but does not quantify travel spend or establish that a different tier is warranted."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting lead and evidence values identified; there is no supplied employee estimate or direct annual GBV evidence to compare."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13217,
+    "output_tokens": 422,
+    "latency_ms": 3670,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

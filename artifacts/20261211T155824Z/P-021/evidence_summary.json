@@ -1,0 +1,1021 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "hiring",
+    "found": "The company plans to grow its UK workforce by 2,000 people over the next two years.",
+    "value": "2000 employees",
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "The company operates across the UK, US and beyond.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company delivers infrastructure projects, including energy, transport, defence and buildings.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company acquired Babcock\u2019s UK rail business.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company secured a contract with SSEN Transmission valued at approximately \u00a3400 million.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty operates in the infrastructure industry.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/about-us/public-policy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty describes its workplace behaviours and employee recognition program.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/careers/our-people",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company received 2,052 nominations for its Behaviour Champion Awards in 2025.",
+    "value": "2052 nominations",
+    "source_url": "https://www.balfourbeatty.com/careers/our-people",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Balfour Beatty plc, an international infrastructure group.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "The document states that Balfour Beatty has 27,000 employees.",
+    "value": "27000 employees",
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 27000 >= 150; the tier stays Tier 1 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "headcount",
+    "found": "The document lists 15,182 employees now.",
+    "value": "15182 employees",
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 15182 >= 150; the tier stays Tier 1 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The document lists London, United Kingdom as headquarters.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The document identifies the company as a public company in the construction industry.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "A recent post says the company raised \u00a31,000 for BuildForce Prog...",
+    "value": "1000 GBP",
+    "source_url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "travel",
+    "found": "Some roles at Balfour Beatty require travel; the page does not specify trip counts or destinations.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "footprint",
+    "found": "Balfour Beatty has hub offices in key locations across the country; the number and locations are not specified.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "growth",
+    "found": "Balfour Beatty states that its business is growing.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty is described as an international infrastructure group.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "headcount",
+    "found": "The Group has 26,000 employees.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "footprint",
+    "found": "The Group order book is reported for the United Kingdom.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "The Group order book is reported for Hong Kong.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "The Group order book is reported for the United States.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "growth",
+    "found": "400 new apprentices and graduates joined the Early Careers Festival in 2025.",
+    "value": "400 people",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "funding",
+    "found": "A US$746m contract was secured for Interstate 35 in Austin, Texas.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "spend",
+    "found": "The company announced a \u00a37.2 million investment in Microsoft 365 Copilot.",
+    "value": "7.2 GBP",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "growth",
+    "found": "The Group's order book is reported as \u00a322.7bn.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The company finances, develops, builds, maintains and operates infrastructure.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "growth",
+    "found": "The Group generated \u00a31.012bn in social value in the UK.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "growth",
+    "found": "Balfour Beatty Communities expanded its multifamily portfolio with the acquisition of River Pointe in Texas, comprising 300 units.",
+    "value": "300 units",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "growth",
+    "found": "70 US colleagues joined My Contribution\u2019s AI hackathon.",
+    "value": "70 people",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "growth",
+    "found": "The Group's revenue was \u00a310,767m.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "growth",
+    "found": "Underlying profit before tax was \u00a3291m.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "headcount",
+    "found": "7.4% of the UK workforce is in \u2018earn and learn\u2019 roles.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "spend",
+    "found": "The company returned \u00a3189 million to shareholders through buybacks and dividends in 2025.",
+    "value": "189 GBP",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "spend",
+    "found": "The company announced a c.\u00a3200 million share buyback programme for 2026.",
+    "value": "200 GBP",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "growth",
+    "found": "The total 2025 dividend for the year was 14 pence per share.",
+    "value": "14 pence per share",
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "travel",
+    "found": "The Group Chair visited a site at a mixed-use commercial development in Texas, US.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "travel",
+    "found": "The Group Chair visited Balfour Beatty Living Places\u2019 Buckinghamshire Highways depot in Aylesbury.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "The office locations page lists the UK as an office-location country.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com/contacts/office-locations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "footprint",
+    "found": "Balfour Beatty Investments has a Philadelphia office in Malvern, Pennsylvania, United States.",
+    "value": null,
+    "source_url": "https://balfourbeatty.com/contacts/office-locations/north-america",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty is described as an international infrastructure group.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "headcount",
+    "found": "The company reports 27,000 employees.",
+    "value": "27000 employees",
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 27000 >= 150; the tier stays Tier 1 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "growth",
+    "found": "The order book was \u00a319.5 billion in HY 2025, compared with \u00a318.4 billion in FY 2024.",
+    "value": "19.5 GBP billion",
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "growth",
+    "found": "The earnings-based businesses' profit from operations increased 7% to \u00a3108 million in the first half.",
+    "value": "108 GBP million",
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "growth",
+    "found": "Support Services profit from operations increased 35% to \u00a346 million.",
+    "value": "46 GBP million",
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "growth",
+    "found": "The company reports revenue of \u00a35,150 million for HY 2025.",
+    "value": "5150 GBP million",
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "business_model",
+    "found": "The company finances, develops, builds, maintains and operates infrastructure.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "travel",
+    "found": "An investor and analyst presentation is scheduled at Deutsche Numis in London at 09:00 GMT on 13 August 2025; the document does not state that company staff will attend.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "footprint",
+    "found": "The company reports working on a project in Hong Kong.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "identity",
+    "found": "The document is Balfour Beatty plc\u2019s Annual Report and Accounts 2025.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "headcount",
+    "found": "The Group reports 26,000 employees.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "business_model",
+    "found": "Balfour Beatty finances, develops, builds, maintains and operates infrastructure.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "The Group reports revenue of \u00a310,767m.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "The Group reports underlying profit before tax of \u00a3291m.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "The Group order book is \u00a322.7bn.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "footprint",
+    "found": "The report identifies the United Kingdom, United States and Hong Kong in its geographic breakdown.",
+    "value": null,
+    "source_url": "https://ar25.balfourbeatty.com",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty Communities, LLC is a diversified real estate services company.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "growth",
+    "found": "Balfour Beatty Communities has more than 50,000 residential units.",
+    "value": "50000 units",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "growth",
+    "found": "Balfour Beatty Communities has $5.7 billion in real estate assets under management.",
+    "value": "5.7 USD",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "growth",
+    "found": "Balfour Beatty Communities has developed or renovated more than 29,000 units.",
+    "value": "29000 units",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "headcount",
+    "found": "Balfour Beatty Communities has more than 1,200 employees.",
+    "value": "1200 employees",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "footprint",
+    "found": "Balfour Beatty Communities provides management services in 30 states and D.C.",
+    "value": "30 states",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "support",
+    "found": "Balfour Beatty Communities\u2019 teams received more than 120 customer service awards in the military housing market in the past year.",
+    "value": "120 awards",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "Balfour Beatty Communities delivers development, design, financing, construction, renovation, property and facilities management services in multifamily, student and military housing.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "business_model",
+    "found": "Balfour Beatty Communities is a subsidiary of Balfour Beatty Investments, Inc.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "business_model",
+    "found": "Balfour Beatty Investments is part of Balfour Beatty plc.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "identity",
+    "found": "Balfour Beatty is described as an international infrastructure group.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "headcount",
+    "found": "Balfour Beatty reports 30,000 employees.",
+    "value": "30000 employees",
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 30000 >= 150; the tier stays Tier 1 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "business_model",
+    "found": "Balfour Beatty finances, develops, builds, and maintains complex infrastructure, including transportation, power and utility systems, and social and commercial buildings.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "footprint",
+    "found": "Balfour Beatty identifies the UK, US, and South East Asia as its main geographies.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "other",
+    "found": "Balfour Beatty's A21 project includes a new flyover and highway upgrade works between Tonbridge and Pembury in Kent.",
+    "value": null,
+    "source_url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "identity",
+    "found": "The home page of balfourbeatty.com names Balfour Beatty (code check, no model).",
+    "value": null,
+    "source_url": "https://balfourbeatty.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

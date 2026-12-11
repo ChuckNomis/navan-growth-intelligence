@@ -1,0 +1,113 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-callosum.com-20261211T131018Z",
+  "evidence_bundle_sha256": "bd846883ccbe997fc12fb7768bbd29796efd6e6fe28b3043aa30ffaa725e9a8c",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000, but there is no direct, current evidence of annual travel spend or booking volume to validate or replace it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E55",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "London-centered office roles and non-remote postings do not establish business travel frequency; the bundle marks travel evidence missing."
+      ]
+    },
+    "growth": {
+      "label": "stable",
+      "evidence_ids": [
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The current role count is flat over 12 weeks, despite openings and closures; this supports no material change in hiring footprint, not a broader size or market trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E57",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK sponsorship and London role location provide limited operational context, but do not establish the number of legal entities, countries of operation, or support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E52",
+        "E54",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and recent hiring/footprint information are available, but direct travel-spend, travel-intensity, and support-complexity evidence is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E54",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring activity and sponsorship suggest possible operational needs beyond the $42,000 baseline, but neither establishes travel spend or a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E5",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The differing headcounts (38 and 28) are both company-scoped and are not contradictions under the rubric; no travel-spend evidence is present to compare with the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8283,
+    "output_tokens": 409,
+    "latency_ms": 4284,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

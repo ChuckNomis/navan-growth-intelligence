@@ -1,0 +1,35 @@
+{
+  "decision_id": "decision-lead-P-003-v1",
+  "version": 1,
+  "event_id": "lead-P-003",
+  "company_id": "basecamp-research.com",
+  "baseline_tier": 2,
+  "prior_approved_tier": null,
+  "recommended_tier": 2,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "onboarding_assist",
+  "misalignment_risk": "unlikely",
+  "supporting_evidence_ids": [],
+  "uncertainties": [
+    "The employee count is unknown."
+  ],
+  "reason_codes": [
+    "MISSING_HEADCOUNT"
+  ],
+  "rule_ids": [
+    "R10_BASELINE_SUPPORTED"
+  ],
+  "provisional": false,
+  "review_triggers": [
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.4",
+  "decided_at": "2026-12-11T12:27:52Z",
+  "last_tier_change_at": null
+}

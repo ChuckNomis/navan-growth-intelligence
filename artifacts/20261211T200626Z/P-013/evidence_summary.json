@@ -1,0 +1,906 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "business_model",
+    "found": "Shellworks describes VIVOMER as a biomaterial made through natural fermentation using plant waste and offers it as an alternative to plastic packaging.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "The company reports having shipped over 8 million parts.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "The company reports replacing over 8 million products.",
+    "value": "8000000 products",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "The company reports diverting 240 tonnes of plastic.",
+    "value": "240 tonnes",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "footprint",
+    "found": "The company reports manufacturing sites in the UK, the EU and the US.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "VIVOMER is described as stable on retail shelves for more than 3 years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The company reports stability tests with over 400 formulations.",
+    "value": "400 formulations",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "hiring",
+    "found": "Open role: Product Validation Engineer in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "hiring",
+    "found": "Open role: Process Engineer in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "hiring",
+    "found": "Open role: Manufacturing Design Engineer in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "hiring",
+    "found": "Open role: NPI Engineer, Injection Moulding in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior NPI Engineer, Injection Moulding in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "hiring",
+    "found": "Open role: Operations - New Product Launches in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "hiring",
+    "found": "Open role: Technical Commercial Manager in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies a London location for Shellworks.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "hiring",
+    "found": "Marketing & Communications Associate role in London, UK; the listing says it is no longer accepting applications.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies a role location in the United Kingdom.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "spend",
+    "found": "The role lists annual compensation of GBP 34,000\u201340,000 plus equity.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "spend",
+    "found": "The role description states annual pay of \u00a334,000\u201340,000.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "funding",
+    "found": "Shellworks says it raised a 6.2 million seed round.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "growth",
+    "found": "Shellworks says it shipped its first 100,000 units in 2022.",
+    "value": "100000 units",
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "travel",
+    "found": "The role includes identifying events that leadership and the commercial team should attend; this describes staff event attendance, without a stated trip count.",
+    "value": null,
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The role is described as four days in the office and one day working from home.",
+    "value": "4 days",
+    "source_url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/52966155-marketing-communications-associate",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "identity",
+    "found": "The document identifies the registered company as SHELLWORKS GROUP LTD, company number 12131588; the supplied official-site text describes Shellworks\u2019 VIVOMER product, so the relationship between the registered company and the supplied-domain business is not established by this document.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company status as Active.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in London, England.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "The document lists four SIC business activities: manufacture of other plastic products; manufacture of other special-purpose machinery; engineering design activities for industrial process and production; and other research and experimental development on natural sciences and engineering.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "other",
+    "found": "The register reports one registered charge, outstanding.",
+    "value": "1 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 22 October 2026, filed 27 October 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists total exemption full accounts made up to 31 December 2025, filed 16 July 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a statement of capital following an allotment of shares on 29 December 2025, filed 4 January 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 22 October 2025, filed 28 October 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists total exemption full accounts made up to 31 December 2024, filed 25 July 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 22 October 2024, filed 5 November 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists total exemption full accounts made up to 31 December 2023, filed 3 September 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists registration of charge 121315880001, created on 19 April 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records a change of details for Shellworks Inc as a person with significant control on 20 October 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 22 October 2023, filed 5 November 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records a change of director details for Ms Insiya Turab Jafferjee on 20 October 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records a statement of capital following an allotment of shares on 27 March 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records a registered office address change on 13 October 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists total exemption full accounts made up to 31 December 2022, filed 24 August 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 22 October 2022, filed 31 October 2022.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records notification of Shellworks Inc as a person with significant control on 29 September 2022.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists total exemption full accounts made up to 31 December 2021, filed 3 May 2022.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records cessation of Edward Thomas Jones as a person with significant control on 23 January 2022.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records termination of Edward Thomas Jones's appointment as a director on 22 October 2021.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588/filing-history",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "funding",
+    "found": "Shellworks raised $15 million in Series A funding.",
+    "value": "15 USD",
+    "source_url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "other",
+    "found": "Shellworks says Vivomer has been proven to match the cost of conventional materials despite operating at approximately 5 million units.",
+    "value": "5 million units",
+    "source_url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "other",
+    "found": "Shellworks says it spent six years developing, testing and scaling Vivomer.",
+    "value": null,
+    "source_url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "footprint",
+    "found": "The company is building a global production network with facilities in the UK, Europe, and the US.",
+    "value": null,
+    "source_url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "The company stated its compostable solutions had replaced over 90 tonnes of conventional plastic so far.",
+    "value": "90 tonnes",
+    "source_url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "hiring",
+    "found": "Shellworks has an open Manufacturing Design Engineer role in London, N4.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "footprint",
+    "found": "The role is located in London, N4, indicating a Shellworks footprint in the United Kingdom.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "spend",
+    "found": "The role advertises an annual salary range of \u00a340,000\u2013\u00a350,000.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "other",
+    "found": "The role is described as requiring four days in the office and one day from home.",
+    "value": "4 days in office per week",
+    "source_url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "The role description says the candidate has over 3\u20135 years of relevant experience.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "hiring",
+    "found": "Open Process Engineer role in London, N4.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "footprint",
+    "found": "A role is located in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "spend",
+    "found": "The role advertises an annual salary range of \u00a340,000\u2013\u00a350,000.",
+    "value": "40000-50000 GBP",
+    "source_url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "travel",
+    "found": "The role requires motivation to travel domestically and internationally to work directly with partners.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "other",
+    "found": "The company says it has shipped millions of products.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "Shellworks invites enquiries about its VIVOMER product and offers catalogue and custom products.",
+    "value": null,
+    "source_url": "https://shellworks.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

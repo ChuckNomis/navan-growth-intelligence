@@ -1,0 +1,39 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E1: value 1-1 GBP is not written in the excerpt; dropped",
+    "E11: value 1-1 offices is not written in the excerpt; dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S5: the page does not name Ashley Engineering (Accrington) LLP; scope set to unknown",
+    "E19: value 1000000-1000000 GBP is not written in the excerpt; dropped",
+    "E25: value 1000000-1000000 GBP is not written in the excerpt; dropped",
+    "S10: no valid ExtractionResult (limit_turns)",
+    "E35: value 145-208 GBP is not written in the excerpt; dropped",
+    "E40: value 2-2 meetings is not written in the excerpt; dropped",
+    "E42: value 100-100 USD is not written in the excerpt; dropped",
+    "E43: value 250-250 USD is not written in the excerpt; dropped",
+    "E44: value 200000-325000 unspecified currency is not written in the excerpt; dropped",
+    "E46: value 220000-305000 USD is not written in the excerpt; dropped",
+    "E53: value 1-1 offices is not written in the excerpt; dropped",
+    "E54: value 1-1 gatherings is not written in the excerpt; dropped",
+    "S3: the home page does not name Ashley Engineering (Accrington) LLP"
+  ],
+  "possible_conflicts": [
+    "S12: The job posting describes Ashby, a talent-acquisition software company, while the official-site text describes Ashley Engineering (Accrington) LLP as a Lancashire manufacturing business. Therefore all observations from this off-domain document have unknown scope.",
+    "S14: The retrieved document describes Ashby, a talent-team software company, while the official-site text describes Ashley Engineering as a Lancashire manufacturing business."
+  ],
+  "missing_information": [
+    "S1: The document does not state whether \u00a31m is a budget, investment, or another type of amount.",
+    "S1: The document does not provide details of the acquisition or expansion.",
+    "S3: No employee headcount, hiring information, business travel, travel spend, or annual travel booking value is stated.",
+    "S7: Incorporation date and accounts/confirmation-statement dates are redacted as [phone].",
+    "S11: The document is on a domain other than the supplied company domain and describes tem, an energy transaction technology company, rather than Ashley Engineering; the role and company facts therefore have unknown scope.",
+    "S12: The supplied document is an Ashby job posting, not a page on ashleyengineering.co.uk; it describes Ashby rather than Ashley Engineering (Accrington) LLP, so company-specific facts for the named company are not established.",
+    "S12: The posting contains one distinct open role.",
+    "S13: The supplied job-board document describes Oscilar, not Ashley Engineering (Accrington) LLP; no facts about Ashley Engineering are established by this document.",
+    "S13: The compensation excerpt does not state a pay period, so it cannot be classified as an annual salary figure.",
+    "S14: The page lists 75 open positions; only the first 12 distinct roles are included, as required by the extraction limit.",
+    "S14: The retrieved page is for Ashby (jobs.ashbyhq.com), not the supplied company/domain; its facts cannot be attributed to Ashley Engineering (Accrington) LLP."
+  ]
+}

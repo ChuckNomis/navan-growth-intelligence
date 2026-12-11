@@ -1,0 +1,128 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T160900Z",
+  "evidence_bundle_sha256": "9d7e1a669360a41ff2abe55cba85fb4bd3c129a0e09b04d9a4fb95b72c39e38d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two conference appearances are occasional signals and do not establish current travel run rate; dates/publication freshness are unclear."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E10",
+        "E11",
+        "E22",
+        "E23",
+        "E49"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two distinct roles are open, but evidence does not establish growth hiring or a trajectory; other growth statements lack usable dates."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E19",
+        "E24",
+        "E28",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates a London/UK presence but does not establish full operational footprint, entity complexity, or travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E10",
+        "E11",
+        "E19",
+        "E22",
+        "E23",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E50",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and there are relevant signals, but no direct current annual booking/spend evidence; several sources have unknown publication freshness and travel/support evidence is incomplete."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E10",
+        "E11",
+        "E22",
+        "E23",
+        "E27",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Signals are insufficient to determine whether baseline tier mismatches likely travel spend, growth, or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The employee estimate of 155 differs from the company-page Employees Now count of 79; per rubric this is a correction, not a contradiction. No entered GBV is contradicted by direct spend evidence."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13591,
+    "output_tokens": 406,
+    "latency_ms": 4969,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

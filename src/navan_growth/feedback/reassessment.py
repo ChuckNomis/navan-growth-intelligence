@@ -142,6 +142,7 @@ def reassess(
                 misalignment_risk=risk,
                 reason_codes=list(dict.fromkeys(prior.reason_codes + codes)),
                 rule_ids=rule_ids,
+                rule_evidence={},  # ADR-021: the initial rules no longer matched; a revision records no per-rule items.
                 previous_decision_id=prior.decision_id,
                 policy_version=POLICY_VERSION,
                 decided_at=revised_at,

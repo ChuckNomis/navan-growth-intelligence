@@ -1,0 +1,110 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-creiform.com-20261211T204638Z",
+  "evidence_bundle_sha256": "96a9d84288a99c3b3d1814bb3e8791143887d9d6aba30743a65ba68975707896",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $8,500, but no direct current evidence of travel spend or booking volume is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E26",
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence indicates one local exhibition, not a recurring travel run rate; no evidence establishes current frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion, reduction, or stability within the relevant period."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E14",
+        "E23",
+        "E34"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Primary evidence suggests a small, single-location UK business, but does not explicitly establish the full operating or legal-entity footprint."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E23",
+        "E33"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and basic operating context are well supported, but evidence does not directly establish current travel spend, travel intensity, or growth trajectory."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The available evidence is insufficient to assess whether the baseline tier matches likely travel spend or needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E13",
+        "E14",
+        "E23",
+        "E33"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11439,
+    "output_tokens": 328,
+    "latency_ms": 2650,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

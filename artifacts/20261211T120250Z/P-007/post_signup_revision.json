@@ -1,0 +1,64 @@
+{
+  "revision_id": "revision-decision-lead-P-007-v1-v2",
+  "previous_decision_id": "decision-lead-P-007-v1",
+  "previous_version": 1,
+  "post_signup_event_id": "post-signup-P-007",
+  "action": "confirm",
+  "new_decision": {
+    "decision_id": "decision-lead-P-007-v1",
+    "version": 2,
+    "event_id": "post-signup-P-007",
+    "company_id": "imubiosciences.com",
+    "baseline_tier": 2,
+    "prior_approved_tier": 2,
+    "recommended_tier": 2,
+    "potential_tier": 1,
+    "tier_action": "keep",
+    "follow_up_priority": "medium",
+    "follow_up_action": "sales_qualification",
+    "misalignment_risk": "possible",
+    "supporting_evidence_ids": [
+      "E27"
+    ],
+    "uncertainties": [
+      "The tier depends on one value within the near band above its threshold."
+    ],
+    "reason_codes": [
+      "EMPLOYEE_CRITERION_ONLY",
+      "NEAR_THRESHOLD_ABOVE",
+      "ADOPTION_GROWTH"
+    ],
+    "rule_ids": [
+      "P05_ADOPTION_GROWTH"
+    ],
+    "provisional": false,
+    "review_triggers": [
+      "A verified annual GBV of 500000 USD or more"
+    ],
+    "needs_human_approval": false,
+    "previous_decision_id": "decision-lead-P-007-v1",
+    "authoritative_provider": "openai",
+    "status": "ok",
+    "policy_version": "1.4",
+    "decided_at": "2027-01-10T12:02:50Z",
+    "last_tier_change_at": null
+  },
+  "changed_fields": [
+    "potential_tier",
+    "follow_up_priority",
+    "follow_up_action"
+  ],
+  "follow_up_changed": true,
+  "reason_codes": [
+    "ADOPTION_GROWTH"
+  ],
+  "rule_ids": [
+    "P05_ADOPTION_GROWTH"
+  ],
+  "new_evidence_ids": [
+    "post-signup-P-007"
+  ],
+  "next_review_at": "2027-02-09T12:02:50Z",
+  "policy_version": "1.4",
+  "revised_at": "2027-01-10T12:02:50Z"
+}

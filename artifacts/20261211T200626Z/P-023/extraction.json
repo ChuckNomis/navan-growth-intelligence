@@ -1,0 +1,35 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E11: value 1-1 countries is not written in the excerpt; dropped",
+    "E15: value 1-1 countries is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E18: value 5000-5000 employees is not written in the excerpt; dropped",
+    "E20: value 1-1 countries is not written in the excerpt; dropped",
+    "E27: value 600-600 GBP million is not written in the excerpt; dropped",
+    "E40: value 6-6 countries is not written in the excerpt; dropped",
+    "E42: value 5-5 data centres is not written in the excerpt; dropped",
+    "E44: value 3-3 years is not written in the excerpt; dropped",
+    "E45: value 8-8 months is not written in the excerpt; dropped",
+    "E47: value 8-8 offices is not written in the excerpt; dropped",
+    "E57: value 600-600 GBP million is not written in the excerpt; dropped",
+    "S1: the home page does not name Dalkia Facilities"
+  ],
+  "possible_conflicts": [
+    "S5: The description states a +5,000-strong team, while the page's Employees section reports 1,316; these figures may use different definitions or refer to different populations."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, travel activity, travel spend, or annual travel booking value is stated.",
+    "S2: The page's displayed figures for employees across the group, revenues, and offices are blank; no numeric values are provided.",
+    "S5: The document does not establish whether the LinkedIn page describes the company at dalkia.co.uk or a different Dalkia entity; scope is therefore unknown.",
+    "S5: The document does not state a numeric value for the headquarters footprint beyond the listed location.",
+    "S8: The campaign mentions a wide range of apprenticeship opportunities but provides no distinct open role titles or locations in the supplied document.",
+    "S8: The recruitment closing date is stated as 30th April, but no year is specified in that sentence.",
+    "S10: The document does not state a Dalkia Facilities-specific employee count, hiring roles, offices, business travel, travel spend, or annual travel booking value.",
+    "S12: The document says approximately 1,000 employees but does not state an exact numeric headcount; the value is therefore left empty.",
+    "S12: The order-book increase is stated as \u201cover \u00a3200m,\u201d not as a precise numeric amount.",
+    "S14: The job page does not explicitly state whether the Senior Electrical Project Engineer vacancy is currently open or closed.",
+    "S14: The page does not provide a numeric value for the number of employees beyond the stated 5,000+ threshold."
+  ]
+}

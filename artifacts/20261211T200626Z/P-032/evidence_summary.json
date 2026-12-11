@@ -1,0 +1,576 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Castlebroom Engineering is a family-owned business trading since 1985.",
+    "value": "1985 year",
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company provides precision machining, including large-capacity milling and turning, small-batch machined parts, prototype engineering, and custom machined parts.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company supplies industries including motor vehicle, construction, printing, and food, and provides subcontract machining and breakdown-parts repairs to clients across the UK.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company is described as a family-owned business trading since 1985.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "The company is categorized in industrial machinery manufacturing.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The document lists the company type as public company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The listed headquarters location is Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "headcount",
+    "found": "The document lists 2 employees.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "The document lists industrial, manufacturing, and test and measurement as keywords.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "Companies House identifies the company as CASTLEBROOM ENGINEERING LIMITED, company number 01877409.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The registered office is in Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is manufacture of other fabricated metal products n.e.c.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "official_filing",
+    "found": "The register lists 11 registered charges: 1 outstanding, 0 part satisfied, and 10 satisfied.",
+    "value": "11 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "Castlebroom Engineering provides precision engineering services and parts, using large-capacity milling, turning, and CNC machinery to support customers across UK precision engineering.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "other",
+    "found": "The company lists a Haas VF8 vertical machining centre with X, Y, and Z axis capacities of 1626 mm, 1016 mm, and 762 mm, respectively.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "other",
+    "found": "The company lists a Doosan DNM 6700 with 4th axis and X, Y, and Z axis capacities of 1300 mm, 670 mm, and 625 mm, respectively.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "other",
+    "found": "The company lists a Doosan Puma 4100L Series with a 15-inch chuck, maximum diameter of 560 mm, and maximum length of 2028 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "The company lists a Haas VF2 vertical machining centre with X, Y, and Z axis capacities of 762 mm, 406 mm, and 508 mm, respectively.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "other",
+    "found": "The company lists a Haas VF4 vertical machining centre with X, Y, and Z axis capacities of 1270 mm, 508 mm, and 635 mm, respectively.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The company lists a Haas ST30 with live tooling, a 10-inch chuck, maximum diameter of 350 mm, and maximum length of 450 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The company lists a Doosan Lynx 2100L Series with an 8-inch chuck, maximum diameter of 300 mm, and maximum length of 510 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "The company lists additional precision engineering equipment, including a 36-inch table diameter Lumsden plough grinder, heavy-duty Cincinnati manual milling machines, radial drill, CNC-controlled bandsaw, cylindrical grinder, manual turret milling machine, and manual lathes.",
+    "value": "36 inches",
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a total exemption full accounts filing made up to 30 September 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a registration of charge created on 14 April 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 23 October 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists an appointment of a director on 19 October 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Ape10 careers page advertises an unspecified full-time position; no role title or location is stated.",
+    "value": null,
+    "source_url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "The page describes a manufacturer serving aerospace, military, automation, and semiconductor industries, which does not match the supplied official-site description of Castlebroom Engineering's precision machining business.",
+    "value": null,
+    "source_url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "identity",
+    "found": "The document describes BRPH, an architecture, engineering, and construction company, not Castlebroom Engineering Limited; entity scope is unknown.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Senior Mechanical Engineer role is listed; the document does not state a location for the role.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "spend",
+    "found": "The listed salary range for the role is USD 109,000\u2013170,200; period is not stated.",
+    "value": "109000-170200 USD",
+    "source_url": "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "An open Project Engineer role is listed for a full-time client-site position in Rosemount, Minnesota.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "spend",
+    "found": "The Project Engineer role lists an annual pay range of USD 90,000 to USD 125,000.",
+    "value": "90000-125000 USD",
+    "source_url": "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "The document describes BBPOS Limited, a payment-device business, rather than Castlebroom Engineering Limited; entity scope is unknown.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "Mechanical Engineer role is presented as an opportunity at BBPOS; the excerpt does not state a location or explicitly confirm the role is open.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "business_model",
+    "found": "BBPOS manufactures and supplies mobile and smart point-of-sale hardware and related software and infrastructure.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "other",
+    "found": "BBPOS is described as part of Stripe\u2019s Terminal business following an acquisition in March 2022.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "identity",
+    "found": "The home page of castlebroom.co.uk names Castlebroom Engineering Limited (code check, no model).",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

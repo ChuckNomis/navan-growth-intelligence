@@ -1,0 +1,113 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261211T202121Z",
+  "evidence_bundle_sha256": "0898600dfaaf0d60885c9b2d7faaa7a2fdc44bbb38b22c70bb7f6f56dcd57fb9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $24,000; no direct, current booking or travel-spend evidence supports changing its band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes frequency or run-rate of business travel; manufacturing sites and hiring location do not establish travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring page lists several roles but has unknown freshness and no observed_open_on dates, so current growth-hiring criteria cannot be verified.",
+        "Company-reported shipped/replaced product totals are undated cumulative figures, not dated growth evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E5"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company reports manufacturing sites in UK, EU and US; exact legal-entity structure and operational travel needs are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant entity-level footprint and hiring evidence exists, but freshness is unknown and direct evidence on travel spend, travel frequency, and support requirements is absent.",
+        "Lead entity match is uncertain."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence does not establish whether the baseline tier matches likely travel spend or support needs; identity is uncertain and travel evidence is insufficient."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No lead-versus-evidence conflict is identified, but entity match is uncertain and evidence does not permit a robust contradiction check."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 10684,
+    "output_tokens": 403,
+    "latency_ms": 4452,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

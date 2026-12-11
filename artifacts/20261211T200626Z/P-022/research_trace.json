@@ -1,0 +1,325 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Research summary \u2014 Ageas Retail (`ageas.co.uk`)\n\n- **Identity and scope:** The supplied domain is Ageas UK\u2019s official site. The official site\u2019s About page describes Ageas UK as part of the international Ageas group; a company-information result identifies the UK legal entity as **Ageas Retail Limited**. I have kept the findings focused on the UK business, not the wider group. [Official site, S1 and S12]\n- **Business model:** Ageas is an insurer. Its UK business is described on LinkedIn as one of the UK\u2019s largest car and home insurers. The official site describes the group\u2019s purpose as providing insurance and peace of mind. [S5, S12]\n- **Headcount:** The extracted LinkedIn company page did not provide a usable employee-size range or member count. A third-party directory gives a broad **1,001\u20135,000** range for Ageas UK, but this is not an official headcount and may cover a broader UK entity scope. Treat the company\u2019s precise headcount as unconfirmed.\n- **Offices and locations:** Ageas says its people are based across the UK, with flexible \u201cSmart Working\u201d; its head office is in **Eastleigh, Hampshire**. Its careers page also lists office locations including Bournemouth. [S2]\n- **Travel requirements:** A careers search surfaced a **Buildings Consultant** role in Eastleigh under Claims, but the job page could not be extracted. I found no extracted evidence establishing routine travel to customer sites or other direct travel requirements. The available evidence is insufficient to characterize travel intensity.\n- **Growth and change:** Ageas announced that it had completed the acquisition of esure and begun integration in September 2025, with a stated focus on transition and growth. This is a significant change that may increase operational complexity. [S6] Ageas also said in 2022 that it sold its Commercial lines business to focus on intermediated Personal lines. [S8]\n- **Onboarding/support complexity:** The evidence points to a UK insurance operation within an international group, with UK-wide staff and a recent integration of esure. It does not establish the number of countries or legal entities relevant to a travel program.\n\n**Gaps and caveats:** The LinkedIn page was extracted, but it did not yield a usable size range. The job-posting pages I found failed extraction, so their snippets are not treated as evidence. I did not verify current hiring volume, detailed travel expectations, or the relevant legal-entity and country structure. No material identity doubt surfaced, though some third-party headcount information may refer to a broader Ageas UK scope than Ageas Retail Limited.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://ageas.co.uk",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://ageas.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2703
+    },
+    {
+      "tool": "search",
+      "query": "Ageas Retail jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/ag1/jobs/5444448008",
+        "https://job-boards.greenhouse.io/ag1/jobs/5230733008",
+        "https://job-boards.greenhouse.io/ag1/jobs/5409709008",
+        "https://jobs.lever.co/ltjgroup/f0d67dc3-38d7-401c-b6f1-569402fcfbc9",
+        "https://jobs.ashbyhq.com/M-KOPA/9fb2f88f-2f49-4a63-850f-94b2db35099d"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:ageas.co.uk Ageas Retail careers jobs locations offices UK field travel client site",
+      "status": "ok",
+      "urls": [
+        "https://careers.ageas.co.uk/uk/en/our-offices",
+        "https://careers.ageas.co.uk/uk/en/search-results",
+        "https://careers.ageas.co.uk",
+        "https://www.ageas.co.uk/about-ageas/work-with-us",
+        "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.ageas.co.uk/uk/en/our-offices",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2692
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.ageas.co.uk/uk/en/search-results",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 627
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.ageas.co.uk/uk/en/c/underwriting-jobs",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1436
+    },
+    {
+      "tool": "search",
+      "query": "Ageas LinkedIn company page company size employees industry locations",
+      "status": "ok",
+      "urls": [
+        "https://ae.linkedin.com/company/ageas-re",
+        "https://www.tamtam.ai/c/ageas-uk",
+        "https://tavily.com/knowledge/company/P0ceGwO5iqSN",
+        "https://www.linkedin.com/company/ageas",
+        "https://www.linkedin.com/company/ageas-sa"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Ageas UK LinkedIn company page linkedin.com/company Ageas UK insurance",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/9UuYWhjFvpfl",
+        "https://uk.linkedin.com/company/ageasuk",
+        "https://fr.linkedin.com/company/ageasuk",
+        "https://www.tamtam.ai/c/ageas-uk",
+        "https://www.linkedin.com/company/ageas-insurance-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/ageasuk",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3634
+    },
+    {
+      "tool": "search",
+      "query": "site:ageas.co.uk Ageas Retail Limited annual report employees 2025 offices acquisition growth",
+      "status": "ok",
+      "urls": [
+        "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+        "https://www.ageas.co.uk/press-releases?page=5",
+        "https://www.ageas.co.uk/important-information/report-and-accounts",
+        "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+        "https://www.ageas.co.uk/globalassets/assets/important-information/ageas-services-uk-limited-annual-report--financial-statements-for-the-year-ended-31-december-2023.pdf"
+      ],
+      "published_dates": [
+        "Tue, 30 Sep 2025 00:00:00 GMT",
+        null,
+        null,
+        "Tue, 15 Feb 2022 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2709
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/important-information/report-and-accounts",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 545
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/press-releases/2022-press-releases/ageas-uk-doubles-down-on-personal-lines-through-commercial-lines-sale",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2007
+    },
+    {
+      "tool": "search",
+      "query": "site:careers.ageas.co.uk/uk/en/job Ageas UK job travel customer site field claims assessor travel",
+      "status": "ok",
+      "urls": [
+        "https://careers.ageas.co.uk/uk/en/job/req3718/Buildings-Consultant",
+        "https://careers.ageas.co.uk/uk/en/job/req3163/Senior-Strategic-Market-Pricing-Analyst",
+        "https://careers.ageas.co.uk/uk/en/job/req3305/Technical-Pricing-Manager",
+        "https://careers.ageas.co.uk/uk/en/job/req3297/IT-Degree-Apprenticeship",
+        "https://careers.ageas.co.uk/uk/en/job/req3241/Lead-Pricing-Analyst-Strategic"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.ageas.co.uk/uk/en/job/req3718/Buildings-Consultant",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.ageas.co.uk/uk/en/job/req3163/Senior-Strategic-Market-Pricing-Analyst",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Ageas UK annual report 2024 employees staff number Ageas Retail Limited employees",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/ageas/employees",
+        "https://tavily.com/knowledge/company/9UuYWhjFvpfl",
+        "https://leadiq.com/c/ageas-uk/5a1d7ef324000024005a18ad/employee-directory",
+        "https://finance.yahoo.com/news/ageas-publishes-2024-reports-154000617.html",
+        "https://www.unepfi.org/wordpress/wp-content/uploads/2025/05/Ageas-AR-ENG-24.pdf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Apr 2025 15:40:00 GMT",
+        "Sat, 15 Oct 2022 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:ageas.co.uk/press-releases Ageas UK office opening hiring expansion 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.ageas.co.uk/press-releases/2025/ageas-uk-unveils-executive-team-to-drive-integration-and-growth",
+        "https://www.ageas.co.uk/press-releases?page=5",
+        "https://www.ageas.co.uk/press-releases?page=7",
+        "https://www.ageas.co.uk/press-releases/2024-press-releases/ageas-top-employer-2024-uk",
+        "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-top-employer-2026"
+      ],
+      "published_dates": [
+        "Tue, 30 Sep 2025 00:00:00 GMT",
+        null,
+        null,
+        "Thu, 18 Jan 2024 00:00:00 GMT",
+        "Fri, 16 Jan 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/press-releases/2026-press-releases/ageas-uk-top-employer-2026",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2010
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/shawn-wen-51b7b958_polyai-will-be-the-platform-behind-ageas-activity-7531280547411693568-akyu",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Ageas UK insurance business model customers car home insurance 3 million official Ageas",
+      "status": "ok",
+      "urls": [
+        "https://www.tamtam.ai/c/ageas-uk",
+        "https://akta.pro/company-profiles/0006tmb/ageas",
+        "https://tavily.com/knowledge/company/9UuYWhjFvpfl",
+        "https://www.insurancebusinessmag.com/uk/companies/ageas/29704"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 24 Jul 2026 00:00:00 GMT",
+        null,
+        "Thu, 24 Mar 2016 04:38:52 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/about-ageas",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1898
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.ageas.co.uk/about-ageas/work-with-us",
+        "https://www.ageas.co.uk/press-releases?page=5"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/about-ageas/work-with-us",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1670
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ageas.co.uk/press-releases?page=5",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1520
+    }
+  ]
+}

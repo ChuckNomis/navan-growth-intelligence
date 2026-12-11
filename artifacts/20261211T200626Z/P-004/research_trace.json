@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## Callosum \u2014 callosum.com\n\n- **Identity and business:** The official site and LinkedIn page identify Callosum as an AI-infrastructure company building systems for heterogeneous chips and AI workloads. The UK Companies House record identifies the legal entity as **Callosum Technologies Ltd**, an active private limited company (company no. 16646869). This is distinct from similarly named companies, including \u201cCallosum Research.\u201d\n- **Size and location:** LinkedIn lists **11\u201350 employees** as its company-size range and London, UK as headquarters. Its extracted page also shows **38 LinkedIn members**; that is a member count, not an official headcount. The official job board lists an on-site Intelligent Systems Engineer role in London. Evidence found points to London as the operating location; no other office or country was confirmed.\n- **Business model and travel signals:** The company describes infrastructure for routing AI work across chips and models. The role evidence reviewed is London-based and on-site. I found no extracted evidence of field work, client-site visits, or travel requirements, so direct employee travel needs remain unclear.\n- **Growth and funding:** Callosum\u2019s official blog reports a **$100 million seed round**, led by Atomico with Plural, DCVC, and the UK Sovereign AI Fund, and separately describes the Sovereign AI Fund as its first investment in Callosum. The official site also references earlier **$10.25 million** funding. Its Ashby board includes several technical roles, suggesting hiring activity, though the extracted job pages provided little detail beyond one London on-site role.\n- **Onboarding and support complexity:** The evidence reviewed supports one UK legal entity and a London base. I found no confirmation of additional legal entities or operating countries.\n\n**Gaps and caveats:** No reliable exact employee headcount, additional office locations, role-country spread, or explicit travel requirements were established. The official terms page and Companies House record show different registered-office addresses, so the current registered-office address is unclear; both sources place the entity in London.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://callosum.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2444
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com/join-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1444
+    },
+    {
+      "tool": "search",
+      "query": "Callosum jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum/e33ede97-fee9-4c0a-8063-9944923fa36b",
+        "https://jobs.ashbyhq.com/callosum/f9bc6482-d71f-4b01-95d6-968195defafc",
+        "https://jobs.ashbyhq.com/callosum/6e58158e-c1d8-40e5-a077-03c97ef02e99",
+        "https://jobs.ashbyhq.com/callosum/71c6dcb8-4dda-4511-ab88-61523b8832fa",
+        "https://jobs.ashbyhq.com/callosum/e386b6dd-5cb6-4f54-a690-87f136f9c8e7"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "Callosum callosum.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://careers.atomico.com/companies/callosum-2",
+        "https://tavily.com/knowledge/company/F4hZvlWl8Cub",
+        "https://www.linkedin.com/company/callosum-research",
+        "https://graphiq.ai/dossier/callosum"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Tue, 08 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/callosumtechnologies",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 861
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/callosum Callosum jobs London engineer travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893/application",
+        "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+        "https://jobs.ashbyhq.com/callosum/13f515fd-21f6-4e5b-a0a8-a69407ef3262",
+        "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+        "https://jobs.ashbyhq.com/callosum/7cdca885-0571-4d1e-8c08-b5d2f6221182"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 08 Dec 2026 09:00:00 GMT",
+        "Sat, 21 Nov 2026 16:00:00 GMT",
+        "Tue, 16 Jun 2026 00:00:00 GMT",
+        "Mon, 23 Nov 2026 17:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893/application",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 802
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/13f515fd-21f6-4e5b-a0a8-a69407ef3262",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/7cdca885-0571-4d1e-8c08-b5d2f6221182",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.startup.eu/investments/callosum-10-3m-seed-04-2026",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies London funding seed 2025 office expansion hiring official",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://www.oneroadmap.io/funded-startups/callosum",
+        "https://www.todaysstartupnews.com/funding/callosum-100-million-seed-funding-atomico-uk-ai",
+        "https://techfundingnews.com/callosum-raises-100m-europe-largest-seed-round"
+      ],
+      "published_dates": [
+        "Thu, 15 Oct 2026 00:00:00 GMT",
+        null,
+        "Thu, 20 Aug 2026 11:26:16 GMT",
+        "Thu, 20 Aug 2026 08:53:09 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum $100 million seed official announcement Atomico Callosum 2025",
+      "status": "ok",
+      "urls": [
+        "https://theintelligent.co.uk/technology/2026/uk-ai-startup-callosum-raises-100-million-seed-round-sovereign-ai-fund-backing",
+        "https://www.under30ceo.com/seed-funding-callosum-atomico-round",
+        "https://justainews.com/companies/funding-news/atomico-leads-100m-seed-round-in-ai-startup-callosum",
+        "https://techfundingnews.com/callosum-raises-100m-europe-largest-seed-round",
+        "https://megadeal.blog/2026/08/23/uk-callosum-seed-100m"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 25 Aug 2026 17:13:38 GMT",
+        "Thu, 20 Aug 2026 13:31:41 GMT",
+        "Thu, 20 Aug 2026 08:53:09 GMT",
+        "Sat, 22 Aug 2026 17:05:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:callosum.com Callosum London office team hiring funding locations",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/blog/sov-ai-investment",
+        "https://www.callosum.com/blog/runtimewire-seed-funding",
+        "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+        "https://www.callosum.com/blog/techtimes-seed-funding",
+        "https://www.callosum.com/blog/tfn-seed-funding"
+      ],
+      "published_dates": [
+        "Sun, 26 Apr 2026 05:53:00 GMT",
+        null,
+        "Thu, 26 Feb 2026 08:55:00 GMT",
+        null,
+        "Thu, 20 Aug 2026 05:50:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/runtimewire-seed-funding",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 275
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/sov-ai-investment",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1883
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 368
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies Companies House registered office legal entity countries offices London",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/terms-of-service",
+        "https://find-and-update.company-information.service.gov.uk/company/16646869",
+        "https://www.identeco.co.uk/search/company/16646869/CALLOSUM_TECHNOLOGIES_LTD",
+        "https://open.endole.co.uk/insight/company/16646869-callosum-technologies-ltd",
+        "https://graphiq.ai/dossier/callosum"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        "Tue, 08 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16646869",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 699
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/terms-of-service",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2248
+    }
+  ]
+}

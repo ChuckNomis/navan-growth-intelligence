@@ -1,0 +1,37 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E7: value 0-2 minutes is not written in the excerpt; dropped",
+    "E8: value 60-80 percent is not written in the excerpt; dropped",
+    "E9: value 0-76 percent is not written in the excerpt; dropped",
+    "E18: value 151-151 employees is not written in the excerpt; dropped",
+    "E21: value 42-42 USD is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E41: value 4-4 employees is not written in the excerpt; dropped",
+    "E51: value 1-3 years is not written in the excerpt; dropped",
+    "E56: value 42-42 USD is not written in the excerpt; dropped",
+    "E65: value 2-4 years is not written in the excerpt; dropped",
+    "E73: value 2-4 years is not written in the excerpt; dropped",
+    "E76: value 42-42 USD is not written in the excerpt; dropped",
+    "E91: value 8-8 locations is not written in the excerpt; dropped",
+    "E97: value 8-8 locations is not written in the excerpt; dropped",
+    "E100: value 42-42 USD is not written in the excerpt; dropped",
+    "E106: value 1-1 months is not written in the excerpt; dropped",
+    "S14: no valid ExtractionResult (limit_turns)"
+  ],
+  "possible_conflicts": [
+    "S1: The page states a 99% on-time delivery rate and separately lists an on-time attempted rate of >99%; these are differently worded metrics.",
+    "S3: The timeline associates the $42m Series B and expansion into eight new UK cities with 2024 in one passage, but the repeated timeline section places those same events under 2023; the timeline also assigns the London multi-site operating model to 2024 in one passage and 2025 in the repeated section."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open job titles, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: No distinct open job titles or role locations are listed in the supplied document, so no hiring items can be extracted.",
+    "S4: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role listings or other factual company information.",
+    "S6: The document is a single job posting; it does not establish the total number of open roles on the careers page.",
+    "S11: The document says HIVED expanded into eight new cities and towns but names only seven: Brighton, Bristol, Bath, Bournemouth, Poole, Southampton, and Portsmouth.",
+    "S11: No specific open roles or role locations are provided in the document.",
+    "S12: The article does not specify the year for 'early September'.",
+    "S12: The article does not state a numeric value for the 99+% on-time record."
+  ]
+}

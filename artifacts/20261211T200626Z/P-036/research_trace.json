@@ -1,0 +1,318 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 13,
+  "summary": "### Research summary \u2014 Metsol Engineering\n\n- **Identity:** The supplied domain is the official site for **Metsol Engineering CNC**, a West Midlands precision-engineering and CNC machining business. Its official About page says it has operated since 1990 and makes one-off and small-batch parts for local businesses and global companies. The official site describes subcontract machining for oil and gas, including subsea work, and supply to customers in the UK and internationally.\n- **Headcount:** The official site reports **8 skilled employees plus 2 apprentices/trainees**. The LinkedIn page extracted for Metsol Engineering CNC lists West Bromwich as headquarters but shows **0 LinkedIn members**; that is not an official headcount and conflicts with the company\u2019s own figure. No reliable LinkedIn employee-size range was established.\n- **Locations and travel:** Evidence points to a West Bromwich/West Midlands base. The business manufactures parts at its facility; the sources reviewed did not establish multiple offices, field-work requirements, client-site travel, or travel expectations in job postings. International customers alone do not demonstrate employee travel.\n- **Growth:** The official About page mentions workforce growth and apprenticeships. No independently verified recent expansion, funding, or current hiring evidence was found.\n- **Onboarding/support complexity:** The evidence suggests a small UK-based operation. The company serves customers internationally, but no evidence was found of overseas offices, multiple legal entities, or a multi-country workforce.\n\n**Gaps and identity caution:** No relevant company job postings or country-specific open roles were verified. A separate LinkedIn result titled **METSOL ENGINEERING LTD** lists Walsall and Mining, and a Companies House result exists under that name; it may be a different entity. I have not treated its employee count or details as evidence for the supplied-domain business.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://metsolengineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 966
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/news",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 132
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/about-us",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2428
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008-0",
+        "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008",
+        "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+        "https://jobs.ashbyhq.com/attention",
+        "https://jobs.workable.com/view/8EoDFxfxUPmLRAsjWj4Fa5/associate-engineer---engineering-excellence-program-(ee25077)-in-roanoke-at-tmeic-corporation-americas"
+      ],
+      "published_dates": [
+        "Sat, 05 Dec 2026 18:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Metsol Engineering metsolengineering.co.uk",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.linkedin.com/company/metsol-engineering-ltd",
+        "https://www.linkedin.com/company/metsol-solar-engineering",
+        "https://www.linkedin.com/company/metsol",
+        "https://www.linkedin.com/company/metsol-ltd."
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 265
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering metsolengineering.co.uk jobs careers hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.metsolengineering.co.uk/services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services/oil",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1378
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 917
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering CNC West Bromwich expansion hiring apprentices news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.careerstructure.com/job/cnc-programmer/simpson-recruitment-services-job107414893",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.metsolengineering.co.uk"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Metsol Engineering\" West Bromwich company accounts Companies House",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://west-midlands.findbiz.co.uk/locality/west-bromwich/engineers.html",
+        "https://www.companiesintheuk.co.uk/ltd/pk-engineering-(west-bromwich)",
+        "https://companycheck.co.uk/company/02837582/PK-ENGINEERING-WEST-BROMWICH-LIMITED/companies-house-data",
+        "https://www.linkedin.com/company/metsol-engineering-cnc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Fri, 19 Jun 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "site:gov.uk \"Metsol Engineering\" West Bromwich",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://find-and-update.company-information.service.gov.uk/company/09428578/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/14306873",
+        "https://assets.publishing.service.gov.uk/media/5a81771740f0b62302697741/Disclosure_FOIA_requests_April_2015_-_Public.pdf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09428578/persons-with-significant-control",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 529
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/metsol-engineering-ltd \"METSOL ENGINEERING LTD\" Walsall mining",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-ltd"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering CNC West Bromwich job vacancy CNC machinist",
+      "status": "ok",
+      "urls": [
+        "https://www.facebook.com/groups/1637462443214690/posts/4119716544989255",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk/services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering West Bromwich funding expansion new premises machining company",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008-0",
+        "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008",
+        "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+        "https://jobs.ashbyhq.com/attention",
+        "https://jobs.workable.com/view/8EoDFxfxUPmLRAsjWj4Fa5/associate-engineer---engineering-excellence-program-(ee25077)-in-roanoke-at-tmeic-corporation-americas",
+        "https://www.careerstructure.com/job/cnc-programmer/simpson-recruitment-services-job107414893"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008-0",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 12613
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5472851008",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 788
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attention",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/view/8EoDFxfxUPmLRAsjWj4Fa5/associate-engineer---engineering-excellence-program-(ee25077)-in-roanoke-at-tmeic-corporation-americas",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.careerstructure.com/job/cnc-programmer/simpson-recruitment-services-job107414893",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

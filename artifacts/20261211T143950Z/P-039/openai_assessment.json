@@ -1,0 +1,97 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-jemprecisionengineeringltd.co.uk-20261211T134458Z",
+  "evidence_bundle_sha256": "a23adee44b91fae1ff981bc5b874f514a56c0f1695a3963d46278717bd791b84",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $5,000, but there is no direct current booking or travel-spend evidence to support or contradict that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence describes business travel frequency or a current travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence supports a 6–12 month growth trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence does not establish current legal-entity, country, team or operational support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is supported, but there is no direct, current evidence for the material travel-spend, growth, travel-intensity or support-complexity dimensions."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Available evidence is insufficient to determine whether the baseline tier or follow-up matches likely travel spend, growth or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No material contradiction is apparent; the employee estimate is not contradicted under the stated headcount rules, and no travel-spend value is reported."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 4405,
+    "output_tokens": 320,
+    "latency_ms": 2293,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

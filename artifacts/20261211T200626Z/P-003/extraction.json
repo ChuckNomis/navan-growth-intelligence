@@ -1,0 +1,44 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E9: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E15: value 140-140 USD is not written in the excerpt; dropped",
+    "E16: value 60-60 USD is not written in the excerpt; dropped",
+    "E20: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E21: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E22: value 2-2 offices is not written in the excerpt; dropped",
+    "E24: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E27: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E29: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E33: value 4500-10000 USD is not written in the excerpt; dropped",
+    "E35: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E40: value 140000-230000 USD is not written in the excerpt; dropped",
+    "E41: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E43: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E47: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E48: value 140-140 USD million is not written in the excerpt; dropped",
+    "E57: value 121-999999999 locations is not written in the excerpt; dropped",
+    "E58: value 26-999999999 countries is not written in the excerpt; dropped",
+    "E61: value 140-140 USD is not written in the excerpt; dropped",
+    "E67: value 31-999999 countries is not written in the excerpt; dropped",
+    "E70: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E72: value 1000-1000 fold is not written in the excerpt; dropped",
+    "E73: value 100000000-100000000 species is not written in the excerpt; dropped",
+    "E81: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E82: value 100000000-100000000 species is not written in the excerpt; dropped",
+    "E83: value 100-100 fold is not written in the excerpt; dropped",
+    "S1: the home page does not name Basecamp Research"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied document is hosted on Ashby rather than the supplied company domain. Its company description and role appear consistent with the official_site text, but the document's September 2026 funding statement is future-dated relative to the current date (2026-12-11) only in the past; no contradiction can be established from the supplied materials.",
+    "S7: The job listing is hosted on Ashby rather than the supplied company domain; the supplied official-site text is consistent with the company identity, but the document's claims are not independently verified.",
+    "S8: The official_site text says BaseData has over 100 billion novel genes, while the job document says BaseData has over 10 billion genes. These figures may refer to different descriptions or versions of the dataset."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open roles, office count, funding amount, travel activity by company staff, travel spend, or annual travel booking value is stated.",
+    "S2: No distinct open job titles or role locations are listed in the supplied document, so role-level hiring items and country footprint items based on open roles cannot be extracted.",
+    "S4: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role listings or other factual company observations.",
+    "S13: The document displays several unlabeled metrics without numeric values, including public-data concentration, annual growth rate, BaseData corpus growth, ABS agreements, and royalties paid; their values are not stated in the supplied text."
+  ]
+}

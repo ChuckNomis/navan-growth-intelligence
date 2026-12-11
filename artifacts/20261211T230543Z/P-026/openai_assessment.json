@@ -1,0 +1,107 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261211T231121Z",
+  "evidence_bundle_sha256": "cabf36313808fdc3209ba390b921c50bb67805c47f1e9a5c52181cfd1255beb9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but no direct, current evidence of the company's own annual travel spend or booking volume supports or contradicts that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes the company's payment products and its customers' mobile payment capabilities, not the company's own business-travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 'fast-growing' description is undated and unquantified; current hiring reports zero distinct roles, and there is no dated evidence of expansion or decline."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A single UK address is documented, but evidence does not establish the company's legal-entity or operational footprint, or the complexity of its travel support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E10",
+        "E11",
+        "E13",
+        "E39",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some company characteristics are evidenced, but material travel spend, travel intensity, growth and support-complexity dimensions lack direct, current evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle lacks direct evidence about travel spend, travel intensity, or travel-related support needs to assess whether the baseline matches."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E39",
+        "E40",
+        "E10"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable conflicting lead and evidence values are present; employee count was not supplied, and the headcount item is not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12163,
+    "output_tokens": 383,
+    "latency_ms": 2784,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

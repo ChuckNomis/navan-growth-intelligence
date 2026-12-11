@@ -1,0 +1,103 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-drinkswholesalegroup.com-20261211T133014Z",
+  "evidence_bundle_sha256": "d709f7200b24db606dd95918580da61ca3698119ef05cc053207ede9b3c7d4ff",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $35,000, but no direct evidence of current annual travel spend or booking volume supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle contains no evidence of business travel frequency; wholesale operations and depot references do not establish travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of growth, contraction, or stability is provided."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E2",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two entity-scoped locations/environments are indicated, but the evidence does not establish legal entities, countries, travel teams, or operational complexity beyond that."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current primary-site observations are relevant to business model, footprint, and contact support, but identity is uncertain and material travel-spend, travel-intensity, and growth evidence is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Insufficient evidence to assess whether the baseline tier or follow-up matches likely travel spend, growth, or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting lead inputs and evidence are presented; the entered GBV is unverified rather than contradicted."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 4728,
+    "output_tokens": 349,
+    "latency_ms": 3276,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

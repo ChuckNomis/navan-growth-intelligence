@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T132619Z",
+  "evidence_bundle_sha256": "a74660d11f265b180590dd8cb2f2aec63c37a276db095aeb531dfc0e60cfaadd",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is not supported or contradicted by direct, scoped, current travel-spend or booking-volume evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E38",
+        "E41",
+        "E98",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates some role-related travel, project-site activity, and occasional cross-border gatherings/site visits, but does not establish frequent travel or a run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E46",
+        "E47",
+        "E48",
+        "E107"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Workforce increase and planned expansion indicate growth, but some evidence has unknown publication dates and varying scope/time horizons."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E2",
+        "E39",
+        "E45",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International, project-based infrastructure operations across multiple countries suggest substantial coordination needs; legal-entity structure and specific travel-control requirements are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E38",
+        "E46",
+        "E47",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant evidence exists for footprint, travel context and workforce growth, but current annual booking value and several operational details are not directly evidenced; multiple sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E2",
+        "E38",
+        "E39",
+        "E46",
+        "E47",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The international project footprint and evidence of some role-related travel and planned workforce growth may imply needs beyond baseline, but spend and travel frequency are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27",
+        "E28",
+        "E49",
+        "E94"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures differ, but rubric treats company headcount values as known minima rather than contradictions; no comparable annual travel-booking evidence conflicts with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 20715,
+    "output_tokens": 429,
+    "latency_ms": 5299,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

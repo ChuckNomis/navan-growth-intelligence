@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E17: value 1626-1626 mm is not written in the excerpt; dropped",
+    "E18: value 1300-1300 mm is not written in the excerpt; dropped",
+    "E19: value 560-560 mm is not written in the excerpt; dropped",
+    "E20: value 762-762 mm is not written in the excerpt; dropped",
+    "E21: value 1270-1270 mm is not written in the excerpt; dropped",
+    "E22: value 350-350 mm is not written in the excerpt; dropped",
+    "E23: value 300-300 mm is not written in the excerpt; dropped",
+    "S5: the page does not name Castlebroom Engineering Limited; scope set to unknown"
+  ],
+  "possible_conflicts": [
+    "S6: The retrieved page describes a manufacturer serving aerospace, military, automation, and semiconductor industries, while the supplied official-site text describes Castlebroom Engineering Limited as a family-owned precision machining business; the page may concern a different company.",
+    "S8: The document identifies BRPH as the company, while the supplied company is Castlebroom Engineering Limited; the document is off-domain and describes a different business.",
+    "S9: The job posting is for Brindley Engineering, not Castlebroom Engineering Limited; the supplied official-site text describes Castlebroom as a precision machining business, so the posting appears to concern a different company.",
+    "S10: The supplied official-site text describes Castlebroom Engineering as a precision-machining business, while the retrieved document describes BBPOS as a payment-device business."
+  ],
+  "missing_information": [
+    "S3: Incorporation date and accounts/confirmation-statement dates are shown as [phone] in the supplied document.",
+    "S6: The retrieved page is on ape10.com rather than the supplied company domain and does not establish that the advertised position is for Castlebroom Engineering Limited.",
+    "S6: No role title or location is provided, so a distinct open role and country footprint cannot be extracted.",
+    "S6: The page contains no explicit statement that the position is open or currently active.",
+    "S7: The document is for BRPH, a different business from Castlebroom Engineering Limited according to the supplied official_site text; role location is not stated, so no country footprint item can be established.",
+    "S8: The supplied document is a BRPH job posting and describes a different company from Castlebroom Engineering Limited; no facts about Castlebroom can be extracted.",
+    "S8: The posting does not state the role's location, so no country-specific footprint can be extracted.",
+    "S10: The supplied job-board document is for BBPOS Limited, not Castlebroom Engineering Limited, and does not establish a connection to the supplied company.",
+    "S10: The Mechanical Engineer listing provides no location and does not explicitly state that the role is currently open."
+  ]
+}

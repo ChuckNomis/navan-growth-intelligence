@@ -1,0 +1,244 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 5,
+  "extracts": 14,
+  "summary": "### Research summary\n\n- **Identity:** The supplied domain belongs to **Callosum Technologies Ltd**, a London-based AI infrastructure company. Its official materials describe software and systems for coordinating AI workloads across different models and chip architectures. The official terms identify the service provider as Callosum Technologies Ltd. (S5\u2013S6)\n- **Headcount:** LinkedIn\u2019s company page lists **38 \u201cEmployees Now\u201d**\u2014a count of LinkedIn members, not an official employee total. The page identifies the company as privately held, in Research Services, with headquarters in London. (S4) No verified official headcount found.\n- **Locations and travel:** The evidence reviewed points to London as the headquarters and hiring location. Several extracted Ashby postings are full-time, on-site London roles. These support a London-based hiring footprint, but do not establish field work, client-site visits, or other direct travel requirements. (S10\u2013S14)\n- **Growth and funding:** Callosum\u2019s official site has funding-related announcements, including a post describing a \u00a310.25 million raise and another announcing a UK Sovereign AI Fund investment. A separate official-site post claims a $100 million seed round. (S7\u2013S9) The $100 million claim is notably different in scale from the \u00a310.25 million announcement; the pages reviewed do not clarify whether these refer to separate rounds or contain inconsistent information.\n- **Onboarding and support complexity:** The evidence found indicates a UK company and London-based roles. I found no verified evidence of multiple offices, countries of operation, or multiple legal entities.\n\n**Gaps and identity note:** The LinkedIn page extracted is for Callosum Technologies and matches the supplied domain\u2019s AI-infrastructure description. Search results also surfaced other businesses named Callosum; they were not treated as the same company. The LinkedIn page\u2019s industry label (\u201cResearch Services\u201d) differs from the company\u2019s own AI-infrastructure positioning. No evidence reviewed establishes international hiring, client travel, or a definitive official headcount.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://callosum.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2444
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com/join-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 457
+    },
+    {
+      "tool": "search",
+      "query": "Callosum jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum/ab687a5e-300e-419a-b1b5-449013680e81",
+        "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+        "https://jobs.ashbyhq.com/callosum/4ac29d00-3b3c-4c53-8a1f-1798198f5b30/application",
+        "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+        "https://jobs.ashbyhq.com/callosum/4ac29d00-3b3c-4c53-8a1f-1798198f5b30"
+      ],
+      "published_dates": [
+        "Wed, 19 Aug 2026 00:00:00 GMT",
+        "Thu, 20 Aug 2026 19:00:00 GMT",
+        null,
+        "Tue, 08 Dec 2026 09:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Callosum callosum.com company",
+      "status": "ok",
+      "urls": [
+        "https://fr.linkedin.com/company/callosum-marketing",
+        "https://ca.linkedin.com/company/callosum-marketing",
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://www.linkedin.com/company/callosum-consulting",
+        "https://www.linkedin.com/company/callosum-consulting-incorporated"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/callosumtechnologies",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 861
+    },
+    {
+      "tool": "search",
+      "query": "site:callosum.com Callosum company London offices team careers jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/blog/introducing-callosum",
+        "https://www.callosum.com/terms-of-service",
+        "https://www.callosum.com/blog/sov-ai-investment",
+        "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+        "https://www.callosum.com/blog/runtimewire-seed-funding"
+      ],
+      "published_dates": [
+        "Thu, 26 Feb 2026 00:00:00 GMT",
+        null,
+        "Sun, 26 Apr 2026 00:00:00 GMT",
+        "Thu, 26 Feb 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/introducing-callosum",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4025
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/terms-of-service",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2248
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/sov-ai-investment",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1883
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 368
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/runtimewire-seed-funding",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 275
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Technologies Ltd London hiring jobs countries careers 2026 Callosum AI",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://www.theantijobboard.com/startups/companies/callosum",
+        "https://www.highfit.io/companies/callosum/jobs",
+        "https://superaijobs.ai/company/callosum",
+        "https://scoutify.com/companies/callosum"
+      ],
+      "published_dates": [
+        "Thu, 15 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/callosum Callosum London role location",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum/ab687a5e-300e-419a-b1b5-449013680e81",
+        "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001",
+        "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+        "https://jobs.ashbyhq.com/callosum/35a8cced-2c23-431a-8198-9dacdaaad9d3",
+        "https://jobs.ashbyhq.com/callosum/1dcfaab8-ec0e-4374-9880-a1b65465b458"
+      ],
+      "published_dates": [
+        "Wed, 19 Aug 2026 00:00:00 GMT",
+        null,
+        "Thu, 20 Aug 2026 19:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/ab687a5e-300e-419a-b1b5-449013680e81",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5097
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5408
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3642
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/35a8cced-2c23-431a-8198-9dacdaaad9d3",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5405
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/1dcfaab8-ec0e-4374-9880-a1b65465b458",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5209
+    }
+  ]
+}

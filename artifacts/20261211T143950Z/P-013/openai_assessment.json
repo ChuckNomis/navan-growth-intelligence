@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261211T131936Z",
+  "evidence_bundle_sha256": "9cf9fedf9569398d1117abdb29d8bfd5359b9d412b1838175cbfb921fb8ca736",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current annual travel-spend or booking-volume evidence; unit order quantities are not travel bookings. Entered value is not independently validated."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Direct requirement for a role to travel globally 30% supports frequent travel for that role, but does not quantify company-wide travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E41",
+        "E54",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of cumulative output and a funding statement lacks adequate publication dates/current dating for the required 6–12 month trajectory; output increases are not dated trend data."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E6",
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Manufacturing sites across UK, EU and US and global manufacturer travel indicate cross-border operational coordination; legal entity structure and travel-management needs are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful scoped company evidence exists, but no direct annual travel spend, current dated growth evidence, or complete travel-policy/support requirements are supplied; multiple sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E60",
+        "E61",
+        "E62",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Cross-border manufacturing and a role with substantial global travel could mean the baseline understates travel or support needs, but company-wide spend and needs are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E21",
+        "E40",
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No supplied lead value directly conflicts with evidence. Annual unit minimums and a travel-role requirement do not contradict the entered GBV because they are not booking/spend measures."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13120,
+    "output_tokens": 454,
+    "latency_ms": 3506,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

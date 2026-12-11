@@ -1,0 +1,313 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "### Balfour Beatty \u2014 research summary\n\n- **Identity:** The supplied domain, **balfourbeatty.com**, is the official site for Balfour Beatty plc, an international infrastructure group. Its business includes financing, developing, building, maintaining and operating infrastructure. The LinkedIn company page describes the same group. (Official site and company story, already extracted; LinkedIn company page, extracted.)\n- **Scale and locations:** The 2024 annual report states **27,000 employees**. It identifies the UK, US and Hong Kong as major markets; the company also has operations in India. LinkedIn\u2019s company-size range was not available in the extracted page text, so I have not inferred one.\n- **Travel relevance:** Construction and infrastructure delivery is project-based, and official careers material highlights operational, engineering and project-management roles. An official company story describes employees working away from home and on projects far from where they live. This supports a likely need for travel or site-based work in some roles, but the sources reviewed do not establish travel requirements for all employees.\n- **Growth:** Balfour Beatty announced a plan to grow its UK workforce from approximately **14,000 to 16,000 over two years**, citing infrastructure demand. It also announced expansion of construction operations into Richmond and Hampton Roads, Virginia. Its December 2025 trading update reported expected order-book growth.\n- **Onboarding and support complexity:** Operations across the UK, US, Hong Kong and India suggest a multi-country footprint. The reviewed sources do not establish the number of legal entities or provide a complete office list.\n\n**Gaps and caveats:** The LinkedIn page was extracted, but its company-size range was not available in the returned text. I did not verify specific open-role locations or job-posting travel requirements, nor the group\u2019s legal-entity count. No material identity doubt surfaced; the evidence concerns Balfour Beatty plc, not a similarly named subsidiary.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://balfourbeatty.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4589
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/about-us/our-story",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3108
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/fraud-warning",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 963
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/wunderflats/jobs/4779326101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4703919101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4710007101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4779326101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4943791101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 05 Aug 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/balfour-beatty-plc/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/balfour-beatty-plc/life",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ Balfour Beatty company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/balfour-beatty-us",
+        "https://uk.linkedin.com/company/bbge",
+        "https://uk.linkedin.com/company/balfour-beatty-plc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2720
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com careers jobs travel site based Balfour Beatty 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+        "https://www.balfourbeatty.com/careers/early-careers/industry-placements",
+        "https://www.balfourbeatty.com/careers/job-search",
+        "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+        "https://www.balfourbeatty.com/media-centre/latest/nzt-power-working-closer-to-home-for-the-moments-that-matter"
+      ],
+      "published_dates": [
+        "Wed, 28 Aug 2024 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Mon, 08 Jun 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/job-search",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7159
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19748
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/nzt-power-working-closer-to-home-for-the-moments-that-matter",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7612
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty 2025 results employees 27,000 countries operations annual report offices legal entities",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/balfour-beatty",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-trading-update",
+        "https://finbar.com/research/companies/balfour-beatty",
+        "https://www.investormeetcompany.com/companies/balfour-beatty-plc/rns/4641960/view",
+        "https://kalkine.co.uk/news/announcements/balfour-beatty-plc-publishes-june-2026-total-voting-rights-479791755-shares-in-circulation"
+      ],
+      "published_dates": [
+        "Fri, 11 Dec 2026 00:00:00 GMT",
+        "Thu, 04 Dec 2025 00:00:00 GMT",
+        null,
+        "Thu, 02 Apr 2026 08:04:51 GMT",
+        "Wed, 01 Jul 2026 06:11:10 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-trading-update",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7247
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com \"United Kingdom\" \"United States\" \"Hong Kong\" Balfour Beatty locations countries annual report 2024",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+        "https://ar24.balfourbeatty.com/our-performance/financial-statements",
+        "https://ar24.balfourbeatty.com/p/190?view=fit",
+        "https://www.balfourbeatty.com/media/nfapghki/ct4uij3tukgyyhmenq17-2024-12-31-t01.xhtml",
+        "https://ar20.balfourbeatty.com"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media/nfapghki/ct4uij3tukgyyhmenq17-2024-12-31-t01.xhtml",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to retrieve content",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://ar24.balfourbeatty.com/our-performance/financial-statements",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty official opens office expansion hiring project 2025 2026 US UK",
+      "status": "ok",
+      "urls": [
+        "https://www.metaintro.com/blog/balfour-beatty-2000-uk-jobs-apprentices-graduates",
+        "https://constructionmanagement.co.uk/balfour-beatty-recruitment-drive-to-add-2000-employees-in-next-two-years",
+        "https://mitchellake.com/intelligence/companies/balfour-beatty",
+        "https://www.business-live.co.uk/enterprise/balfour-beatty-plans-2000-new-34660025",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000"
+      ],
+      "published_dates": [
+        "Wed, 23 Sep 2026 16:03:17 GMT",
+        "Wed, 23 Sep 2026 16:24:59 GMT",
+        "Fri, 26 Jun 2026 00:00:00 GMT",
+        "Wed, 23 Sep 2026 12:45:45 GMT",
+        "Wed, 23 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4149
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com/media-centre/latest Balfour Beatty office opens 2025 location",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-campus-solutions-to-develop-1-200plus-bed-student-housing-project-at-william-mary",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-expands-operations-into-richmond-and-hampton-roads",
+        "https://www.balfourbeatty.com/media-centre/latest/notice-of-2025-agm-forms-of-proxy-and-annual-report-and-accounts",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-trading-update",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-jv-celebrates-opening-of-cesar-chavez-elementary-school"
+      ],
+      "published_dates": [
+        "Tue, 18 Jul 2023 00:00:00 GMT",
+        "Fri, 22 Aug 2025 00:00:00 GMT",
+        "Thu, 03 Apr 2025 00:00:00 GMT",
+        "Thu, 04 Dec 2025 00:00:00 GMT",
+        "Tue, 07 Oct 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-expands-operations-into-richmond-and-hampton-roads",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4062
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com \"travel\" \"site\" careers Balfour Beatty job",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+        "https://www.balfourbeatty.com/careers/early-careers/industry-placements",
+        "https://www.balfourbeatty.com/careers/early-careers/explore-early-careers",
+        "https://www.balfourbeatty.com/careers/why-balfour-beatty",
+        "https://www.balfourbeatty.com/careers/job-search"
+      ],
+      "published_dates": [
+        "Wed, 28 Aug 2024 00:00:00 GMT",
+        null,
+        null,
+        "Wed, 28 Aug 2024 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/why-balfour-beatty",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2301
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3676
+    }
+  ]
+}

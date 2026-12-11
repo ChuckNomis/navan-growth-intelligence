@@ -1,0 +1,279 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Drinks Wholesale Group \u2014 research summary\n\n- **Identity:** The supplied domain is the company\u2019s wholesale storefront. UK Companies House identifies **DRINKS WHOLESALE GROUP LTD** (company no. 01839722) as active, registered at 105 Bond Road, Mitcham. Its filing record links the company to its former name, **Elbrook (Cash & Carry) Limited**. A separate active entity, **Drinks Wholesale Group Holdings Ltd**, shares the Mitcham registered address; the available evidence does not establish its operational role. [Companies House: operating company](S4); [holdings company](S5)\n- **Business model and locations:** The site presents a trade-oriented wholesale catalogue, with more than 8,000 products indicated in the LinkedIn company description, account login to view prices, and click-and-collect options. LinkedIn lists **Mitcham, Southall and Croydon**; the site\u2019s location selector specifically surfaced Mitcham and Southall. [LinkedIn company page](S2); [official site](S1)\n- **Headcount:** LinkedIn lists a **51\u2013200 employee range**. This is a platform range, not a verified exact headcount. [S2]\n- **Travel and operating footprint:** The evidence points to a London-area, multi-site wholesaler serving trade customers. No extracted job postings or other evidence established field-work, client-site travel, or employee travel requirements. The available sources indicate UK locations; they do not establish operations across multiple countries.\n- **Growth and hiring:** Trade-press coverage reports the rebrand from Elbrook Cash & Carry to Drinks Wholesale Group, with existing operations, agreements and partnerships continuing. This supports a brand change, not by itself a new-site expansion or hiring trend. No funding announcement or current job posting was verified. [S6]; [S7]\n- **Onboarding/support complexity:** Multiple London locations and a separate holding-company entity are visible, but the evidence does not show a complex international or multi-country structure.\n\n**Gaps and caveats:** LinkedIn extraction succeeded, but no job postings, hiring evidence, or verified expansion/funding news were found within the search budget. The site\u2019s location selector and LinkedIn\u2019s three-location description differ in coverage; Croydon was not confirmed by the selector. The company identity is well supported by the domain, LinkedIn page and Companies House record, though the relationship between the operating company and holding company remains unclear.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://drinkswholesalegroup.com",
+      "status": "ok",
+      "urls": 3
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/convelocareers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/alliedbeverage",
+        "https://apply.workable.com/dash-water",
+        "https://jobs.workable.com/view/oF71Y1nGqWxoXUfEw66hkr/project-manager---wholesale-banking-in-singapore-at-unison-group",
+        "https://job-boards.greenhouse.io/convelocareers"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com Drinks Wholesale Group about careers locations jobs",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com/category/grocery-61",
+        "https://drinkswholesalegroup.com/mogu-mogu-melon-int-24x320ml-5528",
+        "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+        "https://drinkswholesalegroup.com/mogu-mogu-lychee-int-24x320ml-5526",
+        "https://drinkswholesalegroup.com/bacardi-sunset-orange-premix-rum-cocktail-rtd-12x250ml-462"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX",
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+        "https://www.linkedin.com/company/drinks-wholesale-limited",
+        "https://www.linkedin.com/company/wholesale-drinks"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7005
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com \"Mitcham\" \"Southall\" Croydon about us",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group Mitcham Southall Croydon jobs careers hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX",
+        "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+        "https://sponsorlicensechecker.uk/sponsors/drinks-wholesale-group-ltd",
+        "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3200
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" expansion new site Southall Croydon 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://kr.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+        "https://www.thespiritsbusiness.com/2025/02/ht-drinks-predicts-10-growth-with-new-site",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" company hiring jobs Mitcham Southall",
+      "status": "ok",
+      "urls": [
+        "https://sponsorlicensechecker.uk/sponsors/drinks-wholesale-group-ltd",
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://uk.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://prospeo.io/c/drinks-wholesale-group",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"DRINKS WHOLESALE GROUP\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/01839722",
+        "https://find-and-update.company-information.service.gov.uk/company/13781264",
+        "https://find-and-update.company-information.service.gov.uk/company/12564281",
+        "https://find-and-update.company-information.service.gov.uk/company/10931705",
+        "https://find-and-update.company-information.service.gov.uk/company/14960811"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 901
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13781264",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 910
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/betterretailing_drinks-wholesaler-elbrook-cash-and-carry-activity-7317560526182518784-JeHq",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group rebrand expansion plans Elbrook Cash Carry article details",
+      "status": "ok",
+      "urls": [
+        "https://www.betterwholesaling.com/elbrook-rebrands-into-drinks-wholesale-group",
+        "https://www.betterretailing.com/elbrook-cash-and-carry-to-rebrand-as-drinks-wholesale-group-ltd",
+        "https://cashandcarrymanagement.co.uk/elbrook-cash-and-carry-rebranded-as-drinks-wholesale-group",
+        "https://find-and-update.company-information.service.gov.uk/company/01839722"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.betterwholesaling.com/elbrook-rebrands-into-drinks-wholesale-group",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 913
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.betterretailing.com/elbrook-cash-and-carry-to-rebrand-as-drinks-wholesale-group-ltd",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2756
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com \"delivery\" \"trade\" Drinks Wholesale Group",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com",
+        "https://drinkswholesalegroup.com/bacardi-sunset-orange-premix-rum-cocktail-rtd-12x250ml-462",
+        "https://drinkswholesalegroup.com/delamere-salted-caramel-milkshake-12x500ml-9026",
+        "https://drinkswholesalegroup.com/mogu-mogu-melon-int-24x320ml-5528",
+        "https://drinkswholesalegroup.com/category"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/category/grocery-61",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/category",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com/mogu-mogu-melon-int-24x320ml-5528",
+        "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+        "https://drinkswholesalegroup.com/mogu-mogu-lychee-int-24x320ml-5526",
+        "https://drinkswholesalegroup.com/bacardi-sunset-orange-premix-rum-cocktail-rtd-12x250ml-462",
+        "https://drinkswholesalegroup.com/delamere-salted-caramel-milkshake-12x500ml-9026"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/delamere-salted-caramel-milkshake-12x500ml-9026",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/bacardi-sunset-orange-premix-rum-cocktail-rtd-12x250ml-462",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/mogu-mogu-lychee-int-24x320ml-5526",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/mogu-mogu-melon-int-24x320ml-5528",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    }
+  ]
+}

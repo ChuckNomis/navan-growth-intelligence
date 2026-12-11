@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 100000000-100000000 data points is not written in the excerpt; dropped",
+    "E6: value 3-3 programmes is not written in the excerpt; dropped",
+    "E9: value 100000000-100000000 datapoints is not written in the excerpt; dropped",
+    "E23: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E39: value 100000000-100000000 immune data points is not written in the excerpt; dropped",
+    "E47: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E56: value 1-1 office is not written in the excerpt; dropped",
+    "E57: value 1-1 country is not written in the excerpt; dropped",
+    "E62: value 100000000-100000000 data points per sample is not written in the excerpt; dropped",
+    "E66: value 9000000-9000000 GBP is not written in the excerpt; dropped",
+    "E67: value 12900000-12900000 GBP is not written in the excerpt; dropped",
+    "E68: value 4-4 years is not written in the excerpt; dropped",
+    "E71: value 4-4 cancer types is not written in the excerpt; dropped",
+    "E74: value 6-6 NHS Trusts is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S12: The supplied official-site text describes IMU Biosciences and its HD Immunology work, while this document identifies MELIO HEALTHCARE LIMITED and describes a holding-company SIC activity; the document appears to concern a different company, so all observations are scoped unknown."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open-role titles or locations, company office footprint, funding amounts, business-travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S2: No employee headcount, hiring roles, office or country footprint, funding amounts, business travel, travel spend, or annual travel booking value is stated.",
+    "S3: The document lists two distinct open roles; no role locations are stated, so country-specific footprint cannot be extracted.",
+    "S4: The article does not state company headcount, staff travel, travel spend, annual travel booking value, or open roles.",
+    "S5: The supplied document is not on the supplied company domain; the observations are scoped unknown because the document's relationship to the company at imubiosciences.com cannot be confirmed from the supplied text.",
+    "S12: The document does not establish that MELIO HEALTHCARE LIMITED is IMU Biosciences or a related group entity.",
+    "S12: The incorporation date and several accounts and confirmation-statement dates are redacted as [phone]."
+  ]
+}

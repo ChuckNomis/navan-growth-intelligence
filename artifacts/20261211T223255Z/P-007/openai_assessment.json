@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T211559Z",
+  "evidence_bundle_sha256": "e15d8f7f81b054e45d6c1d358f1f322302ab14a317a1b14d681dea0b2ca41e46",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV of $48,000 has no direct current booking-value or travel-spend corroboration; no evidence establishes an alternative band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Conference attendance indicates occasional travel, not a recurring travel rate; source freshness and dates are unclear."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E32",
+        "E37",
+        "E38",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two distinct current roles do not meet the stated growth-hiring threshold; leadership expansion has no publication date, and other project expansion evidence is undated or not a forward 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E28",
+        "E38",
+        "E64",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity evidence identifies a London/UK base, while multiple institutions and NHS Trusts refer to a consortium rather than IMU's own operating footprint; no adequate scoped picture of IMU entities, countries, or travel operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E21",
+        "E29",
+        "E30",
+        "E45",
+        "E47",
+        "E53",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant to hiring, business activity and occasional travel, but lacks direct current GBV and recurring travel evidence; several items have unknown dates or freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E29",
+        "E30",
+        "E45",
+        "E49",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Funding and expansion-oriented signals may suggest needs beyond the baseline, but funding is not spend and the travel evidence is only conference attendance; evidence does not establish a likely tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead's estimated headcount of 155 differs from the company-page member count of 79; under the rubric, a company page member count is a correction, not a contradiction. No supported contradiction on the assessed dimensions."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15391,
+    "output_tokens": 483,
+    "latency_ms": 3573,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

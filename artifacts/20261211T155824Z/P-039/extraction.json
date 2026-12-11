@@ -1,0 +1,18 @@
+{
+  "prompt_version": "1.3",
+  "status": "degraded",
+  "warnings": [
+    "E14: value 1-1 countries is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E19: value 1-1 countries is not written in the excerpt; dropped",
+    "E23: value 3-3 days per week is not written in the excerpt; dropped",
+    "S10: extraction invalid_output: MaxTokensReachedException",
+    "S1: the home page does not name J.E.M. Precision Engineering Ltd"
+  ],
+  "possible_conflicts": [
+    "S3: The LinkedIn document lists headquarters in Watford, while the supplied official-site text says J.E.M Precision Engineering Ltd is based in Taunton, Somerset; the off-domain company may be a different business, so this is not a confirmed contradiction.",
+    "S5: The LinkedIn document describes the company as a consumer services company, while the official-site text describes J.E.M. Precision Engineering Ltd as a sub-contract machine shop specializing in precision-machined components.",
+    "S8: The supplied job posting is for Observable Space, a different company from J.E.M. Precision Engineering Ltd.; its role and location are therefore scoped as unknown relative to the supplied company.",
+    "S9: The supplied domain's official-site text identifies J.E.M. Precision Engineering Ltd as a Taunton-based precision engineering machine shop, while the retrieved job advert is for Infinitesima and describes semiconductor metrology technology; these are different businesses, so the observations are scoped unknown."
+  ]
+}

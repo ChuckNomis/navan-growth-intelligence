@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T202751Z",
+  "evidence_bundle_sha256": "457a2a5fea05dafb4a1ecc247eb39d7d0d9f6e7788782fcf75d11ee7ebf3343d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $620,000, but no direct, scoped evidence of annual travel spend or booking volume validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence says some roles require travel but gives no frequency or amount; this supports possible occasional travel, not high intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E57",
+        "E58",
+        "E62"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The workforce expansion is a stated plan, and revenue growth is from a business segment; evidence does not establish rapid growth from two independent current sources."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E43",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes multinational infrastructure operations and project/depot-supported hub offices, but does not enumerate legal entities or specific travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E46",
+        "E57",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant direct company evidence exists for footprint and planned workforce growth, but annual travel spend is unsubstantiated and travel intensity is only indirectly indicated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E46",
+        "E57",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Complex multinational operations and expansion may imply different needs, but the evidence does not establish travel spend or a baseline mismatch sufficiently to call it likely."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E19",
+        "E35",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures differ, but rubric treats differing company headcounts as known minimums rather than contradictions; there is no material direct travel-spend conflict."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18601,
+    "output_tokens": 411,
+    "latency_ms": 2869,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

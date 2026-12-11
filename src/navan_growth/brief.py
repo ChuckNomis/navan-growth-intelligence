@@ -136,3 +136,90 @@ def brief(lead: dict, decision: dict, revision: dict | None, bundle: dict | None
             "evidence": [{"topic": TOPIC.get(e["evidence_type"], e["evidence_type"]), "text": e["observation"],
                           "source": SOURCE.get(e["reliability"], e["reliability"]), "url": e.get("source_url"),
                           "id": e["evidence_id"]} for e in _key_evidence(decision, results, bundle)]}
+
+
+# ADR-021: why each rule matched, from which labels and which sources. Code writes it; no model writes it.
+RULE = {
+    "R01_DEGRADED": "The automatic analysis failed or did not pass its checks, so the tier comes only from the form.",
+    "R02_ENTITY_UNCERTAIN": "The research could not confirm that its sources are about this company.",
+    "R03_MATERIAL_CONFLICT": "Sources about the same fact do not agree. When the difference can change the tier, "
+                             "a person must decide; when it cannot, the tier stays.",
+    "R04_QUALIFIED_GBV_CROSSING": "A verified yearly travel booking value puts the company in a different tier.",
+    "R05_HEADCOUNT_CROSSING": "A verified employee count puts the company in a different tier "
+                              "(150 or more employees is Tier 2).",
+    "R06_QUALIFY_GROWTH": "Signs of growth or of much travel show that the company can become a larger account.",
+    "R07_HIGH_SUPPORT_NEED": "The company will probably need more support (several countries or a regulated business).",
+    "R08_EMPLOYEE_CRITERION_ONLY": "The company is in Tier 2 only because of its employee count, not its travel spend.",
+    "R09_MISSING_DATA": "Important facts are missing, so the result is provisional.",
+    "R10_BASELINE_SUPPORTED": "Nothing in the evidence changes the tier from the form.",
+    "R11_QUALIFIED_DOWNWARD_CROSSING": "A verified number points to a lower tier. The tier never goes down at signup; "
+                                       "a person must review it.",
+    "R12_HEADCOUNT_RANGE_SPANS": "The public employee range crosses 150, so it cannot set the tier. It is a hint only.",
+    "M01_NEAR_THRESHOLD": "A number on the form is just below a tier limit. With high travel or rapid growth, the "
+                          "follow-up priority goes up one step.",
+    "M02_STALE_EVIDENCE": "Some evidence that the decision or the labels used is old.",
+    "M03_TIER_DISCREPANCY": "The tier on the form does not agree with the form's own numbers.",
+    "M05_NEAR_ABOVE_THRESHOLD": "The tier depends on one number that is just above the tier limit.",
+}
+# The labels that a rule reads. R04, R05 and R11 also need the evidence gates (sufficiency and contradictions).
+RULE_LABELS = {"R03_MATERIAL_CONFLICT": ("contradictions",),
+               "R04_QUALIFIED_GBV_CROSSING": ("evidence_sufficiency", "contradictions"),
+               "R05_HEADCOUNT_CROSSING": ("evidence_sufficiency", "contradictions"),
+               "R11_QUALIFIED_DOWNWARD_CROSSING": ("evidence_sufficiency", "contradictions"),
+               "R06_QUALIFY_GROWTH": ("growth", "travel_intensity"), "R07_HIGH_SUPPORT_NEED": ("support_complexity",),
+               "R09_MISSING_DATA": ("evidence_sufficiency",), "R10_BASELINE_SUPPORTED": ("evidence_sufficiency",),
+               "M01_NEAR_THRESHOLD": ("travel_intensity", "growth")}
+FORM_ONLY = {"R08_EMPLOYEE_CRITERION_ONLY", "M01_NEAR_THRESHOLD", "M03_TIER_DISCREPANCY", "M05_NEAR_ABOVE_THRESHOLD"}
+LABEL = {"growth": "Growth", "travel_intensity": "Travel intensity", "support_complexity": "Support complexity",
+         "evidence_sufficiency": "Evidence sufficiency", "contradictions": "Contradictions"}
+
+
+def _labels(rule: str, main: dict) -> list[dict]:
+    shown = []
+    for dim in RULE_LABELS.get(rule, ()):
+        a = main.get(dim)
+        if a is None:
+            continue
+        # R06 matched on growth (growing) or travel (high); M01 raises the priority on rapid growth or high travel.
+        if rule == "R06_QUALIFY_GROWTH" and not (dim == "growth" and a["label"] in ("growing", "rapidly_growing")
+                                                or dim == "travel_intensity" and a["label"] == "high"):
+            continue
+        if rule == "M01_NEAR_THRESHOLD" and not (dim == "growth" and a["label"] == "rapidly_growing"
+                                                or dim == "travel_intensity" and a["label"] == "high"):
+            continue
+        shown.append({"name": LABEL.get(dim, dim), "label": a["label"], "evidence_ids": a.get("evidence_ids", []),
+                      "note": a.get("uncertainty", [])})
+    return shown
+
+
+def why(decision: dict, results: dict, bundle: dict | None, effects: dict[str, str]) -> list[dict]:
+    """Each matched rule in policy order: what it means, if it set the decision, the labels it read (with the model's
+    note) and every verified item it used, with its source. `effects` maps an evidence ID to its tier effect
+    (evidence_summary.json). An old run has no rule_evidence: a label rule (R06, R07) shows its labels' cited items,
+    and other rules show no items ("recorded" false), because the link is not known."""
+    main = results.get(decision.get("authoritative_provider") or "", {}).get("assessments") or {}
+    items = {e["evidence_id"]: e for e in (bundle or {}).get("evidence", [])}
+    per_rule = decision.get("rule_evidence")
+    out = []
+    for n, rule in enumerate(decision["rule_ids"]):
+        labels = _labels(rule, main)
+        if per_rule is not None:  # A new run: the decision says what each rule used.
+            ids = per_rule.get(rule, [])
+        elif rule in ("R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED"):  # These rules cite their labels' items.
+            ids = [i for lab in labels for i in lab["evidence_ids"]]
+        else:
+            ids = []
+        out.append({
+            "rule": rule, "decides": n == 0, "meaning": RULE.get(rule, rule), "labels": labels,
+            "recorded": per_rule is not None or rule in ("R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED"),
+            "form_only": rule in FORM_ONLY,
+            "evidence": [{"id": i, "topic": TOPIC.get(e["evidence_type"], e["evidence_type"]),
+                          "found": e["observation"], "excerpt": e["excerpt"],
+                          "value": None if not e.get("value") else (
+                              f"{e['value']['low']} {e['value']['unit']}" if e["value"]["low"] == e["value"]["high"]
+                              else f"{e['value']['low']} to {e['value']['high']} {e['value']['unit']}"),
+                          "source": SOURCE.get(e["reliability"], e["reliability"]), "url": e.get("source_url"),
+                          "published": e.get("published_at"), "retrieved": e["retrieved_at"][:10],
+                          "freshness": e["freshness"], "scope": e["scope"], "effect": effects.get(i), "raw": e}
+                         for i in dict.fromkeys(ids) if (e := items.get(i))]})
+    return out

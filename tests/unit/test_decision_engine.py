@@ -290,6 +290,7 @@ def test_m02_stale_cited_evidence_is_provisional():
     d = run(gbv="300000.00", emp=200, supplied=2, evidence=[ev("E1", "footprint", freshness="stale")],
             cite={"travel_intensity": ["E1"]})
     assert "M02_STALE_EVIDENCE" in d.rule_ids and d.provisional
+    assert d.rule_evidence["M02_STALE_EVIDENCE"] == ["E1"]  # ADR-021: the stale item, for the explanation.
 
 
 def test_m03_and_m05():
@@ -407,6 +408,7 @@ def test_an_official_maximum_below_150_against_a_count_of_150_or_more_is_a_confl
     assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
     assert "R05_HEADCOUNT_CROSSING" in d.rule_ids and d.recommended_tier == Tier(3)  # R05 matches, R03 decides.
     assert set(d.supporting_evidence_ids) >= {"E8", "E9"}
+    assert d.rule_evidence["R03_MATERIAL_CONFLICT"] == ["E8", "E9"] and d.rule_evidence["R05_HEADCOUNT_CROSSING"] == ["E8"]
 
 
 @pytest.mark.parametrize("excerpt", [

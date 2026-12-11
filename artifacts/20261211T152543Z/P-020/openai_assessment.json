@@ -1,0 +1,113 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261211T132424Z",
+  "evidence_bundle_sha256": "80a7370c0ee02fff10f06a42e9d222c7269c23d9b8f035240cbc0454d81f3153",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E40",
+        "E64",
+        "E65",
+        "E69",
+        "E71",
+        "E72",
+        "E75",
+        "E76",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E41",
+        "E45",
+        "E64",
+        "E71",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E8",
+        "E39",
+        "E40",
+        "E41",
+        "E45",
+        "E64",
+        "E71",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E41",
+        "E45",
+        "E64",
+        "E71",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18189,
+    "output_tokens": 203,
+    "latency_ms": 2998,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

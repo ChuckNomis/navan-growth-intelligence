@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E16: value 3-3 offices is not written in the excerpt; dropped",
+    "E40: value 2-6 markets is not written in the excerpt; dropped",
+    "E44: value 2020-2020 year is not written in the excerpt; dropped",
+    "E63: value 4-4 countries is not written in the excerpt; dropped",
+    "E70: value 5-5 USD trillion is not written in the excerpt; dropped",
+    "E72: value 4-4 countries is not written in the excerpt; dropped",
+    "E75: value 1-1 countries is not written in the excerpt; dropped",
+    "E77: value 3-3 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring, company office footprint, funding, travel, spend, or annual travel booking value is stated in the document.",
+    "S2: The supplied LinkedIn page is not on qargo.com, and the supplied official-site text describes Qargo as a transportation management system; the document does not establish whether this LinkedIn page is the same company at the supplied domain.",
+    "S2: No open job roles are provided in the document.",
+    "S3: No open roles or role listings are present in the supplied document.",
+    "S3: The document does not state the countries for the listed office locations.",
+    "S8: The document does not state a numeric employee headcount, travel activity, travel spend, or annual travel booking value.",
+    "S11: The LinkedIn page is not on the supplied domain, and the supplied official-site text does not establish whether this LinkedIn profile describes the same Qargo entity; scope is therefore unknown."
+  ]
+}

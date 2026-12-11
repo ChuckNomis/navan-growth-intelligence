@@ -1,0 +1,15 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E6: value 3-3 locations is not written in the excerpt; dropped",
+    "E21: value 1-1 offices is not written in the excerpt; dropped",
+    "E30: value 2-2 locations is not written in the excerpt; dropped",
+    "E36: value 2-2 locations is not written in the excerpt; dropped",
+    "S1: the home page does not name Drinks Wholesale Group"
+  ],
+  "possible_conflicts": [
+    "S2: The source URL identifies Elbrook Cash & Carry Limited, while the document describes Drinks Wholesale Group; the supplied official-site text is product-listing content and does not resolve whether they are the same entity.",
+    "S5: The document concerns DRINKS WHOLESALE GROUP HOLDINGS LTD, while the supplied domain's official-site text shows a drinks wholesale product catalogue; the relationship between the holding company and the domain business is not established."
+  ]
+}

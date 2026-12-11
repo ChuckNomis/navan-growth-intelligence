@@ -1,0 +1,15 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "S10: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E58: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S11: The retrieved page is for Freeform, while the supplied official-site text describes Creiform Ltd, a bespoke design and manufacturing business in Rotherham, South Yorkshire; the retrieved page appears to concern a different company.",
+    "S12: The job board document is for RootstockLabs Ltd, while the supplied official-site text describes Creiform Ltd; the document appears to concern a different company.",
+    "S14: The job board identifies RE:BUILD roles in U.S. locations, while the official-site text describes Creiform Ltd as located in Rotherham, South Yorkshire, UK. The document appears to concern a different business, so its roles and locations are not attributable to Creiform Ltd."
+  ]
+}

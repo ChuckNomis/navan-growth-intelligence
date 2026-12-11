@@ -1,0 +1,115 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261211T230812Z",
+  "evidence_bundle_sha256": "fecec844867a36530af0368f5973c6b097b7a46700cf3ca4ef731980756da01c",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $24,000, but there is no direct, current evidence of company travel spend or booking volume; manufacturing scale and product order quantities are not travel GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E6",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Manufacturing sites across the UK, Europe and US indicate a footprint, not frequency of employee business travel. No direct travel-run-rate evidence."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E43",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Reported cumulative shipments and volume growth are undated; expansion plans have no publication date, so dated evidence for the next 6–12 months is unavailable."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E6",
+        "E42",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence supports manufacturing in multiple countries and food-contact regulatory standards, but does not establish legal entities or specific travel-control needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E6",
+        "E42",
+        "E43",
+        "E46",
+        "E47",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and operational footprint are evidenced, but direct current travel spend, travel intensity, headcount, and dated growth evidence are missing."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E6",
+        "E42",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International manufacturing footprint and regulatory context could imply different support needs, but there is insufficient direct travel evidence to establish that the baseline is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No entered headcount estimate; no direct GBV evidence conflicts with the entered value. Footprint statements are consistent."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9409,
+    "output_tokens": 406,
+    "latency_ms": 2903,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

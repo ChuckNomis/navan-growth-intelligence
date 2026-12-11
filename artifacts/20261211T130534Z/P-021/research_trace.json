@@ -1,0 +1,246 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## Balfour Beatty \u2014 research summary\n\n- **Identity:** The supplied domain is Balfour Beatty plc\u2019s official site. The company describes itself as an international infrastructure group. Its business includes construction, support services and infrastructure investments, with projects in the UK, US and Hong Kong. (Official site pages already extracted; 2025 annual report, S10.)\n- **Headcount:** The 2025 annual report says **26,000 employees**; the extracted LinkedIn company page describes **27,000 employees**. These figures differ, likely reflecting different reporting dates or rounding. LinkedIn extraction did not provide a company-size range, so none is reported. (S4, S10.)\n- **Locations and operating footprint:** Evidence points to operations in the UK, US and Hong Kong. Balfour Beatty Investments\u2019 contact page lists offices in London and Malvern, Pennsylvania; this is a business unit\u2019s contact page, not a complete group office directory. (S11; S10.)\n- **Business model and travel relevance:** The company finances, develops, builds, maintains and operates infrastructure. Its careers material describes work across sectors and includes on-site placements; the company\u2019s project-based construction and support-services work indicates a substantial site-based workforce. The specific job listing found could not be extracted, so it is not used as evidence of travel requirements. (S5, S6, S10.)\n- **Growth:** Balfour Beatty announced plans to grow its UK workforce from approximately **14,000 to 16,000 over two years** to deliver infrastructure work. The 2025 annual-report search result also indicated new offices in US states where the company already operated, but the extracted report snippet did not establish the locations. (S8, S10.)\n- **Onboarding/support complexity:** The three-country footprint and multiple business divisions suggest cross-border operational complexity. The sources reviewed did not establish a count of legal entities or a complete country-by-country office list.\n\n**Gaps and caveats:** The LinkedIn page was extracted, but its company-size range was not available in the returned text. The job posting failed extraction, and the reviewed sources do not provide a verified legal-entity count or comprehensive office list. The 26,000 and 27,000 employee figures conflict slightly; both are company-level descriptions, not a precise current headcount.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://balfourbeatty.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3384
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/about-us/leadership",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17398
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/our-people",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 971
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty LinkedIn company page employees company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/balfour-beatty-us",
+        "https://uk.linkedin.com/company/balfour-beatty-plc",
+        "https://be.linkedin.com/company/balfour-beatty-plc",
+        "https://www.linkedin.com/company/balfour-beatty-plc",
+        "https://www.linkedin.com/company/2856941"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com careers jobs travel site project locations Balfour Beatty",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+        "https://www.balfourbeatty.com/careers/early-careers/industry-placements",
+        "https://www.balfourbeatty.com/media-centre/latest/minister-for-employment-praises-balfour-beatty-for-creating-jobs-in-the-north-west-of-england",
+        "https://www.balfourbeatty.com/media-centre/latest/de-careers-gareth",
+        "https://www.balfourbeatty.com/careers/job-search/details/510515"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty annual report 2025 employees countries offices legal entities official",
+      "status": "ok",
+      "urls": [
+        "https://www.marketscreener.com/news/balfour-beatty-2025-annual-report-and-accounts-ce7e51dcdf8cf126",
+        "https://leadiq.com/c/balfour-beatty-plc/5a1d90ee5400005400764a03/employee-directory",
+        "https://graphiq.ai/dossier/balfour-beatty",
+        "https://www.annualreports.com/HostedData/AnnualReports/PDF/LSE_BBY_2025.pdf",
+        "https://www.balfourbeatty.com/media-centre/latest/notice-of-2025-agm-forms-of-proxy-and-annual-report-and-accounts"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty news expansion hiring offices projects 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://www.lse.co.uk/rns/balfour-beatty-2025-full-year-results-rlyhtqda5ftaxcw.html",
+        "https://www.marketscreener.com/news/balfour-beatty-2025-annual-report-and-accounts-ce7e51dcdf8cf126",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+        "https://grokipedia.com/page/Balfour_Beatty",
+        "https://www.constructionowners.com/ca/press-release/balfour-beatty-delivers-upscale-law-offices-in-the-carolinas"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty careers Greenhouse Lever jobs field engineer travel client site",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/us/jobs/chief-field-engineer-balfour-beatty-us-dallas-tx--theirstack-680658644",
+        "https://bebee.com/us/companies/balfour-beatty",
+        "https://uk.indeed.com/q-balfour-beatty-site-engineer-jobs.html",
+        "https://talents.vaia.com/companies/balfour-beatty-us/field-engineer-32529067",
+        "https://talents.studysmarter.co.uk/companies/balfour-beatty-plc/field-support-engineer-11611477"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty company locations offices official US UK Hong Kong",
+      "status": "ok",
+      "urls": [
+        "https://www.highperformr.ai/company/balfour-beatty-plc",
+        "https://www.globaldata.com/company-profile/balfour-beatty-plc/locations",
+        "https://finbar.com/research/companies/balfour-beatty",
+        "https://www.balfourbeattyinvestments.com/contact-us",
+        "https://graphiq.ai/dossier/balfour-beatty"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty business model construction infrastructure services official annual report",
+      "status": "ok",
+      "urls": [
+        "https://www.annualreports.com/HostedData/AnnualReportArchive/b/LSE_BBY_2019.pdf",
+        "https://stockrow.com/BLFBY/business-profile",
+        "https://www.marketscreener.com/news/balfour-beatty-2025-annual-report-and-accounts-ce7e51dcdf8cf126",
+        "https://financialreports.eu/filings/balfour-beatty-plc/annual-report/2024/2013873",
+        "https://www.balfourbeatty.com/media/0maaekmq/balfour-beatty-annual-report-and-accounts-2021.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/balfour-beatty-plc",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2720
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3676
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/early-careers/industry-placements",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3684
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/job-search/details/510515",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4149
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/notice-of-2025-agm-forms-of-proxy-and-annual-report-and-accounts",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3560
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.annualreports.com/HostedData/AnnualReports/PDF/LSE_BBY_2025.pdf",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19608
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeattyinvestments.com/contact-us",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1011
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com \"countries\" \"legal entities\" Balfour Beatty annual report 2025 subsidiaries",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+        "https://www.balfourbeatty.com/media/qgxpqvix/ar2013_interactive.pdf",
+        "https://www.balfourbeatty.com/media-centre/latest/notice-of-2025-agm-forms-of-proxy-and-annual-report-and-accounts",
+        "https://www.balfourbeatty.com/media/rrvb4hoz/balfour-beatty-annual-report-and-accounts-2021.pdf",
+        "https://www.balfourbeatty.com/media/0maaekmq/balfour-beatty-annual-report-and-accounts-2021.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19748
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/media-centre/latest/minister-for-employment-praises-balfour-beatty-for-creating-jobs-in-the-north-west-of-england",
+        "https://www.balfourbeatty.com/media-centre/latest/de-careers-gareth"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/de-careers-gareth",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8437
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/minister-for-employment-praises-balfour-beatty-for-creating-jobs-in-the-north-west-of-england",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4215
+    }
+  ]
+}

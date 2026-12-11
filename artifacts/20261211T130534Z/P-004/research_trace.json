@@ -1,0 +1,308 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Callosum \u2014 callosum.com\n\n- **Identity and business:** The official site describes Callosum as an AI and compute company. Its \u201cIntroducing Callosum\u201d post says it is building infrastructure to bring different models and chips together. This is distinct from other businesses named Callosum.\n- **Headcount:** The extracted LinkedIn company page identifies the company as privately held, headquartered in London, and in Research Services. It reports **38 employees now**\u2014a LinkedIn member count, not an official headcount. The page did not provide a usable company-size range.\n- **Locations and work model:** London is the only location supported by the extracted evidence. Two official Ashby postings list London and specify full-time, on-site roles. The postings reviewed did not establish field work, client-site visits, or travel requirements.\n- **Growth:** The official careers page was already extracted, and the Ashby postings provide evidence of hiring. Search results also surfaced reports of substantial funding, but no funding announcement was extracted, so those reports are not treated as verified here.\n- **Onboarding and support complexity:** The evidence points to a London-based operation, but does not establish the number of countries served, offices, or operating legal entities. A Companies House page for **CALLOSUM LTD** was extracted; its snippet identifies **Callosum Technologies Ltd** as an active person with significant control. The relationship between these entities and the operating brand is not fully clear from the retrieved text.\n\n**Gaps and caveats:** The Ashby jobs index itself returned only a JavaScript notice; individual postings were extractable. No verified travel requirement, official headcount, funding announcement, or multi-country footprint was established. The LinkedIn page\u2019s Research Services classification may not fully capture the company\u2019s AI/compute positioning.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://callosum.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2444
+    },
+    {
+      "tool": "extract",
+      "url": "https://callosum.com/join-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1359
+    },
+    {
+      "tool": "search",
+      "query": "Callosum callosum.com LinkedIn company page employees",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://www.linkedin.com/company/callosum",
+        "https://ca.linkedin.com/company/callosum-marketing",
+        "https://www.linkedin.com/company/callosum-research",
+        "https://tavily.com/knowledge/company/F4hZvlWl8Cub"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Callosum callosum.com",
+      "status": "ok",
+      "urls": [
+        "https://ca.linkedin.com/company/callosum-marketing",
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://www.linkedin.com/company/callosum-consulting",
+        "https://www.linkedin.com/company/callosumadvisors",
+        "https://www.linkedin.com/company/callosum-consulting-incorporated"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum jobs careers field travel client sites callosum.com",
+      "status": "ok",
+      "urls": [
+        "https://www.highfit.io/companies/callosum/jobs",
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://www.landed.jobs/companies/callosum",
+        "https://www.theantijobboard.com/startups/companies/callosum",
+        "https://careers.atomico.com/companies/callosum-2"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum company expansion funding offices hiring callosum.com",
+      "status": "ok",
+      "urls": [
+        "https://www.theantijobboard.com/startups/companies/callosum",
+        "https://afterraise.com/company/callosum",
+        "https://superaijobs.ai/company/callosum",
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://justraisedfunding.com/companies/callosum"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum company legal entities countries office locations callosum.com",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/callosum-headquarters-office-locations",
+        "https://tavily.com/knowledge/company/F4hZvlWl8Cub",
+        "https://buildin.london/orgs/callosum",
+        "https://careers.atomico.com/companies/callosum-2",
+        "https://www.zoominfo.com/c/callosum/369084458"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/callosumtechnologies",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 861
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.callosum.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:callosum.com \"Callosum\" chips intelligence company about",
+      "status": "ok",
+      "urls": [
+        "https://callosum.com",
+        "https://www.callosum.com/blog/introducing-callosum",
+        "https://www.callosum.com/blog/how-to-build-a-new-ai-paradigm",
+        "https://www.callosum.com/blog/welcome-heterogeneous-intelligence"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum Atomico funding announcement 2025 2026 official",
+      "status": "ok",
+      "urls": [
+        "https://www.under30ceo.com/seed-funding-callosum-atomico-round",
+        "https://startuply.vc/startup/callosum-12p0u2",
+        "https://seedlist.com/startups/callosum",
+        "https://www.imperiummagazine.com/article/london-based-callosum-secures-85-4-million-seed-funding-led-by-atomico-to-connect-ai-models-and-chips",
+        "https://fundraisebase.com/company/callosum"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/callosum Callosum London role travel customer site",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/callosum",
+        "https://jobs.ashbyhq.com/callosum/35a8cced-2c23-431a-8198-9dacdaaad9d3",
+        "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+        "https://jobs.ashbyhq.com/callosum/13f515fd-21f6-4e5b-a0a8-a69407ef3262",
+        "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum company Companies House UK registration",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/16076949/persons-with-significant-control",
+        "https://intorus.ai/startups/callosum",
+        "https://www.companiesintheuk.co.uk/ltd/callosum-2",
+        "https://open.endole.co.uk/insight/company/16076949-callosum-ltd",
+        "https://www.northdata.com/Callosum%20Technologies%20Ltd%C2%B7,%20London/Companies%20House%2016646869"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Callosum London AI infrastructure startup office hiring news",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://www.screeningpass.ai/en-us/startups/callosum",
+        "https://londonstartupmap.com/company/callosum",
+        "https://uk.linkedin.com/company/callosumtechnologies",
+        "https://www.pampam.city/london-startup-hiring-map-fundable-utKqX6F3rGn7xuh05Lc2/IkdzM5Js6hyMv5BY9MRs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/callosumtechnologies Callosum company size",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum job posting \"travel\" London chips intelligence",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum official press release seed funding Atomico",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum locations London office callosum.com",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Callosum legal entity UK company number",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/callosum \"London\" \"Member of Technical Staff\"",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/introducing-callosum",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4025
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/35a8cced-2c23-431a-8198-9dacdaaad9d3",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5405
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/callosum/8c29b53f-f173-4192-b61d-952c577bd001",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5408
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16076949/persons-with-significant-control",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 887
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/how-to-build-a-new-ai-paradigm",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 633
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.callosum.com/blog/welcome-heterogeneous-intelligence",
+        "https://www.highfit.io/companies/callosum/jobs",
+        "https://www.fastaijobs.com/companies/callosum",
+        "https://www.landed.jobs/companies/callosum",
+        "https://careers.atomico.com/companies/callosum-2"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.callosum.com/blog/welcome-heterogeneous-intelligence",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19996
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.highfit.io/companies/callosum/jobs",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3505
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fastaijobs.com/companies/callosum",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1769
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.landed.jobs/companies/callosum",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6970
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.atomico.com/companies/callosum-2",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1182
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "I've exhausted my search budget. Let me now compile the research summary based on what I've found.\n\n## Research Summary: Gradient Labs (gradient-labs.ai)\n\n### Company Identity & Confirmation\n**Gradient Labs** is a London-based AI company founded in 2023 by three ex-Monzo executives: Dimitri Masin (CEO), Neal Lathia, and Danai Antoniou. The company is correctly identified at **gradient-labs.ai** and is legally registered as **Gradient Labs Limited** in the United Kingdom.\n\n### Business Model & Direct Travel Requirements\nGradient Labs builds **AI-native customer operations platforms for financial services**, specifically automating complex customer operations through a suite of specialist AI agents (product: Otto). The company handles:\n- Frontline customer support and conversations\n- Proactive outreach\n- Back-office operations (disputes, collections, KYC/Know Your Customer)\n\n**Travel requirements**: The business model is primarily software/SaaS-based with remote-first operations. However, job postings indicate:\n- Sales Development Representative roles in New York (hybrid)\n- Events Marketing Manager role requiring presence in NYC or London for global events program\n- Weekly in-person meetings in London for remote-first team\n- Building out NYC office for US expansion\n\n### Headcount & Growth\n- **Current headcount**: Approximately 56-62 employees as of June-October 2026\n- **Growth trajectory**: Grew from 3 employees (2023) to 56-62 (2026) \u2014 approximately 425% growth\n- **Hiring**: 4 open roles as of October 2026 (75% UK-based, 25% US-based); engineering and product are primary hiring functions\n\n### Offices & Locations\n- **Headquarters**: London, United Kingdom\n- **Secondary office**: New York, United States (being built out for US expansion)\n- **Work model**: Remote-first with weekly London meetings; hybrid roles in NYC\n\n### Funding & Growth\n- **Total funding**: $26-30 million across 3 rounds\n- **Series A**: $13 million (July 2025) led by Redpoint Ventures\n- **Series A Extension**: $13 million (June 2026) led by Octopus Ventures and CommerzVentures, with follow-on from Redpoint and Exceptional Capital\n- **Seed investors**: LocalGlobe, Liquid 2 Ventures, Exceptional Capital, Puzzle Ventures\n- **Use of funds**: Scaling platform, US expansion, hiring\n\n### Onboarding & Support Complexity\n- **Geographic presence**: UK and US operations\n- **Legal entities**: Gradient Labs Limited (UK-registered)\n- **Regulatory focus**: Operates in regulated financial services sector (banking, lending, fintechs)\n- **Clients**: Wise, Current, Pockit (mentioned as customers)\n- **Complexity indicators**: Compliance-heavy industry (KYC, fraud detection, financial crime); procedural AI requiring company-specific product/process learning\n\n### LinkedIn Company Page\nExtracted LinkedIn page (S4) shows a design/development studio description, which appears to be outdated or refers to a different Gradient Labs entity. The correct company profile should reflect AI customer operations for financial services.\n\n### Gaps & Contradictions\n1. **LinkedIn discrepancy**: The extracted LinkedIn page (S4) describes Gradient Labs as a \"web design and development studio,\" which contradicts the official website and all other sources identifying it as an AI customer operations platform for financial services. This suggests either an outdated LinkedIn profile or a different company with the same name.\n2. **Exact headcount variance**: Sources report 56-62 employees; Revelio Labs reports 62 (June 2026), Crustdata reports 56 (October 2026).\n3. **Multiple \"Gradient Labs\" entities**: Search results revealed at least 3-4 different companies with this name (design studio, rehabilitation biotech, health analytics), confirming the need for domain-based identification.\n\n### Confirmed Travel Relevance\n- **US expansion phase** with NYC office buildout\n- **Sales and events roles** requiring travel across US, UK, and Europe\n- **Client-facing operations** in regulated financial services\n- **Remote-first but location-dependent** for certain roles (NYC, London)",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://gradient-labs.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5157
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5651
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://www.linkedin.com/company/gradient-labs",
+        "https://www.linkedin.com/company/gradient-labs-brno",
+        "https://www.linkedin.com/company/gradientlabsstudio",
+        "https://uk.linkedin.com/company/gradientlabs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI funding rounds investors",
+      "status": "ok",
+      "urls": [
+        "https://millionrounds.com/company/gradient-labs",
+        "https://www.vcbacked.co/company/gradient-labs-london-2",
+        "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+        "https://www.thesaasnews.com/news/gradient-labs-raises-26m-series-a",
+        "https://funding.tech.eu/companies/gradient-labs-bb9507ac"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI careers jobs Greenhouse Lever",
+      "status": "ok",
+      "urls": [
+        "https://roletrackr.com/jobs/gradient-ai",
+        "https://scoutify.com/companies/gradient-ai",
+        "https://job-boards.greenhouse.io/gradientai/jobs/7826343003",
+        "https://job-boards.greenhouse.io/gradientai/jobs/7663257003",
+        "https://job-boards.greenhouse.io/gradientai/jobs/6999244003?gh_src=f0936e333us"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI offices locations expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.highperformr.ai/company/gradientlabs-ai",
+        "https://graphiq.ai/dossier/gradient-labs",
+        "https://aipressroom.com/gradient-labs-13m-ai-agents",
+        "https://www.thesaasnews.com/news/gradient-labs-raises-13m-series-a-extension",
+        "https://alion.io/company/gradient-labs/jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/gradient-labs",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 753
+    },
+    {
+      "tool": "search",
+      "query": "\"gradient-labs.ai\" company AI financial services",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+        "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+        "https://en.wikipedia.org/wiki/Gradient_Labs",
+        "https://gradient-labs.ai/blog/ai-agents-on-google-cloud-marketplace",
+        "https://www.plugandplaytechcenter.com/startup/gradient-labs-ai"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs London AI customer operations founded 2023",
+      "status": "ok",
+      "urls": [
+        "https://www.startupcouncil.org/articles/london-based-gradient-labs-raises-over-%E2%82%AC11-million-for-its-ai-customer-service-agent",
+        "https://gradient-labs.ai/llms-full.txt",
+        "https://aventure.vc/companies/gradient-labs-london-gb",
+        "https://gradient-labs.ai/llms/latest",
+        "https://seriesastories.substack.com/p/the-sharpest-form-of-founder-market"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/gradient-labs-0",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs gradient-labs.ai careers jobs hiring",
+      "status": "ok",
+      "urls": [
+        "https://interviewos.ai/companies/gradient-labs-ai",
+        "https://www.gradient-labs.ai/careers",
+        "https://x.com/gradientlabsai?lang=de",
+        "https://profiles.crustdata.com/company/gradient-labs"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/gradientlabs_gradient-labs-has-never-lost-head-to-head-activity-7445447477803077632-5C-a",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs New York office expansion US operations",
+      "status": "ok",
+      "urls": [
+        "https://grokipedia.com/page/gradient_labs",
+        "https://dashboard.applyre.com/jobs/sales-development-representative-gradient-l-9szf6f",
+        "https://parsers.vc/news/260712-gradient-labs-fuels-us-expansion-with-fresh",
+        "https://wellfound.com/jobs/4970059-events-marketing-manager"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs headcount employees team size 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/gradient-labs/employees",
+        "https://profiles.crustdata.com/company/gradient-labs",
+        "https://research.crustdata.com/company/gradient-labs",
+        "https://best-ai-agent-development-companies-europe.com/companies/gradient-labs",
+        "https://tracxn.com/d/companies/gradient-labs/__ZmHMurh5g4nNgHfKAMANcsluQ4G2uLilYCCsDFtK6hk"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:gradient-labs.ai careers jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.gradient-labs.ai/careers?q=presales&location=UK",
+        "https://gradient-labs.ai/careers?pr=0&srt=&isFacet=true&term=software+development&location=London",
+        "https://gradient-labs.ai/careers",
+        "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+        "https://gradient-labs.ai/guides/customer-operations-in-financial-services"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+        "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+        "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+        "https://gradient-labs.ai/blog/ai-agents-on-google-cloud-marketplace",
+        "https://gradient-labs.ai/llms/latest",
+        "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+        "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+        "https://roletrackr.com/jobs/gradient-ai",
+        "https://job-boards.greenhouse.io/gradientai/jobs/7826343003",
+        "https://job-boards.greenhouse.io/gradientai/jobs/7663257003"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7192
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/guides/gradient-labs-vs-sierra",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13827
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/guides/decagon-vs-gradient-labs",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13972
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/blog/ai-agents-on-google-cloud-marketplace",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3203
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/llms/latest",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4301
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/guides/customer-service-in-banking-6-jobs-and-how-ai-changes-each",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11370
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/guides/customer-operations-in-financial-services",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 10641
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/gradientai/jobs/7826343003",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 331
+    },
+    {
+      "tool": "extract",
+      "url": "https://roletrackr.com/jobs/gradient-ai",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 737
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/gradientai/jobs/7663257003",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 744
+    }
+  ]
+}

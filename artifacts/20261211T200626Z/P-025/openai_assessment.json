@@ -1,0 +1,110 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261211T203344Z",
+  "evidence_bundle_sha256": "adb19a2dc6616d51024d8a1c9e688f8352ec155d5d34b0bec4f03c722f59c57a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $82,000, but there is no direct, current evidence of annual travel spend or booking volume to validate or contradict that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence directly describes travel frequency or travel-dependent operations; operating in the UK and US is footprint evidence, not a travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 2023 statement reports over 700 worldwide staff and April 2024 filing reports 632 UK employees, but these are dated past workforce snapshots and do not establish a current 6–12 month trajectory. No current hiring or expansion evidence is present."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E8"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Primary operations across the UK and US indicate more than one country, but the evidence does not establish the number of legal entities, offices, or operational requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E6",
+        "E8",
+        "E9",
+        "E11",
+        "E12",
+        "E21",
+        "E24",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is relevant entity and footprint evidence, including official filings, but no direct current evidence on travel spend, travel intensity, or growth trajectory; workforce statements also differ substantially by date/source."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle lacks direct evidence about travel spend, travel intensity, or current growth that could establish whether the baseline tier or follow-up is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "material",
+      "evidence_ids": [
+        "E2",
+        "E9",
+        "E21",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Comparable entity-level headcount evidence conflicts: LinkedIn reports 172 employees, a 2026 statement says fewer than 100, an older statement says over 700 worldwide, and the 2024 UK report states 632. The 2026 and 2024 official figures are not reconciled; scope/date may explain some differences, but the bundle does not establish that."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8968,
+    "output_tokens": 477,
+    "latency_ms": 3316,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

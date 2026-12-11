@@ -1,0 +1,116 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-anthropic.com-20261211T165556Z",
+  "evidence_bundle_sha256": "ee73d59d124a6fed68d43ceb871bde8dd979fdac8e63bc85d737d7a16fac557e",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $850,000, but there is no direct, scoped evidence of Anthropic's annual travel spend or booking volume to support or contradict that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E72",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The active job posting specifies customer-site travel of 25–50% for one role; the executive Australia visit is a single planned trip, not a company-wide run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E71"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The current open role alone does not establish growth; the expansion announcements and growth figures lack usable publication dates or dated evidence for the 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E18",
+        "E37",
+        "E59",
+        "E60",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates offices across multiple countries, but does not describe legal-entity structure or travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E18",
+        "E28",
+        "E40",
+        "E59",
+        "E60",
+        "E61",
+        "E72"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and relevant footprint/travel evidence exists, but there is no direct current booking-spend evidence; multiple material sources have unknown freshness or dates."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E40",
+        "E72"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Customer-site travel and an international executive trip suggest possible needs beyond the baseline, but do not establish company-wide travel volume or a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable current annual booking values conflict with the entered GBV. LinkedIn's employee range and the lead's employee estimate are not contradictory under the headcount rule."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15885,
+    "output_tokens": 420,
+    "latency_ms": 5467,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

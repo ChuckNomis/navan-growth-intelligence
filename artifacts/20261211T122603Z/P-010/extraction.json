@@ -1,0 +1,14 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E7: value 6-8 percent is not written in the excerpt; dropped",
+    "E9: value 3-3 offices is not written in the excerpt; dropped",
+    "E37: value 0-1 years is not written in the excerpt; dropped",
+    "E46: value 3-3 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S7: The document describes a job-listing scraper/MCP server, while the supplied official-site text describes Qargo as an intelligent transport management platform. The source is not on qargo.com, so the observations have unknown scope and should not be attributed to Qargo.",
+    "S8: The supplied document describes an Apify actor developed by OpenBrief, not Qargo; its pricing and operational details cannot be attributed to Qargo."
+  ]
+}

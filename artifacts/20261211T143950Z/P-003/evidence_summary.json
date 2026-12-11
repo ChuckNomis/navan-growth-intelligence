@@ -1,0 +1,1127 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "funding",
+    "found": "The company announces $140M in new funding.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "The company says it is growing quickly.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "other",
+    "found": "The company reports discovering over 100 billion novel genes across all 7 continents.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company reports a biological AI training dataset of over 100T tokens.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "EDEN is described as a 28B parameter model.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "The company says its therapeutic platforms span gene insertion, gene editing and peptide design, with assets advancing through preclinical development.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The document lists a London address for European Tech Collective.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The document lists a Cambridge, Massachusetts address at LabCentral 238.",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Basecamp Research develops AI-designed medicines and trains frontier AI models for therapeutic design.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "The company trains EDEN models on BaseData, a proprietary evolutionary genomic dataset.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "other",
+    "found": "BaseData contains over 100 billion novel genes sourced through partnerships in more than 30 countries across all seven continents.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "Basecamp Research is headquartered in London and has offices and labs in Boston.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "hiring",
+    "found": "Basecamp Research says it is growing and building a team of experts across biology, machine learning and operations.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "Basecamp Research serves as a core industry and research partner for the UK\u2019s AI Biosecurity Lab.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "funding",
+    "found": "Basecamp Research raised $140 million in a Series C financing, as stated in a linked news headline.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/news-research",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "funding",
+    "found": "A linked news headline reports a $60 million funding amount for Basecamp Research.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/news-research",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "funding",
+    "found": "A linked news headline reports $20 million raised by Biotechnology Startup Basecamp Research.",
+    "value": "20 USD",
+    "source_url": "https://basecamp-research.com/news-research",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The page lists a London address for Basecamp Research.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/news-research",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The page lists a Cambridge, Massachusetts address for Basecamp Research.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/news-research",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "funding",
+    "found": "Basecamp Research announced a $140M Series C financing.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "funding",
+    "found": "The Series C round was led by S32 and was oversubscribed.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "business_model",
+    "found": "Basecamp Research trains frontier AI models for therapeutic design.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "Basecamp Research combines frontier AI models trained on proprietary biological data with technology for writing DNA sequences into cells.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "Basecamp Research's pipeline of EDEN-designed therapeutics is advancing towards clinical development, beginning with in vivo cell therapy.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "growth",
+    "found": "The company has demonstrated strong preclinical results across multiple modalities and disease areas.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "Basecamp Research is headquartered in London and has offices and labs in Cambridge, Massachusetts.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "footprint",
+    "found": "The Trillion Gene Atlas draws on biological data collected through partnerships in more than 30 countries across all seven continents.",
+    "value": "30 countries",
+    "source_url": "https://www.prnewswire.com/news-releases/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics-302887620.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "identity",
+    "found": "The company describes EDEN as designing therapeutics across multiple modalities and powering three platforms.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The therapeutics development team is based in Boston.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "The pipeline includes an in vivo CAR-T LSR program for hematological malignancies at lead optimisation stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The pipeline includes an in vivo CAR-T LSR program for solid tumour at discovery stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "The pipeline includes an in vivo CAR-T LSR program for autoimmunity with indication not disclosed, at lead optimisation stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "The pipeline includes a gene therapy program for PKU at lead optimisation stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The pipeline includes a peptide program for AMR at lead optimisation stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "The pipeline includes a peptide program for diabetes with various indications at discovery stage.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "travel",
+    "found": "The document names a Vatnaj\u00f6kull Icecap expedition in Iceland in 2022, but does not state that company staff attended.",
+    "value": null,
+    "source_url": "https://www.basecamp-research.com/therapeutic-pipeline",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "identity",
+    "found": "The company identifies itself as Basecamp Research through the supplied domain context.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The document lists London and Boston as locations associated with the company.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "The company collaborates with biopharma teams and is building biodiversity partnerships globally.",
+    "value": null,
+    "source_url": "https://basecamp-research.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "identity",
+    "found": "The job posting identifies Basecamp Research as building frontier AI for therapeutic design.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "hiring",
+    "found": "Basecamp Research is recruiting a Scientist / Senior Scientist, tLNP Formulation and Delivery for a full-time, on-site role in Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "spend",
+    "found": "The advertised base salary range for the role is $110,000\u2013$165,000.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "funding",
+    "found": "The posting states that Basecamp Research closed a $140 million Series C in September 2026.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "The posting states that Basecamp Research has offices and labs in London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "footprint",
+    "found": "The posting states that Basecamp Research's genomic data was collected through partnerships in more than 30 countries.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "other",
+    "found": "The posting describes BaseData as containing over 10 billion genes.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "other",
+    "found": "The role requires on-site presence at the Boston facility every working day.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "identity",
+    "found": "The job posting identifies Basecamp Research as building frontier AI for therapeutic design.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "funding",
+    "found": "Basecamp Research states it closed a $140 million Series C in September 2026.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "footprint",
+    "found": "Basecamp Research states it has offices and labs in London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "business_model",
+    "found": "Basecamp Research says its models are trained on BaseData, a proprietary genomic dataset, and that its AI designs therapies and other biological products.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "other",
+    "found": "The posting states BaseData contains over 10 billion genes collected through partnerships in more than 30 countries across all seven continents.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "spend",
+    "found": "The role's stated base salary range is $140,000\u2013$220,000.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "identity",
+    "found": "The job posting identifies the employer as Basecamp Research.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "footprint",
+    "found": "The posting states that the company has offices and labs in London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "funding",
+    "found": "The posting reports a $140M Series C closed in September 2026.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "other",
+    "found": "The posting says the Trillion Gene Atlas contains over 10 billion genes collected through partnerships in more than 30 countries.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "The posting describes the team as including biologists, engineers, ML scientists and field explorers.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "other",
+    "found": "The posting says the engineering team spans London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "identity",
+    "found": "The job posting identifies the company as Basecamp Research and describes its work as building frontier AI for therapeutic design.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "hiring",
+    "found": "Basecamp Research is recruiting a full-time, on-site IT Support Engineer in Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "spend",
+    "found": "The IT Support Engineer role has a stated base salary range of $90,000\u2013$150,000.",
+    "value": "90000-150000 USD",
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "funding",
+    "found": "The document states that Basecamp Research closed a $140M Series C in September 2026.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "footprint",
+    "found": "The document states that Basecamp Research has offices and labs in London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "other",
+    "found": "The document states that BaseData contains over 10 billion genes collected through partnerships in more than 30 countries across all seven continents.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "The document states that the company\u2019s EDEN models are trained on BaseData, described as the world's largest proprietary genomic dataset.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "identity",
+    "found": "The job posting identifies Basecamp Research as the company building frontier AI for therapeutic design.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "hiring",
+    "found": "Basecamp Research is recruiting an AI for Biology Fellow for a full-time, 3\u20136 month fellowship starting Spring/Summer 2027 in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "footprint",
+    "found": "The company states it has offices and labs in London and Boston.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "funding",
+    "found": "The company says it closed a $140M Series C in September 2026.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "other",
+    "found": "BaseData is described as containing over 10B genes collected through partnerships in more than 30 countries across all seven continents.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "support",
+    "found": "The fellowship provides access to BaseData and EDEN models on company-provided hardware in a secure research environment, with support for lab testing.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "support",
+    "found": "The company says it supports publication of fellows' research, with terms agreed upfront.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "business_model",
+    "found": "The company describes designing models and medicines to teach the body to repair itself.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as BASECAMP RESEARCH LTD.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "official_filing",
+    "found": "The document lists the company status as Active and company type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "footprint",
+    "found": "The document lists a registered office address in London, England.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "business_model",
+    "found": "The listed nature of business includes biotechnology research and experimental development and other research and experimental development on natural sciences and engineering.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "official_filing",
+    "found": "The accounts field is marked GROUP.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "identity",
+    "found": "The home page of basecamp-research.com names Basecamp Research (code check, no model).",
+    "value": null,
+    "source_url": "https://basecamp-research.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

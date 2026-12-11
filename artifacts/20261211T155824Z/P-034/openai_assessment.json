@@ -1,0 +1,106 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ashleyengineering.co.uk-20261211T164445Z",
+  "evidence_bundle_sha256": "dbedbf4399a7683a4da24cabb2aed83f5af83dd86a71a6e38cd476d47cfc6193",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $30,000, but no direct current evidence of annual travel bookings or spend is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; customer sectors and business model do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E9",
+        "E52",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion is reported, but the evidence has no publication date, so it cannot support a dated 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E11",
+        "E14",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One UK facility is reported, but legal-entity, country-of-operation and travel-control requirements are not sufficiently established; ISO 9001 and aerospace/defence work alone do not establish regulated travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E14",
+        "E41",
+        "E52",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint are supported, and expansion is reported, but travel spend/intensity evidence is missing and the growth evidence is undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Without direct travel-spend or travel-intensity evidence, the bundle cannot establish whether the baseline is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit conflicts are supplied, but no direct booking evidence is available to validate or compare with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12140,
+    "output_tokens": 362,
+    "latency_ms": 4781,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

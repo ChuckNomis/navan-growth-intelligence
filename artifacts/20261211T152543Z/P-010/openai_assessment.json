@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-qargo.com-20261211T131646Z",
+  "evidence_bundle_sha256": "f7ba0e5c10972b89c81220f5c43b8960c11a425be642faffd5d171c30a2a7429",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $76,000, but no direct current evidence of Qargo's own annual travel spend or booking volume supports a band. Customer invoicing and transport journeys are not Qargo travel spend."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E21",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel requirements are documented for customer-facing roles, but the evidence does not quantify company-wide travel volume or spend."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E56",
+        "E62"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current dated hiring evidence shows open roles and a first role in Germany; it does not establish rapid growth through two or more independent current sources."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E14",
+        "E20",
+        "E48",
+        "E49"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple country offices and group entities are indicated; the precise legal-entity scope and specific travel-control requirements are not fully established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E15",
+        "E21",
+        "E56",
+        "E62",
+        "E14",
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant travel, footprint and hiring evidence exists, but current direct travel-spend evidence and fully current, corroborated evidence across material dimensions are absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E15",
+        "E21",
+        "E56",
+        "E62",
+        "E14",
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel-dependent customer roles and multi-country footprint may indicate needs different from the baseline, but spend and baseline-tier fit cannot be established sufficiently."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E9"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied employee estimate (220) differs from the company page member count (206), which is a correction under the rubric, not a contradiction. No material conflicting GBV or other comparable inputs are evidenced."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13622,
+    "output_tokens": 435,
+    "latency_ms": 4050,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

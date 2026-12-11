@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ackermanengineering.co.uk-20261211T164636Z",
+  "evidence_bundle_sha256": "5b2266c57abdf9bd7f043c2ddbf2e2cb40101f9e7818f2a00c63fd88ad09cb1a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but there is no direct, scoped current evidence of annual travel spend or booking volume to validate or contradict that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E38",
+        "E39",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Customer reach and regional delivery footprint are proxies, not evidence of the company's own frequency or volume of business travel; travel evidence is explicitly missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E5",
+        "E16",
+        "E22",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring references lack sufficiently established role status/freshness for trajectory; the one dated apprenticeship invitation does not establish growth hiring. The 2025 headcount report is historical and says no change over five years."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E4",
+        "E8",
+        "E27",
+        "E39",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Single UK base and regional delivery are indicated, but evidence does not establish the company's entities, teams, or operational travel controls; ISO9001 alone does not establish regulated/high-complexity onboarding."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E41",
+        "E54",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some footprint/business context are supported, but no direct travel-spend or travel-intensity evidence is present, and several sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E39",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Cross-border customer reach and regional delivery could imply travel needs differing from the baseline, but they do not establish company travel or spend; no direct travel data is provided."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E21",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Lead estimate of 35 differs from the LinkedIn member count of 7 and the reported 34 employees, but the rubric treats company headcount sources as corrections/known minimums, not contradictions. No travel GBV evidence conflicts with the entered amount."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15073,
+    "output_tokens": 474,
+    "latency_ms": 5147,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

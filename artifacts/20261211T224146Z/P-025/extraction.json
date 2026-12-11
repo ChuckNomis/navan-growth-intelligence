@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E4: value 2-2 countries is not written in the excerpt; dropped",
+    "E11: value 2-2 countries is not written in the excerpt; dropped",
+    "E18: value 3-3 countries is not written in the excerpt; dropped",
+    "E19: value 3-3 countries is not written in the excerpt; dropped",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "E29: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: the count is not next to a headcount word in the excerpt; value dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S9: The document identifies Bionical Emas as a CRO and names Bionical Limited as its parent, but does not establish that it is the same entity as Bionical Solutions at bionical.com."
+  ],
+  "missing_information": [
+    "S2: The supplied document is a LinkedIn page, not on the supplied company domain, and official_site text was not retrieved; company/entity scope cannot be verified.",
+    "S9: The supplied document concerns Bionical Emas, and the official_site text was not retrieved, so its relationship to Bionical Solutions at bionical.com cannot be verified.",
+    "S9: The document does not state a headcount, hiring roles, business-travel activity, travel spend, or annual travel booking value.",
+    "S10: The supplied document is a Companies House register record, not on bionical.com, and official_site text was not retrieved; the relationship between this registered company and the company at bionical.com cannot be verified.",
+    "S10: Incorporation date and several filing dates are redacted as [phone].",
+    "S11: The document is a Companies House record for BIONICAL SOLUTIONS GROUP LIMITED, while the supplied company is Bionical Solutions at bionical.com; the relationship between them is not established by the supplied material.",
+    "S11: Incorporation date, accounts dates, confirmation statement dates, and the date of the previous name change are obscured as [phone].",
+    "S13: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing information is stated.",
+    "S14: The document provides no headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or other quantified company facts."
+  ]
+}

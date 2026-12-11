@@ -404,13 +404,14 @@ def _rules(
 # Stage 4: modifiers and derived fields ---------------------------------------
 
 
-def _stale(bundle: EvidenceBundle | None, material: set[str], as_of: datetime) -> bool:
-    """M02. Material evidence: what the classifier cited and what the rules used. Freshness is recomputed at as_of."""
+def _stale(bundle: EvidenceBundle | None, material: set[str], as_of: datetime) -> list[str]:
+    """M02: the stale material items. Material evidence: what the classifier cited and what the rules used.
+    Freshness is recomputed at as_of."""
     if bundle is None:
-        return False
-    return any(e.freshness == Freshness.STALE or freshness(e.evidence_type, e.published_at, as_of) == Freshness.STALE
-               for e in bundle.evidence if e.evidence_id in material
-               and e.evidence_type != EvidenceType.HEADCOUNT)  # ADR-013: dates do not matter for headcount.
+        return []
+    return [e.evidence_id for e in bundle.evidence if e.evidence_id in material
+            and e.evidence_type != EvidenceType.HEADCOUNT  # ADR-013: dates do not matter for headcount.
+            and (e.freshness == Freshness.STALE or freshness(e.evidence_type, e.published_at, as_of) == Freshness.STALE)]
 
 
 def _review_triggers(tier: Tier) -> list[str]:
@@ -451,8 +452,8 @@ def decide(
         if a is not None and (a.travel_intensity.label == TravelIntensity.HIGH or a.growth.label == Growth.RAPIDLY_GROWING):
             priority = _PRIORITY[min(_PRIORITY.index(priority) + 1, len(_PRIORITY) - 1)]
     supersession = [e.evidence_id for e in (res.gbv_evidence, res.employee_evidence) if e]
-    rule_evidence = [i for o in matched for i in o.evidence_ids] + supersession
-    stale = _stale(bundle, set(rule_evidence) | set(a.cited_ids() if a else []), decided_at)
+    used = [i for o in matched for i in o.evidence_ids] + supersession
+    stale = _stale(bundle, set(used) | set(a.cited_ids() if a else []), decided_at)
     if stale:
         rule_ids.append("M02_STALE_EVIDENCE")
         codes.append(ReasonCode.STALE_EVIDENCE)
@@ -464,7 +465,7 @@ def decide(
     codes = list(dict.fromkeys(codes))
 
     insufficient = a is not None and a.evidence_sufficiency.label == EvidenceSufficiency.INSUFFICIENT
-    provisional = base.provisional or insufficient or stale or degraded or bool(res.conflict_ids) \
+    provisional = base.provisional or insufficient or bool(stale) or degraded or bool(res.conflict_ids) \
         or lead.entity_match != EntityMatch.CONFIRMED  # Derived after the rules: a rule cannot clear it.
 
     ids = {o.rule_id for o in matched}
@@ -500,7 +501,9 @@ def decide(
         follow_up_priority=priority,
         follow_up_action=first.action or _DEFAULT_FOLLOW_UP[recommended],
         misalignment_risk=risk,
-        supporting_evidence_ids=list(dict.fromkeys(i for i in rule_evidence if i in verified)),
+        supporting_evidence_ids=list(dict.fromkeys(i for i in used if i in verified)),
+        rule_evidence={rid: list(dict.fromkeys(i for i in ids if i in verified)) for rid, ids in
+                       [(o.rule_id, o.evidence_ids) for o in matched] + [("M02_STALE_EVIDENCE", stale)] if ids},
         uncertainties=uncertainties,
         reason_codes=codes,
         rule_ids=rule_ids,

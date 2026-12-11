@@ -1,0 +1,128 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261211T132900Z",
+  "evidence_bundle_sha256": "6e5c383d6f057fca1dde49a76b238f3b49a669f52851d993d30eaac5c003add0",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $475,000, but no direct, scoped current annual travel-spend or booking-volume evidence validates or contradicts that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E35",
+        "E53",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Role-level travel evidence shows client-site travel and occasional inter-site support, but does not establish company-wide frequency or volume."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22",
+        "E31",
+        "E38",
+        "E44",
+        "E54",
+        "E57",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current postings show openings, but not clear net expansion; the growth-leadership description is not evidence of realized or projected growth in the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E5",
+        "E10",
+        "E56",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK-wide operations, client buildings and a Scotland-wide public-sector portfolio, but does not establish the precise legal-entity structure or travel-policy requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E10",
+        "E22",
+        "E35",
+        "E53",
+        "E56",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is substantially supported, but evidence does not directly establish current GBV or company-wide travel intensity; many operational sources are role-level and not dated publications."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E5",
+        "E10",
+        "E35",
+        "E53",
+        "E56",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide client/site operations and role-level travel suggest needs may differ from the baseline, but do not establish likely company-wide spend or sufficient basis for a definite mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied headcount estimate differs from company-page/current employee count and posted 5,000+ figures; per rubric these are headcount corrections, not contradictions. No direct comparable annual booking values conflict."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15775,
+    "output_tokens": 467,
+    "latency_ms": 4532,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

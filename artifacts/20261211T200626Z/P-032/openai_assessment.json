@@ -1,0 +1,129 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-castlebroom.co.uk-20261211T204002Z",
+  "evidence_bundle_sha256": "f7c45b44e1bc701eca900921f231c058c3d3d2350f1fc341f2142b1d8bccbd8a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $22,000, but there is no direct current booking-spend or booking-volume evidence to validate or change the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide client service footprint is only a weak proxy; no evidence establishes frequency or extent of employee travel.",
+        "Travel evidence is explicitly missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion, reduction, or stability."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E8",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A single listed headquarters/registered office does not establish the full operating footprint or support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E8",
+        "E9",
+        "E11",
+        "E13",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business operations are documented, but material travel-spend, travel-intensity, and growth evidence is absent or indirect."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide client service and substantial listed machinery may suggest operational needs not captured by the entered GBV, but neither establishes travel spend or a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E7",
+        "E12"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "LinkedIn-derived listing says public company (E7), while Companies House identifies the entity as a private limited company (E12). This is an entity-level discrepancy, but no travel tier or follow-up consequence is established."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8026,
+    "output_tokens": 429,
+    "latency_ms": 3286,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

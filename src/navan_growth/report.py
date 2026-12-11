@@ -8,7 +8,7 @@ import json
 from html import escape
 from pathlib import Path
 
-from navan_growth.brief import brief
+from navan_growth.brief import brief, why
 from navan_growth.domain.schemas import Evidence
 from navan_growth.ingestion.entity_resolution import canonical_domain
 from navan_growth.research.tools import observed_open
@@ -18,7 +18,8 @@ h1{margin-bottom:.2em}h2{border-bottom:1px solid #ccc;padding-bottom:.2em;margin
 table{border-collapse:collapse;width:100%;margin:.5em 0}th,td{border:1px solid #ddd;padding:4px 6px;
 text-align:left;vertical-align:top}th{background:#f4f4f4}.note{background:#fff8e1;border:1px solid #f0d27a;
 padding:.6em}.bad{color:#a00;font-weight:600}.ok{color:#070}.muted{color:#777}code{font-size:12px}
-.brief{background:#f3f8ff;border:1px solid #b6d0f0;padding:0 1em 1em;margin:1em 0}.brief li{margin:.2em 0}"""
+.brief{background:#f3f8ff;border:1px solid #b6d0f0;padding:0 1em 1em;margin:1em 0}.brief li{margin:.2em 0}
+.rule{background:#fff;border:1px solid #cfdcec;padding:.3em .8em;margin:.6em 0}.rule h4{margin:.4em 0}"""
 DECISION_FIELDS = ("baseline_tier", "recommended_tier", "potential_tier", "tier_action", "follow_up_priority",
                    "follow_up_action", "misalignment_risk", "provisional", "needs_human_approval", "status",
                    "rule_ids", "reason_codes", "supporting_evidence_ids", "uncertainties", "review_triggers",
@@ -94,6 +95,9 @@ def render(folder: Path) -> str:
     if b["worth_knowing"]:
         out.append("<h3>Worth knowing</h3><ul>" + "".join(f"<li>{escape(s)}</li>" for s in b["worth_knowing"])
                    + "</ul>")
+    summary = _load(folder, "evidence_summary.json")  # None: a run older than the summary (ADR-013).
+    out.append(_why(why(decision, results, bundle, {r["evidence_id"]: r["can_change_tier"] for r in summary or []}),
+                    lead))
     out.append("<h3>Key evidence</h3>")
     if b["evidence"]:
         topics: dict[str, list] = {}
@@ -222,7 +226,6 @@ def render(folder: Path) -> str:
     out.append(_table(["Version", "Value"], [[escape(k), _text(v)] for k, v in manifest["versions"].items()]))
 
     out.append("<h2>8. Evidence summary</h2>")
-    summary = _load(folder, "evidence_summary.json")
     if summary is not None:
         out.append('<p class="muted">Written by code from the bundle, the classifier results and the decision. No model '
                    "wrote it. \"Can change the tier\" judges each item alone; a conflict, a failed evidence gate or an "
@@ -234,6 +237,36 @@ def render(folder: Path) -> str:
     else:
         out.append('<p class="muted">No evidence summary: this run is older than the summary (ADR-013).</p>')
     out.append("</body></html>")
+    return "\n".join(out)
+
+
+def _why(rules: list[dict], lead: dict) -> str:
+    """ADR-021: each matched rule, the labels it read and the sources it used, for the sales person."""
+    out = ["<h3>Why: each rule and the evidence behind it</h3>",
+           '<p class="muted">The first rule sets the tier action. The other rules add follow-up, notes or flags. '
+           "Each source is shown with its own words, its date and how far it can be trusted.</p>"]
+    for r in rules:
+        role = "sets the decision" if r["decides"] else ("a note" if r["rule"].startswith("M") else "also matched")
+        out.append(f'<div class="rule"><h4>{escape(r["rule"])} <span class="muted">({role})</span></h4>'
+                   f"<p>{escape(r['meaning'])}</p>")
+        for lab in r["labels"]:
+            cited = f" from {escape(', '.join(lab['evidence_ids']))}" if lab["evidence_ids"] else ""
+            note = f"<br><span class=muted>Model note: {_text(lab['note'])}</span>" if lab["note"] else ""
+            out.append(f"<p>Label <b>{escape(lab['name'])}: {escape(lab['label'])}</b>{cited}.{note}</p>")
+        if r["evidence"]:
+            out.append(_table(["ID", "What the source says", "Value", "Source", "Date", "Freshness", "Can change the tier"], [
+                [escape(e["id"]), f"<b>{escape(e['topic'])}</b>: {escape(e['found'])}<br><q>{escape(e['excerpt'])}</q>",
+                 _text(e["value"]), f"{escape(e['source'])}<br>{_link(e['url'])}",
+                 f"published {_text(e['published'])}<br>retrieved {escape(e['retrieved'])}",
+                 _freshness(e["raw"], lead), _text(e["effect"])] for e in r["evidence"]]))
+        elif not r["recorded"]:
+            out.append('<p class="muted">This run is older than the rule explanation (ADR-021): the items that this rule '
+                       "used are not recorded. The decision's items are in Key evidence and the evidence summary.</p>")
+        elif r["form_only"]:
+            out.append('<p class="muted">This rule reads the numbers on the form.</p>')
+        else:
+            out.append('<p class="muted">No evidence item is recorded for this rule.</p>')
+        out.append("</div>")
     return "\n".join(out)
 
 

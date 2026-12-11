@@ -1,0 +1,125 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-anthropic.com-20261211T211920Z",
+  "evidence_bundle_sha256": "cac9c28634ff6cfe094f7f0e9df8694355726ff5bb9b62763bc38581ef46ad9e",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $850,000, but there is no direct scoped evidence of the company's annual travel spend or booking volume. Revenue and other proxies cannot establish this band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E12",
+        "E53",
+        "E58",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of monthly office visits and customer-site travel supports regular but not demonstrably frequent or substantial travel; some travel evidence is stale or undated."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E84",
+        "E86",
+        "E87",
+        "E96",
+        "E97",
+        "E98",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The dated expansion and revenue/customer growth evidence is from 2025 and outside the 90-day window as of the bundle date; no current dated evidence establishes the next 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E16",
+        "E88",
+        "E89",
+        "E90",
+        "E102"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Sources establish a multi-country footprint and separate contracting entities, but do not detail operational support requirements or the signup customer's specific scope."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E12",
+        "E16",
+        "E53",
+        "E84",
+        "E87",
+        "E102"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and some relevant evidence exists, but current direct travel spend, recent growth and signup-scope support evidence are missing."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E12",
+        "E53",
+        "E58",
+        "E65",
+        "E16",
+        "E87"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Business travel and international growth/footprint may warrant a different follow-up, but the evidence does not establish travel spend or a definite baseline-tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle reports no conflicts, but lacks direct current booking/spend evidence to validate or contradict the entered GBV; the employee estimate is undated and no comparable count is provided."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18285,
+    "output_tokens": 457,
+    "latency_ms": 3735,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

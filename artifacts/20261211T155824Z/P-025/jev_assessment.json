@@ -1,0 +1,98 @@
+{
+  "provider": "jev",
+  "model_id": "jev-latest",
+  "model_version": "jev-1.14.0",
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": null,
+  "evidence_bundle_id": "bundle-bionical.com-20261211T163425Z",
+  "evidence_bundle_sha256": "1a2864d2dce625a3efa85f1a8e89eee4312cfb14c9e0166aba15b726c66477ea",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": 0.92,
+      "probabilities": {
+        "under_100k": 0.95,
+        "100k_to_under_500k": 0.03,
+        "500k_plus": 0.02
+      },
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "stable",
+      "evidence_ids": [],
+      "provider_confidence": 0.85,
+      "probabilities": {
+        "declining": 0.07,
+        "stable": 0.89,
+        "growing": 0.03,
+        "rapidly_growing": 0.01
+      },
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [],
+      "provider_confidence": 0.82,
+      "probabilities": {
+        "low": 0.04,
+        "medium": 0.88,
+        "high": 0.08
+      },
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": 0.5,
+      "probabilities": {
+        "none_detected": 0.67,
+        "minor": 0.14,
+        "material": 0.19
+      },
+      "uncertainty": []
+    }
+  },
+  "warnings": [
+    "evidence_sufficiency: Jev answered Uncertain; mapped to insufficient",
+    "misalignment_risk: Jev answered Uncertain; mapped to unknown",
+    "travel_intensity: Jev answered Uncertain; mapped to unknown"
+  ],
+  "usage": {
+    "input_tokens": 5974,
+    "output_tokens": 318,
+    "latency_ms": 545,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

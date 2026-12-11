@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261211T203055Z",
+  "evidence_bundle_sha256": "d88d1daa7fcdd07204de06a65261849633c39d1cc1e9249c335f666644919e83",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, scoped annual travel-spend or booking-volume evidence is present; the entered GBV is not independently supported or contradicted."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E28",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Client-site travel is explicitly required for one role and multi-site work for another, but frequency and company-wide travel run rate are not stated."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E24",
+        "E30",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Three current roles are evidenced, but the rubric requires three or more distinct current roles (or two in multiple countries) as growth hiring; hiring roles alone do not establish that expansion rather than replacement is occurring, and no independent current expansion source is provided."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E42",
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes geographically distributed operations and facilities work across multiple sites, including nuclear power stations, but it does not establish whether these facilities are the signup entity's exact operational scope."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E11",
+        "E28",
+        "E42",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is relevant entity-level evidence, but material sources lack publication dates or known freshness, identity match is uncertain, and there is no direct travel-spend evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E28",
+        "E42",
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Distributed client/site operations suggest possible support or travel needs not captured by the baseline, but no direct GBV evidence supports a different spend tier."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E26",
+        "E39",
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead's 2,900 employee estimate differs from company-page Employees Now (1,316) and Dalkia UK statements of 5,000+; per rubric, differing headcounts for the same company are corrections/known minima, not contradictions. Group-level around 20,000 and Facilities Division transition headcount have different scopes, so no material comparable contradiction is established."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13753,
+    "output_tokens": 494,
+    "latency_ms": 3958,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

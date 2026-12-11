@@ -1,0 +1,121 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261211T132900Z",
+  "evidence_bundle_sha256": "6e5c383d6f057fca1dde49a76b238f3b49a669f52851d993d30eaac5c003add0",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered value has no direct current booking/spend evidence and entity match is uncertain."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E35",
+        "E53",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Roles evidence client-site travel, but frequency and company-wide run rate are not established."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring/growth signals lack dates or freshness validation; no defensible 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E5",
+        "E10",
+        "E56",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "National footprint and distributed client/site operations imply complexity, but legal-entity and country details are limited."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E10",
+        "E35",
+        "E53",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful entity and operational evidence exists, but spend is not directly evidenced and several sources lack dated freshness; entity match remains uncertain."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E5",
+        "E10",
+        "E35",
+        "E53",
+        "E56",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Operational footprint and client-site travel could merit different tier/follow-up, but no direct spend evidence supports a likely mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E29",
+        "E33",
+        "E43",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Supplied 2,900 headcount differs from entity-reported 5,000+ and LinkedIn Employees Now 1,316; supplied estimate is undated and headcount differences are treated as corrections/known minima under rubric, not material contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15483,
+    "output_tokens": 397,
+    "latency_ms": 3140,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

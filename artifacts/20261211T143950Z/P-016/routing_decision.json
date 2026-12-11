@@ -1,0 +1,42 @@
+{
+  "decision_id": "decision-lead-P-016-v1",
+  "version": 1,
+  "event_id": "lead-P-016",
+  "company_id": "axle.energy",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "research_review",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E21"
+  ],
+  "uncertainties": [
+    "The employee count is unknown.",
+    "The sources are not confirmed to describe the company at this domain."
+  ],
+  "reason_codes": [
+    "MISSING_HEADCOUNT",
+    "ENTITY_UNCERTAIN"
+  ],
+  "rule_ids": [
+    "R02_ENTITY_UNCERTAIN",
+    "R09_MISSING_DATA"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.5",
+  "decided_at": "2026-12-11T13:20:59Z",
+  "last_tier_change_at": null
+}

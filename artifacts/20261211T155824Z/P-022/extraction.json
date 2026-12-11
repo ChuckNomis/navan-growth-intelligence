@@ -1,0 +1,17 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "E9: value 6.9-6.9 million customers is not written in the excerpt; dropped",
+    "E22: value 4-4 offices is not written in the excerpt; dropped",
+    "E41: value 20-20 years is not written in the excerpt; dropped",
+    "E44: value 0-60 GBP is not written in the excerpt; dropped",
+    "E48: value 13-13 countries is not written in the excerpt; dropped",
+    "S1: the home page does not name Ageas Retail"
+  ],
+  "possible_conflicts": [
+    "S3: The supplied official-site text describes Ageas retail insurance products and says over four million customers trust the company; the LinkedIn document describes Ageas UK and reports more than 7 million customers. The supplied domain is not the document's domain, so the relationship between the LinkedIn profile and Ageas Retail at ageas.co.uk is not established.",
+    "S4: The document lists six locations (Bournemouth, Eastleigh, Gloucester, London, Glasgow, and Manchester) but says \u201cOur four offices\u201d; the relationship between the listed locations and the stated office count is unclear.",
+    "S11: The document is hosted on ageas.com rather than the supplied ageas.co.uk domain, and describes Ageas Group, Ageas UK, Saga, and AICL; the supplied official-site text describes Ageas Retail insurance offerings. The scope of the extracted group and proposed transaction facts for Ageas Retail is therefore unknown."
+  ]
+}

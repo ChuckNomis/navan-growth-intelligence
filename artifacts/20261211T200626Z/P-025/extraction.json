@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E3: value 2-2 countries is not written in the excerpt; dropped",
+    "E8: value 2-2 countries is not written in the excerpt; dropped",
+    "E21: the count is not next to a headcount word in the excerpt; value dropped",
+    "E30: value 1-1 countries is not written in the excerpt; dropped",
+    "E41: value 40-50 % is not written in the excerpt; dropped",
+    "E43: value 2-2 offices is not written in the excerpt; dropped",
+    "E45: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 35-50 % is not written in the excerpt; dropped",
+    "E48: value 2-2 offices is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S14: The document identifies BioIntelliSense, while the supplied company is Bionical Solutions and the supplied domain is bionical.com; the document is on a different domain, so all observations are scoped unknown."
+  ],
+  "missing_information": [
+    "S2: The supplied document is a LinkedIn page, not on bionical.com, and official_site text was not retrieved; the relationship between this LinkedIn-listed business and the company at bionical.com cannot be verified.",
+    "S4: The document states fewer than 100 employees but does not provide an exact headcount or numeric range.",
+    "S10: No headcount, hiring, footprint, funding, travel, spend, booking value, or other operational facts are stated.",
+    "S11: No headcount, hiring, footprint, funding, travel, spend, booking value, or other company operating facts are stated.",
+    "S13: The supplied document is a BioIntelliSense job posting, not a source about Bionical Solutions; no official-site text was supplied to verify whether the businesses are related. The posting does not establish facts about Bionical Solutions.",
+    "S14: The retrieved job posting is for BioIntelliSense, not Bionical Solutions; the supplied official_site text was not retrieved, so the relationship to bionical.com cannot be verified.",
+    "S14: No other open roles are shown in the supplied document."
+  ]
+}

@@ -1,0 +1,1124 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers card payment solutions, including in-person card machines, online payment gateway services, and software connecting EPOS systems with card machines.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company offers online payment processing through a payment gateway and accepts major cards and digital wallets in more than 140 currencies.",
+    "value": "140 currencies",
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "SmartBridge is cloud-based software that connects EPOS systems and card machines.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "support",
+    "found": "The company says its customer support team helps customers get started and resolve technical problems.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "In a recent survey, 85% of customers said they were very or extremely happy with transaction speeds.",
+    "value": "85 percent",
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "The company says it can set up customers in a few days.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services describes itself as a payment services and software provider offering payment solutions and related services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "headcount",
+    "found": "The profile reports 176 employees.",
+    "value": "176 employees",
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "yes: count 176 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "footprint",
+    "found": "The profile lists headquarters in Milton Keynes, Buckinghamshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "funding",
+    "found": "The profile names Technology Crossover Ventures as the parent company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as RETAIL MERCHANT SERVICES LIMITED.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "headcount",
+    "found": "The document reports 1 employee now.",
+    "value": "1 employees",
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 1 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in Milton Keynes, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services provides card payment processing and related payment products to small businesses, including card machines, online payment gateways, and EPOS systems.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "The company offers same-day settlement of card payment funds, subject to completing the End of Day banking report by 3pm.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Retail Merchant Services Ltd.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The company lists an address in Milton Keynes, UK.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "support",
+    "found": "Customer support is open Monday through Friday from 9am to 5pm and closed Saturday and Sunday.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "The company provides card machines, online payments, ePOS, and bolt-on services for taking payments.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "Retail Merchant Services (RMS) is described as an award-winning payment services company headquartered in Milton Keynes, UK.",
+    "value": null,
+    "source_url": "https://www.armapartners.com/advised-tcv-on-its-acquisition-of-retail-merchant-services-a-leading-provider-of-omni-channel-payments-solutions",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "RMS was founded in 2007.",
+    "value": null,
+    "source_url": "https://www.armapartners.com/advised-tcv-on-its-acquisition-of-retail-merchant-services-a-leading-provider-of-omni-channel-payments-solutions",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "RMS provides card payment machines, online payments, and phone payment acceptance.",
+    "value": null,
+    "source_url": "https://www.armapartners.com/advised-tcv-on-its-acquisition-of-retail-merchant-services-a-leading-provider-of-omni-channel-payments-solutions",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "RMS provides services to over 45,000 SMEs across the UK and Ireland.",
+    "value": "45000 SMEs",
+    "source_url": "https://www.armapartners.com/advised-tcv-on-its-acquisition-of-retail-merchant-services-a-leading-provider-of-omni-channel-payments-solutions",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "funding",
+    "found": "TCV acquired RMS, with associated investment intended to support its next phase of growth and continued innovation.",
+    "value": null,
+    "source_url": "https://www.armapartners.com/advised-tcv-on-its-acquisition-of-retail-merchant-services-a-leading-provider-of-omni-channel-payments-solutions",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies Retail Merchant Services as a payment services and software provider.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The company provides payment solutions and related services, including POS terminals, payment processing, Merchant Cash Advance, and Same Day Settlement.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "headcount",
+    "found": "The profile reports 176 employees.",
+    "value": "176 employees",
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "yes: count 176 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The profile lists headquarters in Milton Keynes, Buckinghamshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "The profile lists Technology Crossover Ventures as the parent company.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "Kenwick Park Professional Golf shop is described as a Retail Merchant Services member.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "Kenwick Park Professional Golf shop has a 1,600-square-foot showroom.",
+    "value": "1600 square feet",
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "The shop makes around 30\u201340 card transactions a day in summer months.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "business_model",
+    "found": "Revenue Finance is described as business funding repaid through a percentage of card takings, with a fixed fee and no interest.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "The product is provided by Liberis Ltd, not Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "other",
+    "found": "The document gives an illustrative advance total of \u00a310,000.",
+    "value": "10000 GBP",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "other",
+    "found": "The illustrative fixed fee is \u00a31,800.",
+    "value": "1800 GBP",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "other",
+    "found": "The illustrative payment total from card transactions is \u00a311,800.",
+    "value": "11800 GBP",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "other",
+    "found": "The illustrative payment percentage is 10% of card transactions.",
+    "value": "10 percent",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "The example states that an advance takes approximately 12 months to repay at average monthly card receipts of \u00a310,000.",
+    "value": "12 months",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "other",
+    "found": "As of September 2023, 79% of successful applications received funding within 2 working days.",
+    "value": "79 percent",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "other",
+    "found": "As of September 2023, Liberis had funded 25,892 businesses globally.",
+    "value": "25892 businesses",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "other",
+    "found": "As of September 2023, Liberis had funded \u00a3988m worldwide.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "The document states that Liberis Revenue Finance is receivables finance, not a loan.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "hiring",
+    "found": "Open role: Outside Sales Credit Card Processing - Merchant Services - Point of Sale; location: Nationwide. The posting is for IDT Corporation/National Retail Solutions, not Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/idt/7829321a-1dab-4869-b54f-92b730ed1d24",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "travel",
+    "found": "The role's employment package includes a travel reimbursement program; no travel volume or budget amount is stated.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/idt/7829321a-1dab-4869-b54f-92b730ed1d24",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "headcount",
+    "found": "IDT Corporation reports employing over 1000 people; this is a group-level figure, not a Retail Merchant Services headcount.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/idt/7829321a-1dab-4869-b54f-92b730ed1d24",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "IDT Corporation reports employees across 20+ countries; this is not a footprint claim about Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/idt/7829321a-1dab-4869-b54f-92b730ed1d24",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "IDT Corporation reports revenues in excess of $1.5 billion; this is not a revenue claim about Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/idt/7829321a-1dab-4869-b54f-92b730ed1d24",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Sales Development Representative - Alternative Lending role in Miami, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Talent Acquisition Lead role in New York, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open B2B Sales Representative - Commission Only role in New York, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Sales Representative - Business Loan Broker role in New York, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Sales Recruiter role in New York, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Energetic Office Assistant role in Century City, California, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Sales Representative role in Los Angeles, California, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Sales Representative role in Hallandale Beach, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Merchant Experience Specialist role in Inwood, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Junior Administrative Assistant role in New York, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Part-Time Sales Intern (Fintech/ Small Business Lending) role in Miami, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Sales Representative role in Century City, California, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Sales Representative role in Aventura, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Entry Level Broker, Business Funding (Miami FL) role in Miami, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Funding Specialist (Sales Representative) - Bet Shemesh role in Bet Shemesh, Jerusalem District, Israel.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Funding Specialist (Sales Representative) - Jerusalem role in Jerusalem, Jerusalem District, Israel.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Funding Specialist (Sales Representative) - Tel Aviv role in Tel Aviv-Yafo, Tel Aviv District, Israel.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Business Development Representative role in Brooklyn, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Real Estate Investment Sales Associate role in Miami, Florida, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Business Development Representative role in Montreal, Quebec, Canada.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "footprint",
+    "found": "The job listings include roles in the United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "footprint",
+    "found": "The job listings include roles in Israel.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "footprint",
+    "found": "The job listings include roles in Canada.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "business_model",
+    "found": "Premium Merchant Funding says its mission is to provide business solutions to small and medium-sized business owners unable to access traditional banking services, especially high-risk businesses.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bKaJ43VXKMoWiMrCGscHAv/jobs-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Sales Development Representative role in Montreal, Quebec, Canada; the posting describes it as an on-site contract opportunity.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/pxyotjpPZYLpskM7gfdzhy/sales-development-representative-in-montreal-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "footprint",
+    "found": "The job posting identifies a Montreal office for Premium Merchant Funding.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/pxyotjpPZYLpskM7gfdzhy/sales-development-representative-in-montreal-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "spend",
+    "found": "The posting states an annual OTE range of USD 65,000\u2013130,000 for the role, contingent on performance.",
+    "value": "65000-130000 USD",
+    "source_url": "https://jobs.workable.com/view/pxyotjpPZYLpskM7gfdzhy/sales-development-representative-in-montreal-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "business_model",
+    "found": "Premium Merchant Funding describes itself as an alternative lender serving high-risk businesses.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/pxyotjpPZYLpskM7gfdzhy/sales-development-representative-in-montreal-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "hiring",
+    "found": "Premium Merchant Funding has an open Business Development Representative role in Brooklyn, New York, United States.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/mbF98LzyXu3UUmf2Jm4JYS/business-development-representative-in-brooklyn-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "footprint",
+    "found": "The role is located in the United States (Brooklyn, New York).",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/mbF98LzyXu3UUmf2Jm4JYS/business-development-representative-in-brooklyn-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "other",
+    "found": "The role is described as a commission-only independent-contractor opportunity with stated OTE.",
+    "value": "65000-130000 USD",
+    "source_url": "https://jobs.workable.com/view/mbF98LzyXu3UUmf2Jm4JYS/business-development-representative-in-brooklyn-at-premium-merchant-funding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

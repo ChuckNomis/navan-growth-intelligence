@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E6: value 1-1 countries is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E14: value 1-1 offices is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E41: value 400-400 mm x mm is not written in the excerpt; dropped",
+    "E61: value 6-6 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S9: The retrieved page is for Freeform, while the supplied official-site text describes Creiform Ltd as a bespoke design and manufacturing business located in Rotherham, South Yorkshire.",
+    "S10: The job-board document is for RootstockLabs Ltd, whereas the supplied official-site text identifies Creiform Ltd and describes a design and manufacturing business.",
+    "S12: The supplied job-board document describes RE:BUILD Manufacturing, while the official-site text describes Creiform Ltd as a design and manufacturing business in Rotherham, South Yorkshire. These appear to be different businesses; observations are scoped unknown.",
+    "S13: The retrieved page is for Mastek (UK) Ltd, while the supplied company and official-site text identify Creiform Ltd; the document appears to describe a different company."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, travel activity, spend, annual travel booking value, funding, or office count is stated.",
+    "S2: No employee headcount, hiring information, business-travel activity, travel spend, annual travel booking value, funding, or official filing information is stated.",
+    "S3: The supplied document is not on the supplied company domain; the observations are scoped unknown as required.",
+    "S7: The incorporation date and accounting/confirmation statement dates are redacted as [phone].",
+    "S9: The page states there are 80 jobs, but the supplied document only identifies one role and does not provide the other role titles or locations.",
+    "S9: The CMM Programmer listing's open/closed status and location are not stated in the supplied excerpt.",
+    "S10: The document lists 5 roles; the supplied official-site text describes Creiform Ltd, while the job board is for RootstockLabs Ltd, so the relationship is not established.",
+    "S11: The retrieved Workable page states that there are no job openings right now; it provides no open roles or hiring locations.",
+    "S11: The document does not provide company headcount, travel, spend, funding, or other quantified business facts.",
+    "S12: The document lists more than 12 open roles; only the first 12 distinct roles are included. Total roles listed: 51.",
+    "S12: The job board is for RE:BUILD Manufacturing, not Creiform Ltd; no Creiform-specific hiring or footprint information is established.",
+    "S13: No open roles are listed on this page."
+  ]
+}

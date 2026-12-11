@@ -1,0 +1,528 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "J.E.M Precision Engineering Ltd is a precision engineering company.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "identity",
+    "found": "The company was established in 1999.",
+    "value": "1999 year",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The company is based in Taunton, Somerset, UK.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The company operates from a 3,200 sq ft building.",
+    "value": "3200 sq ft",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "footprint",
+    "found": "A 1,000 sq ft extension was being built in 2013.",
+    "value": "1000 sq ft",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "The company produces one-off and small-batch high-quality precision-machined components.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "business_model",
+    "found": "The company uses a network of subcontractors for additional processes, including heat treatment, grinding and plating.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as JEM ENGINEERING LTD.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/jem-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "headcount",
+    "found": "The LinkedIn page reports 5 employees for the listed company.",
+    "value": "5 employees",
+    "source_url": "https://www.linkedin.com/company/jem-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "footprint",
+    "found": "The LinkedIn page lists headquarters in Watford, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/jem-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "other",
+    "found": "The LinkedIn page lists engineering and precision-engineering services, including a sub-contract machine shop and precision machined components.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/jem-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "Companies House identifies the registered company as JEM PRECISION ENGINEERING LIMITED, company number 03782703.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "footprint",
+    "found": "The registered office is in Taunton, Somerset, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is machining (SIC 25620).",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies JEM PRECISION ENGINEERING LIMITED as a consumer services company based in Taunton, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/jem-precision-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "headcount",
+    "found": "The document reports 2 employees for the company described on LinkedIn.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/jem-precision-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "hiring",
+    "found": "Open role: Lead CNC Machinist - Precision Prototyping, located in Los Angeles, CA, at Observable Space.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The job posting identifies a role location in Los Angeles, California, for Observable Space.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "Precision AQ has an open Principal Data Engineer role located remotely in India.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / AQ International has an open Medical Writer / Sr Medical Writer role located remotely in the United Kingdom.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / AQ International has an open Health IT Specialist, Product Solutions role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Advertising has an open Account Executive, Healthcare and Pharmaceutical Advertising role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Advertising has an open Art Director, Healthcare Advertising role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Advertising has an open Copy Supervisor - Healthcare Advertising role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Advertising has an open Group Copy Supervisor - Healthcare Advertising role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Advertising has an open Group Project Manager, Healthcare and Pharmaceutical Advertising role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Market Access has an open Account Executive, Market Access role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Market Access has an open Account Supervisor, Market Access role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Market Access has an open Associate Medical Director - Market Access Marketing role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Precision AQ / Engagement Solutions Market Access has an open Group Account Supervisor - Market Access Marketing role located remotely in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "footprint",
+    "found": "The job board lists open roles located in India.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "footprint",
+    "found": "The job board lists open roles located in the United Kingdom.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "footprint",
+    "found": "The job board lists open roles located in the United States.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/precisionaq/jobs/6100552004",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Technical Support Engineer - Semiconductor Systems, located in Abingdon, Oxfordshire (Hybrid), at Infinitesima; this is not the supplied company.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies a role location in Oxfordshire, England; this is not a footprint fact for J.E.M. Precision Engineering Ltd.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "support",
+    "found": "The listed role offers a hybrid working model; this is a statement about Infinitesima's role, not J.E.M. Precision Engineering Ltd.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

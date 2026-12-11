@@ -1,0 +1,650 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "footprint",
+    "found": "The company site offers a Southall location environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "The company site offers a Mitcham location environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Drinks Wholesale Group.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "headcount",
+    "found": "The document lists company size as 51\u2013200 employees.",
+    "value": "51-200 employees",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "footprint",
+    "found": "The document lists locations in Mitcham, Southall, and Croydon.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "The company is described as a wholesaler supplying food and drink products to trade customers.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The document states that the company stocks over 8,000 products.",
+    "value": "8000 products",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The document states the company was founded in 1984.",
+    "value": "1984 year",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as Drinks Wholesale Group and describes it as a food and beverage services business.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "The profile lists a company size of 51\u2013200 employees.",
+    "value": "51-200 employees",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "footprint",
+    "found": "The profile lists locations in Mitcham, Croydon, and Southall, England.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "The company describes itself as a wholesaler supplying food and drink products to trade customers.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The profile states the company was founded in 1984.",
+    "value": "1984 year",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "identity",
+    "found": "The business formerly known as Elbrook Cash & Carry has been rebranded as Drinks Wholesale Group.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "The wholesaler is based in Mitcham, Southall and Croydon.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "The business supplies trade customers including convenience stores, pubs, bars and restaurants.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "growth",
+    "found": "The wholesaler stocks over 8,000 products.",
+    "value": "8000 products",
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "business_model",
+    "found": "The firm\u2019s focus is expected to remain on the cash and carry model.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "business_model",
+    "found": "The firm recently added DPD as a partner for its national delivered service.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "identity",
+    "found": "A Companies House search result lists DRINKS WHOLESALE GROUP LTD as incorporated on 9 August 1984, with a registered address in Mitcham, Surrey.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/search/companies?q=ALCHEMY+DRINKS+WHOLESALE+LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "A Companies House search result lists DRINKS WHOLESALE GROUP HOLDINGS LTD as incorporated on 3 December 2021, with an address in Mitcham, England.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/search/companies?q=ALCHEMY+DRINKS+WHOLESALE+LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "Elbrook Cash & Carry was rebranded as Drinks Wholesale Group.",
+    "value": null,
+    "source_url": "https://cashandcarrymanagement.co.uk/elbrook-cash-and-carry-rebranded-as-drinks-wholesale-group",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "footprint",
+    "found": "The wholesaler is based in Mitcham, Southall and Croydon.",
+    "value": null,
+    "source_url": "https://cashandcarrymanagement.co.uk/elbrook-cash-and-carry-rebranded-as-drinks-wholesale-group",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "business_model",
+    "found": "The wholesaler stocks over 8,000 products and supplies trade customers including convenience stores, pubs, bars and restaurants.",
+    "value": "8000 products",
+    "source_url": "https://cashandcarrymanagement.co.uk/elbrook-cash-and-carry-rebranded-as-drinks-wholesale-group",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "funding",
+    "found": "Elbrook Cash & Carry was sold in 2022 to family friends Ajit and Sanmeet Chawla for an undisclosed sum.",
+    "value": null,
+    "source_url": "https://cashandcarrymanagement.co.uk/elbrook-cash-and-carry-rebranded-as-drinks-wholesale-group",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "The page lists Southall and Mitcham as selectable locations.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "DRINKS WHOLESALE GROUP LTD is an active private limited company incorporated in 1984.",
+    "value": "1984 year",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated business is wholesale of wine, beer, spirits and other alcoholic beverages.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Mitcham, Surrey, United Kingdom.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "headcount",
+    "found": "The company reported an average of 75 employees in its latest accounts, made up to 30 June 2025.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "headcount",
+    "found": "The accounts table reports average employee counts ranging from 24 to 75 across the listed years.",
+    "value": "24-75 employees",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "growth",
+    "found": "Turnover rose from \u00a345.8 million in June 2024 to \u00a371.6 million in June 2025.",
+    "value": "45.8-71.6 GBP million",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "growth",
+    "found": "The document reports revenue rose by 57%, from \u00a345.7m to \u00a371.6m a year, in accounts to 30 June 2025.",
+    "value": "57 percent",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "official_filing",
+    "found": "The latest accounts are made up to 30 June 2025 and cover the period from 1 July 2024.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "official_filing",
+    "found": "The company number is 01839722.",
+    "value": "1839722 company number",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "support",
+    "found": "The company holds an A-rated Home Office licence to sponsor Skilled Worker visas.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "other",
+    "found": "Drinks Wholesale Group Holdings Ltd is identified as the legal entity with significant control over DRINKS WHOLESALE GROUP LTD.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The site offers location-specific environments for Southall and Mitcham.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/category",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "The document lists Southall and Mitcham as selectable locations for corresponding environments.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/privacy-policy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "footprint",
+    "found": "The page offers Southall and Mitcham as location environments.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-melon-int-24x320ml-5528",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "footprint",
+    "found": "The document lists Southall and Mitcham as available locations for the corresponding environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/category/grocery-61",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "The document lists Mitcham as an available location for the corresponding environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/category/grocery-61",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "The page offers Southall and Mitcham as selectable locations, but does not establish that these are company offices or operating sites.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "The page offers Mitcham as a selectable location, but does not establish that this is a company office or operating site.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "footprint",
+    "found": "The document lists Southall and Mitcham as available location environments.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-lychee-int-24x320ml-5526",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "footprint",
+    "found": "The document lists Mitcham as an available location environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-lychee-int-24x320ml-5526",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

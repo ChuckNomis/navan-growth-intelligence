@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.3",
+  "status": "degraded",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E16: value 3-3 pm is not written in the excerpt; dropped",
+    "E22: value 2007-2007 year is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E33: value 30-40 card transactions per day is not written in the excerpt; dropped",
+    "E43: value 988-988 GBP millions is not written in the excerpt; dropped",
+    "S10: no valid ExtractionResult (limit_turns)",
+    "E47: value 1001-1001 employees is not written in the excerpt; dropped",
+    "E48: value 21-21 countries is not written in the excerpt; dropped",
+    "E79: value 1-1 countries is not written in the excerpt; dropped",
+    "S1: the home page does not name Retail Merchant Services"
+  ],
+  "possible_conflicts": [
+    "S9: The page is on the supplied Retail Merchant Services domain, but it explicitly says the product is provided by Liberis Ltd; product-specific claims and Liberis statistics therefore do not establish facts about Retail Merchant Services.",
+    "S11: The supplied job posting identifies IDT Corporation and its subsidiary National Retail Solutions, while the supplied company is Retail Merchant Services; the official-site text describes payment solutions but does not establish that the posting is for the same business. Therefore all observations are scoped unknown.",
+    "S12: The document describes Premium Merchant Funding, a business solutions provider for small and medium-sized businesses, while the supplied official-site text describes Retail Merchant Services' payment solutions; the document appears to concern a different business.",
+    "S13: The document is a job posting for Premium Merchant Funding, not Retail Merchant Services; the supplied official-site text describes payment solutions, so the posting's facts cannot be attributed to the supplied company."
+  ]
+}

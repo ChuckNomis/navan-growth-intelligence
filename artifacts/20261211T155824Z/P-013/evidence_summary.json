@@ -1,0 +1,870 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Shellworks presents VIVOMER as its biomaterial product.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "VIVOMER is a biomaterial made through natural fermentation using plant waste and formulated into pellets for existing manufacturing equipment.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "The company reports shipping over 8 million parts.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "The company reports replacing over 8 million products.",
+    "value": "8000000 products",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "growth",
+    "found": "The company reports diverting 240 tonnes of plastic.",
+    "value": "240 tonnes",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "footprint",
+    "found": "Manufacturing sites are located in the UK, the EU and the US.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The company reports stability tests with over 400 formulations.",
+    "value": "400 formulations",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "VIVOMER is described as stable on retail shelves for more than 3 years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Shellworks identifies itself as a company developing VIVOMER materials and packaging.",
+    "value": null,
+    "source_url": "https://www.shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "The team page lists 34 distinct team members.",
+    "value": null,
+    "source_url": "https://www.shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "growth",
+    "found": "Shellworks states it has produced over eight million parts.",
+    "value": null,
+    "source_url": "https://www.shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as Shellworks and describes it as a design-led material innovation company creating packaging and consumer goods made from VIVOMER; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "business_model",
+    "found": "Shellworks is described as creating sustainable packaging and consumer goods made from VIVOMER; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "headcount",
+    "found": "The document reports 50 employees; scope is unknown because the source is off-domain.",
+    "value": "50 employees",
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 50 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "The document lists London, United Kingdom as headquarters; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The document lists the company\u2019s industry as Biotechnology Research; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "other",
+    "found": "The document states that VIVOMER is fully home compostable and free of microplastic, BPA and PFAS; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "growth",
+    "found": "The document says Shellworks has launched its first product for itself, the VIVOMER cutting board; scope is unknown because the source is off-domain.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "identity",
+    "found": "Shellworks identifies itself as the company behind VIVOMER and describes its team as spanning material science, design, and manufacturing.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "growth",
+    "found": "Shellworks reports that it has shipped over 8 million parts globally to date.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "Material production is based in the UK.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "Product manufacturing sites are located in the UK, mainland Europe, and the US.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "Shellworks works with brand partners across personal care, supplements, household goods, and beauty.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "business_model",
+    "found": "Shellworks offers VIVOMER packaging and supports customers from concept through to retail shelf.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "VIVOMER is described as a plastic-free material made from proprietary PHA formulations.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "The general catalogue minimum order quantity is stated as 10,000\u201325,000 units.",
+    "value": "10000-25000 units",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "Custom projects start at 150,000\u2013200,000 units annually.",
+    "value": "150000-200000 units",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "Lead time for existing formats is 12 weeks from purchase order.",
+    "value": "12 weeks",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "spend",
+    "found": "VIVOMER is stated to cost roughly 1.5\u20132 times conventional plastic at current volumes.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "At approximately 5 million units annually, VIVOMER is stated to be cost-competitive with glass, aluminium, and chemically recycled plastics.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "identity",
+    "found": "The registered company is SHELLWORKS GROUP LTD, company number 12131588.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "Companies House lists the company status as Active and its type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in London, England.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "footprint",
+    "found": "The country of origin is the United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "The listed nature of business includes manufacture of other plastic products, special-purpose machinery, engineering design, and research and experimental development in natural sciences and engineering.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "other",
+    "found": "The register lists one registered charge, which is outstanding.",
+    "value": "1 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12131588",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Assistant Project Manager role, remote in Spain.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Director of Project Management role, United States (Remote).",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Project Manager role, remote in Portugal.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Product Testing Technician role in St. Petersburg, Florida.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Project Manager, Austin/Dallas, TX role; Austin or Dallas, Texas is required.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Service Manager, Preventative Maintenance (U.S.) role, United States (Remote).",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Atlanta, Georgia.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Austin, Texas.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Chicago, Illinois.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Dallas, Texas.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in DeKalb, Illinois.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role covering multiple listed locations.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Salt Lake City, Utah.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Technical Services Controls Technician role, remote in Spain.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Technical Services Controls Technician role, remote in Lisbon, Portugal.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Lisbon, Portugal.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "hiring",
+    "found": "Thermal Works LLC. has an open Field Service Technician role in Madrid, Barcelona, or Bilbao, Spain.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "travel",
+    "found": "The Field Service Technician roles in Atlanta, Austin, Chicago, Dallas, DeKalb, and Salt Lake City each state a 50% travel requirement.",
+    "value": "50 %",
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "travel",
+    "found": "The Field Service Technician role in Madrid, Barcelona, or Bilbao states a 75% travel requirement within Spain.",
+    "value": "75 %",
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "footprint",
+    "found": "An open role is listed in Spain.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "An open role is listed in the United States.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "footprint",
+    "found": "An open role is listed in Portugal.",
+    "value": null,
+    "source_url": "https://boards.greenhouse.io/li-thermal-works/jobs/4323636009",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "identity",
+    "found": "The document describes LotusWorks, an engineering services provider, not Shellworks at shellworks.com; entity identity does not match.",
+    "value": null,
+    "source_url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "hiring",
+    "found": "LotusWorks lists 91 jobs; the document is for a different company than Shellworks, so the hiring scope is unknown.",
+    "value": "91 jobs",
+    "source_url": "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  }
+]

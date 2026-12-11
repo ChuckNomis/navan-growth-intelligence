@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## Anthropic (anthropic.com)\n\n- **Identity and business:** The supplied domain is Anthropic\u2019s official site. Its company page describes Anthropic as an AI research company building reliable, interpretable, and steerable AI systems. Its commercial terms identify **Anthropic, PBC** as the contracting entity for customers outside the EEA, Switzerland, and UK, and **Anthropic Ireland, Limited** for customers in those regions.\n- **Headcount:** The extracted LinkedIn company page lists a size range of **501\u20131,000 employees**. This is a LinkedIn range, not a verified exact headcount.\n- **Locations and growth:** Anthropic\u2019s official announcements describe offices or expansion in London, Dublin, Zurich, Paris, Munich, Tokyo, Seoul, and Bengaluru, alongside its US presence. The company announced plans for more than 100 roles across Dublin and London, and a **$13 billion Series F** at a **$183 billion post-money valuation**.\n- **Travel and customer-facing work:** Extracted job postings show direct travel needs: a Manager, Applied AI Engineering role calls for travel to customer sites for workshops and executive sessions. An Applied AI Engineer, Enterprise posting includes customer briefings and technical workshops. A London alignment role says the team is centered in San Francisco and requires occasional travel there. These roles indicate both customer-site and cross-office travel.\n- **Onboarding and support complexity:** The separate Ireland contracting entity for EEA, Swiss, and UK customers, plus a geographically distributed office footprint and enterprise work involving security, compliance, data residency, and governance, point to cross-border operational complexity.\n\n**Gaps and caveats:** The LinkedIn page was extractable, but its size range is not an official headcount. I did not establish a complete list of legal entities or verify the status of every announced office. No identity doubt surfaced: the evidence consistently concerns Anthropic and anthropic.com.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://anthropic.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/company",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6567
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7803
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 16596
+    },
+    {
+      "tool": "extract",
+      "url": "https://anthropic.com",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1230
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/4966474008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/4915128008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5011703008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5248983008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/4951364008"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/anthropic"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/anthropic",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3471
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/anthropicresearch",
+        "https://gb.linkedin.com/company/anthropicresearch",
+        "https://www.linkedin.com/company/odeai",
+        "https://tavily.com/knowledge/company/49NlR6zHvu8c",
+        "https://www.tamtam.ai/c/anthropic"
+      ],
+      "published_dates": [
+        "Mon, 13 Jun 2022 00:00:00 GMT",
+        "Mon, 13 Jun 2022 00:00:00 GMT",
+        "Thu, 16 Jul 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/anthropicresearch",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7831
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/careers Anthropic jobs travel client site field work locations 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/careers/jobs/5061517008",
+        "https://www.anthropic.com/careers/jobs",
+        "https://www.anthropic.com/careers/jobs/5442934008",
+        "https://www.anthropic.com/careers/jobs/5390754008",
+        "https://www.anthropic.com/careers/jobs/4610158008"
+      ],
+      "published_dates": [
+        "Tue, 17 Sep 2024 00:00:00 GMT",
+        "Thu, 03 Dec 2026 21:00:00 GMT",
+        "Mon, 05 Oct 2026 00:00:00 GMT",
+        "Thu, 20 Aug 2026 00:00:00 GMT",
+        "Thu, 13 Apr 2023 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5442934008",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11333
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5390754008",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17588
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/4610158008",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7953
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/careers/jobs/5061517008",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3469
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/seb-johnson_breaking-anthropic-is-massively-expanding-activity-7450463285856030720-8dPQ",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic office expansion London Dublin Tokyo office announcement 2025 2026 official",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+        "https://www.implicator.ai/anthropic-expands-london-office-as-openai-locks-in-544-seat-uk-hub",
+        "https://custommapposter.com/article/anthropic-s-uk-expansion-new-office-space-for-800-in-london-s-ai-hub/12583",
+        "https://www.irishtimes.com/property/commercial-property/2025/12/19/ai-giants-anthropic-and-openai-seek-more-office-space-in-dublin-to-expand-european-operations"
+      ],
+      "published_dates": [
+        "Fri, 26 Sep 2025 15:00:00 GMT",
+        "Thu, 16 Apr 2026 12:12:55 GMT",
+        "Tue, 08 Dec 2026 11:21:22 GMT",
+        "Fri, 19 Dec 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6330
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/news Anthropic funding Series F valuation 2025 2026 official",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+        "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+        "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+        "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+        "https://www.anthropic.com/news/series-h"
+      ],
+      "published_dates": [
+        "Tue, 02 Sep 2025 16:05:00 GMT",
+        "Fri, 26 Sep 2025 15:00:00 GMT",
+        "Thu, 12 Feb 2026 00:00:00 GMT",
+        "Mon, 03 Mar 2025 00:00:00 GMT",
+        "Thu, 28 May 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:anthropic.com/news Anthropic offices countries Paris Zurich Munich Tokyo Singapore 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence",
+        "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence?subjects=societal-impacts",
+        "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence?_bhlid=4169570c6964a27ca08935615438cf3d984fc725",
+        "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence?_bhlid=caa6443921c6107d9d501a61d2bae331637a5447",
+        "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence?ref=testingcatalog.com"
+      ],
+      "published_dates": [
+        "Fri, 07 Nov 2025 00:00:00 GMT",
+        "Fri, 07 Nov 2025 00:00:00 GMT",
+        "Fri, 07 Nov 2025 00:00:00 GMT",
+        "Fri, 07 Nov 2025 00:00:00 GMT",
+        "Fri, 07 Nov 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4855
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4530
+    },
+    {
+      "tool": "search",
+      "query": "Anthropic legal entities countries subsidiaries Anthropic PBC official terms countries offices",
+      "status": "ok",
+      "urls": [
+        "https://media.souzoh-official.com/anthropic-toha",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+        "https://www.anthropic.com/legal/commercial-terms?ref=explainx",
+        "https://home.turangga.workers.dev/read-https-www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm",
+        "https://www.sgpbusiness.com/company/Anthropic-Pbc-Asia-Pacific-Pte-Ltd"
+      ],
+      "published_dates": [
+        "Tue, 01 Dec 2026 16:38:58 GMT",
+        "Tue, 10 Nov 2026 11:30:51 GMT",
+        "Tue, 17 Jun 2025 07:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19986
+    }
+  ]
+}

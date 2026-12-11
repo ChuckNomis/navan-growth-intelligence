@@ -1,0 +1,18 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E28: value 4-4 countries is not written in the excerpt; dropped",
+    "E46: value 2020-2020 year is not written in the excerpt; dropped",
+    "E47: value 4-4 countries is not written in the excerpt; dropped",
+    "E60: value 34000000-34000000 USD is not written in the excerpt; dropped",
+    "E86: value 2-2 offices is not written in the excerpt; dropped",
+    "E87: value 4-4 locations is not written in the excerpt; dropped",
+    "E93: value 34-34 USD is not written in the excerpt; dropped",
+    "E98: value 34-34 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S1: The page calls the company \u201cEU-sovereign\u201d and says its infrastructure is in Europe and Canada, but also says the locations are \u201cnon-compliant with US regulations\u201d; the relationship between these claims is not explained.",
+    "S9: The supplied official-site text describes NexGen Cloud as a global AI cloud provider, while this Companies House document identifies NEXGEN CLOUD LIMITED as a UK company with SIC 63110. The document is off-domain, so the relationship between the registered company and the supplied-domain business is not established; observations are scoped unknown."
+  ]
+}

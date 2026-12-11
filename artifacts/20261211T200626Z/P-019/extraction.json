@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E11: value 2015-2015 year is not written in the excerpt; dropped",
+    "E17: value 20-20 USD is not written in the excerpt; dropped",
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E34: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 1-1 countries is not written in the excerpt; dropped",
+    "E36: value 1-1 countries is not written in the excerpt; dropped",
+    "E44: value 40-60 percent is not written in the excerpt; dropped",
+    "E49: value 2-2 locations is not written in the excerpt; dropped",
+    "E50: value 2015-2015 year is not written in the excerpt; dropped",
+    "E61: value 2015-2015 year is not written in the excerpt; dropped",
+    "E70: value 72-72 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, company office/country footprint, funding, business-travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S3: No distinct open roles or role locations are listed in the supplied careers-page text.",
+    "S5: The supplied document is a LinkedIn company page, not on cloudnc.com; the official-site text describes CAM Assist but does not establish that this LinkedIn page is the same business, so observations are scoped unknown.",
+    "S5: The document does not state a numeric value for 'hundreds' of machine shops.",
+    "S7: The document does not state a current annual travel booking value, travel spend, or staff business-travel volume.",
+    "S7: The document does not provide a numeric funding amount or round details.",
+    "S13: The supplied careers-page text contains no distinct open role titles or locations, so role-specific hiring items and country footprint items cannot be extracted.",
+    "S14: No specific open roles, locations, headcount, or hiring quantities are stated.",
+    "S14: The $72m headline does not specify a currency code or whether the amount is annual."
+  ]
+}

@@ -1,0 +1,1464 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "HIVED Ltd. operates a parcel delivery network for ecommerce brands.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "HIVED Ltd. lists an address in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "HIVED offers nationwide collection and same-day, next-day, and two-day delivery.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "HIVED states its on-time delivery rate is 99%.",
+    "value": "99 %",
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "HIVED states its fleet is 100% electric.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "HIVED states deliveries reduce CO2 emissions by up to 76%.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "HIVED reports an on-time attempted rate greater than 99%.",
+    "value": "99 %",
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "support",
+    "found": "HIVED reports a live chat first response time under 2 minutes.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "other",
+    "found": "HIVED reports a 60-80% decrease in delivery-related queries.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "HIVED reports a 4.7 Trustpilot rating.",
+    "value": "4.7 rating",
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "growth",
+    "found": "HIVED describes itself as growing fast.",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "HIVED is described as a UK parcel delivery company designed for ecommerce.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "identity",
+    "found": "HIVED was founded in 2021.",
+    "value": "2021 year",
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "business_model",
+    "found": "HIVED provides parcel delivery services for ecommerce.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "growth",
+    "found": "HIVED describes itself as one of the fastest growing startups in Europe.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "funding",
+    "found": "HIVED says it is backed by leading global climate and logistics investors.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "other",
+    "found": "HIVED says it is a B Corp certified business.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "other",
+    "found": "HIVED's vision includes accelerating the industry transition toward innovative, tech-enabled and sustainable delivery methods.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "other",
+    "found": "HIVED mentions electric HGVs and AI-powered routing as areas of reinvention.",
+    "value": null,
+    "source_url": "https://hived.space/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "headcount",
+    "found": "The company reports more than 150 employees.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 150 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "The company reports its headquarters in Shoreditch, London.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "The company lists its address in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "funding",
+    "found": "The company says it raised a Series B of $42 million.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "The company says it expanded into eight new UK cities along the South Coast.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "business_model",
+    "found": "The company describes a delivery contractor model offering daily driving opportunities and operational support.",
+    "value": null,
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "The company reports 25+ nationalities among its team.",
+    "value": "25 nationalities",
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "The company says it has been operating for five years since founding.",
+    "value": "5 years",
+    "source_url": "https://hived.space/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "identity",
+    "found": "The company is described as HIVED, a customer-centric, AI-powered, all-electric parcel delivery company designed for ecommerce; scope is unknown because the document is not on the supplied domain and the supplied official-site text describes a parcel delivery network for ecommerce brands but does not establish that this LinkedIn page is the same entity.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "headcount",
+    "found": "The document reports 201 employees; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": "201 employees",
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 201 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in London, United Kingdom; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "growth",
+    "found": "The company describes itself as one of the fastest growing startups in Europe; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "business_model",
+    "found": "The company says it ships for major retail brands, including Nespresso, H&M, Zara and John Lewis; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "The document states that the business is B Corp certified; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The document lists the industry as transportation, logistics, supply chain and storage; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "The document identifies the company type as privately held; scope is unknown because the document is not on the supplied domain and entity identity is not established against the supplied official-site text.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "HIVED has an open Operations Coordinator (Day) role in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "The open role is located in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "travel",
+    "found": "The role requires work on one weekend day as part of a four-days-on, three-days-off shift pattern; this is a job scheduling requirement, not evidence of business travel.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "other",
+    "found": "The role includes check-ins and ride-alongs with drivers.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "business_model",
+    "found": "HIVED describes itself as building a sustainable parcel delivery network powered by an electric fleet.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "funding",
+    "found": "The document says HIVED is backed by investors and VCs, including named organizations.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "funding",
+    "found": "The document references a $42M fundraising article about HIVED; it does not state that amount as a funding fact in the job listing itself.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Lead (Routing & Optimisation), located in London HQ.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "The open role is located in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "identity",
+    "found": "HIVED describes itself as a climate and logistics start-up based in London, building a sustainable parcel delivery network.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "business_model",
+    "found": "HIVED says its parcel delivery network is powered by a 100% electric fleet.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "funding",
+    "found": "HIVED says it is backed by named investors and the British government; no funding amount is stated in this passage.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "other",
+    "found": "The role's listed employment type is full time and its location type is hybrid.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "The job description states that HIVED is B Corporation certified.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "other",
+    "found": "The job description states that HIVED is #7 on The Sunday Times Tech 100.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "identity",
+    "found": "HIVED Ltd. is identified as the company associated with the supplied domain.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "footprint",
+    "found": "HIVED opened a depot in Hayes, West London.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "HIVED expanded into eight new cities and towns in 2025.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "footprint",
+    "found": "HIVED's network spans the wider M25 and South of England, including Brighton, Bristol, Bath, Bournemouth, Poole, Southampton, and Portsmouth.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "business_model",
+    "found": "HIVED operates electric HGVs for scheduled trunking and middle-mile services between hubs.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "other",
+    "found": "HIVED became a certified B Corporation.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "hiring",
+    "found": "HIVED says it is hiring across its business; no specific open role is stated.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "funding",
+    "found": "HIVED announced a Series B funding round of $42 million.",
+    "value": "42 USD",
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "headcount",
+    "found": "HIVED's team has grown to 120+ people.",
+    "value": "120 employees",
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 120 < 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "growth",
+    "found": "HIVED has delivered over 6.5 million parcels across Greater London.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "growth",
+    "found": "HIVED reports 99% on-time delivery.",
+    "value": "99 percent",
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "hiring",
+    "found": "The funding will be used to accelerate hiring.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "footprint",
+    "found": "HIVED is expanding its delivery network into several new UK cities.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "HIVED operates a parcel delivery network built for ecommerce.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "growth",
+    "found": "HIVED reports that WISMO customer enquiries have been cut by more than 90% compared to other carriers.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "growth",
+    "found": "HIVED reports customer satisfaction ratings of 90% or higher.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "footprint",
+    "found": "HIVED's parcel delivery network is live in eight named new UK locations: Bath, Bournemouth, Brighton, Bristol, Portsmouth, Poole, Southampton, and Worthing.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "growth",
+    "found": "HIVED reports that it has delivered more than 6.5 million parcels in London.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "growth",
+    "found": "HIVED reports an on-time delivery record of 99+%.",
+    "value": "99 percent",
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "funding",
+    "found": "HIVED says the expansion follows a $42m Series B funding round.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "business_model",
+    "found": "HIVED describes its delivery network as vertically integrated and 100% electric.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as HIVED Ltd. and gives a London address.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "footprint",
+    "found": "HIVED opened a depot site in West London at SEGRO Park Hayes.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "travel",
+    "found": "HIVED operates electric HGVs for long-haul and a 100% electric middle and final mile network; this describes fleet operations, not staff travel.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "growth",
+    "found": "HIVED reports growing demand from major retailers at enterprise and SMB levels.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "business_model",
+    "found": "HIVED describes itself as a delivery company designed for the ecommerce market.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "growth",
+    "found": "HIVED says it has delivered millions of parcels across London.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "funding",
+    "found": "HIVED says it is backed by Maersk Growth, Pale Blue Dot and Planet A Ventures.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "identity",
+    "found": "The company is HIVED Ltd.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "business_model",
+    "found": "HIVED operates an electric parcel delivery network covering middle and final mile.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "other",
+    "found": "HIVED ordered 11 Mercedes-Benz eActros trucks: 9 eActros 600 and 2 eActros 400.",
+    "value": "11 trucks",
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "footprint",
+    "found": "HIVED's middle-mile network is described as nationwide in the UK.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "footprint",
+    "found": "HIVED plans to install megawatt chargers at hubs in East and West London, the Midlands and Manchester.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "other",
+    "found": "The eActros 600 battery capacity is stated as over 600 kWh.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "other",
+    "found": "The eActros 600 can travel up to 3102 miles on a single charge, as stated in the document.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E86",
+    "evidence_type": "other",
+    "found": "The eActros 600 can charge from 20 to 80% in 30 minutes using the described megawatt chargers.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E87",
+    "evidence_type": "hiring",
+    "found": "HIVED states that it is hiring across its business; no specific open roles are listed in the document.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E88",
+    "evidence_type": "footprint",
+    "found": "HIVED Ltd. lists an address in London, UK.",
+    "value": null,
+    "source_url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E89",
+    "evidence_type": "identity",
+    "found": "HIVED is described as an AI-powered, all-electric parcel delivery company for ecommerce.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E90",
+    "evidence_type": "headcount",
+    "found": "The document reports 201 employees now.",
+    "value": "201 employees",
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 201 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E91",
+    "evidence_type": "footprint",
+    "found": "Headquarters are listed in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E92",
+    "evidence_type": "growth",
+    "found": "The company describes itself as one of the fastest growing startups in Europe.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E93",
+    "evidence_type": "business_model",
+    "found": "HIVED says it ships for major retail brands, including Nespresso, H&M, Zara and John Lewis.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E94",
+    "evidence_type": "business_model",
+    "found": "HIVED describes HIVED One as a delivery-management offering for growing ecommerce brands.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E95",
+    "evidence_type": "other",
+    "found": "The document lists 14,500 LinkedIn followers.",
+    "value": "14500 followers",
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E96",
+    "evidence_type": "other",
+    "found": "The document identifies the company as privately held.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E97",
+    "evidence_type": "other",
+    "found": "The document states that HIVED is B Corp certified.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/hived-space",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E98",
+    "evidence_type": "hiring",
+    "found": "Open role: Staff Backend Engineer (Routing & Optimisation), located in London HQ.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E99",
+    "evidence_type": "footprint",
+    "found": "A role is listed in the United Kingdom (London HQ).",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E100",
+    "evidence_type": "other",
+    "found": "The role description states a typical minimum of 5 years of software engineering experience.",
+    "value": "5 years",
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E101",
+    "evidence_type": "other",
+    "found": "The role description states 25 days of holiday allowance plus public holidays.",
+    "value": "25 days",
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E102",
+    "evidence_type": "other",
+    "found": "The role description says the company is B Corporation certified.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E103",
+    "evidence_type": "funding",
+    "found": "The job listing references an article about HIVED raising $42M.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E104",
+    "evidence_type": "identity",
+    "found": "The home page of hived.space names HIVED (code check, no model).",
+    "value": null,
+    "source_url": "https://hived.space",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

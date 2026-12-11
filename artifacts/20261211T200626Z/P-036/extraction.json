@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: the count is not next to a headcount word in the excerpt; value dropped",
+    "E3: the excerpt does not name the headcount fact; value dropped",
+    "E10: the count is not next to a headcount word in the excerpt; value dropped",
+    "E11: value 2-2 employees is not written in the excerpt; dropped",
+    "E19: the count is not next to a headcount word in the excerpt; value dropped",
+    "E22: the count is not next to a headcount word in the excerpt; value dropped",
+    "E23: the excerpt does not name the headcount fact; value dropped",
+    "E28: the count is not next to a headcount word in the excerpt; value dropped",
+    "E29: the excerpt does not name the headcount fact; value dropped",
+    "E32: value 75-100 percent is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The LinkedIn listing reports 0 employees, while the supplied official-site text says, \u201cWe employ 8 highly skilled employees and have 2 apprentices and trainees ongoing.\u201d The sources may differ in coverage or refer to different entities.",
+    "S9: The job-board document is for MetOx International, Inc., while the supplied official-site text describes Metsol Engineering; the businesses appear different, so the document's observations have unknown scope."
+  ],
+  "missing_information": [
+    "S2: No posts were found; the document provides no headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing information.",
+    "S4: The LinkedIn source is not on the supplied company domain, and the supplied official-site text describes a machining company with 8 employees plus 2 apprentices and trainees; the LinkedIn listing's relationship to that company is unclear.",
+    "S8: The document is for MetOx International, Inc., not Metsol Engineering; the supplied official-site text describes Metsol Engineering, so the document does not establish facts about the supplied company.",
+    "S9: The page states 5 jobs, but the visible role listings include five named roles plus a separate Business Development listing without a location or further role details; the total number of distinct open roles cannot be confirmed from the supplied text."
+  ]
+}

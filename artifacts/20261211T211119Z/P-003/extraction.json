@@ -1,0 +1,42 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E7: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E13: value 140-140 USD is not written in the excerpt; dropped",
+    "E14: value 60-60 USD is not written in the excerpt; dropped",
+    "E19: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E20: value 2-2 offices is not written in the excerpt; dropped",
+    "E24: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E25: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E26: value 2-2 offices is not written in the excerpt; dropped",
+    "E31: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E33: value 28000000000-28000000000 parameters is not written in the excerpt; dropped",
+    "E37: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E38: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E42: value 1-1 countries is not written in the excerpt; dropped",
+    "E43: value 140000-230000 USD is not written in the excerpt; dropped",
+    "E44: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E45: value 2-2 cities is not written in the excerpt; dropped",
+    "E47: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "S11: no valid ExtractionResult (limit_turns)",
+    "E48: value 140-140 USD is not written in the excerpt; dropped",
+    "E57: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E58: value 1000-1000 fold is not written in the excerpt; dropped",
+    "E59: value 100000000-100000000 species is not written in the excerpt; dropped",
+    "S1: the home page does not name Basecamp Research"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied official_site text says Basecamp Research has over 100 billion novel genes discovered, while this job document says BaseData has over 10 billion genes collected. These may refer to different dataset descriptions or measures.",
+    "S8: The job-board URL is outside the supplied company domain; the document identifies Basecamp Research and its description aligns with the supplied official-site text, but the supplied official-site text does not independently confirm the job opening, funding, offices, or dataset/model figures."
+  ],
+  "missing_information": [
+    "S2: The page says \u201cVIEW OPEN ROLES\u201d but provides no role titles or locations in the supplied document; no hiring items can be extracted.",
+    "S2: The document does not state employee headcount, travel by company staff, travel spend, or annual travel booking value.",
+    "S4: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d It provides no role listings, hiring details, or footprint information.",
+    "S12: No employee headcount, hiring roles, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S13: The document includes unlabeled metric fragments for public-data concentration, database annual growth, BaseData corpus growth, ABS agreements, royalties paid to 21 countries, and scientists trained across 30+ countries; no numeric values are stated for these fragments.",
+    "S13: The document does not state company headcount, hiring, staff travel, offices, funding, spend, or annual travel booking value.",
+    "S14: The document does not state a numeric value for the claimed expansion of the known tree of life."
+  ]
+}

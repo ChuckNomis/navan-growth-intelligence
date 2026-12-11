@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261211T133311Z",
+  "evidence_bundle_sha256": "c9c40d0f9afc5c3ca35761374db285ad72ef7ac936c488227702a3f744e2f143",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but there is no direct, current evidence of the company's own annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle identifies business activities and locations but contains no evidence of travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E17",
+        "E33",
+        "E34",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The fast-growing descriptor is undated and weak; headcount-change data is undated and weak, so trajectory for the next 6–12 months is not defensible."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E8",
+        "E57",
+        "E58",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Support offerings and a UK address are indicated, but evidence does not establish the company's legal-entity, operating-country or travel-team complexity; the UK/Ireland business scope in E30 is weak and does not establish operational complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E14",
+        "E15",
+        "E17",
+        "E30",
+        "E33",
+        "E57",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and some business/support context are supported, but there is no direct current travel-spend or travel-intensity evidence; growth data is weak or undated and scope/complexity evidence is incomplete."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct travel-spend or travel-intensity evidence supports or refutes the baseline, and available proxy evidence is insufficient to judge likely mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E30",
+        "E58",
+        "E15",
+        "E49",
+        "E14",
+        "E31",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The stated UK/Ireland business scope and UK registered/contact locations need not conflict; E49 is a dated registered-office change, not an inconsistent current address. Headcount figures are treated as known minimums under rubric, not contradictions."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12927,
+    "output_tokens": 468,
+    "latency_ms": 4318,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

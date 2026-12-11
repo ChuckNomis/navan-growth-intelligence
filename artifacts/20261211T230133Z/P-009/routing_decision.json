@@ -1,0 +1,54 @@
+{
+  "decision_id": "decision-lead-P-009-v1",
+  "version": 1,
+  "event_id": "lead-P-009",
+  "company_id": "nexgencloud.com",
+  "baseline_tier": 2,
+  "prior_approved_tier": null,
+  "recommended_tier": 2,
+  "potential_tier": 1,
+  "tier_action": "keep",
+  "follow_up_priority": "high",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E122",
+    "E123",
+    "E124",
+    "E40",
+    "E41",
+    "E42",
+    "E43",
+    "E44",
+    "E45",
+    "E46",
+    "E47",
+    "E48",
+    "E49",
+    "E50",
+    "E51",
+    "E86"
+  ],
+  "uncertainties": [
+    "An input is within the near band below a tier threshold."
+  ],
+  "reason_codes": [
+    "QUALIFY_GROWTH",
+    "NEAR_THRESHOLD"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "M01_NEAR_THRESHOLD"
+  ],
+  "provisional": false,
+  "review_triggers": [
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.6",
+  "decided_at": "2026-12-11T22:44:44Z",
+  "last_tier_change_at": null
+}

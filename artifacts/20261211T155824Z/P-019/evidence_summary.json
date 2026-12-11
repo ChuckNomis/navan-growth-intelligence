@@ -1,0 +1,967 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "business_model",
+    "found": "CloudNC offers CAM Assist, software that uses AI to generate machining strategies and toolpaths and integrates with CAM packages.",
+    "value": null,
+    "source_url": "https://cloudnc.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "The document states CAM Assist is used by more than 1,000 factories worldwide.",
+    "value": "1000 factories",
+    "source_url": "https://cloudnc.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "support",
+    "found": "CloudNC offers tailored training and support depending on the organization's size and needs.",
+    "value": null,
+    "source_url": "https://cloudnc.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "CAM Assist is certified to SOC 2 Type 2, ISO 27001, and Cyber Essentials.",
+    "value": null,
+    "source_url": "https://cloudnc.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "CloudNC describes itself as a technology company transforming global manufacturing with AI for CAM programming and CNC machining.",
+    "value": null,
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "CloudNC says its AI is trusted by over 1,000 machine shops around the world.",
+    "value": "1000 machine shops",
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "CloudNC states that its headquarters are in London.",
+    "value": null,
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "CloudNC states that it has a factory in Chelmsford.",
+    "value": null,
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "funding",
+    "found": "CloudNC says it is backed by Nimble Ventures, Atomico, Episode 1 Ventures, Autodesk, and Lockheed Martin.",
+    "value": null,
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "CloudNC says it was founded in 2015.",
+    "value": null,
+    "source_url": "https://cloudnc.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "hiring",
+    "found": "CloudNC says it is always looking for curious, collaborative and progressive people, but the document lists no distinct open roles.",
+    "value": null,
+    "source_url": "https://cloudnc.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "funding",
+    "found": "CloudNC raised $20 million.",
+    "value": null,
+    "source_url": "https://cloudnc.com/newsroom",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "CloudNC opened an office in Shanghai.",
+    "value": null,
+    "source_url": "https://cloudnc.com/newsroom",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "growth",
+    "found": "CAM Assist is used by over 1,000 machine shops globally.",
+    "value": "1000 machine shops",
+    "source_url": "https://cloudnc.com/newsroom",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "The LinkedIn company profile identifies the company as CloudNC.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "headcount",
+    "found": "The profile reports 114 employees.",
+    "value": "114 employees",
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 114 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "The profile lists London, England, United Kingdom as headquarters.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "business_model",
+    "found": "CloudNC's core product, CAM Assist, accelerates CNC machining by handling machining strategy and toolpath generation.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "funding",
+    "found": "The company is described as backed by Atomico and Episode 1 Ventures, with Autodesk and Lockheed Martin as strategic partners.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "The profile states that CloudNC was founded in 2015.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "The profile describes a headquarters in London and a factory in Chelmsford.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "growth",
+    "found": "CAM Assist is described as trusted by hundreds of machine shops around the world.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/cloudnc",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "footprint",
+    "found": "The company lists a factory and headquarters in Chelmsford, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/pt/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "The company lists an office in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/pt/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "funding",
+    "found": "CloudNC raised $20 million in new investment capital.",
+    "value": "20 USD",
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "growth",
+    "found": "CloudNC technology is used by more than 1,000 machine shops globally.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "CAM Assist uses AI to reduce the time required to create CNC machining strategies and toolpaths.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "CloudNC has its headquarters in London.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "CloudNC has a factory in Chelmsford.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "identity",
+    "found": "CloudNC was founded in 2015.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "support",
+    "found": "CloudNC is working with Knox Systems toward achieving FedRAMP certification for CAM Assist.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "funding",
+    "found": "CloudNC announced a Series B fundraise of $45 million.",
+    "value": "45 USD",
+    "source_url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "business_model",
+    "found": "CloudNC develops advanced software for precision machining and offers it as a software product.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "footprint",
+    "found": "CloudNC has a full-stack manufacturing capability/factory in Essex, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "identity",
+    "found": "CloudNC was founded in 2015.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "CloudNC transforms how CNC machines are programmed and managed, creating autonomous machines, factories, ecosystems, and supply chains.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "growth",
+    "found": "CloudNC is expanding and enhancing the capacity of its CNC facility with new machines and automation.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "growth",
+    "found": "CloudNC added two new machines to its facility.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "spend",
+    "found": "CloudNC made six-figure investments in temperature and air quality control.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "growth",
+    "found": "CloudNC upgraded the site's power capacity to five times its current capacity.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "business_model",
+    "found": "CloudNC manufactures precision parts using CNC machines and provides CNC programming and management capabilities.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "other",
+    "found": "DMG MORI reports sales revenues of more than \u20ac1.8 billion and around 6,700 employees.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "other",
+    "found": "DMG MORI and DMG MORI COMPANY LIMITED together report sales revenues of around \u20ac2.7 billion.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/news-room/cloudnc-expansion-dmg-mori",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "identity",
+    "found": "CloudNC is described as a UK-based manufacturing technology company.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "hiring",
+    "found": "CloudNC states that hiring skilled engineers and developers is an ongoing challenge; this is not an open role listing.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "business_model",
+    "found": "CloudNC's CAM Assist integrates with CAM software packages to generate machining strategies and toolpaths.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "other",
+    "found": "The document says CAM Assist can be learned in one hour and configured the same day.",
+    "value": "1 hour",
+    "source_url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "other",
+    "found": "The document claims the software can complete up to 80% of a CAM program in minutes.",
+    "value": "80 percent",
+    "source_url": "https://www.cloudnc.com/pt/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "identity",
+    "found": "The registered company is CLOUDNC LTD, company number 09821257.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "official_filing",
+    "found": "CLOUDNC LTD is listed as an active private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "footprint",
+    "found": "The registered office is in England, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated business activities include manufacture of fabricated metal products and software development.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "official_filing",
+    "found": "The filing lists two registered charges: one outstanding and one satisfied.",
+    "value": "2 registered charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09821257",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "identity",
+    "found": "CloudNC is described as a technology company focused on AI-assisted CAM programming for CNC machining.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "growth",
+    "found": "More than 1,000 machine shops worldwide rely on CloudNC's AI to increase team productivity.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "identity",
+    "found": "CloudNC was founded in 2015.",
+    "value": "2015 year",
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "CloudNC is headquartered in London and has a factory in Chelmsford.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "support",
+    "found": "CloudNC is supported by venture capital firms Nimble Ventures, Atomico, and Episode 1 Ventures, and has Autodesk and Lockheed Martin as strategic partners.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "other",
+    "found": "The CEO and co-founder is identified as Theo Saville.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "other",
+    "found": "The chief scientist and co-founder is identified as Chris Emery.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/hi/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "identity",
+    "found": "CloudNC is described as a UK manufacturing technology company.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "business_model",
+    "found": "CloudNC partnered with HTEC to strengthen its software engineering capacity and integrate its software solutions with other CAM and broader technology platforms.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "growth",
+    "found": "The partnership is intended to support faster product launches and address a broader range of customer needs.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "CAM Assist integrates with CAM software packages to generate machining strategies and toolpaths.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "other",
+    "found": "The document claims CAM Assist can complete up to 80% of a CAM program in minutes.",
+    "value": "80 percent",
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "The document states that CAM Assist takes one hour to learn.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "other",
+    "found": "The document claims the software can be implemented the same day.",
+    "value": null,
+    "source_url": "https://www.cloudnc.com/fr/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "identity",
+    "found": "The home page of cloudnc.com names CloudNC (code check, no model).",
+    "value": null,
+    "source_url": "https://cloudnc.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

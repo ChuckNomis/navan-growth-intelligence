@@ -1,0 +1,310 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Axle Energy \u2014 axle.energy\n\n- **Identity and business:** The supplied domain is Axle Energy\u2019s official site. Its LinkedIn company page describes a privately held software-development company headquartered in London, focused on monetising energy flexibility by optimising EVs, batteries and heat pumps in electricity markets. The company\u2019s official materials describe a virtual power plant platform and partnerships that connect energy devices to grid services.\n- **Headcount:** I found no extracted source establishing an exact employee count or a reliable company-size range. LinkedIn extraction succeeded, but the returned page text did not include a size range or employee count.\n- **Locations and markets:** London is the stated headquarters. Axle\u2019s official materials show activity in the UK and France; its market documentation also lists France, Germany, the Netherlands, Denmark and Sweden. The SolaX partnership material says the service launched in the UK and France, with more European markets to follow. These are market locations, not evidence of offices or legal entities.\n- **Travel requirements:** The available extracted job-board page was not readable beyond a JavaScript notice, and I did not find an extracted job posting that establishes field work, client-site visits or travel requirements. The business\u2019s partnerships and multi-market operations suggest external coordination may be relevant, but that is not evidence of employee travel.\n- **Growth and funding:** The company\u2019s official SolaX partnership announcement (February 2026) and follow-up describing a UK-and-France launch (July 2026) indicate commercial expansion. A secondary report says Axle raised $9 million in seed funding in 2024, led by Accel. Search results also mentioned a later $25 million Series A, but I did not extract a reliable primary source for it, so I have not treated it as confirmed.\n- **Onboarding/support complexity:** The company operates across multiple European markets, but the evidence does not establish the number of countries with employees, offices or legal entities. The open-role country information was not verified from an extracted posting.\n\n**Gaps and caveats:** Headcount, office footprint beyond London, employee travel expectations, open-role locations and legal-entity count remain unverified. The LinkedIn page extraction provided company identity and headquarters but no size range. Funding claims beyond the reported 2024 seed round are unconfirmed here.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://axle.energy",
+      "status": "ok",
+      "urls": 15
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3293
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2218
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/about",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1227
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/axle-careers/f618d9c7-00b8-4560-9e45-9c2694d6f7ae",
+        "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+        "https://jobs.ashbyhq.com/axle-careers/717e9ba2-77c8-437f-b225-ea9710cda69f",
+        "https://jobs.ashbyhq.com/axle-careers/f786e59f-2be9-4da2-ae78-074debe738d1",
+        "https://jobs.ashbyhq.com/axle-careers"
+      ],
+      "published_dates": [
+        "Tue, 20 Oct 2026 00:00:00 GMT",
+        "Mon, 23 Nov 2026 10:00:00 GMT",
+        null,
+        null,
+        "Fri, 16 Jan 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy LinkedIn company page axle.energy company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/axle-energy",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk",
+        "https://app.airframe.ai/product/axle-energy",
+        "https://akta.pro/company-profiles/0000mye/axle-energy",
+        "https://www.landed.jobs/companies/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 01 Oct 2026 00:00:00 GMT",
+        "Wed, 09 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/axle-energy",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2302
+    },
+    {
+      "tool": "search",
+      "query": "site:axle.energy/jobs OR site:jobs.ashbyhq.com/axle-energy Axle Energy jobs travel field customer site",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy careers jobs hiring London 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.theantijobboard.com/startups/companies/axle-energy",
+        "https://www.landed.jobs/companies/axle-energy",
+        "https://www.hirebase.org/company/axle-energy",
+        "https://rejobs.org/en/renewable-energy-jobs/140814-partnerships-axle-energy",
+        "https://uk.expertini.com/job/energy-analyst-london-axle-energy-766-19144089"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy funding raised investment 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://parsers.vc/startup/axle.energy",
+        "https://www.zoominfo.com/financial/axle-energy/566153996",
+        "https://dealroom.co/news/137622-axle-energy-raises-25m-series-a-led-by-energize-capital",
+        "https://startupintros.com/orgs/axle-energy",
+        "https://www.caplight.com/company/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 08 Jul 2026 16:25:23 GMT",
+        "Mon, 13 Jul 2026 08:16:48 GMT",
+        "Wed, 08 Jul 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy $25 million Series A official announcement 2026 Energize Capital",
+      "status": "ok",
+      "urls": [
+        "https://kurrant.com/kurrantly-news/axle-energy-raises-25-million-series-a-to-expand-virtual-power-plant-platform",
+        "https://www.startupsraised.com/news/axle-energy-raises-series-a",
+        "https://seriesastories.substack.com/p/in-home-energy-flexibility-the-biggest",
+        "https://www.facebook.com/groups/axleusers/posts/1404961555180002",
+        "https://parsers.vc/startup/axle.energy"
+      ],
+      "published_dates": [
+        "Mon, 13 Jul 2026 00:00:00 GMT",
+        "Wed, 08 Jul 2026 00:00:00 GMT",
+        "Tue, 14 Jul 2026 07:45:09 GMT",
+        "Mon, 05 Oct 2026 18:29:27 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy jobs \"travel\" \"Axle\" energy careers",
+      "status": "ok",
+      "urls": [
+        "https://workingreen.jobs/offers/executive-assistant-at-axle-energy-bethesda-md",
+        "https://www.theantijobboard.com/startups/companies/axle-energy",
+        "https://devsunite.com/companies/axle-energy",
+        "https://www.landed.jobs/companies/axle-energy",
+        "https://rejobs.org/en/renewable-energy-jobs/110071-international-expansion-axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Mon, 23 Nov 2026 11:49:02 GMT",
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://rejobs.org/en/renewable-energy-jobs/110071-international-expansion-axle-energy",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:axle.energy Axle Energy France Germany expansion office country",
+      "status": "ok",
+      "urls": [
+        "https://docs.axle.energy/markets/gb",
+        "https://www.axle.energy/blog/solax-and-axle-announce-global-partnership",
+        "https://www.axle.energy/blog/solax-vpp-as-a-service",
+        "https://france.axle.energy/landing",
+        "https://www.axle.energy/fr"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://docs.axle.energy/markets/gb",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1175
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/blog/solax-and-axle-announce-global-partnership",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2497
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/blog/solax-vpp-as-a-service",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3542
+    },
+    {
+      "tool": "extract",
+      "url": "https://france.axle.energy/landing",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4060
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy office London employees headcount hiring Accel 2024 funding official",
+      "status": "ok",
+      "urls": [
+        "https://siliconcanals.com/londons-axle-energy-secures-8-3m",
+        "https://app.dealroom.co/news/feed/axle-energy-raises-9m-seed-funding",
+        "https://simplify.jobs/p/0e516a81-3dcf-4d4f-83c5-3c101e95960b/Energy-Markets",
+        "https://seedtable.com/companies/axle-energy/funding-rounds/series-a-2026-07",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk"
+      ],
+      "published_dates": [
+        "Thu, 01 Aug 2024 07:51:08 GMT",
+        null,
+        null,
+        "Wed, 08 Jul 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://siliconcanals.com/londons-axle-energy-secures-8-3m",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3606
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.axle.energy/fr",
+        "https://jobs.ashbyhq.com/axle-careers/f618d9c7-00b8-4560-9e45-9c2694d6f7ae",
+        "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/f618d9c7-00b8-4560-9e45-9c2694d6f7ae",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2816
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers/7e629b5c-76b4-4fb1-adf4-0d1aabc10ad4",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4493
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/fr",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2741
+    }
+  ]
+}

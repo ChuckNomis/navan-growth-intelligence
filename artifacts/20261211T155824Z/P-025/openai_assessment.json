@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261211T163425Z",
+  "evidence_bundle_sha256": "1a2864d2dce625a3efa85f1a8e89eee4312cfb14c9e0166aba15b726c66477ea",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $82,000, but no direct, scoped, current evidence of travel spend or booking volume is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK/US presence and client-oriented solutions are indirect proxies; no dated evidence of frequency or volume of business travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E17"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcounts are undated or refer to April 2024 and do not establish a 6–12 month trajectory; no current dated growth evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E2",
+        "E8",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK and US team presence, but the number of offices, legal entities, and operational requirements is not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is supported, and some footprint/headcount information is relevant, but travel spend, travel intensity, current growth, and operational complexity are not directly established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E17"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes likely travel spend, growth, or support needs well enough to assess baseline alignment."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E3",
+        "E17"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 85 employee lead estimate differs from LinkedIn's Employees Now 172 and the official April 2024 UK count of 632; per rubric, differing company headcounts are corrections/known minimums rather than contradictions."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 6418,
+    "output_tokens": 413,
+    "latency_ms": 4245,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

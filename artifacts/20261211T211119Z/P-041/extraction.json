@@ -1,0 +1,40 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E8: value 500-500 USD is not written in the excerpt; dropped",
+    "E12: value 1-1 week is not written in the excerpt; dropped",
+    "E15: value 150000000-150000000 USD is not written in the excerpt; dropped",
+    "E16: value 1-1 offices is not written in the excerpt; dropped",
+    "E17: value 1-1 countries is not written in the excerpt; dropped",
+    "E26: value 0-30 % is not written in the excerpt; dropped",
+    "E44: value 1-1 office is not written in the excerpt; dropped",
+    "E45: value 5-5 offices is not written in the excerpt; dropped",
+    "E49: value 6-6 organizations is not written in the excerpt; dropped",
+    "E59: value 220000-235000 EUR is not written in the excerpt; dropped",
+    "E80: value 1-1 countries is not written in the excerpt; dropped",
+    "E81: value 1-1 countries is not written in the excerpt; dropped",
+    "E82: value 1-1 countries is not written in the excerpt; dropped",
+    "E84: value 87-5000 USD is not written in the excerpt; dropped",
+    "E88: value 2-2 offices is not written in the excerpt; dropped",
+    "E89: value 1-1 offices is not written in the excerpt; dropped",
+    "E90: value 1-1 offices is not written in the excerpt; dropped",
+    "S12: extraction unavailable: APIConnectionError"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office footprint, funding, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S2: No open roles or role titles are included in the supplied document, so hiring items cannot be extracted.",
+    "S2: No numeric employee headcount, office count, annual travel booking value, or travel spend is stated.",
+    "S5: The page lists more than 12 distinct roles; only the first 12 are included, as required. The total number of roles is not stated explicitly.",
+    "S5: The page lists roles in more than 6 countries; country footprint items are omitted because the hiring-role limit was reached and the country limit is 6.",
+    "S6: The supplied document is a LinkedIn company page, not on anthropic.com; the observations are therefore scoped as unknown.",
+    "S6: No distinct open job roles are listed in the supplied document.",
+    "S7: The role listing does not specify a job location; no country-specific footprint can be extracted.",
+    "S10: The page lists more than 12 distinct roles; only the first 12 are included. The total number of roles is not stated in the supplied document.",
+    "S10: No location is listed for several roles, and the document does not establish whether those roles are open beyond their appearance in the job list.",
+    "S11: The document mentions over 100 new roles across Dublin and London but does not provide distinct role titles or locations for individual open roles.",
+    "S11: The document says additional European office locations will be announced in the coming months; no locations are specified.",
+    "S14: The supplied document does not state company headcount, hiring, office footprint, staff business travel, funding, annual travel booking value, or travel and expense budget."
+  ]
+}

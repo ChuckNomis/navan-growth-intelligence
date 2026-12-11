@@ -1,0 +1,14 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E3: value 6.9-6.9 million customers is not written in the excerpt; dropped",
+    "E16: the excerpt does not name the headcount fact; value dropped",
+    "E31: value 0-95 percent is not written in the excerpt; dropped",
+    "E34: value 1295000000-1295000000 GBP is not written in the excerpt; dropped",
+    "E55: value 1295000000-1295000000 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S8: The newsroom describes Ageas UK and Ageas in overlapping terms; the GBP 1.295 billion transaction is specifically for esure, so it is not an Ageas UK operating spend or travel figure."
+  ]
+}

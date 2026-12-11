@@ -1,0 +1,272 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Basecamp Research \u2014 research summary\n\n- **Identity:** The supplied domain, **basecamp-research.com**, is the official site for Basecamp Research, a biotechnology company developing AI models and therapeutic-design platforms. Its official About page describes its proprietary BaseData dataset, built from genomic data gathered through partnerships in more than 30 countries. The company\u2019s work spans AI, biology, and therapeutic development.\n- **Headcount:** LinkedIn search results identify the company as **11\u201350 employees** and list its industry as Biotechnology Research. The LinkedIn company page could not be extracted, so this range is based on the search result and is not independently verified from page text. It is a range, not an exact headcount.\n- **Locations and hiring:** Extracted Ashby postings show on-site roles in **London** and **Boston**, across science, engineering, and operations. A separate report describes a lab in Kendall Square, Boston, and a CSO appointment; this is secondary reporting rather than an official company source.\n- **Travel and field work:** The company\u2019s international biological-data partnerships suggest work across many countries, but that alone does not establish employee travel frequency. Search results surfaced a Field Research Scientist posting mentioning permits and sampling access, but I could not extract that posting; direct travel requirements therefore remain unverified.\n- **Growth and funding:** An extracted October 2024 press release reports a **$60 million Series B** and a genetic-medicine collaboration. The company\u2019s official news page was among the pages already extracted by the code. Search results also surfaced later claims of a 2026 Series C, but I did not verify those claims in an extracted primary source.\n- **Onboarding and support complexity:** The company reports partnerships in more than 30 countries, indicating international operating relationships. The evidence reviewed does not establish the number of legal entities or offices beyond London and Boston, nor the countries where open roles are based.\n\n**Gaps and caveats:** LinkedIn extraction failed; direct travel requirements and legal-entity structure remain unclear. Later funding claims were not verified from a primary source. No material identity doubt surfaced: the domain, company name, and Ashby job board align.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://basecamp-research.com",
+      "status": "ok",
+      "urls": 13
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1826
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1878
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com/news-research",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7301
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research/91899eff-db15-4263-a217-4cb27aa1b6f3",
+        "https://jobs.ashbyhq.com/basecamp-research/69060e09-ebc5-4ee6-a218-8acaa72306d9",
+        "https://jobs.ashbyhq.com/basecamp-research/4e97e957-46b5-4f3c-b5a6-191fc6eda85d",
+        "https://jobs.ashbyhq.com/basecamp-research/42372a52-f1e5-43a4-be3f-0079b7122971",
+        "https://jobs.ashbyhq.com/basecamp-research/cecf6f85-c6af-411b-b085-c87b078a1565"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/basecamp-research",
+        "https://tavily.com/knowledge/company/CkiTX2Vwqrrc",
+        "https://pitchbook.com/profiles/company/455154-67",
+        "https://uk.linkedin.com/company/basecamp-research-bcr",
+        "https://www.reveliolabs.com/companies/basecamp-research/employees"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/basecamp-research",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/basecamp-research Basecamp Research jobs location field travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+        "https://jobs.ashbyhq.com/basecamp-research/3d2c90e9-8a40-4c0d-a625-a2020c18fa47",
+        "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+        "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+        "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9064
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/3d2c90e9-8a40-4c0d-a625-a2020c18fa47",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7322
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6080
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7273
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6265
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/people-and-operations-partner-at-basecamp-research-4362360951",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research Boston office expansion hiring funding 2025 2026 official",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/basecamp-research",
+        "https://www.mapco.ai/company/basecamp-research",
+        "https://mail.mydigifolio.com/news/story/3-biotechs-ramping-up-hiring-series-c-funding-2026",
+        "https://hire.clavehr.in/news/p/basecamp-research-closes-140-million-series-c-round-to-advance-ai-design"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:basecamp-research.com Basecamp Research Boston office London hiring 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.basecamp-research.com?ref=intorus.ai",
+        "https://www.basecamp-research.com?source=user_about----------------------78c35a93d53-------------------------",
+        "https://www.basecamp-research.com/about",
+        "https://basecamp-research.com",
+        "https://www.basecamp-research.com/therapeutic-pipeline"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research office Boston London official announcement office",
+      "status": "ok",
+      "urls": [
+        "https://www.oneroadmap.io/funded-startups/basecamp-research",
+        "https://www.basecamp-research.com/about",
+        "https://basecamp-research.homerun.co",
+        "https://www.synbiobeta.com/read/basecamp-research-scales-up-with-boston-lab-new-cso-appointment-and-nvidia-powered-ai",
+        "https://craft.co/basecamp-research/locations"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.synbiobeta.com/read/basecamp-research-scales-up-with-boston-lab-new-cso-appointment-and-nvidia-powered-ai",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4383
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/scientist-at-basecamp-research-4336679929",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research field research scientist job travel fieldwork official job posting",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/basecamp-research/field-research-scientist-14889861",
+        "https://basecamp-research.homerun.co",
+        "https://jobs.trueventures.com/companies/basecamp-research/jobs/84156260-senior-research-scientist",
+        "https://jobs.nif.fund/companies/basecamp-research/jobs/95706131-scientist-i-discovery"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:basecamp-research.com/careers \"Field Research Scientist\" Basecamp Research travel",
+      "status": "ok",
+      "urls": [
+        "https://www.basecamp-research.com/careers",
+        "https://basecamp-research.com/careers"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research funding official press release Series B 2024",
+      "status": "ok",
+      "urls": [
+        "https://biobase.whitefordresearch.com/companies/basecamp-research",
+        "https://tavily.com/knowledge/company/CkiTX2Vwqrrc",
+        "https://www.uktechnews.info/2024/10/09/basecamp-research-secures-45-9-million-series-b-investment-round-led-by-singular",
+        "https://startupfundraising.com/companies/basecamp-research",
+        "https://www.biospace.com/press-releases/basecamp-research-initiates-genetic-medicine-collaboration-with-the-liu-laboratory-and-completes-60-million-series-b-financing"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.biospace.com/press-releases/basecamp-research-initiates-genetic-medicine-collaboration-with-the-liu-laboratory-and-completes-60-million-series-b-financing",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6779
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.basecamp-research.com/careers",
+        "https://www.basecamp-research.com/therapeutic-pipeline"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.basecamp-research.com/therapeutic-pipeline",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1696
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.basecamp-research.com/careers",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

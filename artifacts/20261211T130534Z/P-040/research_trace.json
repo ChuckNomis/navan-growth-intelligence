@@ -1,0 +1,213 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 7,
+  "summary": "### Research summary \u2014 Precision Engineers (Pontefract) Ltd\n\n- **Identity:** The supplied domain, precisioneng.co.uk, is the company\u2019s official site. Companies House identifies **PRECISION ENGINEERS (PONTEFRACT) LIMITED**, company number **00682262**, as active and incorporated in 1961. Its registered office is South Baileygate, Pontefract, West Yorkshire, WF8 2JL.\n- **Business:** The official services and equipment pages describe precision engineering work including one-off and batch components, design consultancy, machining and grinding. The site says most work is undertaken in-house. This supports a manufacturing/workshop model; the sources reviewed did not establish routine travel to client sites or field work.\n- **Headcount:** The extracted LinkedIn company page lists Machinery Manufacturing and headquarters in West Yorkshire, but provides no employee-size range in the extracted text. It reports **2 LinkedIn members** (\u201cEmployees Now\u201d), which is a member count, not an official headcount. No reliable official headcount was found.\n- **Locations and complexity:** Evidence points to a Pontefract base. I found no evidence of additional offices, international operations or multiple legal entities.\n- **Growth and hiring:** Searches did not surface company-specific, extracted evidence of recent expansion, funding or active hiring. Search results about other precision-engineering businesses were not treated as evidence for this company.\n\n**Gaps and caveats:** No relevant job posting or company-specific growth announcement was verified. The LinkedIn page\u2019s extracted information is limited, so its employee-size range remains unknown. No material identity doubt: the official domain and Companies House record align on the Pontefract company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://precisioneng.co.uk",
+      "status": "ok",
+      "urls": 5
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1622
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company \"Precision Engineers (Pontefract) Ltd\"",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/ptg-precisionengineersltd",
+        "https://uk.linkedin.com/company/expert-precision-engineering-ltd",
+        "https://uk.linkedin.com/company/international-precision-engineering-limited",
+        "https://uk.linkedin.com/company/tts-precision-engineering",
+        "https://uk.linkedin.com/company/adepower"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:precisioneng.co.uk careers jobs Precision Engineers Pontefract Ltd",
+      "status": "ok",
+      "urls": [
+        "https://precisioneng.co.uk",
+        "https://precisioneng.co.uk/services",
+        "https://precisioneng.co.uk/equipment"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" employees office expansion hiring",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://samatalent.com/employers/uk/precision-engineers-pontefract-ltd",
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.gch-precisioneng.co.uk",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "\"precisioneng.co.uk\" company address manufacturing",
+      "status": "ok",
+      "urls": [
+        "https://precisioneng.co.uk",
+        "https://www.gch-precisioneng.co.uk",
+        "https://www.gch-precisioneng.co.uk/contact",
+        "https://find-and-update.company-information.service.gov.uk/company/NI627979"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Limited\" Companies House",
+      "status": "ok",
+      "urls": [
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262/filing-history?page=2",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262/filing-history?page=3"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 159
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 580
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/00682262/filing-history",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2281
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk/services",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2922
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk/equipment",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 629
+    },
+    {
+      "tool": "search",
+      "query": "site:precisioneng.co.uk \"Pontefract\" \"careers\" OR \"vacancy\" OR \"job\"",
+      "status": "ok",
+      "urls": []
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" hiring jobs engineer",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://samatalent.com/employers/uk/precision-engineers-pontefract-ltd",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://precisionengineering.com/careers"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/the-business-magazine-south-west_engineering-manufacturing-finance-activity-7507076081431076864-N8OF",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" expansion investment funding news",
+      "status": "ok",
+      "urls": [
+        "https://www.machinery-market.co.uk/news/34823/Precision-engineering-firm-expands-with-GBP600000-funding-boost",
+        "https://ntg-ltd.co.uk/high-profile-investor-unveils-half-a-million-pound-specialist-technology-investment",
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" clients site installation service travel",
+      "status": "ok",
+      "urls": [
+        "https://precisionenggservices.com",
+        "https://www.thomsonlocal.com/search/precision-engineers/wakefield-pontefract-castleford/lockwood-precision/2863951/01924366831",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://pk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" LinkedIn company size employees",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://www.linkedin.com/company/powell-&harber-precision-engineerss-ltd",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://precisionengineering.com/careers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisionengineering.com/careers",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 945
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E16: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E22: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E30: value 75-100 % is not written in the excerpt; dropped",
+    "E47: value 110.25-110.25 USD is not written in the excerpt; dropped",
+    "E48: value 11-50 employees is not written in the excerpt; dropped",
+    "E53: value 1-1 roles is not written in the excerpt; dropped",
+    "E56: value 136000-259000 USD is not written in the excerpt; dropped",
+    "E61: the count is not next to a headcount word in the excerpt; value dropped",
+    "E63: value 2-2 locations is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S12: The document says the latest known stage is Seed and describes a $100M seed round, while also reporting $110.25M total disclosed funding; these may refer to different funding totals or rounds, but the document does not reconcile them.",
+    "S14: The document describes Callosum as a data analytics, AI, and digital engineering services company, while the supplied official_site text describes an AI and compute infrastructure company. Because the document is not on the supplied domain and appears to describe a different business, all observations are scoped unknown."
+  ]
+}

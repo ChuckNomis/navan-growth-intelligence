@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.3",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T132619Z",
+  "evidence_bundle_sha256": "a74660d11f265b180590dd8cb2f2aec63c37a276db095aeb531dfc0e60cfaadd",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $620,000, but no evidence directly measures current annual travel spend or booking volume; portfolio, project, revenue, and order-book values are not travel GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E38",
+        "E41",
+        "E98",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows some travel-required roles, project-site work, and isolated cross-country gathering/site visit examples, but not a sustained frequency or run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E47",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The stated UK workforce increase is a forward-looking two-year plan, not specifically a 6–12 month target; source publication date/freshness is not stated in the bundle."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E2",
+        "E39",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Sources establish international operations and hub offices, but do not enumerate legal entities or travel-control requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E38",
+        "E47",
+        "E48",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant to footprint, some travel, and planned hiring, but current travel spend and travel run rate are not directly documented; several sources have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E38",
+        "E47",
+        "E48",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International footprint, roles requiring travel and planned workforce expansion may warrant a different follow-up, but there is no direct travel-spend evidence sufficient to establish a tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E49",
+        "E61",
+        "E94"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead's 26,000 estimate agrees with the official approximate 26,000 and over-25,000 figures; the 27,000 count is from the 2024 annual report and can reflect date differences. No comparable travel-spend input is present in evidence to contradict the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18770,
+    "output_tokens": 464,
+    "latency_ms": 3513,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

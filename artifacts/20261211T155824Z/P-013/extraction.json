@@ -1,0 +1,23 @@
+{
+  "prompt_version": "1.3",
+  "status": "degraded",
+  "warnings": [
+    "E3: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E6: value 3-3 regions is not written in the excerpt; dropped",
+    "E10: value 34-34 employees is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E15: value 1-1 countries is not written in the excerpt; dropped",
+    "E20: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E29: value 1.5-2 times conventional plastic is not written in the excerpt; dropped",
+    "S7: extraction invalid_output: MaxTokensReachedException",
+    "S11: extraction invalid_output: MaxTokensReachedException",
+    "S1: the home page does not name Shellworks"
+  ],
+  "possible_conflicts": [
+    "S5: The document identifies SHELLWORKS GROUP LTD, while the supplied official-site text describes Shellworks and its VIVOMER product; the document is an external Companies House record and does not establish that the registered company is the entity at shellworks.com.",
+    "S6: The document is a Thermal Works LLC. job board, while the supplied official-site text describes Shellworks and its VIVOMER products; the document appears to concern a different business, so all observations are scoped unknown.",
+    "S8: The supplied domain and official-site text identify Shellworks and its VIVOMER product, while the retrieved job board is for LotusWorks, a different engineering services company.",
+    "S9: The document identifies LotusWorks as an engineering services provider, while the supplied official-site text describes VIVOMER and products presented as alternatives to plastic; this is a different business, so the document is not evidence about Shellworks.",
+    "S10: The supplied document is about Empower Pharmacy and Empower Pharma, while the supplied company and official-site text identify Shellworks and its VIVOMER materials. The document appears to describe a different business, so no Shellworks observations can be attributed to it."
+  ]
+}

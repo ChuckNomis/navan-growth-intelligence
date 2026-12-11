@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261211T230941Z",
+  "evidence_bundle_sha256": "aa59c7a106bb491fd02f145af43149b214cd6eaa2edd6544e7e3f6d262840fd0",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000; no direct travel-spend or booking-volume evidence supports changing that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E93"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E93 documents parcel trunking and middle-mile operations, not employee business travel frequency or spend."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E35",
+        "E46",
+        "E59",
+        "E68",
+        "E77"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Five distinct current roles meet the stated growth-hiring criterion; hiring alone does not establish rapid growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E91",
+        "E92",
+        "E93"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Distributed UK delivery and depot operations indicate operational complexity, but evidence does not establish multiple legal entities or travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E35",
+        "E46",
+        "E59",
+        "E68",
+        "E77",
+        "E91",
+        "E92",
+        "E93"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant hiring and operational footprint evidence exists, but no direct current travel-spend evidence is provided and parts of footprint evidence are dated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E35",
+        "E46",
+        "E59",
+        "E68",
+        "E77",
+        "E91",
+        "E92",
+        "E93"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth hiring and distributed operations may imply needs beyond the entered baseline, but travel spend and intensity are unestablished."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E18",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied employee estimate is 286; company evidence reports 150+ and Employees Now 201, which are corrections under the headcount rules, not contradictions. No direct GBV evidence conflicts with the entered value."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 23689,
+    "output_tokens": 415,
+    "latency_ms": 2985,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

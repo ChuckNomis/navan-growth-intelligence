@@ -1,0 +1,680 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Qargo describes itself as an intelligent transport management platform.",
+    "value": null,
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Qargo offers a transport management platform for carriers, forwarders, and 3PLs.",
+    "value": null,
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "Qargo states that its platform saves more than 100 planning hours per week for customers.",
+    "value": "100 hours",
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "Qargo states that its platform reduces time on administrative tasks by 75%.",
+    "value": "75 percent",
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "growth",
+    "found": "Qargo states that its platform increases transport profitability by 30%.",
+    "value": "30 percent",
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "growth",
+    "found": "Qargo states that its platform reduces empty running by 30%.",
+    "value": "30 percent",
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "growth",
+    "found": "A customer testimonial reports a 6\u20138% reduction in total fleet mileage.",
+    "value": null,
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "identity",
+    "found": "Qargo is described as a cloud-based SaaS Transport Management Platform.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "footprint",
+    "found": "Qargo is described as having offices in London, Ghent, and Chicago.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "travel",
+    "found": "The Chicago-based Customer Onboarding Manager role requires regular weekly travel to customers across the country.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "travel",
+    "found": "The role requires regular travel within the US for customer visits.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: high",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "Qargo's platform handles processes from initial order entry through final invoicing.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "identity",
+    "found": "Qargo is described as a cloud-based SaaS Transport Management Platform.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "footprint",
+    "found": "Qargo is described as based in Ghent, London, and Chicago.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "growth",
+    "found": "Qargo says it is rapidly expanding across Europe and the US.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "Qargo's platform handles processes from initial order entry to final invoicing, optimises planning, and includes an AI-powered feature that automates manual tasks.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "travel",
+    "found": "The UK-based Customer Onboarding Manager role requires regular weekly travel to customers across the UK.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "travel",
+    "found": "The Germany-based Customer Onboarding Manager role requires regular weekly travel to customers across Germany.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "travel",
+    "found": "The Germany Solutions Engineer role requires travel for on-site demos and customer meetings in Germany.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "Qargo advertises a Customer Onboarding Manager role for the UK.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "hiring",
+    "found": "Qargo advertises a Customer Onboarding Manager role for Germany.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "Qargo advertises a Solutions Engineer role in Germany.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "Qargo advertises an AI Software Engineer role in Ghent.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/jobs.rss",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "identity",
+    "found": "Qargo Tech Ltd is identified as the controller of personal data.",
+    "value": null,
+    "source_url": "https://www.qargo.com/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "official_filing",
+    "found": "Qargo Tech Ltd is registered in England and Wales under company number 11390525.",
+    "value": "11390525 company number",
+    "source_url": "https://www.qargo.com/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "Qargo Tech Ltd's registered office is in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.qargo.com/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "Qargo provides a TMS and support services to authorised users.",
+    "value": null,
+    "source_url": "https://www.qargo.com/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "The document identifies group companies in Belgium, the US, and the Netherlands.",
+    "value": null,
+    "source_url": "https://www.qargo.com/privacy-notice",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "identity",
+    "found": "Qargo Tech Ltd is identified as Qargo and is the controller of personal data.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "official_filing",
+    "found": "Qargo Tech Ltd is registered in England and Wales under company number 11390525.",
+    "value": "11390525 company number",
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "footprint",
+    "found": "Qargo Tech Ltd's registered office is in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "business_model",
+    "found": "Qargo provides the Qargo TMS and support services to authorised users.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "footprint",
+    "found": "Qargo Tech Ltd identifies group companies in Belgium, the US, and the Netherlands.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The notice states that the information security management system is certified to ISO/IEC 27001:2022.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "Website visitor and enquiry data is retained for two years from last interaction.",
+    "value": "2 years",
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "other",
+    "found": "Marketing contact data is not retained for over five years in practice, unless required by law.",
+    "value": "5 years",
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "other",
+    "found": "App user account and usage data may be retained for up to one year following termination of the employer contract.",
+    "value": null,
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "other",
+    "found": "The notice states that the ICO must be notified within 72 hours of awareness of a qualifying personal data breach.",
+    "value": "72 hours",
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "other",
+    "found": "The US supplemental notice states that responses to privacy appeals will be provided within 45 days or as required by the resident's state.",
+    "value": "45 days",
+    "source_url": "https://www.qargo.com/us/privacy-notice",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "The resource is described as a tool for downloading job listings from employers' hiring sites on Greenhouse, Lever, and Ashby.",
+    "value": null,
+    "source_url": "https://aigate.me/en/library/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "business_model",
+    "found": "The described product is a paid MCP server for web search and scraping, focused on aggregating public job listings from six applicant tracking systems.",
+    "value": null,
+    "source_url": "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "spend",
+    "found": "The scraper is priced at $1.20 per 1,000 jobs.",
+    "value": "1.2 USD",
+    "source_url": "https://ai-powered.com/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "spend",
+    "found": "The Apify actor charges $1.50 per 1,000 jobs returned; this is pricing for the actor, not Qargo company spend.",
+    "value": "1.5 USD per 1,000 jobs returned",
+    "source_url": "https://apify.com/openbrief/company-career-site-jobs",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "spend",
+    "found": "The Apify actor is priced from $2.00 per 1,000 jobs returned; this is the actor's pricing, not Qargo's spend.",
+    "value": "2 USD per 1,000 jobs returned",
+    "source_url": "https://apify.com/intrepid_card/company-jobs-greenhouse-lever-ashby",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "identity",
+    "found": "Qargo is described as a tech scale-up building a Transport Management Platform.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/request_removal",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "footprint",
+    "found": "Qargo has offices based in London, Ghent and Chicago.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/request_removal",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "business_model",
+    "found": "Qargo builds a Transport Management Platform (TMS) that automates administrative processes and optimizes planning.",
+    "value": null,
+    "source_url": "https://careers.qargo.com/request_removal",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "identity",
+    "found": "The home page of qargo.com names Qargo (code check, no model).",
+    "value": null,
+    "source_url": "https://qargo.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

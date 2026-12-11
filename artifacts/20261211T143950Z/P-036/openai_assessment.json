@@ -1,0 +1,112 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-metsolengineering.co.uk-20261211T134214Z",
+  "evidence_bundle_sha256": "6a174499542efc9eed028bd8f5033d88865009106e2ede4de4265773d6ae08d3",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $14,000, but there is no direct current evidence of annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E29",
+        "E14"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes a manufacturing site and products used internationally, but does not establish employee travel frequency or run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth statements are undated and do not support a trajectory for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates a single production facility, but does not establish the company's full entity, country, or operational support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E4",
+        "E12",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some scoped company details are supported, but current travel spend, travel intensity, recent growth, and support requirements lack direct current evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence does not establish likely travel spend, growth needs, or support complexity well enough to assess baseline alignment."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E2",
+        "E10",
+        "E27",
+        "E33"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Official company headcount statements of 8 and 12 differ, but rubric treats differing headcounts for this company as known minima, not contradictions; the supplied estimate of 10 is not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8647,
+    "output_tokens": 376,
+    "latency_ms": 3069,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

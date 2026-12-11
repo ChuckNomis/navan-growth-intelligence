@@ -1,0 +1,115 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-thomas-brown-engineering.co.uk-20261211T164114Z",
+  "evidence_bundle_sha256": "d9286cdc66844e370c0e44a2e367b949ae9c5c3e8dcce39b2778e9f8af2d81b5",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $12,000, but there is no current direct evidence of annual travel spend or booking volume. Equipment investment and other proxies do not establish GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E44"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One exhibition trip is an occasional instance, not evidence of a recurring travel run rate; no current evidence establishes frequency or overall intensity."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E54",
+        "E57",
+        "E59",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of capacity investment and expansion is undated or older than the 90-day freshness window, so it does not establish a trajectory for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E19",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates one Huddersfield operating location but customer reach across the UK and several regulated/quality-sensitive industry sectors; no evidence establishes multiple legal entities, international operations, or required travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E9",
+        "E19",
+        "E39",
+        "E44",
+        "E54",
+        "E57",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and operating footprint are supported, but current direct booking/spend, travel-frequency, support-needs, and growth-trajectory evidence is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current booking or spend evidence, and insufficient evidence on travel intensity and current growth, to determine whether the baseline tier or follow-up is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E9",
+        "E39",
+        "E104"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable evidence directly conflicts with the entered GBV or other lead inputs. LinkedIn's 11–50 size range includes the estimated 18 employees and is a known minimum, not a conflict."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16176,
+    "output_tokens": 442,
+    "latency_ms": 6618,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

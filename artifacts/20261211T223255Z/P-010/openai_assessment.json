@@ -1,0 +1,135 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-qargo.com-20261211T211736Z",
+  "evidence_bundle_sha256": "c54f6af5b97dc1029bd5dcd6c282cc2ee200e01d57fe36e9c1b93077a4cb26f9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $76,000, but the bundle contains no direct current annual travel-spend or booking-volume evidence to validate or materially contradict it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E66",
+        "E72",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes weekly customer travel requirements in multiple country-specific onboarding roles, but does not quantify overall company-wide travel volume."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth classification is based on ten distinct current roles in one hiring source; no second independent current expansion source establishes rapid growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E29",
+        "E68",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates offices across countries; no evidence establishes several legal entities, regulated operations, or distributed field operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E29",
+        "E45",
+        "E47",
+        "E49",
+        "E66",
+        "E68",
+        "E70",
+        "E72",
+        "E74",
+        "E75",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful current evidence supports hiring, international footprint and travel requirements, but there is no direct current annual travel-spend evidence; some growth/footprint statements are stale or indirect."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E66",
+        "E72",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Frequent customer travel requirements may imply needs not reflected by the low entered GBV, but the bundle does not quantify spend or establish a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable current lead-vs-evidence contradiction is established; the LinkedIn profile and employee count (E7-E10) have explicitly unknown scope and describe a different business, so they are not reliable company-level conflicts."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17190,
+    "output_tokens": 477,
+    "latency_ms": 3519,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

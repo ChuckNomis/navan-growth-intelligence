@@ -1,0 +1,140 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-cloudnc.com-20261211T224602Z",
+  "evidence_bundle_sha256": "93e4bb35de2279279dffe1046492591d4e08dce91fdffb21faff0baec8df66a4",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $44,000, but there is no direct, scoped, current evidence of CloudNC's own annual travel spend or booking volume; company product pricing is not travel spend."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; hiring locations and business footprint do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current roles across the UK, US and Germany meet the stated growth-hiring threshold; hiring is a short-term signal and does not establish a long-term rate."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E10",
+        "E55",
+        "E65",
+        "E71",
+        "E84",
+        "E90"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence spans UK and China footprint and indicates an industrial/regulated product context, including GovCloud/ITAR and FedRAMP work; the extent of operational complexity for the signup entity is not fully specified."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E61",
+        "E69",
+        "E71",
+        "E84",
+        "E90"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No current direct evidence on annual travel bookings/spend or travel frequency, and limited evidence to assess the baseline follow-up dimensions comprehensively."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E61",
+        "E69",
+        "E70",
+        "E71"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth and expanding multi-country roles may alter likely follow-up needs, but travel spend and intensity are unknown, so the evidence does not establish a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable supplied lead input is materially contradicted; the bundle does not provide direct travel-spend evidence to test the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 20042,
+    "output_tokens": 501,
+    "latency_ms": 4390,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

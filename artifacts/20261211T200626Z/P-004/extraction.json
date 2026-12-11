@@ -1,0 +1,27 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "E24: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E25: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E28: value 10.25-10.25 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, open roles, office or country footprint, funding, business travel, spend, or annual travel booking value is stated.",
+    "S2: The page lists 14 open positions; only 12 are included due to the per-page role limit. The two additional listed roles are Applied AI - Member of Technical Staff and General Capabilities - Member of Technical Staff.",
+    "S2: The listed roles do not include locations, so country footprint cannot be extracted.",
+    "S3: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S4: No specific open roles or role locations are provided in the document.",
+    "S4: No annual travel booking value or travel spend is stated.",
+    "S5: The page is an expression-of-interest application and explicitly says there is no live vacancy; it does not establish an open role.",
+    "S5: The document is hosted on Ashby rather than the supplied company domain, and the supplied official-site text is insufficient to verify that this listing describes the same business. No company headcount, office footprint, travel, spend, or booking value is stated.",
+    "S6: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role details.",
+    "S7: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role titles, locations, or other extractable company facts.",
+    "S8: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role listings or other factual company information.",
+    "S9: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role, location, or other factual company information.",
+    "S13: The supplied document is not on callosum.com and does not establish whether CALLOSUM TECHNOLOGIES LTD is the same business as the company described in the official_site text; therefore the observations have unknown scope.",
+    "S13: Incorporation date and filing due dates are redacted as [phone]."
+  ]
+}

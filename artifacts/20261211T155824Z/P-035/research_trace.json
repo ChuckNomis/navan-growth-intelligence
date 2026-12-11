@@ -1,0 +1,292 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Ackerman Engineering Ltd\n\n- **Identity:** The supplied domain is the official site for Ackerman Engineering Ltd, a family-owned subcontract precision sheet-metal and light-fabrication business based in Bridport, Dorset. The company describes its origins there as dating to 1885. Companies House identifies the active private limited company as **ACKERMAN ENGINEERING LIMITED**, company number **01263820**, with its registered office at Corbin Way, Gore Cross Business Park, Bridport.\n- **Size:** LinkedIn\u2019s extracted company page lists the industry as Industrial Machinery Manufacturing, headquarters as Bridport, and a company-size range that was not visible in the extracted text. It reports **7 \u201cEmployees Now\u201d**; this is a LinkedIn member count, not an official headcount. The company\u2019s actual headcount remains unverified.\n- **Locations and operations:** Evidence points to a purpose-built factory and registered office in Bridport. The company describes in-house fabrication, finishing and assembly facilities. No other office or operating location was found.\n- **Business model and travel:** The company serves business customers through subcontract fabrication and describes contract engineers building customer relationships and quoting work. Its work appears primarily factory-based; the reviewed evidence did not establish routine field work, client-site visits, or travel requirements in job postings.\n- **Growth and hiring:** The company describes a reinvestment programme and says it runs sheet-metal fabrication apprenticeships. I found no extracted evidence of recent expansion, funding, or active job postings.\n- **Onboarding complexity:** The evidence indicates one UK-based company and location. No evidence of multiple countries or legal entities was found.\n\n**Gaps and caveats:** Headcount, current hiring, travel expectations, and any recent growth beyond the company\u2019s own general reinvestment statement remain unclear. LinkedIn extraction succeeded, but its company-size range was not available in the extracted text. No material identity doubt: the official domain, LinkedIn page, and Companies House record align on the Bridport business.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://ackermanengineering.co.uk",
+      "status": "ok",
+      "urls": 17
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1392
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1443
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/news",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1120
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 597
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/ame/jobs/4506543009",
+        "https://job-boards.greenhouse.io/eknengineering/jobs/4627903005",
+        "https://job-boards.greenhouse.io/eknengineering/jobs/4626963005",
+        "https://fulcrum.lever.co/sprint-planning-start-by-asking-these-5-questions-918034361317",
+        "https://job-boards.greenhouse.io/axon/jobs/8223702003"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company \"Ackerman Engineering\"",
+      "status": "ok",
+      "urls": [
+        "https://ec.linkedin.com/company/ackerman-engineering-limited",
+        "https://uk.linkedin.com/company/ackerman-engineering-limited",
+        "https://www.linkedin.com/company/ackerman-engineering-inc-",
+        "https://sv.linkedin.com/company/ackermanestvold",
+        "https://www.linkedin.com/company/ackermanestvold"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/ackerman-engineering-limited",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1529
+    },
+    {
+      "tool": "search",
+      "query": "site:ackermanengineering.co.uk Ackerman Engineering locations factory Bridport services sectors",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/powder-coating-finishing",
+        "https://ackermanengineering.co.uk",
+        "https://ackermanengineering.co.uk/company-history",
+        "https://ackermanengineering.co.uk/careers",
+        "https://ackermanengineering.co.uk/news"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/company-history",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2469
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/powder-coating-finishing",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2177
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Limited Bridport hiring jobs engineer fabrication 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/ackerman-engineering-limited",
+        "https://www.ackerman-eng.com",
+        "https://app.sourcima.com/company/ackerman-engineering/b7f2d287-d5ed-4352-881b-1ea7c7859e94",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://bebee.com/gb/companies/ackerman-engineering-limited"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ackerman-eng.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Ackerman Engineering Ltd\" Bridport expansion investment jobs news",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/company-history",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://www.linkedin.com/company/ackerman-engineering-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"ACKERMAN ENGINEERING LIMITED\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/01263820",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820/filing-history?page=5",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820/filing-history?page=3",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/01263820/officers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01263820",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 750
+    },
+    {
+      "tool": "search",
+      "query": "site:ackermanengineering.co.uk \"apprentice\" OR \"operator\" OR \"engineer\" job Ackerman Engineering",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/news",
+        "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+        "https://ackermanengineering.co.uk",
+        "https://ackermanengineering.co.uk/about-us",
+        "https://ackermanengineering.co.uk/company-history"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1717
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ackerman-eng.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Bridport Dorset factory expansion investment manufacturing 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/company-history",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://www.linkedin.com/company/ackerman-engineering-limited",
+        "https://app.sourcima.com/company/ackerman-engineering/b7f2d287-d5ed-4352-881b-1ea7c7859e94"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://companycheck.co.uk/company/01263820/ACKERMAN-ENGINEERING-LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ackerman Engineering Ltd Bridport annual accounts employees turnover 01263820",
+      "status": "ok",
+      "urls": [
+        "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+        "https://pomanda.com/company/01263820/ackerman-engineering-limited",
+        "https://tavily.com/knowledge/company/LoX4OuFIHLFn",
+        "https://www.zoominfo.com/c/ackerman-engineering-ltd/459884"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://open.endole.co.uk/insight/company/01263820-ackerman-engineering-limited",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3786
+    },
+    {
+      "tool": "search",
+      "query": "site:ackermanengineering.co.uk \"travel\" OR \"site\" \"careers\" Ackerman Engineering",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/about-us",
+        "https://ackermanengineering.co.uk",
+        "https://ackermanengineering.co.uk/covid-19-ackerman-are-open",
+        "https://ackermanengineering.co.uk/accreditations",
+        "https://ackermanengineering.co.uk/news"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://ackermanengineering.co.uk/accreditations",
+        "https://job-boards.greenhouse.io/ame/jobs/4506543009",
+        "https://job-boards.greenhouse.io/eknengineering/jobs/4627903005",
+        "https://job-boards.greenhouse.io/eknengineering/jobs/4626963005"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/ame/jobs/4506543009",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6586
+    },
+    {
+      "tool": "extract",
+      "url": "https://ackermanengineering.co.uk/accreditations",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2875
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/eknengineering/jobs/4627903005",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/eknengineering/jobs/4626963005",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

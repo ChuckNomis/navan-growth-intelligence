@@ -1,0 +1,17 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "S3: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "S5: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "E38: value 50-75 percent of work time is not written in the excerpt; dropped",
+    "E43: value 76-76 employees is not written in the excerpt; dropped",
+    "S1: the home page does not name J.E.M. Precision Engineering Ltd"
+  ],
+  "possible_conflicts": [
+    "S2: The LinkedIn document is not on the supplied domain. Its description identifies a consumer services company at 307 Cheddon Rd, while the official-site text describes J.E.M. Precision Engineering Ltd as a small sub-contract machine shop in Taunton; the document's relationship to the supplied-domain company is unclear, so its observations have unknown scope.",
+    "S7: The retrieved Indeed page describes AMETEK and other employers, not J.E.M. Precision Engineering Ltd.; the official-site text describes a Taunton machine shop, so the retrieved job and company facts cannot be attributed to J.E.M. Precision Engineering Ltd.",
+    "S9: The document describes J&E Precision Tool, LLC in Southampton, Massachusetts, while the official-site text describes J.E.M. Precision Engineering Ltd, a machine shop in Taunton, Somerset, UK; the businesses appear different, so the document's observations have unknown scope.",
+    "S10: The document refers to \u201cJEP Precision Engineering,\u201d while the supplied company is \u201cJ.E.M. Precision Engineering Ltd.\u201d The official-site text describes a UK machine shop, whereas the source URL is a Singapore JobStreet page; the document does not establish that it concerns the supplied company."
+  ]
+}

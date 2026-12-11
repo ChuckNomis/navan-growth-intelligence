@@ -1,0 +1,129 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261211T131150Z",
+  "evidence_bundle_sha256": "42ec4938176c6419be993f0e9c9a7bec366f1a614b332f2b06ea12cc47080599",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000, but no direct current evidence of annual travel bookings or spend validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E11",
+        "E15",
+        "E26",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International offices and markets are footprint proxies, not evidence of frequent company travel; no direct travel frequency or spend evidence is provided."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E46",
+        "E49",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth claims are dated only by periods or targets, without a publication date; freshness for the next 6–12 months cannot be established. Repeated claims are not independent corroboration."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E68",
+        "E71",
+        "E72",
+        "E73",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Listed subsidiary registrations and security certifications indicate multi-entity/international and regulated-control context, but do not establish the exact onboarding requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E15",
+        "E26",
+        "E46",
+        "E68",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant to footprint and business context, but no direct travel-spend/intensity evidence exists and several material sources lack publication dates or freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11",
+        "E15",
+        "E26",
+        "E46",
+        "E49",
+        "E50",
+        "E68",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International footprint, multiple legal entities, and growth signals could imply needs beyond a baseline, but travel intensity and current trajectory are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E25",
+        "E64"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Lead estimate of 310 differs from a company-page count of 222 and older official company statement of more than 350. Headcount differences are treated as corrections/known minima under the rubric, not contradictions; no material direct spend conflict is present."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14796,
+    "output_tokens": 471,
+    "latency_ms": 3648,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

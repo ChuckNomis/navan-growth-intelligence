@@ -1,0 +1,320 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 A.G. Barr (`agbarr.co.uk`)\n\n- **Identity and business:** The official site and 2026 annual report identify A.G. BARR p.l.c. as a UK-based branded beverage business. It owns and builds drinks brands and manufactures most of its soft-drink products at its own sites. This is the company associated with the supplied domain.\n- **Headcount:** The 2026 annual report says the company employs **around 1,000 people across the UK**. LinkedIn\u2019s company page was found and extracted, but the extract did not provide a verifiable company-size range or member count.\n- **Locations:** Official materials describe UK operations and multiple hubs. The 2026 report search result names Cumbernauld among four primary hubs; the 2024 annual report search result lists offices in Cumbernauld, Bolton, Camden and Leeds, and factories in Cumbernauld, Milton Keynes and Forfar. The 2025 report describes operations across five UK locations. These reports differ in how they count or categorize locations, so the current full location list remains unclear.\n- **Travel requirements:** The official vacancies page describes sales roles building relationships in UK areas. Search results for current Workable postings show Business Development Representative roles as field-based in locations including Cardiff and South West Yorkshire, indicating direct travel to customer or market areas. The job-posting pages could not be extracted, so details beyond the search results are not confirmed.\n- **Growth and investment:** The 2026 results announcement reports strategic progress and investment in capacity. It says Milton Keynes manufacturing expansion is underway, including a second independent can line planned to be operational from early 2027. The 2025 results announcement also describes a change in the convenience-channel route to market, with Barr Direct closed in July 2024 and a broader field-sales capability used instead.\n- **Onboarding/support complexity:** Evidence points to a UK-centered workforce and operations, with export markets worldwide. The sources reviewed did not establish the number of countries with employees or legal entities.\n\n**Gaps and caveats:** LinkedIn\u2019s extracted page did not yield usable size/location details; Workable job pages failed extraction; and the available location descriptions vary by report and year. No identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://agbarr.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1461
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk/careers/vacancies",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2560
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk/about-us",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1795
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/barrfoundation",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/view/9tesgdEyiCufyzx8DhMzpN/remote-national-account-manager---aldi-%26-lidl-(secondment)-in-united-kingdom-at-ag-barr",
+        "https://apply.workable.com/ag-barr",
+        "https://job-boards.greenhouse.io/barrfoundation/jobs/4632803007",
+        "https://job-boards.greenhouse.io/barrfoundation/jobs/5135697007"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/ag-barr"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/ag-barr",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/agbarrgroup/life",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/agbarrgroup/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company A.G. Barr company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/agbarrgroup",
+        "https://ca.linkedin.com/company/barr-ag",
+        "https://uk.linkedin.com/company/barr-promotions-marketing"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/agbarrgroup",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2993
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk careers vacancies A.G. Barr jobs travel field sales locations",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/careers/vacancies",
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+        "https://www.agbarr.co.uk/about-us/our-business/our-business-model",
+        "https://www.agbarr.co.uk/about-us/our-business/our-strategy"
+      ],
+      "published_dates": [
+        "Fri, 07 Aug 2026 00:00:00 GMT",
+        "Tue, 21 Apr 2026 08:14:48 GMT",
+        "Tue, 27 May 2025 14:38:55 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19951
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/about-us/our-business/our-business-model",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2805
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19974
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr annual report 2026 employees headcount employees 2026 locations countries legal entities",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/a-g-barr/__mfm5UW7w5U1MZzjUGrjQCdvlxez96Yx-RDEca8jHEQA",
+        "https://www.reveliolabs.com/companies/ag-barr/employees",
+        "https://stockanalysis.com/quote/lon/BAG/employees",
+        "https://leadiq.com/c/ag-barr-group/5a1d944454000059007854cc/employee-directory",
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf"
+      ],
+      "published_dates": [
+        "Wed, 30 Sep 2026 00:00:00 GMT",
+        "Sat, 15 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        "Tue, 21 Apr 2026 08:14:48 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk/media/ annual report 2026 A.G. Barr four primary hubs Cumbernauld Forfar Milton Keynes employees",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/z1mfri2i/48462-ag-barr-annual-report-2024-web.pdf",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf",
+        "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf"
+      ],
+      "published_dates": [
+        "Tue, 21 Apr 2026 08:14:48 GMT",
+        "Tue, 27 May 2025 14:39:02 GMT",
+        "Tue, 27 May 2025 14:39:02 GMT",
+        "Mon, 30 Mar 2026 18:09:41 GMT",
+        "Wed, 08 Apr 2020 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19948
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr Business Development Representative job travel customer visits UK careers 2026",
+      "status": "ok",
+      "urls": [
+        "https://uk.jobeka.com/jobs-tour-operator-representative-greater-manchester",
+        "https://uk.ok.com/en/city-manchester/cate-sales-consultants/business-development-representative-west-yorkshire-6350007041856112",
+        "https://jobtoday.com/gb/jobs-healthcare-work-from-home/newport",
+        "https://www.remoterocketship.com/gb/company/agbarr-co-uk/jobs/business-development-representative-united-kingdom-remote-7",
+        "https://www.drjobpro.com/job/view/MM259GE36WDMWJG"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:apply.workable.com/ag-barr \"Business Development Representative\" field based",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/ag-barr/j/84D39479BA",
+        "https://apply.workable.com/ag-barr/j/2C982A9853",
+        "https://apply.workable.com/ag-barr",
+        "https://apply.workable.com/ag-barr/j/723E534BFD",
+        "https://apply.workable.com/ag-barr/j/FA80334CE0/apply"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/ag-barr/j/84D39479BA",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/ag-barr/j/2C982A9853",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/ag-barr/j/723E534BFD",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk/media A.G. Barr 2026 annual report four hubs locations Cumbernauld Forfar Milton Keynes Bolton",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/z1mfri2i/48462-ag-barr-annual-report-2024-web.pdf",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://www.agbarr.co.uk/media/odhjeffu/ag-barr-fy25-26-results-webcast-transcript.pdf",
+        "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf"
+      ],
+      "published_dates": [
+        "Tue, 21 Apr 2026 08:14:48 GMT",
+        "Tue, 27 May 2025 14:39:02 GMT",
+        "Tue, 27 May 2025 14:39:02 GMT",
+        "Tue, 31 Mar 2026 06:59:26 GMT",
+        "Mon, 30 Mar 2026 18:09:41 GMT"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/about-us/our-business/our-strategy"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/about-us/our-business/our-strategy",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 904
+    }
+  ]
+}

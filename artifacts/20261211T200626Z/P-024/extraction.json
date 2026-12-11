@@ -1,0 +1,34 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E5: value 3-3 locations is not written in the excerpt; dropped",
+    "E11: value 3-3 offices is not written in the excerpt; dropped",
+    "E15: value 3-3 locations is not written in the excerpt; dropped",
+    "E23: value 3-3 locations is not written in the excerpt; dropped",
+    "E30: value 75-75 employees is not written in the excerpt; dropped",
+    "S1: the home page does not name Drinks Wholesale Group"
+  ],
+  "possible_conflicts": [
+    "S2: The supplied LinkedIn URL is for Elbrook Cash & Carry Limited, while the document describes Drinks Wholesale Group; the official-site text only presents Southall and Mitcham location choices, so the relationship between the LinkedIn page and the supplied-domain company is unclear.",
+    "S3: The LinkedIn profile lists Croydon as a location, but the supplied official-site text names only Southall and Mitcham.",
+    "S8: The document reports turnover as \u00a345.7m in the change summary and \u00a345.8 million in the accounts table and narrative for June 2024; these are differing reported figures."
+  ],
+  "missing_information": [
+    "S1: The document does not state whether Southall or Mitcham are offices, operating locations, or another type of location; no footprint count can be established.",
+    "S3: The supplied document is a LinkedIn page outside the supplied domain, and the official-site text only presents Southall and Mitcham location choices; it does not establish that the LinkedIn profile describes the company at drinkswholesalegroup.com.",
+    "S3: The document lists three locations, while the official-site text names two location environments (Southall and Mitcham); whether Croydon is a current company location is not established.",
+    "S5: The supplied document is a Companies House search-results page, not a company profile; it does not establish whether either listed company is the entity at drinkswholesalegroup.com.",
+    "S7: The document does not state whether these locations are offices, nor does it provide a count of offices or countries.",
+    "S8: The supplied document is not on the supplied company domain; the official-site text only presents Southall and Mitcham location choices and does not establish that the document describes the same business. Therefore the observations are scoped unknown.",
+    "S8: No business-travel information, travel spend, or annual travel booking value is stated.",
+    "S9: The document does not establish whether Southall and Mitcham are company offices or other physical locations.",
+    "S9: No headcount, hiring, travel, funding, spend, or annual travel booking value is stated.",
+    "S10: The document does not state whether these locations are offices or other company sites, so no office/country count can be established.",
+    "S11: The document does not state whether Southall and Mitcham are company offices or other footprint locations.",
+    "S12: The document does not state whether these locations are offices or other company sites.",
+    "S12: No headcount, hiring, travel, funding, spend, or annual travel booking value is stated.",
+    "S13: The document does not state employee headcount, hiring, business travel, funding, spend, annual travel booking value, or whether Southall and Mitcham are physical company locations.",
+    "S14: The document does not state whether these locations are offices, nor does it provide a numeric footprint value."
+  ]
+}

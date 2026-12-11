@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "E14: value 1-1 countries is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E32: value 1-1 countries is not written in the excerpt; dropped",
+    "E33: value 1-1 countries is not written in the excerpt; dropped",
+    "E34: value 1-1 countries is not written in the excerpt; dropped",
+    "S1: the home page does not name J.E.M. Precision Engineering Ltd"
+  ],
+  "possible_conflicts": [
+    "S2: The LinkedIn document describes JEM ENGINEERING LTD as headquartered in Watford, while the official-site text describes J.E.M Precision Engineering Ltd as based in Taunton, Somerset; the names and locations differ, so the LinkedIn facts are scoped as unknown.",
+    "S5: The LinkedIn document describes a consumer services company based at 307 Cheddon Rd, while the official-site text describes J.E.M. Precision Engineering Ltd as a small sub-contract machine shop in Taunton. Because the source is off-domain and the descriptions differ, the observations have unknown scope.",
+    "S7: The retrieved document describes Observable Space, a different business from J.E.M. Precision Engineering Ltd, whose official-site text describes a precision engineering machine shop in Taunton, Somerset. Therefore the document's facts have unknown scope relative to the supplied company.",
+    "S8: The retrieved job-board page is for Precision AQ, which differs from the supplied company J.E.M. Precision Engineering Ltd and its official-site description.",
+    "S9: The document describes Infinitesima, a different company from J.E.M. Precision Engineering Ltd, as confirmed by the supplied official_site text."
+  ],
+  "missing_information": [
+    "S1: No employee headcount is stated; the workforce is described only as highly skilled and experienced.",
+    "S1: No staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: The incorporation date and filing dates are shown as [phone] in the supplied document and cannot be extracted.",
+    "S3: No headcount, hiring, staff travel, spend, or annual travel booking value is stated.",
+    "S7: The supplied job posting is for Observable Space, not J.E.M. Precision Engineering Ltd; no open roles for J.E.M. are established by this document.",
+    "S8: The job board states 37 jobs, but only 12 distinct open roles are included here due to the 12-role limit.",
+    "S8: The supplied job-board document describes Precision AQ and related entities, while the official-site text describes J.E.M. Precision Engineering Ltd; the relationship is not established.",
+    "S9: The retrieved job listing is for Infinitesima, not J.E.M. Precision Engineering Ltd; no facts about the supplied company can be extracted from this document."
+  ]
+}

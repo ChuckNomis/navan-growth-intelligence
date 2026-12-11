@@ -1,0 +1,274 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 11,
+  "summary": "### Research summary \u2014 Ashley Engineering (Accrington) LLP\n\n- **Identity:** The supplied domain is the official site for Ashley Engineering (Accrington) LLP, a UK manufacturer. Companies House identifies the LLP as active, company number **OC344733**. The official site describes pressure and gravity diecasting in aluminium and zinc, alongside tooling, machining, powder coating, injection moulding and assembly.\n- **Headcount:** The LinkedIn company page was extractable, but its extracted text gives only **5 employees now**\u2014a member count, not a company-size range. I could not verify an official headcount or LinkedIn size range.\n- **Locations:** The official contact page and Companies House list Stonebridge Mill, Stonebridge Lane, Oswaldtwistle, Accrington, Lancashire, BB5 3HX. The site describes its manufacturing capabilities as based at its Lancashire facility; no other operating locations were found.\n- **Business model and travel:** Evidence points to manufacturing and engineering services delivered from the Lancashire facility, including complete manufacturing solutions. I found no extracted job posting or other evidence establishing routine field work, client-site visits or employee travel requirements.\n- **Growth:** A local Accrington news article reports a **\u00a31m expansion** associated with acquiring Stonebridge Mill. The official site also says the business has over 60 years of engineering experience. I found no verified funding announcement or specific hiring evidence.\n- **Onboarding/support complexity:** The evidence found indicates one UK operating/registered location and a UK LLP. I found no evidence of multiple countries or legal entities relevant to operations.\n\n**Gaps and caveats:** No usable job posting, verified official headcount, or evidence of travel-intensive roles was found. The LinkedIn extraction reports a current member count of 5, not a size range. The expansion report is from a local news source rather than an official company announcement. No material identity doubt surfaced; the domain, LLP name and registered address align.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://ashleyengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.ashleyengineering.co.uk",
+      "status": "ok",
+      "urls": 15
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/news",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 667
+    },
+    {
+      "tool": "extract",
+      "url": "https://ashleyengineering.co.uk",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2805
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/about",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2712
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Ashley Engineering (Accrington) LLP\" LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+        "https://www.linkedin.com/company/ashleyengineer",
+        "https://www.linkedin.com/company/ashley-engineering-commercial-shoot"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company \"Ashley Engineering\" Accrington",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/ashdale-engineeringuk",
+        "https://uk.linkedin.com/company/ashley-power-ltd",
+        "https://uk.linkedin.com/company/ashland-engineering-ltd",
+        "https://uk.linkedin.com/company/easy-trim-roofing-&-construction-products",
+        "https://uk.linkedin.com/company/ashill-precision-engineering-ltd"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/plant-list",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/pressure-die-casting",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:ashleyengineering.co.uk careers jobs Ashley Engineering Accrington engineer travel client site",
+      "status": "ok",
+      "urls": [
+        "https://www.ashleyengineering.co.uk/contact",
+        "https://www.ashleyengineering.co.uk/services",
+        "https://www.ashleyengineering.co.uk/surface-finishing"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Ashley Engineering (Accrington) LLP\" employees headcount locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733/officers",
+        "https://www.businessmagnet.co.uk/company/ashleyengineeringaccringtonllp-189323.htm"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Ashley Engineering (Accrington) LLP\" expansion hiring funding news",
+      "status": "ok",
+      "urls": [
+        "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+        "https://www.facebook.com/AmazingAccrington/posts/ashley-engineering-is-entering-an-exciting-new-phase-of-growth-with-the-acquisit/1667069625418178",
+        "https://www.instagram.com/p/DWZV1kWiVoO",
+        "https://tavily.com/knowledge/company/NgzjmxFtWZdz",
+        "https://www.linkedin.com/company/ashley-engineering-accrington-llp"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Ashley Engineering (Accrington) LLP\" Companies House",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+        "https://find-and-update.company-information.service.gov.uk/officers/Ag4-j7CsE0ggAHnfLKWQfVCH2DA/appointments",
+        "https://find-and-update.company-information.service.gov.uk/company/OC344733/officers",
+        "https://find-and-update.company-information.service.gov.uk/officers/cV8xptYkkEAC7ocQk4U1c5Vmqyo/appointments",
+        "https://businessnetwork.co.uk/index.php/locations/accrington?page=8"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington job posting engineer",
+      "status": "ok",
+      "urls": [
+        "https://directory.andoverpages.co.uk/company/438677672296448",
+        "https://rocketreach.co/ashley-engineering-accrington-llp-management_b7a8f2cac53ba59b",
+        "https://www.theengineer.co.uk/supplier-network/company/ashley-engineering-accrington-ltd"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/pressure-die-casting",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/plant-list",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Ashley Engineering Accrington offices locations services",
+      "status": "ok",
+      "urls": [
+        "https://www.ashleyengineering.co.uk/services",
+        "https://www.ashleyengineering.co.uk/surface-finishing",
+        "https://user-29310172.cld.bz/Ashley-Engineering-Industrial-Powder-Coating-Services"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/ashley-engineering-accrington-llp",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 119
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/contact",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 147
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC344733",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 695
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.amazingaccrington.co.uk/ashley-engineering-announces-major-1m-expansion-with-acquisition-of-historic-stonebridge-mill",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4745
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/surface-finishing",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3876
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/vacancies",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2805
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/services",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.ashleyengineering.co.uk/pressure-die-casting",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:ashleyengineering.co.uk \"careers\" OR \"vacancies\" engineer Ashley Engineering Accrington",
+      "status": "ok",
+      "urls": [
+        "https://www.ashleyengineering.co.uk/contact",
+        "https://www.ashleyengineering.co.uk/surface-finishing",
+        "https://www.ashleyengineering.co.uk/services",
+        "https://www.ashleyengineering.co.uk/products-materials"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ashleyengineering.co.uk/products-materials",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2805
+    }
+  ]
+}

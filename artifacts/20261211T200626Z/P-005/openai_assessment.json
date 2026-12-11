@@ -1,0 +1,128 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261211T201306Z",
+  "evidence_bundle_sha256": "bdeaa9ed824298f6415b54155df980ce951272a44af1bf5361e52f3091ae562a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000, but no direct current booking or travel-spend evidence corroborates it; proxies cannot establish a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; offices and geographic reach do not establish business-travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E20",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E43"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The three current open roles meet the growth-hiring signal, but other dated growth evidence lacks dates and current applicability; the available bundle does not establish a defensible 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E46",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity sources identify four offices across countries, and the privacy statement names several affiliated legal entities; the subsidiary records have weak reliability and operational scope is not fully established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E20",
+        "E26",
+        "E36",
+        "E37",
+        "E46",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Some relevant current hiring and footprint/entity evidence exists, but travel and direct GBV evidence are missing, and multiple sources are undated or indirect."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E20",
+        "E26",
+        "E36",
+        "E37",
+        "E46",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth and multi-country/entity footprint could imply different needs, but travel spend and intensity are not established, so a different tier or follow-up is not sufficiently supported."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The employee-count estimate has no as-of date and differs from available company counts; per rubric, differing company headcounts are corrections/known minimums, not contradictions. Other apparent footprint differences may reflect headquarters versus offices or source scope."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18321,
+    "output_tokens": 482,
+    "latency_ms": 3700,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

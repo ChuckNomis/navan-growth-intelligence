@@ -1,0 +1,334 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## CloudNC \u2014 cloudnc.com\n\n- **Identity and business:** CloudNC\u2019s official site describes CAM Assist, AI software for CNC machining that integrates with existing CAM software. Its business model includes subscriptions and customer onboarding/support; the official pricing page describes plans for individual machinists and machine shops. The company also serves customers through demos and product experts. (Official site and pricing, S1, S12; help center, S13.)\n- **Size:** LinkedIn identifies CloudNC as a software-development company and gives a **51\u2013200 employee range**. The LinkedIn page was extractable, but the extracted text did not confirm the range; treat it as unverified rather than an exact headcount. (S5.)\n- **Locations:** Official careers material lists roles in the UK and United States, including a Chelmsford-based hybrid role and a US remote role. CloudNC announced a Shanghai office to support Chinese manufacturers. Its 2024 announcement of a partnership with HTEC says the partnership expanded software-engineering capacity, but does not establish another CloudNC office. (S7, S8, S10.)\n- **Travel and customer work:** The product and support model implies customer-facing onboarding and assistance, but the extracted evidence does not establish routine employee travel, field work, or visits to client sites. The available role information is not enough to determine travel expectations.\n- **Growth and funding:** CloudNC announced a **$45 million Series B in 2022** and a **$20 million investment** in a later announcement; the latter says funding would support wider adoption, growth in existing and new markets, and new products. It also reported expanded engineering capacity through its HTEC partnership and announced the Shanghai office. (S9, S11, S8, S10.)\n- **Onboarding and support complexity:** CloudNC sells internationally and has announced a China office; its careers page includes UK- and US-based roles. Its pricing and help materials describe guided onboarding, support, demos, and education licenses. The evidence reviewed does not establish the number of legal entities or a complete list of countries served.\n\n**Gaps and caveats:** No verified exact headcount, complete office list, legal-entity count, or clear evidence of employee travel was found. The LinkedIn size range was visible in search results but not confirmed in the extracted page. I found no identity conflict: the evidence consistently concerns CloudNC at cloudnc.com.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://cloudnc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15726
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3216
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2667
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/newsroom",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 458
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/canonical/jobs/2456563",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/caylent",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/cloudchamberen",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/cloud9",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/clariticloudinc",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC jobs",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC LinkedIn company page cloudnc.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/10273467",
+        "https://tavily.com/knowledge/company/O39FLmCz7GcI",
+        "https://getleadwave.io/dossier/cloudnc",
+        "https://www.tamtam.ai/c/cloudnc",
+        "https://www.oneroadmap.io/funded-startups/cloudnc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/cloudnc",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/jobs OR site:jobs.lever.co/cloudnc OR site:boards.greenhouse.io/cloudnc OR site:jobs.ashbyhq.com/cloudnc CloudNC jobs location",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/jobs"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/jobs",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2849
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC open jobs careers 2026 location job posting",
+      "status": "ok",
+      "urls": [
+        "https://4dayweek.io/company/cloudnc",
+        "https://www.cloudnc.com/careers",
+        "https://www.reveliolabs.com/companies/cloudnc/employees",
+        "https://jobgether.com/remote-jobs/company-cloudnc",
+        "https://www.oneroadmap.io/funded-startups/cloudnc"
+      ],
+      "published_dates": [
+        "Fri, 25 Sep 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"CAM Programmer\" CloudNC EMEA job",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/blog/struggling-to-find-good-cam-programmers-heres-how-ai-can-help-your-team-do-more-with-less",
+        "https://www.cloudnc.com/blog/join-the-cam-assist-partner-program",
+        "https://www.cloudnc.com",
+        "https://www.cloudnc.com/blog/manufacturings-new-era-reshoring-skills-shortages-and-the-race-to-stay-competitive"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 20 May 2025 00:00:00 GMT",
+        "Fri, 12 Jun 2026 00:00:00 GMT",
+        "Tue, 28 Jan 2025 00:00:00 GMT",
+        "Mon, 09 Jun 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/careers",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3596
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/news CloudNC funding office expansion hiring 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+        "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+        "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/news-room/dealmakers-podcast",
+        "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining"
+      ],
+      "published_dates": [
+        "Tue, 27 Feb 2024 00:00:00 GMT",
+        "Tue, 21 Jun 2022 00:00:00 GMT",
+        "Thu, 07 May 2026 00:00:00 GMT",
+        null,
+        "Wed, 09 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-taps-htec-to-expand-global-engineering-capacity-in-hyper-competitive-talent-market",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2334
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6555
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2838
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5262
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC official locations London Chelmsford office company locations",
+      "status": "ok",
+      "urls": [
+        "https://craft.co/cloud-nc",
+        "https://www.glassdoor.com/Location/All-CloudNC-Office-Locations-E1940497.htm",
+        "https://4dayweek.io/company/cloudnc",
+        "https://uk.linkedin.com/company/cloudnc",
+        "https://maxeds.org/tools/salesbook/companies/cloudnc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 25 Sep 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.cloudnc.com/pricing",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"Onboarding & Support Manager\" United States CloudNC job",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/de/pricing",
+        "https://www.cloudnc.com/de/blog/pioneering-people-martyna-meah",
+        "https://cloudnc.com/blog/pioneering-people-martyna-meah"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Mon, 17 Jul 2023 00:00:00 GMT",
+        "Mon, 17 Jul 2023 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC CAM Assist customer onboarding support job travel customer sites field travel",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/company/cloudnc/jobs",
+        "https://jobgether.com/offer/6ad7c197a8fae18ba2d40db6-onboarding-support-manager",
+        "https://help.cloudnc.com/cam-assist/articles/buy-cam-assist",
+        "https://www.cloudnc.com/pricing",
+        "https://4dayweek.io/company/cloudnc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 29 Oct 2026 00:00:00 GMT",
+        null,
+        "Fri, 25 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/pricing",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3186
+    },
+    {
+      "tool": "extract",
+      "url": "https://help.cloudnc.com/cam-assist/articles/buy-cam-assist",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2692
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/blog/join-the-cam-assist-partner-program"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/blog/join-the-cam-assist-partner-program",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1242
+    }
+  ]
+}

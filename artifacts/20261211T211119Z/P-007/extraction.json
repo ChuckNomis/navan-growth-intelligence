@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 100000000-100000000 data points is not written in the excerpt; dropped",
+    "E10: value 100000000-100000000 datapoints is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E34: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E35: value 0-15 percent is not written in the excerpt; dropped",
+    "E48: value 100000000-100000000 immune data points is not written in the excerpt; dropped",
+    "E54: value 100000000-100000000 immune data points per sample is not written in the excerpt; dropped",
+    "E58: value 9000000-9000000 GBP is not written in the excerpt; dropped",
+    "E59: value 12900000-12900000 GBP is not written in the excerpt; dropped",
+    "E65: value 6-6 NHS Trusts is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S11: The article says the Series A is over $53 million (\u00a340 million), while also stating that IMU has raised $60 million (\u00a345 million) to date; these are different funding totals and may reflect different scopes or timing."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open-role titles or locations, office footprint, funding amounts, business-travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S3: The careers page lists 2 distinct open roles; no role locations or country information are stated.",
+    "S7: The document describes one open role; it does not state the total number of open roles at the company."
+  ]
+}

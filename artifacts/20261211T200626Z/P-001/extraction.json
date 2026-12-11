@@ -1,0 +1,45 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 10000-10000 USD is not written in the excerpt; dropped",
+    "E6: value 41-41 employees is not written in the excerpt; dropped",
+    "E15: value 1-1 countries is not written in the excerpt; dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E25: value 13-13 USD is not written in the excerpt; dropped",
+    "E40: value 0-98 percent is not written in the excerpt; dropped",
+    "E42: value 80-90 percent is not written in the excerpt; dropped",
+    "E53: value 2023-2023 year is not written in the excerpt; dropped",
+    "E63: value 1-2 times is not written in the excerpt; dropped",
+    "E64: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S2: The press headlines report a $13M Series A and \u20ac11M funding, while another headline reports \u00a32.8m in 2024; the document does not clarify whether these refer to separate rounds or differing reports.",
+    "S3: The page says the team tries to meet weekly in central London, while the FAQ says the team gets together in London once or twice a week.",
+    "S10: The document gives different resolution figures in different contexts: 60% from day one/start, 80\u201390% in mature deployments, and a general statement that most customer-support AI deployments plateau at 60\u201365%. These figures refer to different scopes or stages and are not necessarily contradictory.",
+    "S12: The retrieved job page is for Gradient Robotics, while the supplied company is Gradient Labs and the official-site text describes an agent harness for regulated operations. The document appears to concern a different business, so observations are scoped unknown."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open roles, office or country footprint, business travel, annual travel booking value, or travel-and-expense budget is stated.",
+    "S1: The page includes several customer outcome metrics without numerical values in the supplied text.",
+    "S2: The document does not state a precise total employee count; it only says over 40.",
+    "S2: The document does not provide a numeric funding amount in the company narrative; press headlines mention amounts but do not establish a specific funding figure in the narrative.",
+    "S3: No distinct open job titles or role locations are listed in the supplied page text, despite the 'Open positions' heading.",
+    "S3: The 'Founded', 'Humans', 'AI Agents', and 'Users helped' labels have no stated values.",
+    "S4: The document is from LinkedIn, not the supplied domain; the supplied official-site text describes an agent harness for regulated operations, so the scope of the LinkedIn facts cannot be confirmed as the same entity.",
+    "S4: No business-travel information, annual travel booking value, travel spend, funding, or open roles are stated.",
+    "S5: No employee headcount, office count, travel activity, travel spend, or annual travel booking value is stated.",
+    "S5: The hiring statement does not identify specific open roles or locations.",
+    "S6: The document says the company is hiring but does not list distinct open roles or locations.",
+    "S6: The document does not state employee headcount, office count, or staff business-travel activity.",
+    "S9: The page shows \u201cOpen positions\u201d but provides no role titles or locations, so open roles cannot be extracted.",
+    "S9: The \u201cAt a glance\u201d section lists labels but no corresponding values.",
+    "S11: No Gradient Labs employee headcount is stated.",
+    "S11: No Gradient Labs staff business-travel trips, conference attendance, field/site visits, or job travel requirements are stated.",
+    "S11: No actual annual travel booking value is stated.",
+    "S11: No Gradient Labs travel and expense budget or T&E figure is stated.",
+    "S12: The document lists 10 open positions; all 10 distinct roles are included.",
+    "S13: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role details.",
+    "S14: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role titles, locations, or other extractable company facts."
+  ]
+}

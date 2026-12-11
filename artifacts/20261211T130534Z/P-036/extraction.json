@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E2: the count is not next to a headcount word in the excerpt; value dropped",
+    "E3: the excerpt does not name the headcount fact; value dropped",
+    "E10: the count is not next to a headcount word in the excerpt; value dropped",
+    "E11: value 2-2 people is not written in the excerpt; dropped",
+    "E15: value 1990-1990 year is not written in the excerpt; dropped",
+    "E24: the excerpt does not name the headcount fact; value dropped",
+    "E27: the count is not next to a headcount word in the excerpt; value dropped",
+    "E28: the excerpt does not name the headcount fact; value dropped",
+    "E33: the count is not next to a headcount word in the excerpt; value dropped",
+    "E34: the excerpt does not name the headcount fact; value dropped",
+    "E47: value 60-62 Rockwell Scale C is not written in the excerpt; dropped",
+    "E49: value 100-100 GBP is not written in the excerpt; dropped",
+    "E50: the excerpt does not name the headcount fact; value dropped",
+    "E59: value 85000-98000 USD is not written in the excerpt; dropped",
+    "E60: value 50-75 percent of work time is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The LinkedIn listing reports Employees Now: 0, while the official-site text states, \u201cWe employ 8 highly skilled employees and have 2 apprentices and trainees ongoing.\u201d The sources may differ in scope or currency; the LinkedIn listing is not confidently attributable to the supplied-domain entity.",
+    "S4: The LinkedIn document reports 4 employees, while the official_site text says the company employs 8 employees and has 2 apprentices and trainees ongoing. The LinkedIn document is off-domain and its company identity/scope cannot be confirmed against the supplied official_site text.",
+    "S7: The supplied official-site text describes Metsol as established in 1990 and employing 8 employees plus 2 apprentices and trainees, while this Companies House document identifies METSOL ENGINEERING CNC LIMITED as incorporated in 2021 and dissolved in 2023. The document alone does not establish that these refer to the same entity.",
+    "S8: The filing history records METSOL ENGINEERING CNC LIMITED as dissolved via compulsory strike-off in 2023, while the supplied official-site text describes Metsol Engineering as an operating machining company; the document does not establish whether these refer to the same entity.",
+    "S12: The retrieved Indeed page describes job listings and a Sartorius role, not Metsol Engineering; the supplied official-site text describes Metsol as a subcontract machining company in the Oil and Gas industry.",
+    "S13: The supplied document is an Indeed job listing for AMETEK, Inc., not Metsol Engineering; its company-specific facts and role travel requirement cannot be attributed to Metsol Engineering."
+  ]
+}

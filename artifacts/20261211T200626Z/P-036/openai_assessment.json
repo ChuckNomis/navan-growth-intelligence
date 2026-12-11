@@ -1,0 +1,105 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-metsolengineering.co.uk-20261211T204522Z",
+  "evidence_bundle_sha256": "c97eb48358ce43053476f4e879572505eedceda6f89b247e4423da1260c51621",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $14,000, but no direct current evidence of travel spend or booking volume supports a band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A single production facility and manufacturing business model do not establish travel frequency; travel evidence is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The stated steady growth is undated and does not establish trajectory for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One facility is identified, but country/entity and operational support requirements are not sufficiently evidenced."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E9",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some operational footprint evidence exist, but direct current travel-spend, travel-intensity, growth and support-complexity evidence is absent or undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence does not establish likely travel spend, growth or support needs against which to assess the baseline."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E2",
+        "E10",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied employee estimate differs from company-site headcounts, but the rubric treats official/company-page headcount differences as corrections rather than contradictions; no material GBV conflict is evidenced."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 6997,
+    "output_tokens": 345,
+    "latency_ms": 2781,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

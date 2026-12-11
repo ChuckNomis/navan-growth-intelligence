@@ -1,0 +1,125 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-axle.energy-20261211T132055Z",
+  "evidence_bundle_sha256": "45d04ee1255cd1f0464c530bf1af289ddf46948ec0fef9ae77c3b090f5e42ff8",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $46,000, but no direct, current evidence of annual travel bookings or spend is provided; proxies cannot establish a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E8",
+        "E31",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence points to periodic team retreats and inter-office attendance for one hiring role, not a company-wide travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E27",
+        "E29",
+        "E35",
+        "E40",
+        "E50",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle has no published dates for most hiring and growth claims, so the required dated/fresh evidence for the next 6–12 months cannot be established."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22",
+        "E30",
+        "E43"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "London and France role locations do not establish the company’s legal-entity or operating footprint; scope and support requirements are not sufficiently described."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E21",
+        "E27",
+        "E29",
+        "E31",
+        "E35",
+        "E41",
+        "E43",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some travel, hiring, and operating-context evidence exists, but dates/freshness are absent, annual travel spend is unsubstantiated, and some evidence is indirect."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E8",
+        "E21",
+        "E27",
+        "E29",
+        "E31",
+        "E35",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Retreats and a cross-border hiring/office signal could affect travel or follow-up, but there is not enough direct current evidence to establish a different baseline match."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Lead identity match is marked uncertain and the entered GBV has no comparable direct booking evidence; the bundle’s empty conflicts list does not establish that contradictions were fully checked."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14406,
+    "output_tokens": 450,
+    "latency_ms": 3745,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

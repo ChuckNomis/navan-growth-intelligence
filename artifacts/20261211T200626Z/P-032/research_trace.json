@@ -1,0 +1,282 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 11,
+  "summary": "### Castlebroom Engineering Limited \u2014 research summary\n\n- **Identity:** The supplied domain, **castlebroom.co.uk**, is associated with Castlebroom Engineering Ltd. Companies House identifies **CASTLEBROOM ENGINEERING LIMITED** as an active private limited company, company number **01877409**, registered at Unit 10, Farthing Road Industrial Estate, Ipswich, Suffolk. Its LinkedIn company description says it is family-owned and has traded since 1985.\n- **Business and travel context:** The company provides precision engineering and CNC machining, including milling and turning. Its official machinery page describes equipment and capabilities serving customers across the UK. This supports a manufacturing/subcontracting model, but the sources reviewed did not establish how often staff travel to customer sites or whether travel is required in particular roles.\n- **Size and locations:** LinkedIn\u2019s company page was extracted, but the available extracted text did not provide a company-size range. A third-party directory search result suggested 1\u201310 employees, but that is not verified company-level evidence. The registered office is in Ipswich; no additional office locations were confirmed.\n- **Growth and hiring:** No company-specific hiring, expansion, or funding evidence was confirmed in the sources reviewed. Companies House filing history was extracted, but the available text did not establish a growth event.\n- **Onboarding/support complexity:** Evidence points to a UK-based company with one confirmed location. No evidence of multiple countries or legal entities was found.\n\n**Gaps and caveats:** Headcount, current vacancies, employee travel requirements, and any international operations remain unverified. The LinkedIn page extraction did not expose its size range. No material identity conflict emerged, though a search result used a different \u201cCapco - Castle Broom Engineering Ltd\u201d label; the official domain and Companies House record support the supplied company identity.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://castlebroom.co.uk",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://castlebroom.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1719
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+        "https://apply.workable.com/edag-uk/j/5D8C6CEC1D",
+        "https://job-boards.greenhouse.io/brph/jobs/4369112009",
+        "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+        "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk Castlebroom Engineering Limited careers jobs locations about",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://www.linkedin.com/company/castlebroom-engineering-limited",
+        "https://www.linkedin.com/company/castlebrow-limited",
+        "https://uk.linkedin.com/company/acutech-precision-engineering-ltd",
+        "https://www.linkedin.com/company/castle-engineering-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 710
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk \"careers\" OR \"jobs\" Castlebroom Engineering",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited Ipswich employees staff size Companies House",
+      "status": "ok",
+      "urls": [
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://aybarion.com/c/gb/castlebroom-engineering-limited-gb_ch.01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 765
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1959
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited expansion investment hiring news Ipswich 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/officers",
+        "https://aybarion.com/c/gb/castlebroom-engineering-limited-gb_ch.01877409"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/castlebroom-engineering-limited employees company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/castlebroom-engineering-limited"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/cnc-machinist-at-cybercoders-4351702000",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited job CNC machinist Ipswich vacancy",
+      "status": "ok",
+      "urls": [
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9",
+        "https://www.yell.com/biz/castlebroom-engineering-ltd-ipswich-5855744",
+        "https://www.ape10.com/careers-cnc-machinist-ipswich",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq"
+      ],
+      "published_dates": [
+        "Fri, 14 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited company accounts employees 2024 annual report",
+      "status": "ok",
+      "urls": [
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2119
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+        "https://apply.workable.com/edag-uk/j/5D8C6CEC1D",
+        "https://job-boards.greenhouse.io/brph/jobs/4369112009",
+        "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+        "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+        "https://www.ape10.com/careers-cnc-machinist-ipswich"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 642
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/brph/jobs/4369082009",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2496
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/brph/jobs/4369112009",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1905
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/brindleyengineering/234c3865-ecbe-4410-9524-d93348ed5316",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4407
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/bbposlimited/jobs/4482731007",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2671
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/edag-uk/j/5D8C6CEC1D",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261211T224758Z",
+  "evidence_bundle_sha256": "62fcd58ebe6e71481dab1e95df051abc91af8d6abbecb2daf7433767f436353d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is not corroborated or materially contradicted by any direct, scoped, current travel-spend or booking-volume evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E43",
+        "E44",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes intensive project-related travel by individual employees; its prevalence across the company is not quantified."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A current plan for workforce expansion is direct evidence of growth, but does not establish rapid growth across multiple independent sources.",
+        "growth growing cites no current evidence other than hiring items, and there are 0 distinct current roles (3 needed): label set to unknown"
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes multi-country infrastructure operations, but does not specify the subscribing entity's legal structure or support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E69",
+        "E43",
+        "E44",
+        "E45",
+        "E28",
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current booking-spend evidence; some operational and travel evidence is dated or describes individual project workers rather than company-wide patterns."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E69",
+        "E43",
+        "E44",
+        "E45",
+        "E28",
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of planned workforce growth, cross-border operations and project travel may indicate different growth or support needs, but does not establish a different GBV tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E79",
+        "E17",
+        "E18",
+        "E27",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures differ, but supplied rules treat different counts for the same company as known minimums rather than contradictions; no comparable booking values conflict."
+      ]
+    }
+  },
+  "warnings": [
+    "growth growing cites no current evidence other than hiring items, and there are 0 distinct current roles (3 needed): label set to unknown"
+  ],
+  "usage": {
+    "input_tokens": 23397,
+    "output_tokens": 407,
+    "latency_ms": 4089,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

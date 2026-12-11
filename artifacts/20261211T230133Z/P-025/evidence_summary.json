@@ -1,0 +1,578 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "headcount",
+    "found": "The document reports 172 employees.",
+    "value": "172 employees",
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "yes: count 172 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The document reports headquarters in Willington, Derbyshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The description says team members are based across the UK and US.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "business_model",
+    "found": "The company describes itself as an in-house digital solutions team serving the healthcare and pharma industry.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "The company says it designs programs and bespoke solutions for clients.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "identity",
+    "found": "The document identifies the organization as Bionical Solutions Limited and describes it as a specialist healthcare-focused digital business.",
+    "value": null,
+    "source_url": "https://employmenthero.com/uk/jobs/organisations/mkvbcffxn4",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "hiring",
+    "found": "The page states that there are currently no jobs available at Bionical Solutions Limited.",
+    "value": "0 jobs",
+    "source_url": "https://employmenthero.com/uk/jobs/organisations/mkvbcffxn4",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Bionical provides digital and technology-enabled services to life sciences and healthcare organisations.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "Bionical operates as a service-led digital organisation focused on digital platforms, technology-enabled engagement solutions, and associated professional services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "footprint",
+    "found": "Bionical operates primarily in the UK and the US.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "headcount",
+    "found": "Bionical employs fewer than 100 employees.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "Following a corporate demerger in October 2024, Bionical Solutions Group Limited no longer includes clinical nursing services or commercial field-based services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The statement is for the financial year 2025.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "official_filing",
+    "found": "The statement was approved on 11 February 2026.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "identity",
+    "found": "The document describes Bionical Emas as a Contract Research Organisation (CRO), not clearly the company at bionical.com; scope is unknown.",
+    "value": null,
+    "source_url": "https://bionicalemas.com/modern-slavery-act-statement",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "business_model",
+    "found": "Bionical Emas offers services to pharmaceutical and biotech company clients across the globe; scope is unknown.",
+    "value": null,
+    "source_url": "https://bionicalemas.com/modern-slavery-act-statement",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "Bionical Emas states it has offices/warehouses in the UK, the US and Ireland; scope is unknown.",
+    "value": null,
+    "source_url": "https://bionicalemas.com/modern-slavery-act-statement",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The Group states it has entities in Ireland, Germany, and Australia; scope is unknown.",
+    "value": null,
+    "source_url": "https://bionicalemas.com/modern-slavery-act-statement",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "official_filing",
+    "found": "The statement is made on behalf of all entities in the Bionical Emas Group and constitutes its slavery and human trafficking statement for the financial year ending 31 December 2023; scope is unknown.",
+    "value": null,
+    "source_url": "https://bionicalemas.com/modern-slavery-act-statement",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "The document identifies the registered company as BIONICAL SOLUTIONS LIMITED, company number 04313379.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company status as Active and type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in England, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "business_model",
+    "found": "The listed nature of business includes information technology service activities and other human health activities.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "official_filing",
+    "found": "The register lists one registered charge, with none outstanding, none part satisfied, and one satisfied.",
+    "value": "1 registered charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "identity",
+    "found": "The document lists NORTH 51 LIMITED as a previous company name.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as BIONICAL SOLUTIONS GROUP LIMITED, company number 11662879.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in England, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "business_model",
+    "found": "The listed nature of business is activities of other holding companies n.e.c.",
+    "value": "64209 SIC code",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "official_filing",
+    "found": "The accounts are marked as group accounts.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "The register lists one registered charge, which is outstanding.",
+    "value": "1 registered charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "The previous company name was BIONICAL GROUP HOLDINGS LIMITED.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "identity",
+    "found": "Bionical Solutions Group Limited identifies itself as Bionical and provides clinical, commercial and digital services to life sciences companies in the UK and US.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "headcount",
+    "found": "Bionical reports a staff of over 700 worldwide at the time of publication.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: minor"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "business_model",
+    "found": "Bionical describes its business as organized into Clinical, Digital and Commercial service areas.",
+    "value": "3 areas",
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "Bionical states that it provides services rather than goods and has supply chains limited to general business support goods and services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "official_filing",
+    "found": "The statement is made pursuant to section 54(1) of the Modern Slavery Act 2015 and covers the financial year ending 30 September 2023.",
+    "value": "2023 year",
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "official_filing",
+    "found": "The statement was approved by the Joint CEOs of Bionical Solutions Group Limited on 4 December 2023.",
+    "value": "4 day of month",
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "identity",
+    "found": "The page identifies the service as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://uk-api.bionical.com/forgotpassword",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "identity",
+    "found": "The page identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://kolselect.bionical.com/forgotpassword",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

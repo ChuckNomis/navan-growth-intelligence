@@ -1,0 +1,40 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E8: value 0-2 minutes is not written in the excerpt; dropped",
+    "E9: value 0-76 percent is not written in the excerpt; dropped",
+    "E10: value 60-80 percent is not written in the excerpt; dropped",
+    "E22: value 151-151 employees is not written in the excerpt; dropped",
+    "E25: value 42-42 USD is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E37: value 8-8 countries is not written in the excerpt; dropped",
+    "E40: value 42-42 USD is not written in the excerpt; dropped",
+    "S7: no valid ExtractionResult (limit_turns)",
+    "S10: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E71: value 8-8 locations is not written in the excerpt; dropped",
+    "E80: value 8-8 locations is not written in the excerpt; dropped",
+    "E83: value 42-42 USD is not written in the excerpt; dropped",
+    "E94: value 1-3 years is not written in the excerpt; dropped",
+    "E98: value 42-42 USD is not written in the excerpt; dropped",
+    "E105: value 1-3 years is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S1: The page states a 99% on-time delivery rate in one section and >99% on-time attempted rate in another; these are differently worded metrics."
+  ],
+  "missing_information": [
+    "S1: No distinct open roles or employee headcount are stated in the supplied document.",
+    "S1: The document does not state annual travel booking value or travel by HIVED staff.",
+    "S3: No distinct open job roles or role locations are listed in the supplied document; the careers page only links to open roles.",
+    "S4: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open roles.",
+    "S5: The supplied LinkedIn document is not on hived.space; the official-site text describes a parcel delivery network, but the document's company identity and facts cannot be confirmed as belonging to the supplied-domain entity.",
+    "S8: The document does not state a numeric parcel count; \u201cmillions\u201d is not converted to a number.",
+    "S8: The document does not provide a numeric value for the reported record Q1 or growing retailer demand.",
+    "S9: The document mentions a Series A funding round but does not state its amount.",
+    "S9: The document mentions a new depot and office but does not state their location or number.",
+    "S9: The document does not state an actual annual travel booking value or business-travel activity.",
+    "S10: The supplied document is a LinkedIn company page, not on hived.space; the official-site text is insufficient to confirm that the LinkedIn page describes the company at the supplied domain, so the scope of these observations is unknown.",
+    "S13: The document contains one distinct open role; no other open roles are listed.",
+    "S13: The role's salary amount is not stated."
+  ]
+}

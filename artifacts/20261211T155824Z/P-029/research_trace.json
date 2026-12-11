@@ -1,0 +1,280 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### A.G. Barr \u2014 agbarr.co.uk\n\n- **Identity and business:** The supplied domain is A.G. Barr\u2019s official site. The company describes itself as a UK-based branded beverage business, manufacturing, distributing and selling drinks. Its portfolio includes IRN-BRU and other brands. The 2025 annual report says it employs **900+ people** (S2, S8).\n- **LinkedIn:** The company page found and extracted was **AG Barr Group** (`linkedin.com/company/agbarrgroup`). The page extraction confirms the company identity, but did not provide usable evidence of its employee-size range or locations (S5).\n- **Locations and operating footprint:** Company reports describe a UK-centred operation with manufacturing sites in the UK and some international sales. The 2024 report lists offices in Cumbernauld, Bolton, Camden and Leeds, and factories in Cumbernauld, Milton Keynes and Forfar (S7, S11). The 2025 report refers to five UK operating locations, but the extracted text available here does not enumerate them (S8).\n- **Travel relevance:** The careers page describes Business Development Representatives building sales and customer relationships in key areas of the UK, indicating a role with a likely field-facing component. The page does not establish specific travel frequency or client-site requirements (S6).\n- **Growth and investment:** The 2025 results announcement reports growth and improved returns. The 2025 interim report describes continued investment in manufacturing lines and infrastructure at Cumbernauld and Milton Keynes (S10, S12). The 2025 results also mention closure of the Barr Direct operation and its integration into the business (S10).\n- **Onboarding/support complexity:** Evidence points to a primarily UK operating footprint with some international sales. The sources reviewed do not establish the number of countries served in detail or the group\u2019s legal-entity count.\n\n**Gaps and caveats:** The LinkedIn page extraction did not yield a usable size range. The careers page gives broad sales-role context, not a specific open posting with travel terms or role country. The 2025 report\u2019s five-location statement is not fully enumerated in the extracted text; the office/factory list above is from the 2024 report. No identity conflict was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://agbarr.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1461
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1795
+    },
+    {
+      "tool": "extract",
+      "url": "https://agbarr.co.uk/about-us/news",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1085
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/barrfoundation",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/view/9tesgdEyiCufyzx8DhMzpN/remote-national-account-manager---aldi-%26-lidl-(secondment)-in-united-kingdom-at-ag-barr",
+        "https://apply.workable.com/ag-barr",
+        "https://job-boards.greenhouse.io/barrfoundation/jobs/4632803007",
+        "https://job-boards.greenhouse.io/barrfoundation/jobs/5135697007"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/ag-barr"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/ag-barr",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/agbarrgroup/life",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/agbarrgroup/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company A.G. Barr company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/agbarrgroup",
+        "https://ca.linkedin.com/company/barr-ag",
+        "https://www.linkedin.com/company/andbarr"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/agbarrgroup",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2993
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk careers jobs A.G. Barr travel field sales locations UK",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/careers/vacancies",
+        "https://www.agbarr.co.uk/media/z1mfri2i/48462-ag-barr-annual-report-2024-web.pdf",
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/careers/vacancies",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 272
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/z1mfri2i/48462-ag-barr-annual-report-2024-web.pdf",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr annual report 2025 employees headcount locations countries legal entities expansion hiring funding",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/ag-barr-group/5a1d944454000059007854cc/employee-directory?page=4",
+        "https://www.reveliolabs.com/companies/ag-barr/employees",
+        "https://en.wikipedia.org/wiki/A.G._Barr_plc",
+        "https://tavily.com/knowledge/company/GylxZHs75I65",
+        "https://pitchbook.com/profiles/company/59364-28"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk/media annual report 2025 AG Barr employees 2025 locations international countries",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf",
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+        "https://www.agbarr.co.uk/media/y4nh23ef/ag-barr-sustainability-report-2025.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19951
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19974
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19948
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk/careers/vacancies \"Business Development Representative\" AG Barr job",
+      "status": "ok",
+      "urls": [
+        "https://agbarr.co.uk/careers/vacancies",
+        "https://www.agbarr.co.uk/careers/vacancies?department=IT&location=United+Kingdom&page=1",
+        "https://www.agbarr.co.uk/careers/vacancies",
+        "https://www.agbarr.co.uk/careers/vacancies?department=Impulse+%28+Paul+Barker+%29&page=3",
+        "https://www.agbarr.co.uk/careers/vacancies?department=Impulse+%28+Paul+Barker+%29&page=1"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr 2025 annual report employees average number employees 2025 five locations Cumbernauld",
+      "status": "ok",
+      "urls": [
+        "https://en.wikipedia.org/wiki/A.G._Barr_plc",
+        "https://www.globaldata.com/company-profile/ag-barr-plc",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://lightsource.ai/m/suppliers/ag-barr",
+        "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "A.G. Barr annual report 2025 average employees 2024 2025 number employees",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/ag-barr/employees",
+        "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+        "https://stockanalysis.com/quote/lon/BAG/employees",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://uk.globaldatabase.com/company/a-g-barr-general-partner-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:agbarr.co.uk/media/ \"Our locations\" \"Cumbernauld\" \"Forfar\" \"Bolton\" AG Barr 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/media/z1mfri2i/48462-ag-barr-annual-report-2024-web.pdf",
+        "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+        "https://www.agbarr.co.uk/media/l0iibclx/50067-ag-barr-annual-report-2026-web2.pdf",
+        "https://www.agbarr.co.uk/media/pbxcs400/ag-barr-fy25-26-rns-final.pdf",
+        "https://www.agbarr.co.uk/media/wxwhwp5r/final-ag-barr-interim-report-2025-web.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/wxwhwp5r/final-ag-barr-interim-report-2025-web.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19197
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+        "https://www.agbarr.co.uk/media/y4nh23ef/ag-barr-sustainability-report-2025.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19992
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.agbarr.co.uk/media/y4nh23ef/ag-barr-sustainability-report-2025.pdf",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19870
+    }
+  ]
+}

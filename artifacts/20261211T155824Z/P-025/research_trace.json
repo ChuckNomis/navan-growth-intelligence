@@ -1,0 +1,300 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Bionical Solutions \u2014 bionical.com\n\n- **Identity and business:** The domain is associated with Bionical Solutions, a healthcare and pharmaceutical services company. Its LinkedIn company page describes work in healthcare and pharma, with teams in the UK and US delivering digital engagement solutions. A 2024 press release describes services to pharmaceutical, biotech and healthcare companies and the NHS. The official site\u2019s search result identifies UK and US headquarters, but the site pages I tried to extract failed.\n- **Size:** Bionical Solutions Limited\u2019s 2024 gender pay report says it is an employer with **more than 250 employees**. LinkedIn\u2019s company page extracted, but the available extracted text did not provide its size range.\n- **Locations:** Search results for the official site list headquarters in Willington, Derbyshire, UK, and Flemington, New Jersey, US. The LinkedIn description also says team members are based across the UK and US. I found no extracted evidence establishing a broader office footprint.\n- **Travel requirements:** An NHS Jobs posting for a Bionical community biologics nurse confirms a patient-facing community-care role, suggesting work beyond a conventional office setting. The extracted posting text available here does not establish specific travel expectations or distances.\n- **Growth and complexity:** A June 2024 announcement reports Gareth Williams\u2019s appointment as CEO of Bionical Health. I found no reliable extracted evidence of recent funding, office expansion, or a count of countries or legal entities. The UK/US presence and healthcare services suggest operational complexity, but the evidence does not quantify it.\n\n**Gaps and caveats:** The official homepage and several official pages failed extraction, and the LinkedIn page yielded only limited text. I found no verified current job-board postings or extracted evidence of hiring scale. No clear identity conflict surfaced, though the LinkedIn URL uses `bionical-limited` rather than the supplied domain.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://bionical.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.bionical.com",
+      "status": "ok",
+      "urls": 9
+    },
+    {
+      "tool": "extract",
+      "url": "https://bionical.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/solutions/jobs/4711210006",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/search/germany/solutions-engineer-jobs",
+        "https://job-boards.greenhouse.io/solutions/jobs/4683666006",
+        "https://job-boards.greenhouse.io/solutions/jobs/4678805006",
+        "https://job-boards.greenhouse.io/solutions/jobs/4679314006"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com Bionical Solutions about locations careers jobs countries",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://bionical.com",
+        "https://www.bionical.com",
+        "https://www.bionical.com/whats-new",
+        "https://www.bionical.com/get-in-touch"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are/our-code-of-conduct",
+      "source_id": "S2",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_job-bionical-activity-7078018775609942016-Dw5u",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/bionical-limited",
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/bionical-limited",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3700
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.lever.co OR site:boards.greenhouse.io OR site:jobs.ashbyhq.com OR site:apply.workable.com \"Bionical\" jobs",
+      "status": "ok",
+      "urls": [
+        "https://boards.greenhouse.io/twistbioscience/jobs/7584565",
+        "https://boards.greenhouse.io/twistbioscience/jobs/3085926",
+        "https://boards.greenhouse.io/synerg/jobs/6099672004",
+        "https://boards.greenhouse.io/axle/jobs/5061619007",
+        "https://boards.greenhouse.io/bridgebio/jobs/5010028007"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_careersatbionical-recruiting-healthcare-activity-7054467659844706304-SNXM",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_careersatbionical-lifeatbionical-recruiting-activity-7075458696411009024-xIMj",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions careers jobs vacancies official",
+      "status": "ok",
+      "urls": [
+        "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+        "https://www.bionical.com/who-we-are",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4600
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions expansion office acquisition funding hiring news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.owler.com/company/bionical",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://tracxn.com/d/companies/bionical/__DZOOb9YHiEzwDWPjmosmKGzB-0SEri7CtixJ1wzuIPo",
+        "https://app.fundz.net/executives/bionical-solutions-hired-e0c7",
+        "https://hrtoday.in/bionical-solutions-appoints-gareth-williams-as-ceo-of-bionical-health-ltd"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com \"Bionical\" \"2025\" office expansion team",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com",
+        "https://www.bionical.com/what-we-do",
+        "https://www.bionical.com/news/press-releases-awards/bionical-solutions-shortlisted-as-a-finalist-for-the-hsj-partnership-awards-2021",
+        "https://www.bionical.com/gender-pay-report-2024.pdf",
+        "https://www.bionical.com/get-in-touch"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3456
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/what-we-do",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions official press release 2024 CEO Gareth Williams Bionical Health",
+      "status": "ok",
+      "urls": [
+        "https://aijourn.com/gareth-williams-appointed-ceo-of-bionical-health",
+        "https://www.samedanltd.com/directory/bionical-solutions",
+        "https://hrtoday.in/bionical-solutions-appoints-gareth-williams-as-ceo-of-bionical-health-ltd",
+        "https://www.samedanltd.com/press-releases/gareth-williams-appointed-ceo-of-bionical-health",
+        "https://app.fundz.net/executives/bionical-solutions-hired-e0c7"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/registered-nurse-at-bionical-health-4475902073",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_job-bionical-activity-7078018775609942016-Dw5u",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs community nurse travel field based UK job posting",
+      "status": "ok",
+      "urls": [
+        "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+        "https://uk.indeed.com/cmp/Bionical-Solutions/reviews?fcountry=ALL&ftopic=paybenefits",
+        "https://uk.indeed.com/cmp/Bionical-Solutions/reviews?fjobcat=mednurse"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.samedanltd.com/press-releases/gareth-williams-appointed-ceo-of-bionical-health",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6137
+    },
+    {
+      "tool": "extract",
+      "url": "https://aijourn.com/gareth-williams-appointed-ceo-of-bionical-health",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4988
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/get-in-touch",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/whats-new",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/news/press-releases-awards/bionical-solutions-shortlisted-as-a-finalist-for-the-hsj-partnership-awards-2021",
+        "https://jobs.workable.com/search/germany/solutions-engineer-jobs",
+        "https://job-boards.greenhouse.io/solutions/jobs/4683666006"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/search/germany/solutions-engineer-jobs",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4704
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/solutions/jobs/4683666006",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 607
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/news/press-releases-awards/bionical-solutions-shortlisted-as-a-finalist-for-the-hsj-partnership-awards-2021",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

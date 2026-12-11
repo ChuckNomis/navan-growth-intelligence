@@ -1,0 +1,253 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## Dalkia Facilities \u2014 research summary\n\n- **Identity:** The supplied domain, **dalkia.co.uk**, is the official UK Dalkia site. The extracted LinkedIn company page is **Dalkia UK** (`linkedin.com/company/dalkia-uk`), describing a UK technical and energy-services provider. Search results identify the legal company as **Dalkia Facilities Limited**; the official site and LinkedIn use the broader Dalkia UK brand.\n- **Headcount:** LinkedIn lists a **5,001\u201310,000 employee size range**. Its search result also described the team as 5,000+, but that snippet was not treated as extracted evidence. The company\u2019s own job-posting snippets likewise state 5,000+ employees; no exact, independently verified headcount was established.\n- **Locations and work:** Extracted job postings show work at client or contract sites, including the University of Lincoln, Imperial College London, and an EDF office in Bristol. Roles include facilities maintenance, electrical and HVAC engineering, and fire/security service work. This supports a meaningful operational need for site-based work; the evidence does not establish how much travel is required across the workforce.\n- **Growth and complexity:** Search results report a 2025 facilities-management contract for EDF\u2019s operational nuclear fleet involving the transition of approximately 1,000 employees across seven UK nuclear sites. This suggests substantial operational and onboarding complexity, though the announcement itself could not be extracted. The company appears UK-focused in the evidence reviewed; international operations or multiple-country onboarding were not verified.\n- **Gaps and caveats:** The LinkedIn page and several job postings were extracted, but the official careers listing and the searched Companies House and contract-news pages could not be extracted before the tool budget ran out. The legal-entity and contract details therefore rely on search results rather than extracted source text. No clear identity conflict surfaced, but **Dalkia UK** is a brand and should not be conflated with the wider Dalkia/EDF group or similarly named entities.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://dalkia.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1152
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5200
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/locations",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1085
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2260
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities LinkedIn company page dalkia.co.uk company size",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/WixdfGHqUKhh",
+        "https://www.linkedin.com/company/dalkia-uk",
+        "https://uk.linkedin.com/company/dalkia-uk",
+        "https://www.tamtam.ai/c/inviron-rebranded-to-dalkia-uk",
+        "https://akta.pro/company-profiles/028t7g2/dalkia-facilities-limited"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:dalkia.co.uk careers jobs engineer travel client sites Dalkia Facilities",
+      "status": "ok",
+      "urls": [
+        "https://careers.dalkia.co.uk/jobs/vacancy/electrical-engineer-0574-university-of-lincoln-/591/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/senior-electrical-design-engineer-0610-angel-court-/627/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/359/description?_channelid=24",
+        "https://careers.dalkia.co.uk/jobs/vacancy/service-technician-fire--security-0575-rutherglen-links-/592/description",
+        "https://dalkia.co.uk/about-us/our-vision-values"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities UK jobs Greenhouse Lever careers field engineer",
+      "status": "ok",
+      "urls": [
+        "https://careers.dalkia.co.uk/jobs/vacancy/facilities-director--0568-rutherglen-links-/585/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0356-aztec-west-bristol/373/description",
+        "https://uk.indeed.com/q-dalkia-jobs.html",
+        "https://www.dalkia.com/careers",
+        "https://www.indeed.com/q-careers-at-greenhouse-jobs.html"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK expansion hiring acquisition offices employees 2025",
+      "status": "ok",
+      "urls": [
+        "https://custommapposter.com/article/dalkia-profits-jump-nuclear-expansion-to-drive-uk-m-e-growth-in-2025/13815",
+        "https://www.constructionnews.co.uk/peoplemoves/dalkia-hires-new-managing-director-from-me-rival-25-09-2025",
+        "https://akta.pro/company-profiles/003gx6y/dalkia",
+        "https://leadiq.com/c/dalkia/5a1d7e6324000024005871fc/employee-directory?page=3"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.datalog.co.uk/browse/detail.php/CompanyNumber/04956673/CompanyName/DALKIA+FACILITIES+LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities UK legal entities countries annual report",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/WixdfGHqUKhh",
+        "https://ukgovscan.com/company/04956673/dalkia-facilities-limited",
+        "https://zavia.ai/companies/dalkia-facilities-northern-uk-limited-gb-25270585",
+        "https://www.northdata.com/Dalkia%20Facilities%20Ltd%C2%B7,%20London/Companies%20House%2004956673"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.datalog.co.uk/browse/detail.php/CompanyNumber/04956673/CompanyName/DALKIA+FACILITIES+LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities UK company Companies House Dalkia Limited",
+      "status": "ok",
+      "urls": [
+        "https://zavia.ai/companies/dalkia-facilities-northern-uk-limited-gb-25270585",
+        "https://open.endole.co.uk/insight/company/04956673-dalkia-facilities-limited",
+        "https://paymentcheck.co.uk/company-search/04956673/dalkia-facilities-limited",
+        "https://find-and-update.company-information.service.gov.uk/company/05970050/persons-with-significant-control"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK press release investment hiring facilities management",
+      "status": "ok",
+      "urls": [
+        "https://www.niauk.org/dalkia-uk-secures-facilities-management-contract-for-edfs-operational-nuclear-fleet",
+        "https://dalkia.co.uk/news-insights/dalkia-uk-retains-strategic-facilities-management-contract-with-derby-college",
+        "https://careers.dalkia.co.uk/jobs/vacancy/facilities-director--0568-rutherglen-links-/585/description",
+        "https://www.dalkia.com/sites/default/files/2022-11/Imtech%20has%20signed%20an%20agreement%20for%20the%20acquisition%20of%20SPIE%20UK.PDF",
+        "https://imtech.co.uk/imtech-inviron-smooth-operator"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities UK job posting engineer site based travel",
+      "status": "ok",
+      "urls": [
+        "https://dalkia.co.uk/working-for-us/opportunities",
+        "https://bebee.com/gb/jobs/site-service-engineer-dalkia-london--t7xk-807913270",
+        "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+        "https://bebee.com/gb/jobs/site-service-engineer-dalkia-uk-london-england--t7xk-791206722",
+        "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/dalkia-uk",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3372
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/electrical-engineer-0574-university-of-lincoln-/591/description",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4400
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-electrical-design-engineer-0610-angel-court-/627/description",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3731
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/359/description?_channelid=24",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8413
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/service-technician-fire--security-0575-rutherglen-links-/592/description",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4479
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0356-aztec-west-bristol/373/description",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6262
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5285
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6687
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/facilities-director--0568-rutherglen-links-/585/description",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2358
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/working-for-us/opportunities",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

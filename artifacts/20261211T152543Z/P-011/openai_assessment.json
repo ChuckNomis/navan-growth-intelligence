@@ -1,0 +1,111 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-quantummotion.com-20261211T131810Z",
+  "evidence_bundle_sha256": "0a1a038b42f0a188778a920ddb17d515d36303c5053010b9d03633d40e3480eb",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000, but there is no direct, current evidence of annual travel spend or booking volume to validate or change its band. Funding and contract amounts do not establish travel spend."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The event reference is a single occasion, not evidence of a travel run rate; no evidence establishes the frequency or extent of business travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12",
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring statements are not accompanied by dated evidence of distinct current roles or a growth trajectory; evidence dates/publication recency are not established. Funding alone does not show growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E7",
+        "E35",
+        "E43"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports multi-country operations and offices but does not describe legal-entity structure or specific onboarding requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E7",
+        "E19",
+        "E22",
+        "E31",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant scoped evidence exists for footprint and company presence, but direct current travel-spend evidence and adequate current evidence on travel intensity and growth are absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E7",
+        "E19",
+        "E31",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International footprint and hiring indications may imply different support needs, but evidence does not establish likely travel spend or a sufficiently different baseline tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable conflicting lead and evidence values are apparent; no direct travel-spend value is available to compare with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11759,
+    "output_tokens": 398,
+    "latency_ms": 3818,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

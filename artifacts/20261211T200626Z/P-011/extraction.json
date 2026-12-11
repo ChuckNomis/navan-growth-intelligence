@@ -1,0 +1,51 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E8: value 111-111 employees is not written in the excerpt; dropped",
+    "E9: value 1-1 countries is not written in the excerpt; dropped",
+    "E10: value 1-1 countries is not written in the excerpt; dropped",
+    "E11: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E24: value 100-100 fold is not written in the excerpt; dropped",
+    "E25: value 1000-1000 fold is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E32: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E33: the excerpt does not name the headcount fact; value dropped",
+    "E38: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E39: the excerpt does not name the headcount fact; value dropped",
+    "E43: value 1-1 offices is not written in the excerpt; dropped",
+    "E44: value 160-160 USD is not written in the excerpt; dropped",
+    "E46: value 3-3 server racks is not written in the excerpt; dropped",
+    "E49: value 100-100 x cost and space reductions is not written in the excerpt; dropped",
+    "E50: value 1000-1000 x energy savings is not written in the excerpt; dropped",
+    "E54: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E58: value 3-3 countries is not written in the excerpt; dropped",
+    "E61: value 100-100 fold is not written in the excerpt; dropped",
+    "E62: value 1000-1000 fold is not written in the excerpt; dropped",
+    "E63: value 3-3 server racks is not written in the excerpt; dropped",
+    "E64: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E65: value 3-3 countries is not written in the excerpt; dropped",
+    "E70: value 1-1 countries is not written in the excerpt; dropped",
+    "E72: value 300-300 mm is not written in the excerpt; dropped",
+    "E77: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The document is hosted on a domain other than quantummotion.com. The supplied official-site text describes Quantum Motion as a silicon quantum-computing company, but the document does not establish that the job posting is for the same business; observations therefore have unknown scope.",
+    "S10: The document gives differing descriptions of the company's geographic footprint: offices and labs in the UK, Spain and Australia; employees across the UK, US, Australia and Europe; and employees across the UK, US, Australia and Spain."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, staff travel, travel spend, annual travel booking value, or open roles are stated in the supplied document.",
+    "S2: The page lists team members but does not explicitly state an employee headcount; the count of listed names is not necessarily total headcount.",
+    "S2: No hiring roles, travel activity, travel spend, annual travel booking value, or funding amount is stated.",
+    "S3: No individual open vacancies or role titles are listed in the supplied document, so no hiring items or country-specific hiring footprint items can be extracted.",
+    "S9: The document mentions scaling to millions of qubits but does not state a numeric value in digits.",
+    "S9: The document does not state employee headcount, business travel, or travel and expense budget.",
+    "S12: The headcount is stated as 'over 100'; no exact count or numeric range is provided.",
+    "S13: The document is from LinkedIn, not the supplied company domain; the company identity and scope cannot be confirmed against the supplied domain.",
+    "S13: The document contains more than one post about APS2026, but the excerpt does not establish the poster's employment or that the event is staff business travel.",
+    "S14: The supplied document is not on the supplied company domain, and the text does not establish whether the described business is the same entity as Quantum Motion at quantummotion.com; scope is therefore unknown.",
+    "S14: No distinct open role title or role location is stated in the supplied document."
+  ]
+}

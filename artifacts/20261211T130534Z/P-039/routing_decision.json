@@ -1,0 +1,37 @@
+{
+  "decision_id": "decision-lead-P-039-v1",
+  "version": 1,
+  "event_id": "lead-P-039",
+  "company_id": "jemprecisionengineeringltd.co.uk",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "research_review",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [],
+  "uncertainties": [
+    "The sources are not confirmed to describe the company at this domain."
+  ],
+  "reason_codes": [
+    "ENTITY_UNCERTAIN"
+  ],
+  "rule_ids": [
+    "R02_ENTITY_UNCERTAIN"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.4",
+  "decided_at": "2026-12-11T13:45:01Z",
+  "last_tier_change_at": null
+}

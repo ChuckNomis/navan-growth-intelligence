@@ -371,6 +371,8 @@ class RoutingDecision(StrictModel):
     policy_version: NonEmptyStr
     decided_at: UtcDatetime
     last_tier_change_at: UtcDatetime | None = None  # For the revision cooldown. Kept through follow-up-only versions.
+    # ADR-021: the verified evidence IDs that each matched rule used, for the sales explanation. Empty in old runs.
+    rule_evidence: dict[str, list[str]] = Field(default_factory=dict)
 
     @model_validator(mode="after")
     def _consistent(self) -> Self:

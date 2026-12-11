@@ -1,0 +1,134 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261211T131150Z",
+  "evidence_bundle_sha256": "42ec4938176c6419be993f0e9c9a7bec366f1a614b332f2b06ea12cc47080599",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000, but no direct evidence of current annual travel spend or booking volume is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel frequency or travel-dependent operations; offices, customers and business model are not sufficient to establish intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E46",
+        "E48",
+        "E49",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The growth signals are company-reported or from a weak-reliability source; revenue/business growth and targets do not directly establish headcount growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Security certifications and multiple listed legal entities/countries indicate potential specific controls and organizational complexity, but current operational scope is unclear."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E15",
+        "E20",
+        "E21",
+        "E22",
+        "E26",
+        "E46",
+        "E48",
+        "E49",
+        "E50",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant footprint, entity and growth signals exist, but much is undated or indirect, and there is no direct evidence of travel spend or intensity."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11",
+        "E15",
+        "E20",
+        "E21",
+        "E22",
+        "E26",
+        "E46",
+        "E48",
+        "E49",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth and international footprint may affect likely needs, but evidence does not establish travel spend or intensity sufficiently to conclude the baseline is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E11",
+        "E26",
+        "E54",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headquarters descriptions differ (New York and London versus London or Bucharest); these may reflect multiple headquarters or subsidiary/entity scope rather than a directly comparable contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14908,
+    "output_tokens": 452,
+    "latency_ms": 7308,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

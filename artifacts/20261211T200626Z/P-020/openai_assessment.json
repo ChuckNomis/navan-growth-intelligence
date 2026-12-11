@@ -1,0 +1,121 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261211T202555Z",
+  "evidence_bundle_sha256": "c52745ea6967500beed9a1dfb1d41820d8312eb7c6bba5b9cbaf3f8c7e3f466e",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000, but no direct current annual travel-spend or booking-volume evidence validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle describes delivery operations and occasional ride-alongs, not the company's business-travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E87",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current open roles do not meet the growth-hiring threshold; expansion and growth claims are undated or lack a verifiable publication date, so trajectory for the next 6–12 months is not established."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E4",
+        "E37",
+        "E71",
+        "E72",
+        "E73",
+        "E45",
+        "E70"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows nationwide delivery operations, multiple locations and depots, but not multiple legal entities or travel-specific controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4",
+        "E22",
+        "E37",
+        "E45",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E87",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and operating footprint are evidenced, but current annual travel spend and travel intensity are not directly established; much datedness/freshness is unknown."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E4",
+        "E37",
+        "E71",
+        "E72",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Broad, multi-location operations may suggest different onboarding/support needs, but evidence does not establish travel spend or company travel intensity."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit bundle conflict is listed; material current travel-spend evidence needed to check consistency with entered GBV is absent."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 22253,
+    "output_tokens": 415,
+    "latency_ms": 3367,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

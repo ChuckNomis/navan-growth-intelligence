@@ -1,0 +1,356 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## NexGen Cloud \u2014 research summary\n\n- **Identity:** The supplied domain is NexGen Cloud\u2019s official site. The extracted LinkedIn company page describes a UK-owned AI cloud provider founded in 2020, based in London, in the \u201cTechnology, Information and Internet\u201d industry. LinkedIn lists a **company-size range of 51\u2013200 employees** and 120 associated members; the latter is a LinkedIn member count, not an official headcount.\n- **Business and travel relevance:** The company provides AI cloud and GPU infrastructure. Its official site lists a London head office and a Spain address in Marbella. The extracted job-board page showed roles located in London, including business development, sales, presales, and IT/operations positions. Those roles suggest possible customer-facing work, but the extracted evidence did not establish travel requirements or routine client-site work.\n- **Growth:** An official company announcement reports a **$45 million Series A in April 2025**, intended to support expansion of sovereign AI infrastructure in Europe. The supplied official announcement about a new London headquarters and hiring plans was already extracted by the code; I did not re-extract it.\n- **Locations and complexity:** Official-site material surfaced London as the head office and Marbella, Spain as an address. The evidence reviewed does not establish how many operating offices or countries the company has, or how many legal entities it uses.\n\n**Gaps and caveats:** The LinkedIn page was extractable, but the job-board evidence reviewed did not confirm travel expectations or roles outside London. The Spain address is evidence of a listed location, not proof of a staffed office. No identity conflict surfaced; the separate \u201cNexGen Cloud Services\u201d LinkedIn result appears to be a different company and was not used.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "search",
+      "query": "nexgencloud.com about careers locations",
+      "status": "ok",
+      "urls": [
+        "https://careers.nexgencloud.com/jobs/5619502-sales-development-representative",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://careers.nexgencloud.com/jobs/5958854-gpu-accounts-executive",
+        "https://www.nexgencloud.com/careers?hsLang=en-us",
+        "https://nexgencloud.com/careers"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Wed, 21 May 2025 12:22:19 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7996
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5741
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13460
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/nexgencloud?error=true",
+        "https://job-boards.greenhouse.io/nexgencloud?error=true",
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/4678513101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4839505101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4770506101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/nexgencloud",
+        "https://job-boards.greenhouse.io/nexgencloud"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1280
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3770
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud LinkedIn company page nexgencloud.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.tamtam.ai/c/nexgen-cloud",
+        "https://www.linkedin.com/company/nexgen-cloud",
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.linkedin.com/company/nexgen-cloud-services",
+        "https://graphiq.ai/dossier/nexgen-cloud"
+      ],
+      "published_dates": [
+        "Wed, 25 Nov 2026 04:00:00 GMT",
+        null,
+        null,
+        null,
+        "Thu, 10 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/nexgen-cloud",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6258
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com NexGen Cloud office locations countries offices legal entity",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/hubfs/channel%20partners%20info%20pack%20-%20NexGen%20Cloud.pdf",
+        "https://www.nexgencloud.com/blog/innovation/tag/partnerships",
+        "https://www.nexgencloud.com/nexgen-book-a-discovery-call?hsLang=en",
+        "https://www.nexgencloud.com/events/tag/ai",
+        "https://www.nexgencloud.com/events/page/2"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/events/page/2",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2836
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/blog/innovation/tag/partnerships",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3005
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud hiring jobs 2025 2026 expansion funding AI cloud official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://startup.jobs/company/nexgen-cloud",
+        "https://simplify.jobs/c/NexGen-Cloud",
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.zoominfo.com/financial/nexgen-cloud-ltd/558083522"
+      ],
+      "published_dates": [
+        "Tue, 19 May 2026 09:03:26 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com/news NexGen Cloud funding 2025 45 million expansion data centre",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+        "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe#38;utm_medium=email",
+        "https://www.nexgencloud.com/news/author/nexgen-cloud",
+        "https://www.nexgencloud.com/news/nexgen-clouds-1-billion-ai-supercloud-to-turbocharge-ai-in-europe",
+        "https://www.nexgencloud.com/news/tag/cloud-computing"
+      ],
+      "published_dates": [
+        "Tue, 08 Apr 2025 04:00:00 GMT",
+        "Tue, 08 Apr 2025 04:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2637
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4837797101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4785041101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4834834101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:job-boards.greenhouse.io/nexgencloud NexGen Cloud jobs location travel customer site field sales",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4774324101",
+        "https://job-boards.greenhouse.io/nexgencloud"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud/jobs/4774324101",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1698
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/nexgen-cloud_nexgencloud-hiring-techjobs-activity-7353040835355000832-pdlL",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/4336141629",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud official Spain office Marbella hiring jobs country locations 2025",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/nexgen-cloud-headquarters-office-locations",
+        "https://marbella.es.expertini.com/job/talent-acquisition-specialist-marbella-nexgencloud-36-6802006",
+        "https://theorg.com/org/nexgen-cloud/offices/hq"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com \"Spain Address\" NexGen Cloud Marbella office",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/events/page/2",
+        "https://www.nexgencloud.com/events/page/3",
+        "https://www.nexgencloud.com/blog/innovation/tag/partnerships",
+        "https://www.nexgencloud.com/events/tag/ai",
+        "https://www.nexgencloud.com/nexgen-book-a-discovery-call?hsLang=en"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/events/page/3",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2836
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://careers.nexgencloud.com/jobs/5619502-sales-development-representative",
+        "https://careers.nexgencloud.com/jobs/5958854-gpu-accounts-executive",
+        "https://www.nexgencloud.com/news/author/nexgen-cloud"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/author/nexgen-cloud",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7162
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.nexgencloud.com/jobs/5619502-sales-development-representative",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.nexgencloud.com/jobs/5958854-gpu-accounts-executive",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T131315Z",
+  "evidence_bundle_sha256": "88cf71aa7c067004021e382fd6c4f442ac16625e79a79b59b93d45e8b4e28b52",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered value is $48,000, but no direct, current evidence of annual travel spend or booking volume supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E28",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two conference trips are indicated, but evidence does not establish a recurring travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E7",
+        "E33",
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current roles do not establish growth hiring; the Boston/Cambridge expansion item is undated and its current status is unclear."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E16",
+        "E22",
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A London address is identified, but evidence does not establish entity-wide country count, offices, or operational arrangements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E7",
+        "E16",
+        "E26",
+        "E28",
+        "E29"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Some relevant entity-level signals exist, but there is no direct current booking-spend evidence and key footprint/growth information is incomplete or undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E7",
+        "E26",
+        "E28",
+        "E29",
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Signals suggest possible travel and operational needs beyond the entered value, but do not establish a different tier or sufficient evidence for one."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The LinkedIn count of 79 is a company-page employee count and is treated as a correction to the supplied estimate under the rubric, not a contradiction; the GBV entry has no comparable direct evidence."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11048,
+    "output_tokens": 395,
+    "latency_ms": 5679,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

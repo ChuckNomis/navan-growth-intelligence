@@ -1,0 +1,259 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## HIVED \u2014 hived.space\n\n- **Identity and business:** The supplied domain is HIVED\u2019s official site. The company describes itself as an AI-powered, all-electric parcel-delivery business serving ecommerce. Its official LinkedIn page describes the same business; a company-information result identifies the legal name as **Hived Ltd** and headquarters as London, UK.\n- **Headcount:** LinkedIn extraction did not expose a company-size range or employee count, so I can\u2019t report a verified LinkedIn size. The available evidence does not establish an exact headcount.\n- **Locations and travel needs:** HIVED\u2019s official 2025 review reports a Hayes, West London depot and expansion to eight additional locations. Its official expansion announcement confirms the network expansion, but the extracted text did not provide the city names. An extracted London-based Operations Coordinator posting is full-time and on-site; an Engineering Lead posting is London-based and hybrid. These support operational, depot-based work, but do not establish routine employee travel to client sites.\n- **Growth and funding:** HIVED announced a **$42 million Series B** on its official site. Its official posts also describe depot and network expansion, including an order for 11 Mercedes-Benz electric trucks.\n- **Onboarding/support complexity:** Evidence points to a UK-focused operation with multiple depots and delivery locations. I found no evidence establishing operations across multiple countries or multiple legal entities.\n\n**Gaps and caveats:** The LinkedIn page extracted, but its size range was not available in the returned text. The Ashby board\u2019s main page had previously failed extraction; two individual postings were accessible. The official expansion announcement was already extracted, so I did not re-extract it. No identity conflict surfaced; the company-level evidence consistently points to the ecommerce parcel-delivery business at hived.space.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://hived.space",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4476
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1171
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13890
+    },
+    {
+      "tool": "search",
+      "query": "HIVED jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+        "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+        "https://jobs.workable.com/company/bB5yPc6LXetTzbWpLCB36k/jobs-at-hived",
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://jobs.ashbyhq.com/hived/bfdcc47c-4816-421b-abdf-3b98d9c619d8"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.cbinsights.com/company/hived",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/gpcWhqX4lvhb",
+        "https://uk.linkedin.com/company/hived-space",
+        "https://www.highperformr.ai/company/hived-space",
+        "https://leadiq.com/c/hived/5f28050941a5ffb07aaefab8"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/hived-space",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space/jobs OR site:jobs.ashbyhq.com/hived HIVED jobs driver operations London",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://www.hived.space/careers",
+        "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+        "https://jobs.ashbyhq.com/hived/bfdcc47c-4816-421b-abdf-3b98d9c619d8",
+        "https://jobs.ashbyhq.com/hived/8dfdf634-43dc-4138-b2a9-cc260f73c59b"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5759
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8286
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space expansion depot locations funding hiring 2024 2025 official news",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://parsers.vc/startup/hived.space",
+        "https://startupintros.com/orgs/hived"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7667
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3729
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5356
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space HIVED locations cities depot Manchester Birmingham Bristol 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://www.hived.space/careers",
+        "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+        "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2480
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-expands-uks-first-fully-electric-parcel-delivery-network-with-11-mercedes-benz-trucks-eactros",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5118
+    },
+    {
+      "tool": "search",
+      "query": "HIVED company number Hived Ltd Companies House legal entities countries operations UK",
+      "status": "ok",
+      "urls": [
+        "https://www.companiesintheuk.co.uk/ltd/hived-1",
+        "https://seedtable.com/companies/hived",
+        "https://tracxn.com/d/companies/hived/__srFONgwllYh0fPsg7nEU6a4HYgFjrsQ9k5mEFtA61qA",
+        "https://www.sondedata.com/company/13493813",
+        "https://tavily.com/knowledge/company/gpcWhqX4lvhb"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/hived-space HIVED \"Company size\"",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/hived-space",
+        "https://www.linkedin.com/company/hived-space"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/hived-space",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/chrismahn_hived-sustainablelogistics-retail-activity-7389603310024175616-FUdl",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "HIVED 2025 eight new locations cities delivery network locations",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://www.electrive.com/2025/10/31/hived-to-expand-uk-electric-parcel-delivery-service",
+        "https://retailrewired.co.uk/2025/10/30/hived-announces-delivery-service-expansion-beyond-london-to-eight-new-locations"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/e528c3c4-d35c-4001-a32d-987a72ab3f93",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7792
+    }
+  ]
+}

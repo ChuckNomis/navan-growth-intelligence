@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.3",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261211T113303Z",
+  "evidence_bundle_sha256": "85654f6c01346fcc2fa1dc0ba9fe294ce221dfb5fcae3454023e793e06a3f8c9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, scoped, current travel-spend or booking-volume evidence; entered GBV is not independently supported or contradicted."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes the company's business and offices, not its own business-travel frequency or run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E10",
+        "E29",
+        "E76",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount and revenue growth claims lack publication dates; hiring evidence has no validated freshness, so next-6-to-12-month trajectory cannot be established."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E44",
+        "E48",
+        "E56",
+        "E57",
+        "E75"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates London and New York offices and a regulated financial-services environment; it does not establish multiple legal entities."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E10",
+        "E19",
+        "E44",
+        "E56",
+        "E57",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant company-specific evidence exists, but travel-spend and travel-intensity evidence is missing and several sources have unknown publication dates or freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E10",
+        "E29",
+        "E44",
+        "E56",
+        "E57",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth, footprint, and regulated-operation signals could affect likely needs, but no direct travel-spend evidence establishes a different baseline."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E10",
+        "E25",
+        "E24",
+        "E56",
+        "E57",
+        "E19",
+        "E77"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount estimate of 21 differs from the official company-page statement of over 40, which is a correction under the rubric; LinkedIn's zero employees is a conflicting listing. London/UK and London/New York/Boston footprint statements may reflect different scope or dates, which are not established."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 36631,
+    "output_tokens": 997,
+    "latency_ms": 9374,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

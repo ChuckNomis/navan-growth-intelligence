@@ -1,0 +1,33 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E17: value 39000-39000 employees is not written in the excerpt; dropped",
+    "E22: value 8-8 businesses is not written in the excerpt; dropped",
+    "E42: value 1-1 countries is not written in the excerpt; dropped",
+    "E43: value 8-8 weeks is not written in the excerpt; dropped",
+    "E46: value 14000-14000 employees is not written in the excerpt; dropped",
+    "E47: the count is not next to a headcount word in the excerpt; value dropped",
+    "E56: the count is not next to a headcount word in the excerpt; value dropped",
+    "E58: the count is not next to a headcount word in the excerpt; value dropped",
+    "E60: the count is not next to a headcount word in the excerpt; value dropped",
+    "E78: the count is not next to a headcount word in the excerpt; value dropped",
+    "E79: the count is not next to a headcount word in the excerpt; value dropped",
+    "E81: value 22.7-22.7 GBP billion is not written in the excerpt; dropped",
+    "E86: value 10767-10767 GBP million is not written in the excerpt; dropped",
+    "E87: value 291-291 GBP million is not written in the excerpt; dropped",
+    "E92: value 2-2 offices is not written in the excerpt; dropped",
+    "E94: the count is not next to a headcount word in the excerpt; value dropped",
+    "E96: value 18.4-18.4 GBP billion is not written in the excerpt; dropped",
+    "E97: value 10015-10015 GBP million is not written in the excerpt; dropped",
+    "E102: the count is not next to a headcount word in the excerpt; value dropped",
+    "E104: the excerpt does not name the headcount fact; value dropped",
+    "E105: value 30-30 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The description states 27,000 employees, while the separate \u201cEmployees Now\u201d field lists 15,182; the document does not explain the difference.",
+    "S8: The document states UK workforce figures of approximately 14,000 at the end of 2025 and a planned increase to 16,000 over the next two years; these are different time points and not necessarily contradictory.",
+    "S8: The document gives 9% for early-career roles in the UK workforce and separately 9% for apprenticeship, graduate and sponsored student roles in the overall workforce; the scopes and role definitions differ.",
+    "S11: The document is on balfourbeattyinvestments.com, not the supplied domain balfourbeatty.com, and describes Balfour Beatty Investments; the official-site text describes Balfour Beatty. The relationship/scope is not established, so scope is unknown."
+  ]
+}

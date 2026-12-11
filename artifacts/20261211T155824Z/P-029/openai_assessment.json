@@ -1,0 +1,117 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-agbarr.co.uk-20261211T163909Z",
+  "evidence_bundle_sha256": "be44e9b5dbc0a5300cbfd0c6befc58b0dce841ad05d3db3146b96eadfb458a16",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $250,000, but no direct current evidence of travel spend or booking volume confirms or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E129"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Driver safety for employees driving as part of work does not establish frequency or scale of business travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E92",
+        "E94"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Dated FY25/26 results show past revenue and brand growth, not a 6–12 month projection or current expansion signal."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E27",
+        "E33",
+        "E128"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple UK locations and business divisions indicate some operational complexity; evidence does not establish several legal entities, multiple operating countries, or specialized controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E92",
+        "E27",
+        "E33",
+        "E129"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Direct company evidence covers dated financial performance, footprint and work-related driving, but not annual travel bookings/spend or travel frequency; several undated/unknown-freshness materials limit current assessment."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E27",
+        "E33",
+        "E92",
+        "E129"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Large multi-location operations and some work-related driving may warrant a different follow-up, but do not establish travel spend, intensity or a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E67",
+        "E92",
+        "E79",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Financial figures are consistent when metric and reporting period are identified; the unlabeled homepage figures cannot be compared as conflicting measures. No direct travel-spend evidence conflicts with the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 27368,
+    "output_tokens": 414,
+    "latency_ms": 7421,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

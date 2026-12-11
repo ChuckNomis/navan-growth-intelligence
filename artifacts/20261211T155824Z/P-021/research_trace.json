@@ -1,0 +1,263 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Balfour Beatty \u2014 research summary\n\n- **Identity and business:** The supplied domain is the official site for Balfour Beatty plc, an international infrastructure group. Its 2025 annual report describes a business that finances, develops, builds, maintains and operates infrastructure. Its main operating markets include the UK, US and Hong Kong. Sources: official site (already extracted), [2025 annual report](https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf), [annual-report site](https://ar25.balfourbeatty.com).\n- **Headcount:** The 2025 annual report says **26,000 employees**. The extracted LinkedIn company page describes the company as having **27,000 employees**; that is a difference between sources, not a LinkedIn size-range estimate. Source: [LinkedIn company page](https://uk.linkedin.com/company/balfour-beatty-plc).\n- **Locations and travel relevance:** The official office-locations page lists the UK, US and Hong Kong, with US regional operations. Balfour Beatty delivers infrastructure and construction projects, and a surfaced graduate civil-engineering posting describes regular site visits and travel between locations. That posting was on a third-party job site, so it is weaker evidence than a company-hosted posting. Sources: [office locations](https://balfourbeatty.com/contacts/office-locations), [US locations](https://balfourbeatty.com/contacts/office-locations/north-america), [job-posting result](https://www.brightnetwork.co.uk/graduate-jobs/balfour-beatty/graduate-civil-engineer-ukcs-cambridge-2026-1).\n- **Growth:** The company\u2019s August 2025 half-year results report strong UK results and a growing order book, with the company saying it was on track to meet full-year expectations. Source: [2025 half-year results](https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results).\n- **Onboarding and support complexity:** Operations across the UK, US and Hong Kong, plus multiple specialist businesses listed on the official locations page, indicate a multi-market, multi-business operating footprint. The sources reviewed did not establish a count of legal entities.\n\n**Gaps and caveats:** The official job-search page was extracted, but its content did not expose individual vacancies; a company-hosted job posting could not be verified from the results. The LinkedIn page was extractable, but the available extracted text did not provide a company-size range, industry or locations. No specific office-opening news or funding evidence was established. The 26,000 and 27,000 employee figures differ; they may reflect different reporting dates or definitions.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://balfourbeatty.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4589
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/about-us/public-policy",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1023
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/our-people",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 971
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/Aphex/25f534b0-f079-429d-bc25-515bb69b664d?ashby_jid=ddcd6e6d-ded0-4e0b-b455-3e3123b57075",
+        "https://jobs.ashbyhq.com/Aphex/0a3e6e08-1e98-49c5-86e2-93a035ed8cf2?ashby_jid=08c03142-3981-4409-a636-325e3c3ed1f1",
+        "https://api.ashbyhq.com/posting-api/job-board/aphex",
+        "https://api.ashbyhq.com/posting-api/job-board/planera?includeCompensation=true",
+        "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6114560004"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ Balfour Beatty company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/balfour-beatty-plc",
+        "https://www.linkedin.com/company/balfour-beatty-investments",
+        "https://bo.linkedin.com/company/balfour-beatty-us",
+        "https://www.linkedin.com/company/balfour-beatty-us",
+        "https://uk.linkedin.com/company/balfour-beatty-kilpatrick"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/balfour-beatty-plc",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2720
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com careers jobs site engineer travel project locations Balfour Beatty",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+        "https://www.balfourbeatty.com/careers/job-search",
+        "https://www.balfourbeatty.com/what-we-do/projects",
+        "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+        "https://www.balfourbeatty.com/what-we-do/sectors/transportation/rail"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/job-search",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7159
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3676
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/graduate-site-engineer-norwich-2026-at-balfour-beatty-plc-4337342832",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty jobs site engineer travel project site job posting 2026",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/gb/jobs/apprentice-site-engineer-level-4-norwich-2026-balfour-beatty-norwich--theirstack-668909798",
+        "https://www.brightnetwork.co.uk/graduate-jobs/balfour-beatty/graduate-civil-engineer-ukcs-cambridge-2026-1",
+        "https://www.glassdoor.ca/Job/lowestoft-england-balfour-beatty-jobs-SRCH_IL.0,17_IC3319011_KO18,32.htm",
+        "https://jobs.dayforcehcm.com/en-US/balfourbeatty/CANDIDATEPORTALBUILDINGCIVILS/jobs/1387"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.dayforcehcm.com/en-US/balfourbeatty/CANDIDATEPORTALBUILDINGCIVILS/jobs/1387",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com/news Balfour Beatty office expansion hiring 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+        "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+        "https://www.balfourbeatty.com/news/success-for-balfour-beatty-joint-venture-at-the-association-for-project-management-awards",
+        "https://www.balfourbeatty.com/news/resolution-reached-between-balfour-beatty-communities-llc-and-the-us-department-of-justice",
+        "https://www.balfourbeatty.com/news/balfour-beatty-us-wins-buildingsmart-hong-kong-international-bim-award-2015"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty annual report 2025 employees countries operations legal entities 2024 official",
+      "status": "ok",
+      "urls": [
+        "https://www.moneycontroller.ch/aktuelle-news-schweizer-borse/balfour-beatty-plc/balfour-beatty-annual-report-and-accounts-2024-2830160",
+        "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+        "https://www.tipranks.com/news/company-announcements/balfour-beatty-releases-2024-annual-report-and-schedules-2025-agm",
+        "https://www.scribd.com/document/1068093533/Balfour-Beatty-Annual-Report-and-Accounts-2024",
+        "https://market.us/statistics/manufacturing-industry/balfour-beatty"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19608
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com \"locations\" Balfour Beatty UK US Hong Kong offices countries",
+      "status": "ok",
+      "urls": [
+        "https://balfourbeatty.com/contacts/office-locations",
+        "https://www.balfourbeatty.com/media/0maaekmq/balfour-beatty-annual-report-and-accounts-2021.pdf",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-delivers-upscale-interiors-for-leading-law-firms-in-the-carolinas-us",
+        "https://balfourbeatty.com/contacts/office-locations/north-america",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-selected-to-build-new-jacumba-fire-station-in-san-diego-us"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com/contacts/office-locations",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 988
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com/contacts/office-locations/north-america",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1226
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty 2025 results growth order book hiring expansion official press release",
+      "status": "ok",
+      "urls": [
+        "https://theconstructiondata.com/balfour-beatty-releases-2025-half-year",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+        "https://balfourbeatty.com/media/h5kfn0a5/2025-full-year-results-announcement.pdf",
+        "https://www.constructionowners.com/news/balfour-beatty-reports-growth-despite-u-s-challenges",
+        "https://ng.investing.com/news/stock-market-news/balfour-beatty-sees-order-book-climb-20-on-uk-energy-surge-2238128"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6661
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty official business model construction infrastructure investments finance develop build maintain operate annual report 2025 countries subsidiaries",
+      "status": "ok",
+      "urls": [
+        "https://www.marketscreener.com/news/balfour-beatty-2025-annual-report-and-accounts-ce7e51dcdf8cf126",
+        "https://www.annualreports.com/HostedData/AnnualReports/PDF/LSE_BBY_2025.pdf",
+        "https://www.balfourbeatty.com/media/0immhyhv/balfour-beatty-plc-annual-report-and-accounts-2025.pdf",
+        "https://www.tamtam.ai/c/balfour-beatty-plc/account-plan",
+        "https://ar25.balfourbeatty.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ar25.balfourbeatty.com",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+        "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/news/balfour-beatty-communities-tops-50-000-owned-and-managed-residential-units?parentId=1247&year=all",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3241
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/news/balfour-beatty-reaches-key-milestone-on-a21-project?parentId=1212",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1730
+    }
+  ]
+}

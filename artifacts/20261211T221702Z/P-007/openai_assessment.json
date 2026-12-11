@@ -1,0 +1,115 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.3",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T211559Z",
+  "evidence_bundle_sha256": "e15d8f7f81b054e45d6c1d358f1f322302ab14a317a1b14d681dea0b2ca41e46",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current annual travel spend or booking-volume evidence; entered GBV $48,000 is not contradicted by direct spend evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Conference attendance/participation indicates occasional travel, not a frequent-travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current roles alone do not meet the stated growth-hiring threshold; the evidence supports current hiring but not necessarily expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "London address/headquarters are evidenced, but number of entities, countries of operation, and operational complexity are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E21",
+        "E29",
+        "E30",
+        "E45",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence identifies the company and provides some dated hiring and occasional travel signals, but lacks direct current travel spend and adequately scoped support-complexity evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Some hiring and conference travel signals suggest possible needs beyond the baseline, but they do not establish a different tier or follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 79 LinkedIn employee count differs from the lead estimate of 155, but rubric treats a company-page member count as a correction, not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15360,
+    "output_tokens": 383,
+    "latency_ms": 3076,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

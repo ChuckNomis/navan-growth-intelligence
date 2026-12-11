@@ -1,0 +1,123 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.3",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261211T112017Z",
+  "evidence_bundle_sha256": "e73d23c8cea4b373b86f2801f761054bfecfb7eb410ba3a77163e1e5d23d4d8d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV of $460,000 falls within the 100k_to_under_500k band. No direct evidence of travel spend or booking volume exists in the bundle to contradict or confirm this band. Headcount (117) and business model (cloud infrastructure SaaS) are proxies only and cannot change the band per constraints."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The business model is cloud infrastructure delivery (SaaS/PaaS: Hyperstack, Secure Private Cloud, InfraHub Compute per E2, E3, E4). No job postings, field operations, or client on-site delivery requirements are evident. However, the bundle explicitly lists 'travel' in missing_fields. Without direct evidence of travel requirements or absence thereof, travel intensity cannot be defensibly assigned."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E30",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E32 states 'significant hiring plans for 2026' across multiple functions. E30 reports opening a new London headquarters. E33-E36 document recent C-level appointments (CFO, CRO, Head of Risk & Compliance, Head of Partnerships). These are current signals of expansion, but the scale and timeline are not precisely quantified. No independent corroboration of hiring volume or market expansion exists."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E15",
+        "E23",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E15 and E23 show offices in London, Marbella, India, and Portugal. E11-E14 document data center deployments in US, Canada, Norway, and Sweden (6 locations across 4+ countries). E20 shows SOC 2 Type 2 compliance. This indicates multi-country operations and some regulatory requirements, but no evidence of multiple legal entities or highly complex regulated environments. Medium complexity is supported."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E15",
+        "E22",
+        "E23",
+        "E38",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle is marked 'partial' research completeness with 'travel' listed in missing_fields. Direct evidence of travel spend, booking volume, or travel intensity is absent. Identity and footprint are well-established; business model and growth signals are present but travel behavior is not."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E32",
+        "E30",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV ($460k, 100k_to_under_500k band) is not contradicted by available evidence. However, E32, E30, and E33-E36 show recent expansion signals (new HQ, hiring plans, C-level appointments). These suggest the company may be growing faster than the current GBV reflects, but the growth evidence is recent and not yet quantified in terms of spend impact. This creates possible (not likely) misalignment risk."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered employee count (280) differs from the LinkedIn official count (117 in E40). Per constraints, an official company page member count is a correction, not a contradiction. The verified count is 117."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12970,
+    "output_tokens": 1861,
+    "latency_ms": 13602,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

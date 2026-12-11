@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E19: value 988-988 GBP is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E33: value 29-99 GBP is not written in the excerpt; dropped",
+    "E34: value 12-36 months is not written in the excerpt; dropped",
+    "E37: value 3-5 days is not written in the excerpt; dropped",
+    "E52: value 0-30 % is not written in the excerpt; dropped",
+    "E58: value 30-40 card transactions is not written in the excerpt; dropped",
+    "E65: value 1-1 GBP is not written in the excerpt; dropped",
+    "E67: value 1-1 countries is not written in the excerpt; dropped",
+    "E74: value 1-1 countries is not written in the excerpt; dropped",
+    "S1: the home page does not name Retail Merchant Services"
+  ],
+  "possible_conflicts": [
+    "S9: The page says it typically saves small businesses up to 30% on processing fees, but separately says it aims to make all customers a saving of 30%; these are differently qualified claims.",
+    "S12: The retrieved job posting is for National Retail Solutions/IDT and describes NRSPlus, while the supplied official-site text describes Retail Merchant Services; the document appears to concern a different business, so all observation scopes are unknown.",
+    "S13: The job page is on jobs.lever.co/idt and references IDT, while the supplied company is Retail Merchant Services; the document does not establish that the role belongs to Retail Merchant Services."
+  ],
+  "missing_information": [
+    "S4: The document describes a product provided by Liberis Ltd, not clearly a product of Retail Merchant Services; company-level facts for Retail Merchant Services are not established.",
+    "S7: The supplied document is not on the supplied company domain, and the official-site text does not establish whether the described business is the same entity; scope is therefore unknown.",
+    "S7: No employee headcount, hiring, staff business travel, spend, annual travel booking value, funding, or official filing information is stated.",
+    "S8: The incorporation date, accounts dates, confirmation statement dates, and previous-name end date are redacted as [phone].",
+    "S10: The document does not state Retail Merchant Services' headcount, hiring, offices, funding, staff business travel, spend, or annual travel booking value.",
+    "S11: No employee headcount, hiring, office footprint, funding, annual travel booking value, or travel activity is stated.",
+    "S13: The document does not state the role's location or whether it is open or closed; no location-specific footprint can be extracted.",
+    "S14: The document describes National Retail Solutions/NRSPlus, not Retail Merchant Services at retailmerchantservices.co.uk; the relationship to the supplied company is not established."
+  ]
+}

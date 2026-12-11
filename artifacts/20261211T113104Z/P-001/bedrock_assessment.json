@@ -1,0 +1,125 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.3",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261211T113303Z",
+  "evidence_bundle_sha256": "85654f6c01346fcc2fa1dc0ba9fe294ce221dfb5fcae3454023e793e06a3f8c9",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV is $28,000 (under_100k band). No direct, scoped, current evidence of travel spend or booking volume is provided in the bundle. The missing_fields array explicitly lists 'travel' as absent. Headcount (40+ employees), funding ($26M), revenue growth (900%), and customer base (20+ customers) are proxies only and cannot change the band per constraints. Without direct travel spend evidence, the band cannot be changed from the entered value, but the assessment is unknown because no direct evidence supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel intensity exists in the bundle. The company is a software/AI platform provider (not field operations or client-facing delivery requiring travel). The business model involves deploying AI agents remotely for customer operations. E19 mentions London office with team gathering 'once or twice a week' but this is internal office presence, not business travel. E20 mentions generous holiday policy but this is not a travel intensity signal. No job postings state travel requirements. Without direct evidence of frequent travel or travel-dependent operations, and given the remote-first platform model, the assessment cannot be made defensibly from the evidence provided."
+      ]
+    },
+    "growth": {
+      "label": "rapidly_growing",
+      "evidence_ids": [
+        "E10",
+        "E11",
+        "E29",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E10: over 40 employees (current, direct_primary). E11: Series A funding in 2025 (direct_primary). E29: 900% revenue growth over the last year (direct_primary, dated). E59: $26M Series A (2026, direct_primary). Multiple independent, current sources show fast expansion: headcount growth, Series A funding, and 900% revenue growth. This meets the 'rapidly_growing' threshold of two or more independent, current sources showing fast expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E3",
+        "E19",
+        "E43",
+        "E44",
+        "E56",
+        "E57",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E3: operates in regulated finance sectors (banking, payments, crypto, lending, insurance). E19: London-based, UK hiring. E43: founded by team that built Monzo's data org under FCA regulation. E44: SOC 2 Type II, GDPR, DPAs, 20+ FS guardrails covering FCA Consumer Duty, Reg F, EU AI Act. E56: headquartered London with New York office. E57: London and New York offices. E60: 20+ active customers across multiple regulated sectors. Multiple countries (UK, US), regulated environment (FCA, EU AI Act), and complex compliance requirements indicate high support complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "sufficient",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E10",
+        "E11",
+        "E12",
+        "E26",
+        "E29",
+        "E56",
+        "E57",
+        "E59",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Direct, current, scoped evidence exists for business model (AI agents for financial services), headcount (40+ employees), funding ($26M Series A), growth (900% revenue growth), customer base (20+ active customers), and geographic footprint (London HQ, New York office). The bundle includes direct primary sources from company website and blog. The entered GBV of $28,000 is not directly contradicted by any evidence, though no direct travel spend evidence exists (noted in missing_fields)."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "likely",
+      "evidence_ids": [
+        "E10",
+        "E26",
+        "E29",
+        "E56",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV is $28,000 (under_100k band). Evidence shows: 40+ employees (E10), $26M Series A funding (E26), 900% revenue growth (E29), 20+ active customers in production (E60), and operations in London and New York (E56). A company with $26M in funding, 40+ employees, 900% revenue growth, and 20+ production customers is highly unlikely to have annual travel spend of only $28,000. This represents a material misalignment between the entered GBV and the company's scale and growth trajectory. The baseline tier does not match the company's likely travel spend and support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "material",
+      "evidence_ids": [
+        "E10",
+        "E25"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E10 (direct_primary, company website) states over 40 employees. E25 (indirect_proxy, LinkedIn) states 0 employees listed. Both current and scoped to entity. The entered estimate is 21 employees. E10 is the official company statement and supersedes the LinkedIn page count. However, the discrepancy between 40+ and the entered 21 is notable but explained by E10 being more recent or representing growth since the estimate was made."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 43598,
+    "output_tokens": 1530,
+    "latency_ms": 12539,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

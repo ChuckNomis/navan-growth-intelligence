@@ -1,0 +1,312 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## FintechOS \u2014 fintechos.com\n\n- **Identity and business:** The supplied domain is FintechOS\u2019s official site. The company describes a software platform for financial product operations, serving banks, insurers and other financial-services organizations. Its model is enterprise B2B software, with products intended to work alongside customers\u2019 existing core systems. The official site reports 60+ financial-institution customers and end customers across North America, EMEA and APAC.\n- **Size and locations:** The extracted LinkedIn company page identifies FintechOS, but did not provide usable company-size or location details in the extracted text. FintechOS\u2019s own \u201cLife at FintechOS\u201d page says it has **over 350 employees** and names offices in London, New York, Amsterdam and Bucharest. This is a company-reported figure, not a LinkedIn size range.\n- **Travel and client work:** An official Senior Presales Consultant posting describes working directly with prospects across the UK and Europe and shaping technical solutions for deals. That supports customer-facing work, but the extracted posting does not establish how often employees travel or require on-site visits. The careers page was already extracted; no additional official job-board posting with explicit travel requirements was verified.\n- **Growth and funding:** An official October 2025 announcement reports 50% ARR growth and expansion across banking and insurance. An official September 2026 announcement reports $28 million in combined equity and debt financing, 130% US growth, and a 2026 turn to profitability. These are company-reported claims.\n- **Onboarding and support complexity:** The company serves international financial institutions and says its customers\u2019 end users are live across North America, EMEA and APAC. That suggests cross-region delivery and support needs, but the sources reviewed do not establish the number of countries served, legal entities, or support jurisdictions.\n\n**Gaps and caveats:** The LinkedIn page extraction did not yield a company-size range. I could not verify current open roles and their countries from an extracted official job board, nor confirm legal-entity counts or explicit travel frequency. The official 2026 funding announcement is later than the current date supplied to this session (December 2026?); its stated date is September 2026, so it is within the supplied date, but the reported growth and funding remain company claims. No identity conflict was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/fin/46d733e1-d8e8-4b28-b5f0-f8cde1dcbcc1",
+        "https://jobs.ashbyhq.com/fin",
+        "https://jobs.ashbyhq.com/fin/96f6d3d4-27ca-4220-a7f9-90e0721f7cdc",
+        "https://job-boards.greenhouse.io/shiphawk/jobs/8435765",
+        "https://jobs.ashbyhq.com/fikajobs"
+      ],
+      "published_dates": [
+        "Wed, 03 Dec 2025 00:00:00 GMT",
+        "Tue, 18 Nov 2025 00:00:00 GMT",
+        null,
+        "Tue, 01 Dec 2026 13:00:00 GMT",
+        "Tue, 18 Aug 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company FintechOS company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/fintechos",
+        "https://nl.linkedin.com/company/fintechos",
+        "https://fr.linkedin.com/company/fintechos",
+        "https://www.linkedin.com/company/fintech-net",
+        "https://www.linkedin.com/company/opencoreos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Sep 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs careers open roles locations travel client site",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/company/fintechos/jobs",
+        "https://scoutify.com/companies/fintechos",
+        "https://bebee.com/gb/companies/fintechos",
+        "https://talents.studysmarter.co.uk/companies/fintechos/england/senior-solution-sales-consultant-27448162",
+        "https://jobs.bekventures.com/jobs/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.lever.co/fintechos OR site:boards.greenhouse.io/fintechos OR site:jobs.ashbyhq.com/fintechos FintechOS jobs",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official job Senior Presales Consultant travel location job posting",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/job/senior-presales-consultant/10332977",
+        "https://fintechos.com?p=283",
+        "https://placed-app.com/jobs/job/senior-presales-consultant-london-54722847",
+        "https://builtin.com/company/fintechos/jobs",
+        "https://www.adzuna.co.uk/jobs/details/5672936418"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com?p=283",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13987
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS office expansion funding hiring 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-301271723.html",
+        "https://fintechmagazine.com/sustainability/fintechos-raises-usdollar60m-series-b-funding-round",
+        "https://www.zawya.com/en/press-release/fintechos-raises-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-653234",
+        "https://fintechos.com/about-us",
+        "https://thefinrate.com/fintechos-raises-28m-to-accelerate-usexpansion-and-ai-native-financial-platform"
+      ],
+      "published_dates": [
+        "Tue, 20 Apr 2021 08:00:00 GMT",
+        "Tue, 20 Apr 2021 09:25:24 GMT",
+        "Tue, 20 Apr 2021 08:43:13 GMT",
+        "Wed, 25 Mar 2026 09:12:44 GMT",
+        "Tue, 22 Sep 2026 09:20:30 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com \"28M\" financing FintechOS 2025",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/in-the-news/fintechos-secures-28m-in-combined-equity-and-debt-financing",
+        "https://fintechos.com/in-the-news/fintechos-accelerates-global-momentum-with-50-arr-growth-and-rapid-expansion-across-banking-and-insurance",
+        "https://fintechos.com/press-release/fintechos-and-hcltech-announce-strategic-partnership-to-accelerate-digital-transformation-in-financial-services",
+        "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment",
+        "https://fintechos.com/press-release/fintechos-raises-eur-11m-post-seed-investment"
+      ],
+      "published_dates": [
+        "Mon, 21 Sep 2026 13:31:33 GMT",
+        "Tue, 21 Oct 2025 12:12:34 GMT",
+        "Thu, 02 Oct 2025 12:24:51 GMT",
+        "Sat, 06 Apr 2019 12:33:00 GMT",
+        "Sat, 06 Apr 2019 12:33:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/fintechos-secures-28m-in-combined-equity-and-debt-financing",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6168
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/fintechos-accelerates-global-momentum-with-50-arr-growth-and-rapid-expansion-across-banking-and-insurance",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4501
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com FintechOS offices locations Bucharest London New York Dubai Singapore legal entities countries",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/privacy-policy",
+        "https://inside.fintechos.com/life-at-fintechos",
+        "https://fintechos.com/about-us",
+        "https://fintechos.com/in-the-news/fintechos-secures-28m-in-combined-equity-and-debt-financing",
+        "https://inside.fintechos.com/category/blog"
+      ],
+      "published_dates": [
+        "Wed, 01 Apr 2026 12:11:37 GMT",
+        "Thu, 21 Jan 2021 14:24:58 GMT",
+        "Wed, 25 Mar 2026 09:12:44 GMT",
+        "Mon, 21 Sep 2026 13:31:33 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://inside.fintechos.com/life-at-fintechos",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3240
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official careers jobs open roles 2026 London Bucharest New York",
+      "status": "ok",
+      "urls": [
+        "https://startup.jobs/company/fintech-os-srl",
+        "https://scoutify.com/companies/fintechos",
+        "https://www.jobsinforex.com/company/11006/fintechos",
+        "https://www.fintechcareers.com/job/23893/senior-financial-planning-analyst-bucharest",
+        "https://www.fintechcareers.com/job/21752/account-director-bucharest-2"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 28 Jan 2026 13:57:13 GMT",
+        "Mon, 22 Dec 2025 15:57:14 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://startup.jobs/company/fintech-os-srl",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/press-release/fintechos-and-hcltech-announce-strategic-partnership-to-accelerate-digital-transformation-in-financial-services",
+        "https://fintechos.com/press-release/fintechos-raises-eur-11m-post-seed-investment",
+        "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment",
+        "https://fintechos.com/privacy-policy",
+        "https://inside.fintechos.com/category/blog"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-and-hcltech-announce-strategic-partnership-to-accelerate-digital-transformation-in-financial-services",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2696
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-raises-eur-11m-post-seed-investment",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4048
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4048
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/privacy-policy",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13047
+    },
+    {
+      "tool": "extract",
+      "url": "https://inside.fintechos.com/category/blog",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 426
+    }
+  ]
+}

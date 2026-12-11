@@ -1,0 +1,33 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "warnings": [
+    "E1: value 140-140 USD is not written in the excerpt; dropped",
+    "E5: value 28-28 billion parameters is not written in the excerpt; dropped",
+    "E11: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "E19: value 1-1 offices is not written in the excerpt; dropped",
+    "E20: value 140-140 USD is not written in the excerpt; dropped",
+    "E21: value 60-60 USD is not written in the excerpt; dropped",
+    "E28: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E29: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E30: value 2-2 offices is not written in the excerpt; dropped",
+    "E34: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 140000-230000 USD is not written in the excerpt; dropped",
+    "E36: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E37: value 2-2 offices is not written in the excerpt; dropped",
+    "E41: value 2-2 offices is not written in the excerpt; dropped",
+    "E42: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E44: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E49: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E50: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E51: value 2-2 offices is not written in the excerpt; dropped",
+    "E56: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E57: value 2-2 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The page lists multiple funding-related headlines, including $140 million, $60 million, and $20 million; the document does not clarify whether these are separate rounds or cumulative amounts.",
+    "S6: The supplied official-site text says BaseData contains over 100 billion novel genes, while this job document says over 10B genes. These are differing gene-count claims; the excerpts do not establish whether they refer to the same measure or dataset.",
+    "S8: The supplied official-site text says the dataset contains over 100 billion novel genes, while the job document says BaseData has over 10B genes. These may refer to different dataset descriptions or scopes; the excerpts do not resolve the difference."
+  ]
+}

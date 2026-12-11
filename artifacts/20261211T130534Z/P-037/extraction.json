@@ -1,0 +1,16 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "warnings": [
+    "E62: value 2-2 innovation centers is not written in the excerpt; dropped",
+    "E63: value 9-9 countries is not written in the excerpt; dropped",
+    "E69: value 2-2 innovation centers is not written in the excerpt; dropped",
+    "E70: value 9-9 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S9: The supplied official-site text describes Creiform Ltd as located in Rotherham, South Yorkshire; the retrieved listing says it is based near Rotherham and gives a Manvers, Wath upon Dearne address. These descriptions are broadly consistent, but the retrieved document is not on the supplied domain, so the entity scope is unknown.",
+    "S10: The supplied official-site text identifies Creiform Ltd as a design and manufacturing business in Rotherham, South Yorkshire; the retrieved document describes Creaform, a portable 3D measurement and engineering-services company headquartered in L\u00e9vis, Qu\u00e9bec. These appear to be different businesses, so the document's claims should not be attributed to Creiform Ltd.",
+    "S11: The supplied domain's official-site text identifies Creiform Ltd as a Rotherham-based design and manufacturing business, whereas the retrieved document describes Creaform, a portable 3D measurement and engineering-services company headquartered in L\u00e9vis. The document's observations are therefore scoped unknown.",
+    "S13: The supplied document is an Apify listing for a Data Lantern job-scraping tool, while the official_site text describes Creiform Ltd as a design and manufacturing business; the document does not establish facts about Creiform Ltd."
+  ]
+}

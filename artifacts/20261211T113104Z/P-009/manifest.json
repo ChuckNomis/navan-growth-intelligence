@@ -1,0 +1,71 @@
+{
+  "run_id": "20261211T113104Z",
+  "scenario_id": "P-009",
+  "created_at": "2026-12-11T11:35:57Z",
+  "code_commit": "ecff803-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "live",
+  "input_sha256": "de0b9fb3d5d71f33f1efb9682a964fc44af4cd885e77a6ea900d6dff4d7bd06b",
+  "evidence_bundle_sha256": "a99834f4ebc8b63e80456088c6df62904ae1338ee63531fe9305cc28de0dd4c2",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.4",
+    "source_quality": "1.3",
+    "rubric.contradictions": "1.3",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.0",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.bedrock": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0",
+    "prompt.research": "1.3",
+    "prompt.evidence_extraction": "1.1",
+    "model.research": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.extraction": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "config": {
+    "submitted_at": "2026-12-11T11:31:04+00:00",
+    "time_basis": "simulated: run time",
+    "region": "us-east-1",
+    "entity_match": "confirmed",
+    "from_run": null
+  },
+  "stage_status": {
+    "research": "ok",
+    "extraction": "ok",
+    "classify_bedrock": "failed",
+    "classify_jev": "ok",
+    "route": "degraded"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "research": {
+      "input_tokens": 28120,
+      "output_tokens": 1766,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "extraction": {
+      "input_tokens": 90750,
+      "output_tokens": 20462,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "classify_bedrock": {
+      "input_tokens": 39363,
+      "output_tokens": 532,
+      "latency_ms": 5647,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 17068,
+      "output_tokens": 325,
+      "latency_ms": 663,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 160464
+}

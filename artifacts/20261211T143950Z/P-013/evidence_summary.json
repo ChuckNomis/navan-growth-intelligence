@@ -1,0 +1,1095 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "business_model",
+    "found": "Shellworks develops and supplies VIVOMER biomaterial and packaging to brands as an alternative to plastic.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "VIVOMER is made through natural fermentation using plant waste.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "The company reports having shipped over 8 million parts.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company reports replacing more than 8 million products.",
+    "value": "8000000 products",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company reports diverting 240 tonnes of plastic.",
+    "value": "240 tonnes",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "footprint",
+    "found": "The company says its manufacturing sites are in the UK, EU, and US.",
+    "value": null,
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "VIVOMER is described as stable on retail shelves for more than 3 years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company reports stability tests with over 400 formulations.",
+    "value": "400 formulations",
+    "source_url": "https://shellworks.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "The document identifies Shellworks as a design-led material innovation company creating sustainable packaging and consumer goods made from VIVOMER.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "Shellworks creates packaging and consumer goods made from VIVOMER.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "headcount",
+    "found": "The document reports 50 employees.",
+    "value": "50 employees",
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 50 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The document lists London, United Kingdom as headquarters.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "growth",
+    "found": "The document says Shellworks launched its VIVOMER cutting board, available on its website.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The document describes VIVOMER as fully home compostable.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "other",
+    "found": "The document states VIVOMER is microplastic, BPA and PFAS free.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/shellworks",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "hiring",
+    "found": "The Shellworks jobs page lists seven job openings.",
+    "value": "7 jobs",
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "The listed Shellworks job openings are located in London.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "hiring",
+    "found": "A Process Engineer role is listed as onsite.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "hiring",
+    "found": "Operations - New Product Launches is listed as hybrid.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "Technical Commercial Manager is listed under Sales and as hybrid.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "travel",
+    "found": "The role requires the employee to work onsite 70% and travel globally to manufacturers 30%, including China.",
+    "value": "30 percent",
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: high",
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "spend",
+    "found": "The role offers a salary of \u00a350-62K, based on experience.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "funding",
+    "found": "Shellworks states it closed a $15m Series A in 2026.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "The role involves taking Vivomer from the lab to millions of parts on supermarket shelves.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "business_model",
+    "found": "Shellworks creates high-performance plastic-free materials for everyday products.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "business_model",
+    "found": "Vivomer is grown by bacteria using fermentation and is described as stable in use and degradable in every environment.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "Vivomer is described as already being in market with named brands and sold through named retailers.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "The role is based in London, N4.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "other",
+    "found": "The role offers 28 days holiday plus statutory holidays.",
+    "value": "28 days",
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781671-senior-npi-engineer-injection-moulding",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "travel",
+    "found": "The NPI Engineer role requires regular travel to manufacturers and moulders/toolmakers in the UK, Europe, and China; this is a job travel requirement for staff.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781704-npi-engineer-injection-moulding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "travel",
+    "found": "The role is described as onsite with regular travel to manufacturers.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781704-npi-engineer-injection-moulding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "spend",
+    "found": "The advertised salary range is \u00a340,000\u2013\u00a350,000 plus equity, based on experience; this is compensation, not a travel budget or T&E figure.",
+    "value": null,
+    "source_url": "https://shellworks.teamtailor.com/jobs/8781704-npi-engineer-injection-moulding",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "Shellworks is described as a biotech startup creating compostable packaging.",
+    "value": null,
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "funding",
+    "found": "Shellworks raised $6.2 million in seed funding.",
+    "value": "6.2 USD",
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "funding",
+    "found": "Shellworks raised $6.2 million in seed funding led by LocalGlobe.",
+    "value": "6.2 USD",
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "Shellworks planned to double its team, including hiring for operational, science and product teams.",
+    "value": null,
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "Shellworks makes compostable packaging from bacterially-derived components using a fermentation process.",
+    "value": null,
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "Shellworks is described as London-based.",
+    "value": null,
+    "source_url": "https://www.phoenixcourt.vc/news/shellworks-raises-62-million-dollars-to-reimagine-cosmetics-packaging",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "identity",
+    "found": "Shellworks is the company behind VIVOMER.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "footprint",
+    "found": "Material production is based in the UK; product manufacturing sites are located in the UK, mainland Europe, and the US.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "growth",
+    "found": "The company has shipped over 8 million parts globally.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "business_model",
+    "found": "Shellworks works with brand partners across personal care, supplements, household goods, and beauty.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "VIVOMER is made from proprietary formulations of PHA.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "VIVOMER is produced through microbial fermentation of plant-based feedstocks.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "VIVOMER is FDA-certified and meets EU 10/2011 food-contact standards.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "other",
+    "found": "VIVOMER is stable from -20\u00b0C to 120\u00b0C.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "other",
+    "found": "Catalogue minimum order quantities are generally 10,000\u201325,000 units.",
+    "value": "10000-25000 units",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "other",
+    "found": "Custom projects start at 150,000\u2013200,000 units annually.",
+    "value": "150000-200000 units",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai gbv_band: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "Lead time for existing formats is 12 weeks from purchase order.",
+    "value": "12 weeks",
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "other",
+    "found": "At current volumes, VIVOMER costs roughly 1.5\u20132 times conventional plastic.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "other",
+    "found": "At approximately 5 million units annually, VIVOMER is already cost-competitive with glass, aluminium, and chemically recycled plastics.",
+    "value": null,
+    "source_url": "https://shellworks.com/faq",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "identity",
+    "found": "Shellworks describes its VIVOMER material as a polymer/material alternative designed to perform like plastic and avoid creating waste.",
+    "value": null,
+    "source_url": "https://shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "headcount",
+    "found": "The team page lists 34 distinct team members, including two co-founders.",
+    "value": null,
+    "source_url": "https://shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "growth",
+    "found": "Shellworks states it has produced over eight million parts.",
+    "value": null,
+    "source_url": "https://shellworks.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "business_model",
+    "found": "Shellworks offers VIVOMER packaging products including tubs, bottles, supplement bottles, droppers, and closures.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "business_model",
+    "found": "The catalogue lists a minimum order quantity of 25,000 for tubs.",
+    "value": "25000 units",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "business_model",
+    "found": "The catalogue lists a minimum order quantity of 25,000 for bottles.",
+    "value": "25000 units",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "business_model",
+    "found": "The catalogue lists a minimum order quantity of 25,000 for supplement bottles.",
+    "value": "25000 units",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "business_model",
+    "found": "The catalogue lists a minimum order quantity of 25,000 for dropper assemblies.",
+    "value": "25000 units",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "footprint",
+    "found": "The catalogue states that tubs are manufactured in the UK, EU, and US.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "footprint",
+    "found": "The catalogue states that bottles are manufactured in the UK, EU, and US.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "footprint",
+    "found": "The catalogue states that supplement bottles are manufactured in the UK, EU, and US.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "footprint",
+    "found": "The catalogue states that dropper assemblies are manufactured in the UK, EU, and US.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "The catalogue states that the VIVOMER tub returns to the earth in less than a year.",
+    "value": null,
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "other",
+    "found": "The catalogue states that the tubs have shelf stability of 3+ years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "The catalogue states that the bottles have shelf stability of 3+ years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "other",
+    "found": "The catalogue states that supplement bottles have shelf stability of 3+ years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "other",
+    "found": "The catalogue states that dropper assemblies have shelf stability of 3+ years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "other",
+    "found": "The catalogue states that closures have shelf stability of 3+ years.",
+    "value": "3 years",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "other",
+    "found": "The catalogue states that the VIVOMER dropper won the Pentaward Sustainable Design 2025.",
+    "value": "2025 year",
+    "source_url": "https://shellworks.com/catalogue",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "funding",
+    "found": "Shellworks raised a $15 million Series A financing.",
+    "value": "15 USD",
+    "source_url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "funding",
+    "found": "The Series A round was led by Alter Equity, with participation from NFDG, JamJar Investments, and existing investors.",
+    "value": null,
+    "source_url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "business_model",
+    "found": "Shellworks is described as pioneering compostable alternatives to plastic packaging.",
+    "value": null,
+    "source_url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "business_model",
+    "found": "Vivomer is described as a 100% compostable material that enables brands to move beyond plastic.",
+    "value": null,
+    "source_url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "support",
+    "found": "The funding will support Shellworks\u2019 continued growth and infrastructure development to bring Vivomer to mass market scale.",
+    "value": null,
+    "source_url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/03/announcements-technology-goodwin-advises-shellworks",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "other",
+    "found": "The document describes an Apify actor that reads public job boards for Greenhouse, Lever, and Ashby and returns job listings; it is not evidence about Shellworks.",
+    "value": null,
+    "source_url": "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "other",
+    "found": "The actor can be configured with career page URLs or board tokens and a maximum number of jobs per company.",
+    "value": null,
+    "source_url": "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

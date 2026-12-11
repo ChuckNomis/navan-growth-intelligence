@@ -1,0 +1,775 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "IMU Biosciences describes its work as reading the immune system in high definition to help predict what it will do next.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "IMU Biosciences works with clinical research groups, pharma, biotech, and diagnostics companies.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company develops three programmes applying HD Immunology to transplantation and immuno-oncology.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company reports resolving up to 2,500 immune cell subsets from a blood sample.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company reports measuring more than 100 million data points from 2 ml of blood.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "IMU Biosciences is one of the partners in MANIFEST, a UK consortium studying responses and side effects to cancer immunotherapy.",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "identity",
+    "found": "IMU Biosciences is an immunology-focused company developing a platform for immune-system analysis and insights.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s platform analyzes the immune system at high resolution and scale, measuring datapoints from blood samples and supporting disease diagnosis, monitoring, and treatment approaches.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "business_model",
+    "found": "The platform is described as enabling precision approaches for diagnosing, monitoring, and treating disease.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "hiring",
+    "found": "Open role: Scientist II - Molecular Biology; work arrangement: On-site; employment type: Full-time.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "hiring",
+    "found": "Open role: Corporate Counsel; work arrangement: Hybrid; employment type: Full-time.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The document identifies IMU Biosciences as the company associated with the HD Immunology work and UK Biobank partnership.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "growth",
+    "found": "IMU Biosciences began profiling an initial cohort of 80,000 UK Biobank participants, comprising 40,000 fresh samples and 40,000 cryopreserved samples.",
+    "value": "80000 participants",
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "growth",
+    "found": "The longer-term goal is to extend profiling across all 500,000 UK Biobank participants.",
+    "value": "500000 participants",
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "funding",
+    "found": "The first 10,000 UK Biobank samples are funded through a UK Sovereign AI grant.",
+    "value": "10000 samples",
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "HD Immunology can resolve up to 2,500 immune cell subsets per patient from a single 2 ml blood sample.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "other",
+    "found": "HD Immunology generates more than 100 million data points per patient from a single 2 ml blood sample.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "other",
+    "found": "The company profiled 1,015 healthy volunteers in earlier work.",
+    "value": "1015 volunteers",
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The document lists an IMU Biosciences address in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "identity",
+    "found": "The document states that IMU and IMU logo are trademarks of Melio Healthcare Limited.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "official_filing",
+    "found": "The document gives Melio Healthcare Ltd.'s company registration number as 11881827.",
+    "value": "11881827 company registration number",
+    "source_url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "Open role: Scientist II - Molecular Biology Research & Development, located in London; full-time, on-site.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "Open role: Corporate Counsel, located in London; full-time, hybrid.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "An open role is listed in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "spend",
+    "found": "The Scientist II - Molecular Biology Research & Development role lists compensation of \u00a347K\u2013\u00a354K and an annual bonus of up to 15%.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as IMU Biosciences, a biotechnology research company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "headcount",
+    "found": "The document reports 79 employees.",
+    "value": "79 employees",
+    "source_url": "https://www.linkedin.com/company/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "review: count 79 < 150 gives Tier 3 below Tier 2 (R11; never a downgrade at the initial decision) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "travel",
+    "found": "A company post says its Chief Scientific Officer is attending the AACR Immuno-Oncology Conference in Los Angeles, California, 18\u201321 February.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "travel",
+    "found": "A company post says IMU Biosciences is heading to the Precision Medicine World Conference in Santa Clara, California, 4\u20136 March 2026.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/imubiosciences",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "funding",
+    "found": "IMU Biosciences announced an oversubscribed financing round bringing its Series A to over $53 million.",
+    "value": "53 USD",
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "funding",
+    "found": "IMU Biosciences states that it has raised $60 million to date.",
+    "value": "60 USD",
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "growth",
+    "found": "IMU Biosciences says its immune dataset includes samples from over 25,000 people.",
+    "value": "25000 people",
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "IMU Biosciences says a blood sample can be used to measure over 100 million immune data points.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "footprint",
+    "found": "The announcement identifies London, UK as the location of the news dateline.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "business_model",
+    "found": "IMU Biosciences describes itself as a biotechnology company decoding the immune system to change how disease is understood, diagnosed and treated.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "funding",
+    "found": "The MANIFEST consortium was awarded \u00a39 million in funding from the UK government\u2019s Medical Research Council and Office for Life Sciences.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "funding",
+    "found": "The MANIFEST consortium received an additional \u00a312.9 million in matched funds from industry partners.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "growth",
+    "found": "The MANIFEST project is described as a four-year project.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "IMU Biosciences will analyse thousands of blood samples from patients undergoing immunotherapy.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "other",
+    "found": "IMU Biosciences' platform can identify and analyse over 2,000 immune cell subsets.",
+    "value": "2000 immune cell subsets",
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "other",
+    "found": "The research will involve 6,000 patients across the UK.",
+    "value": "6000 patients",
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "other",
+    "found": "The MANIFEST consortium includes 15 academic institutions.",
+    "value": "15 academic institutions",
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "The MANIFEST consortium includes six NHS Trusts.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "The MANIFEST consortium includes 11 industry collaborators, including IMU Biosciences.",
+    "value": "11 industry collaborators",
+    "source_url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "Dr. John Baker was appointed Chief Executive Officer of IMU Biosciences.",
+    "value": null,
+    "source_url": "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "identity",
+    "found": "Dr. Jason Brown joined IMU Biosciences as Chief Business Officer.",
+    "value": null,
+    "source_url": "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "identity",
+    "found": "Dr. Adam Laing assumed the roles of President and Chief Scientific Officer.",
+    "value": null,
+    "source_url": "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "growth",
+    "found": "IMU Biosciences describes its growth phase as the next phase of the Company's growth.",
+    "value": null,
+    "source_url": "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "identity",
+    "found": "The supplied domain identifies IMU Biosciences as the trade name of MELIO HEALTHCARE LTD.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/terms",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "identity",
+    "found": "MELIO HEALTHCARE LTD. is identified as the company responsible for the website.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/terms",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "official_filing",
+    "found": "The company registration number stated for MELIO HEALTHCARE LTD. is 11881827.",
+    "value": "11881827 registration number",
+    "source_url": "https://imubiosciences.com/terms",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "The registered office is in London, England.",
+    "value": null,
+    "source_url": "https://imubiosciences.com/terms",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "identity",
+    "found": "The home page of imubiosciences.com names IMU Biosciences (code check, no model).",
+    "value": null,
+    "source_url": "https://imubiosciences.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

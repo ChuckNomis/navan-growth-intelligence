@@ -1,0 +1,98 @@
+{
+  "provider": "jev",
+  "model_id": "jev-latest",
+  "model_version": "jev-1.14.0",
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.1",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": null,
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261211T163004Z",
+  "evidence_bundle_sha256": "ce77d56daf5d24dd4fdd8a897b8390eab32eef753ae68883ab8dd08bdcdb67d8",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": 0.85,
+      "probabilities": {
+        "under_100k": 0.01,
+        "100k_to_under_500k": 0.9,
+        "500k_plus": 0.09
+      },
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [],
+      "provider_confidence": 0.76,
+      "probabilities": {
+        "low": 0.01,
+        "medium": 0.15,
+        "high": 0.84
+      },
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [],
+      "provider_confidence": 0.63,
+      "probabilities": {
+        "declining": 0.0,
+        "stable": 0.17,
+        "growing": 0.72,
+        "rapidly_growing": 0.11
+      },
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "likely",
+      "evidence_ids": [],
+      "provider_confidence": 0.52,
+      "probabilities": {
+        "unlikely": 0.15,
+        "possible": 0.17,
+        "likely": 0.68
+      },
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [
+    "contradictions: Jev answered Uncertain; mapped to unknown",
+    "evidence_sufficiency: Jev answered Uncertain; mapped to insufficient",
+    "support_complexity: Jev answered Uncertain; mapped to unknown"
+  ],
+  "usage": {
+    "input_tokens": 13048,
+    "output_tokens": 327,
+    "latency_ms": 616,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

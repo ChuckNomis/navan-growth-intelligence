@@ -1,0 +1,42 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 400000000-400000000 GBP is not written in the excerpt; dropped",
+    "E8: value 1909-1909 year is not written in the excerpt; dropped",
+    "E9: value 2-2 countries is not written in the excerpt; dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E27: the count is not next to a headcount word in the excerpt; value dropped",
+    "E32: value 105000000-105000000 hours is not written in the excerpt; dropped",
+    "E37: value 18.4-18.4 GBP billion is not written in the excerpt; dropped",
+    "E38: value 10015-10015 GBP million is not written in the excerpt; dropped",
+    "E39: value 289-289 GBP million is not written in the excerpt; dropped",
+    "E40: value 1.3-1.3 GBP billion is not written in the excerpt; dropped",
+    "E64: value 6-8 percent is not written in the excerpt; dropped",
+    "E67: value 14000-14000 employees is not written in the excerpt; dropped",
+    "E68: the count is not next to a headcount word in the excerpt; value dropped",
+    "E69: value 2000-2000 employees is not written in the excerpt; dropped",
+    "E70: value 30-31 percent is not written in the excerpt; dropped",
+    "E78: the count is not next to a headcount word in the excerpt; value dropped",
+    "E80: the count is not next to a headcount word in the excerpt; value dropped",
+    "E81: the count is not next to a headcount word in the excerpt; value dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The document gives two different employee figures: 27,000 in the company description and 15,182 under Employees Now.",
+    "S11: The document gives UK workforce figures of approximately 14,000 at the end of 2025 and around 26,000 employees overall; these refer to different scopes (UK workforce versus total employees), not necessarily conflicting. It also states early-career roles are approximately 9% of the UK workforce and projects approximately 12.7% by the end of 2027."
+  ],
+  "missing_information": [
+    "S1: No specific open role titles or locations are provided, so country-level hiring and footprint items cannot be extracted.",
+    "S1: The document does not state a current total employee headcount.",
+    "S3: No open job roles or staff travel information are stated in the supplied document.",
+    "S4: The LinkedIn document is not on the supplied company domain, and the official-site text does not establish that this LinkedIn page is the same entity; observations are scoped unknown.",
+    "S4: No staff business-travel trips, conferences attended, field/site visits, travel requirements, travel spend, or annual travel booking value are stated.",
+    "S5: The supplied document contains no job listings or open role titles and locations, so hiring items and country footprint items cannot be extracted.",
+    "S6: The document does not state a specific annual travel booking value or travel spend.",
+    "S7: The document ends with \u201cWe're actively recruiting for the following roles:\u201d but provides no role titles or locations, so open roles cannot be extracted.",
+    "S13: No distinct open job roles or role locations are listed in the supplied document.",
+    "S13: No employee headcount, travel activity, travel spend, or annual travel booking value is stated.",
+    "S14: No distinct open role titles or role locations are provided in the supplied document, so role-by-role hiring items and country-specific footprint items cannot be extracted.",
+    "S14: No numeric headcount, office count, travel volume, travel frequency, or travel destinations are stated."
+  ]
+}

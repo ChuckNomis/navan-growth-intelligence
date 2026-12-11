@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.2",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-quantummotion.com-20261211T201948Z",
+  "evidence_bundle_sha256": "474748566a993d448b23add94b9b0eb103a52b90d3857392104eb2c867ee9f28",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000, but no direct, current booking or travel-spend evidence validates or materially contradicts it; funding and contract value are not booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle identifies no direct evidence of travel frequency; the bundle marks travel as missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence for international office expansion is undated and freshness unknown, so it cannot establish the 6–12 month trajectory. Funding and self-described high-growth momentum do not establish current growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E11",
+        "E18",
+        "E41",
+        "E55",
+        "E58",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows offices/labs and operations across several countries, but some sources are undated; country and location scope varies across sources."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E11",
+        "E18",
+        "E41",
+        "E55",
+        "E58",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant scoped evidence supports international footprint and operational complexity, but current booking spend and travel intensity are missing and current growth is not established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E11",
+        "E18",
+        "E41",
+        "E55",
+        "E58",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multicountry footprint suggests possible support needs beyond a low-complexity baseline, but travel spend and intensity are unknown, so a different overall tier or follow-up is not sufficiently established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting lead inputs and evidence identified; no current annual booking value evidence exists to compare with the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14111,
+    "output_tokens": 425,
+    "latency_ms": 3353,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,304 @@
+{
+  "prompt_version": "1.3",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Bionical Solutions \u2014 bionical.com\n\n- **Identity:** The supplied domain is associated with Bionical Solutions. The UK Companies House record identifies **BIONICAL SOLUTIONS LIMITED** (company no. 04313379) as an active private limited company. Its registered office is in Willington, Derbyshire. The company\u2019s 2026 anti-slavery statement describes its current business as digital and technology-enabled services for life sciences and healthcare.\n- **Size:** The LinkedIn company page was found and extracted, but the extract did not expose a company-size range or employee count. Third-party search results gave inconsistent estimates, so I can\u2019t substantiate a headcount from the extracted evidence.\n- **Locations:** Search results for the company\u2019s official contact page list UK headquarters at Mercia Marina, Willington, and US headquarters in Flemington, New Jersey. The LinkedIn extract says team members are based in the UK and US. The contact page itself could not be extracted, so those address details remain search-result leads rather than verified page evidence.\n- **Business model and travel:** The extracted company statement supports a digital/technology-enabled services model. I found no successfully extracted job posting or other evidence establishing routine field work, client-site visits, or travel requirements.\n- **Growth and structure:** A 2026 company statement says that after an October 2024 demerger, the group no longer includes clinical nursing or commercial field-based services. This is important context: older descriptions of Bionical that include those services may refer to its pre-demerger scope. I found no verified current hiring, funding, or office-expansion evidence.\n- **Onboarding/support complexity:** Evidence points to UK and US operations, but I could not verify the number of countries served, operating entities, or current group structure beyond the demerger statement.\n\n**Gaps and caveats:** The official homepage had already failed extraction; additional official pages and a job listing also failed. LinkedIn extraction succeeded but provided limited company-level detail. The main identity caveat is that older sources describe a broader clinical/commercial business than the post-demerger company statement does.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://bionical.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.bionical.com",
+      "status": "ok",
+      "urls": 9
+    },
+    {
+      "tool": "extract",
+      "url": "https://bionical.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions LinkedIn company page bionical.com employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://data-surfer.com/company/bionical-solutions-687251",
+        "https://www.linkedin.com/company/bionical-limited",
+        "https://www.bionical.com/who-we-are"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com careers jobs Bionical Solutions travel field client sites",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com",
+        "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+        "https://www.bionical.com/modern-slavery-statement.pdf",
+        "https://kolselect.bionical.com/forgotpassword",
+        "https://www.bionical.com/careers"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions office expansion hiring funding news locations",
+      "status": "ok",
+      "urls": [
+        "https://www.owler.com/company/bionical",
+        "https://usearch.com/company/bionical/overview",
+        "https://pitchbook.com/profiles/company/125238-61",
+        "https://craft.co/bionical-solutions/executives",
+        "https://app.fundz.net/executives/bionical-solutions-hired-e0c7"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions company legal entities countries offices",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/04313379",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://www.bionical.com",
+        "https://bionical.com",
+        "https://tisegroup.com/umbraco/surface/proxyapi/newspdf?id=328601&index=0"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs Greenhouse Lever Ashby Workable",
+      "status": "ok",
+      "urls": [
+        "https://aigate.me/en/library/mcp/greenhouse-lever-and-ashby-jobs-scraper-plus-workable",
+        "https://apify.com/brasspage/careers-site-jobs-api/examples/get-open-jobs-from-greenhouse-lever-ashby",
+        "https://github.com/shanto12/open-roles-mcp",
+        "https://pushbuild.com/apis/company-jobs-ats.html",
+        "https://apify.com/wrtcom/greenhouse-lever-ashby-jobs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions official about company clinical services global locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://creds.bionical.com",
+        "https://manufacturingchemist.com/bionical-acquires-global-clinical-research-organisation-emas-pharma-122890",
+        "https://www.biospace.com/b-bionical-b-acquires-global-clinical-research-organization-emas-pharma",
+        "https://usearch.com/company/bionical/overview"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/bionical-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3700
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3269
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 857
+    },
+    {
+      "tool": "search",
+      "query": "site:careers.bionical.com Bionical Solutions jobs careers",
+      "status": "ok",
+      "urls": []
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions 2024 demerger October 2024 official statement digital health commercial field services",
+      "status": "ok",
+      "urls": [
+        "https://companytrack.com/resources/pharmaceutical-biotech-companies-uk",
+        "https://hrtoday.in/bionical-solutions-appoints-gareth-williams-as-ceo-of-bionical-health-ltd",
+        "https://app.fundz.net/executives/bionical-solutions-hired-e0c7",
+        "https://yespress.io/bionical-solutions",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_careersatbionical-recruiting-healthcare-activity-7054467659844706304-SNXM",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_careersatbionical-lifeatbionical-recruiting-activity-7075458696411009024-xIMj",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions hiring jobs 2025 2026 UK US careers",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339/employee-directory?page=2",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339/employee-directory",
+        "https://employmenthero.com/uk/jobs/position/bionical-solutions-limited-graduate-full-stack-developer-hybrid-sz56l"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions US office address official Bionical",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://www.bionical.com/products",
+        "https://bionical.com",
+        "https://www.bionical.com/what-we-do",
+        "https://www.bionical.com/contact-us"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions annual report employees 2024 Companies House",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions expansion office news 2023 2024",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions job posting travel client site nurse field based",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions Group Limited subsidiaries countries legal entities Companies House",
+      "status": "budget_exhausted"
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/what-we-do",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/contact-us",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://employmenthero.com/uk/jobs/position/bionical-solutions-limited-graduate-full-stack-developer-hybrid-sz56l",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/careers",
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://www.bionical.com/modern-slavery-statement.pdf",
+        "https://kolselect.bionical.com/forgotpassword",
+        "https://creds.bionical.com",
+        "https://www.bionical.com/products"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/modern-slavery-statement.pdf",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3962
+    },
+    {
+      "tool": "extract",
+      "url": "https://kolselect.bionical.com/forgotpassword",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 176
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/careers",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are/our-code-of-conduct",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://creds.bionical.com",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/products",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

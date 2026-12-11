@@ -1,0 +1,103 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261211T224927Z",
+  "evidence_bundle_sha256": "f9632397bd1cad7dbc8cebf38155b906cc63c8121e6581f16e27b9357e77bb2f",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, current evidence of annual travel spend or booking volume; entered GBV is not corroborated or materially contradicted by direct spend evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; footprint and business model do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of current expansion or reduction; stale/undated role and footprint information cannot establish trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports operations in two countries, but details of entities, offices, and operational arrangements are unavailable."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant company-scope evidence exists for business model and footprint, but material travel and spend evidence is absent and other sources have uncertain freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two-country operations may affect support needs, but evidence does not establish travel spend or enough to determine a different baseline tier or follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E2",
+        "E12",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount sources differ substantially. E35 is explicitly historical at publication; E2 is undated and E12 gives fewer than 100. The dated scope and timing do not permit confidently treating the values as comparable current counts; headcount differences are not decisive for travel spend."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 7034,
+    "output_tokens": 368,
+    "latency_ms": 2767,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}
