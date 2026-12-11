@@ -23,7 +23,7 @@ from navan_growth.domain.schemas import (
 )
 from navan_growth.research.tools import ResearchSession
 from navan_growth.research.validation import (
-    HEADCOUNT_WORDS, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
+    HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
@@ -103,6 +103,10 @@ def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, ev
     words = FACT_WORDS.get(obs.evidence_type)
     if value is not None and words is not None and not words.search(excerpt):
         warnings.append(f"{evidence_id}: the excerpt does not name the {obs.evidence_type.value} fact; value dropped")
+        value = None
+    if (value is not None and obs.evidence_type == EvidenceType.HEADCOUNT and value.low == value.high
+            and not count_in_excerpt(value.low, obs.supporting_excerpt)):
+        warnings.append(f"{evidence_id}: the count is not next to a headcount word in the excerpt; value dropped")
         value = None
     # A type without a day window stays unknown: the code cannot check a filing calendar yet.
     fresh = freshness(obs.evidence_type, source.published_at, as_of) or Freshness.UNKNOWN

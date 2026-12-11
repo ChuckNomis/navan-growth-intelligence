@@ -24,8 +24,14 @@ WINDOWS = {EvidenceType(k): timedelta(days=v) for k, v in _RUBRIC["freshness_day
 _NUMBER = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w,\-/]|\.\d)")
 # A company-size range such as "51-200 employees" or "1,001 to 5,000 staff": the headcount word must follow it.
 # _NUMBER refuses a number next to a hyphen, so dates, signed changes and phone numbers fail closed.
-_RANGE = re.compile(r"(?<![\w.,\-/+])(\d{1,3}(?:,\d{3})+|\d+)\s*(?:-|–|to)\s*(\d{1,3}(?:,\d{3})+|\d+)"
-                    r"\s+(?:employees|staff|people)\b", re.IGNORECASE)
+_RANGE = re.compile(r"(?<![\w.,\-/+])(\d{1,3}(?:,\d{3})+|\d+)\s*(?:-|–|—|−|to)\s*(\d{1,3}(?:,\d{3})+|\d+)"
+                    r"\s+(?:full[- ]?time\s+|permanent\s+)?(?:employees|staff|people)\b", re.IGNORECASE)
+# ADR-015: a single headcount is its number next to a headcount word: "120 employees", "40+ full-time staff",
+# "Employees Now: 117", "headcount of 300". A number elsewhere ("Employees Now: 24 ... 500 followers") fails closed.
+_COUNT = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)\+?\s+(?:full[- ]?time\s+|permanent\s+)?"
+                    r"(?:employees|staff|people|team members|colleagues)\b"
+                    r"|\b(?:employees(?:\s+now)?|headcount|workforce|staff)\s*(?::|\s+of)\s*(\d{1,3}(?:,\d{3})+|\d+)(?![\d,])",
+                    re.IGNORECASE)
 
 
 # The excerpt names the headcount fact next to its number. Shared by extraction and the decision engine.
@@ -50,6 +56,11 @@ def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
         except InvalidOperation:
             continue
     return False
+
+
+def count_in_excerpt(value: Decimal, excerpt: str) -> bool:
+    """The single headcount is written next to a headcount word in the excerpt (ADR-015). Fail closed."""
+    return any(Decimal((a or b).replace(",", "")) == value for a, b in _COUNT.findall(excerpt))
 
 
 def inside_a_range(value: Decimal, excerpt: str) -> bool:

@@ -53,8 +53,9 @@ from navan_growth.domain.schemas import (
     RoutingDecision,
 )
 
-from navan_growth.research.tools import source_type
-from navan_growth.research.validation import HEADCOUNT_WORDS, freshness, inside_a_range, range_in_excerpt, value_in_excerpt
+from navan_growth.research.tools import on_domain, source_type
+from navan_growth.research.validation import (
+    HEADCOUNT_WORDS, count_in_excerpt, freshness, inside_a_range, range_in_excerpt, value_in_excerpt)
 
 from .baseline import POLICY, POLICY_VERSION, TIER_1_GBV, TIER_2_EMPLOYEES, TIER_2_GBV, baseline, compute_tier
 
@@ -145,10 +146,14 @@ def _headcounts(items: list[Evidence], domain: str) -> list[Evidence]:
           and HEADCOUNT_WORDS.search(e.excerpt)  # "201 followers" is not a headcount, also in a stored bundle.
           and 0 <= e.value.low <= e.value.high
           and e.value.low == e.value.low.to_integral_value() and e.value.high == e.value.high.to_integral_value()
-          and (value_in_excerpt(e.value.low, e.excerpt) and not inside_a_range(e.value.low, e.excerpt)
+          and (count_in_excerpt(e.value.low, e.excerpt) and not inside_a_range(e.value.low, e.excerpt)
                if e.value.low == e.value.high else range_in_excerpt(e.value.low, e.value.high, e.excerpt))]
-    official = [e for e in ok if e.reliability == Reliability.DIRECT_PRIMARY
-                and e.inference_strength == InferenceStrength.DIRECT]
+    # ADR-015: an official careers page is a job posting by its URL (indirect_proxy), but its count is still official.
+    # A parked page gives weak_unknown, so it never counts.
+    official = [e for e in ok if e.inference_strength == InferenceStrength.DIRECT and (
+        e.reliability == Reliability.DIRECT_PRIMARY
+        or e.reliability == Reliability.INDIRECT_PROXY and on_domain(e.source_url, domain)
+        and source_type(e.source_url, domain) == SourceType.JOB_POSTING)]
     return official or [e for e in ok if source_type(e.source_url, domain) == SourceType.COMPANY_PAGE]
 
 

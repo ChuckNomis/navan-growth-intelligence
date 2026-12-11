@@ -140,7 +140,7 @@ def test_run_research_ok_and_failure_keeps_pages():
     s = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
     assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
-    assert outcome.prompt_version == "1.2" and outcome.usage.input_tokens == 10
+    assert outcome.prompt_version == "1.3" and outcome.usage.input_tokens == 10
     s2 = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
     assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
@@ -385,6 +385,7 @@ def test_seed_maps_the_site_and_extracts_the_official_pages():
 def test_a_failed_map_still_extracts_the_home_page():
     s = ResearchSession("example.com", FakeTavily(SITE), resolve=PUBLIC, now=lambda: AT)
     s.client.map = lambda url, **kw: (_ for _ in ()).throw(TimeoutError(30))
+    s.client.search = lambda query, **kw: {"results": []}  # The fallback search (ADR-015) finds nothing too.
     s.seed()
     assert s.client.extract_calls == [["https://example.com"]]
     assert any(t["tool"] == "map" and t["status"] == "failed" for t in s.trace)
@@ -462,3 +463,96 @@ def test_booking_value_must_be_a_usd_amount(excerpt):
     value = {"low": 600000, "high": 600000, "unit": "USD", "period": "annual"}
     item, _ = to_evidence(obs(excerpt, kind="booking_gbv", value=value), official, PAGE, "E1", AT)
     assert item.value is None
+
+
+# ADR-015: the Map fallback and the fill step. SYNTHETIC.
+
+
+def test_an_empty_map_falls_back_to_www():
+    s = session(SITE)
+    s.client.map = lambda url, **kw: {"results": [] if url == "https://example.com" else
+                                      ["https://www.example.com/about-us", "https://www.example.com/careers"]}
+    s.seed()
+    assert s.client.extract_calls == [["https://example.com", "https://www.example.com/about-us",
+                                       "https://www.example.com/careers"]]
+    assert [t["url"] for t in s.trace if t["tool"] == "map"] == ["https://example.com", "https://www.example.com"]
+    assert s.searches == 0
+
+
+def test_a_second_empty_map_falls_back_to_one_domain_search():
+    s = session(SITE)
+    s.client.map = lambda url, **kw: {"results": []}
+    asked = []
+    search = s.client.search
+    s.client.search = lambda query, **kw: asked.append(kw.get("include_domains")) or search(query, **kw)
+    s.seed()
+    assert asked == [["example.com"]] and s.searches == 1  # The search counts against the budget.
+    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers"]]
+
+
+def test_a_failed_map_on_a_blocked_key_makes_no_fallback():
+    s = session(SITE)
+    s.client.map = lambda *a, **kw: (_ for _ in ()).throw(type("InvalidAPIKeyError", (Exception,), {})())
+    s.client.search = lambda *a, **kw: pytest.fail("no search")
+    assert s.seed() == [] and s.blocked_reason
+
+
+FOUND = {"https://news.example.org/story": "News.", "https://www.linkedin.com/company/example": "LinkedIn.",
+         "https://www.linkedin.com/company/example-other": "Another company.",
+         "https://boards.greenhouse.io/example/jobs/1": "Job.", "https://example.com/team": "Team.",
+         "https://example.com/about": "About."}
+
+
+def test_fill_extracts_official_then_one_linkedin_then_job_boards():
+    s = session(FOUND)
+    s.search("q")
+    s.extract(["https://example.com/about"])
+    s.fill()
+    assert s.client.extract_calls[-1] == ["https://example.com/team", "https://www.linkedin.com/company/example",
+                                          "https://boards.greenhouse.io/example/jobs/1"]
+    assert any(t["tool"] == "fill" for t in s.trace)
+    assert s.fill() == [] and len(s.client.extract_calls) == 2  # Nothing is left to fill.
+
+
+def test_fill_skips_linkedin_when_one_was_tried_and_keeps_the_budget():
+    s = session(FOUND)
+    s.search("q")
+    s.extract(["https://www.linkedin.com/company/example"])
+    s.extracts = tools.MAX_EXTRACTS - 1
+    s.fill()
+    assert s.client.extract_calls[-1] == ["https://example.com/team"] and s.extracts == tools.MAX_EXTRACTS
+    s.close()
+    assert s.fill() == []
+
+
+def test_run_research_fills_after_the_agent_also_on_an_error():
+    for error in (None, RuntimeError("boom")):
+        s = session(FOUND)
+        run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess, error))
+        assert "https://boards.greenhouse.io/example/jobs/1" in s.client.extract_calls[-1]
+        assert "https://news.example.org/story" not in {src.url for src in s.sources}
+
+
+def test_fill_skips_a_second_linkedin_page_after_a_failed_one():
+    s = session(FOUND | {"https://www.linkedin.com/company/example": ""})  # The first LinkedIn page fails (login wall).
+    s.search("q")
+    s.extract(["https://www.linkedin.com/company/example"])
+    s.fill()
+    assert "https://www.linkedin.com/company/example-other" not in s.client.extract_calls[-1]
+    assert "https://example.com/team" in s.client.extract_calls[-1]
+
+
+def test_the_www_map_stops_when_the_session_is_over_time():
+    s = session(SITE)
+    calls = []
+    s.client.map = lambda url, **kw: calls.append(url) or s.close() or {"results": []}  # Closed: over time.
+    s.seed()
+    assert calls == ["https://example.com"] and s.searches == 0
+
+
+def test_a_count_next_to_another_number_loses_its_value_at_extraction():
+    _, official = src()
+    item, warnings = to_evidence(obs("Employees Now: 24 and 500 followers", value={"low": 500, "high": 500,
+                                 "unit": "employees", "period": None}), official, "Employees Now: 24 and 500 followers",
+                                 "E1", AT)
+    assert item.value is None and any("headcount word" in w for w in warnings)

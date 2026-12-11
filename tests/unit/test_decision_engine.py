@@ -554,3 +554,31 @@ def test_tier_effect_respects_a_dated_estimate():
         "entered_gbv_usd": "47000.00", "estimated_employee_count": 24, "estimate_as_of": "2026-12-01"}, strict=False)
     e = Evidence.model_validate_json(json.dumps(ev("E1", "headcount", 200)))
     assert tier_effect(e, normalize([lead])[0], AT).startswith("no: published 2026-11-01, not newer")
+
+
+# Codex review of ADR-014 and ADR-015 (2026-12-11): regression tests. SYNTHETIC.
+
+
+@pytest.mark.parametrize("item", [
+    linkedin("E9", 500, 500, excerpt="Employees Now: 24 and 500 followers"),       # F1: the number is a follower count.
+    linkedin("E9", 200, 200, excerpt="Company size 51—200 employees"),          # F3: an em dash range.
+    linkedin("E9", 200, 200, excerpt="Company size: 51 to 200 full-time employees"),  # F3: a word inside the range.
+    ev("E9", "headcount", 200, excerpt="Its data team of 200 grew fast"),            # No headcount word next to it.
+])
+def test_a_single_count_needs_its_headcount_word_next_to_it(item):
+    assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
+
+
+def test_an_official_careers_page_count_wins_over_the_linkedin_count():
+    careers = ev("E8", "headcount", 120, source_url="https://example.com/careers", reliability="indirect_proxy",
+                 excerpt="We have 120 employees in London.")
+    d = run(gbv="47000.00", emp=24, evidence=[careers, linkedin("E9", 500, 500, excerpt="Employees Now: 500")])
+    assert d.tier_action == TierAction.KEEP and "R05_HEADCOUNT_CROSSING" not in d.rule_ids
+
+
+@pytest.mark.parametrize("excerpt", ["Gradient Labs has grown to over 40 employees", "Employees\nNow: 40",
+                                     "a headcount of 40", "40+ full-time staff"])
+def test_count_in_excerpt_keeps_the_known_forms(excerpt):
+    from decimal import Decimal
+    from navan_growth.research.validation import count_in_excerpt
+    assert count_in_excerpt(Decimal(40), excerpt)

@@ -368,3 +368,19 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
   - The identity excerpt that code makes can start in the middle of a word (cosmetic).
   - Measured tokens (Claude Haiku 4.5), P-001: research 30,655 in and 1,552 out; extraction 25,494 and 4,341; Bedrock classification 9,303 and 1,420; Jev 6,782 and 318. P-009: research 27,424 and 1,759; extraction 21,955 and 5,871; Bedrock 9,528 and 1,807; Jev 7,103 and 324. Calculated model cost at the list prices in this log: about 0.11 USD for each row. Tavily: about 12 to 15 credits for each row (10 basic searches, 2 to 4 extract calls, 1 map call; the map price is not verified), about 0.10 to 0.12 USD. About 0.22 USD for each row in total. Calculated from tokens and credits, not from a bill.
 - Candidate decisions after this run: "over 40 employees" stays 40, used as a minimum and a realistic number (no change). The LinkedIn "Employees Now" member count is the headcount found when the official site gives none (ADR-014, policy v1.4). The engine now also checks the employee word in a stored excerpt. On the stored bundles of this run (offline, no model call): P-001 keeps the official 40 (E10); P-009 uses LinkedIn 117 (E11), and its GBV of $460,000 keeps Tier 2. No decision changes. `pytest`: 321 passed, 3 deselected.
+
+## 2026-12-11 — The site map fallback and the fill step (ADR-015)
+
+- Commit `443e937`: the ADR-013 and ADR-014 work, the live run `20261211T103957Z` and the stopped run `20261211T090347Z`.
+- Candidate decision: build both research fixes. See ADR-015.
+- `ResearchSession.seed()`: an empty or failed map of `https://<domain>` gives a map of `https://www.<domain>`, then one search limited to the domain. New `ResearchSession.fill()`, called by `run_research` after the agent, also on an agent error. Prompt `research.md` v1.3.
+- Tests: 6 new offline tests in `tests/unit/test_research.py`. One old test now also makes the fallback search empty. `pytest`: 327 passed, 3 deselected.
+- Codex review of ADR-014 and ADR-015 (GPT-6.1-Sol, high effort, read-only, about 5 minutes): 4 findings, all accepted and fixed with regression tests:
+  1. "Employees Now: 24 and 500 followers" gave 500 as a headcount: the word check and the number check were separate. Now `count_in_excerpt` needs the number next to the headcount word.
+  2. An official careers page count is `indirect_proxy` (a job posting by its URL), so a LinkedIn count won over it. Now an official careers page count is an official value.
+  3. "51—200 employees" (em dash) and "51 to 200 full-time employees" were not ranges, so a single 200 gave R05. Now `_RANGE` knows them.
+  4. The www map did not check the deadline or a closed session. Now `_map` checks it.
+  Also accepted from its gaps: the research prompt and MASTER_PLAN §6 now state the ADR-014 rule; a test for a failed first LinkedIn page in the fill step. Accepted architecture idea: the shared headcount check in `research/validation.py` (finding 1).
+- Open from the review (not fixed): `source_type` finds a job page by a substring ("jobs", "careers"), so the fill step can extract a news page such as /jobs-report as a job posting (cost only; it stays `indirect_proxy`). No test runs a tool thread that lives after an agent timeout. Redirects behind Tavily (ADR-012).
+- Result: `pytest` gave 339 passed and 3 deselected.
+

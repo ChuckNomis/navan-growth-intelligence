@@ -168,21 +168,22 @@ class ResearchSession:
 
     def seed(self) -> list[dict]:
         """The site map step, before the agent: map the official site, then extract the home page and the first
-        page of each SEED_KINDS kind. A failed map still extracts the home page. Returns the extract results."""
+        page of each SEED_KINDS kind. A failed map still extracts the home page. Returns the extract results.
+
+        ADR-015: if the map gives no URL, map https://www.<domain>; if still none, one search limited to the
+        domain (from the search budget) gives the candidate pages."""
         with self._lock:
             self.home_url = f"https://{self.domain}"
-            found: list[str] = []
             if self.blocked_reason or self._over_time():
                 return []
-            if reason := check_url(self.home_url, self.resolve):
-                self.trace.append({"tool": "map", "url": safe_url(self.home_url), "status": "blocked", "reason": reason})
-                return []
-            try:
-                response = self.client.map(self.home_url, max_depth=1, limit=MAP_LIMIT, timeout=30)
-                found = [u for u in response.get("results", []) if isinstance(u, str) and on_domain(u, self.domain)]
-                self.trace.append({"tool": "map", "url": self.home_url, "status": "ok", "urls": len(found)})
-            except Exception as error:
-                self.trace.append({"tool": "map", "url": self.home_url, "status": "failed", "error": self._failed(error)})
+            found = self._map(self.home_url)
+            if found is None:
+                return []  # The official domain is not public: no map, no extract.
+            if not found and not self.blocked_reason:
+                found = self._map(f"https://www.{self.domain}") or []
+            if not found and not self.blocked_reason:
+                response = self._search(f"{self.domain} about careers locations", include_domains=[self.domain])
+                found = [r["url"] for r in response.get("results", []) if on_domain(r["url"], self.domain)]
             picks = [self.home_url]
             for words in SEED_KINDS.values():
                 for url in sorted(found, key=lambda u: (len(urlsplit(u).path), u)):
@@ -192,7 +193,49 @@ class ResearchSession:
                         break
             return self._extract(picks[:MAX_SEED_PAGES]).get("results", [])
 
-    def _search(self, query: str) -> dict:
+    def fill(self) -> list[dict]:
+        """After the agent (ADR-015): extract the search results that nobody extracted, up to the remaining extract
+        budget. Official pages first, then one LinkedIn company page, then job boards. Other sites are left out."""
+        with self._lock:
+            if self.blocked_reason or self._over_time():
+                return []
+            tried = {s.url for s in self.sources}
+            has_linkedin = any(s.source_type == SourceType.COMPANY_PAGE for s in self.sources)
+            ranked: list[tuple[int, str]] = []
+            for url in self._seen:  # Search order: the best result of each query first.
+                kind = source_type(url, self.domain)
+                if url in tried:
+                    continue
+                if on_domain(url, self.domain):
+                    ranked.append((0, url))
+                elif kind == SourceType.COMPANY_PAGE and not has_linkedin:
+                    ranked.append((1, url))
+                    has_linkedin = True  # One only: a search can also give the page of a company with a similar name.
+                elif kind == SourceType.JOB_POSTING:
+                    ranked.append((2, url))
+            picks = [url for _, url in sorted(ranked, key=lambda r: r[0])][:max(MAX_EXTRACTS - self.extracts, 0)]
+            if not picks:
+                return []
+            self.trace.append({"tool": "fill", "status": "ok", "urls": picks})
+            return self._extract(picks).get("results", [])
+
+    def _map(self, url: str) -> list[str] | None:
+        """The official URLs of a site map. None if the URL is refused; [] if the map fails or is empty."""
+        if reason := check_url(url, self.resolve):
+            self.trace.append({"tool": "map", "url": safe_url(url), "status": "blocked", "reason": reason})
+            return None
+        if self._over_time():
+            return []
+        try:
+            response = self.client.map(url, max_depth=1, limit=MAP_LIMIT, timeout=30)
+        except Exception as error:
+            self.trace.append({"tool": "map", "url": url, "status": "failed", "error": self._failed(error)})
+            return []
+        found = [u for u in response.get("results", []) if isinstance(u, str) and on_domain(u, self.domain)]
+        self.trace.append({"tool": "map", "url": url, "status": "ok", "urls": len(found)})
+        return found
+
+    def _search(self, query: str, **options: Any) -> dict:
         if self.blocked_reason:
             return {"error": f"research tools unavailable ({self.blocked_reason}): stop and write the summary"}
         if self.searches >= MAX_SEARCHES or self._over_time():
@@ -200,7 +243,7 @@ class ResearchSession:
             return {"error": "search budget used: stop searching and write the summary"}
         self.searches += 1
         try:
-            response = self.client.search(query, search_depth="basic", max_results=5, timeout=20)
+            response = self.client.search(query, search_depth="basic", max_results=5, timeout=20, **options)
         except Exception as error:
             name = self._failed(error)
             self.trace.append({"tool": "search", "query": query, "status": "failed", "error": name})
