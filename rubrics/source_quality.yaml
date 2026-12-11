@@ -1,5 +1,6 @@
 id: source_quality
-version: '1.4'
+version: '1.5'
+# 1.5 (2026-12-12, ADR-020): a growth item has a 180-day window (it was always unknown).
 # 1.4 (2026-12-11, ADR-019): a live job page is current hiring evidence, observed open on its retrieval date.
 # 1.3 (2026-12-11, ADR-014): the LinkedIn company page member count is the headcount found when no official value exists.
 # 1.2 (2026-12-11, ADR-013): no freshness window for headcount. Dates do not matter for headcount.
@@ -23,6 +24,7 @@ inference_strength:
 freshness_days:  # Proposed windows. Unknown publication date gives unknown freshness, not current.
   hiring: 90
   footprint: 180
+  growth: 180  # The growth horizon is 6 to 12 months (rubric growth).
   funding: 365
   booking_gbv: 365
   official_filing: latest_financial_year  # Stale if older than the next filing deadline.

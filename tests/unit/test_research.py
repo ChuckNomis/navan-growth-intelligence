@@ -199,6 +199,13 @@ def test_range_value_must_be_written_as_a_range(excerpt, low, high, ok):
     assert (item.value is not None) == ok and bool(notes) != ok
 
 
+@pytest.mark.parametrize("published, expected", [
+    (date(2026, 12, 1), Freshness.CURRENT), (date(2026, 6, 1), Freshness.STALE), (None, Freshness.UNKNOWN)])
+def test_a_growth_item_has_a_freshness_window(published, expected):
+    from navan_growth.research.validation import freshness  # ADR-020: 180 days; before, a growth item was never current.
+    assert freshness(EvidenceType.GROWTH, published, datetime(2026, 12, 11, tzinfo=UTC)) == expected
+
+
 def test_code_sets_reliability_and_freshness():
     _, official = src()
     item, _ = to_evidence(obs("We have 120 employees"), official, PAGE, "E1", AT)

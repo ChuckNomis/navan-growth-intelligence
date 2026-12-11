@@ -154,17 +154,17 @@ def growth_problem(assessments: Assessments, lead: NormalizedLead, bundle: Evide
     country branch must cite the footprint items of the countries, so it does not come here. P-007, run
     20261211T221702Z: growing on two roles, against the rubric. None when the label is consistent.
     shortcut: model output only; Jev gives no evidence IDs, so its label is not checked (also in the jev mode)."""
-    growth = assessments.growth
+    growth = assessments.growth  # Run 20261211T223318Z: P-007 growing on two roles and one undated growth item.
     if growth.label not in (Growth.GROWING, Growth.RAPIDLY_GROWING):
         return None
     items = {e.evidence_id: e for e in bundle.evidence}
     cited = [items[i] for i in growth.evidence_ids if i in items]
-    if any(e.evidence_type != EvidenceType.HIRING for e in cited):
-        return None  # Other growth evidence: the model's judgment stands.
+    if any(e.evidence_type != EvidenceType.HIRING and e.freshness == Freshness.CURRENT for e in cited):
+        return None  # Other current growth evidence: the model's judgment stands. Undated or stale does not count (P-007).
     roles = current_roles([e for e in bundle.evidence if usable(e, lead)], lead)["distinct_current_roles"]
     if roles >= 3:
         return None
-    return (f"growth {growth.label.value} cites only hiring items, but there are {roles} distinct current roles "
+    return (f"growth {growth.label.value} cites no current evidence other than hiring items, and there are {roles} distinct current roles "
             "(3 needed): label set to unknown")
 
 

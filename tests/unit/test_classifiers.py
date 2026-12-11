@@ -230,14 +230,17 @@ def test_a_live_job_page_reaches_the_classifier_as_observed_open_and_the_digest_
 @pytest.mark.parametrize("roles, cite, label", [
     (2, ["E2", "E3"], "unknown"),        # P-007: growing on two roles only.
     (3, ["E2", "E3"], "growing"),        # The code count is 3: the rule is met.
-    (2, ["E1", "E2"], "growing"),        # Other evidence is cited: the model's judgment stands.
+    (2, ["E1", "E2"], "growing"),        # Other current evidence is cited: the model's judgment stands.
+    (2, ["E9", "E2"], "unknown"),        # P-007: the other item has no date, so it does not count.
     (2, [], "unknown"),                  # Growing with no evidence.
 ])
 def test_growing_on_open_roles_alone_needs_three_current_roles(roles, cite, label):
-    """ADR-020. SYNTHETIC: current roles from https://example.com/careers; E1 is not a hiring item."""
+    """ADR-020. SYNTHETIC: current roles from https://example.com/careers; E1 (current) and E9 (undated) are not hiring items."""
     base = BUNDLE.evidence[1].model_copy(update={"evidence_type": EvidenceType.HIRING})
-    items = [BUNDLE.evidence[0]] + [base.model_copy(update={"evidence_id": f"E{i + 2}", "excerpt": f"Role {i}\nLondon"})
-                                    for i in range(roles)]
+    first = BUNDLE.evidence[0].model_copy(update={"freshness": Freshness.CURRENT, "published_at": BUNDLE.evidence[0].retrieved_at.date()})
+    undated = BUNDLE.evidence[0].model_copy(update={"evidence_id": "E9", "freshness": Freshness.UNKNOWN, "published_at": None})
+    items = [first, undated] + [base.model_copy(update={"evidence_id": f"E{i + 2}", "excerpt": f"Role {i}\nLondon"})
+                                for i in range(roles)]
     draft = BUNDLE.model_copy(update={"evidence": items})
     bundle = EvidenceBundle.model_validate_json(draft.model_copy(update={"bundle_sha256": draft.compute_sha256()})
                                                 .model_dump_json())
