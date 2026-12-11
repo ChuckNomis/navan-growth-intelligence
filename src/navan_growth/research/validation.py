@@ -22,6 +22,10 @@ WINDOWS = {EvidenceType(k): timedelta(days=v) for k, v in _RUBRIC["freshness_day
 
 # A whole number token: not part of a date, a signed value, a decimal fraction or a longer number.
 _NUMBER = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w,\-/]|\.\d)")
+# A company-size range such as "51-200 employees" or "1,001 to 5,000 staff": the headcount word must follow it.
+# _NUMBER refuses a number next to a hyphen, so dates, signed changes and phone numbers fail closed.
+_RANGE = re.compile(r"(?<![\w.,\-/+])(\d{1,3}(?:,\d{3})+|\d+)\s*(?:-|–|to)\s*(\d{1,3}(?:,\d{3})+|\d+)"
+                    r"\s+(?:employees|staff|people)\b", re.IGNORECASE)
 
 
 def freshness(kind: EvidenceType, published_at: date | None, as_of: datetime) -> Freshness | None:
@@ -42,3 +46,9 @@ def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
         except InvalidOperation:
             continue
     return False
+
+
+def range_in_excerpt(low: Decimal, high: Decimal, excerpt: str) -> bool:
+    """The headcount range is written in the excerpt as "low-high employees" or "low to high staff"."""
+    return any(Decimal(a.replace(",", "")) == low and Decimal(b.replace(",", "")) == high
+               for a, b in _RANGE.findall(excerpt))

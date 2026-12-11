@@ -1,0 +1,115 @@
+{
+  "prompt_version": "1.1",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 2,
+  "summary": "Based on my research, here is the summary:\n\n## Research Summary: Attio\n\n**Identity & Official Site:**\n- **Company:** Attio Ltd.\n- **Domain:** attio.com\n- **Legal Status:** Privately held B2B SaaS company\n- **Founded:** 2019\n- **Headquarters:** London, United Kingdom (Clerkenwell area)\n- **Industry:** Software Development / CRM / Sales Tech\n\n**Headcount:**\n- LinkedIn shows company size range of 51-200 employees\n- Revelio Labs reports approximately 184 employees as of June 2026 (grown from 46 in 2023, a 303% increase)\n- LeadWave reports 137 employees\n- LinkedIn snippet mentions \"231 employees\" in one source\n- **Note:** Headcount estimates vary across sources; the company is actively hiring and growing rapidly\n\n**Offices & Locations:**\n- Primary headquarters: London, United Kingdom\n- Multiple office locations identified across:\n  - **US:** San Francisco, Los Angeles, New York, Austin, Boston, Chicago, Colorado, Seattle\n  - **International:** Sydney and Melbourne (Australia), Toronto, Vancouver, Montreal, Calgary (Canada), Dublin (Ireland), Singapore, Bangalore, Chennai, Delhi, Hyderabad, Kolkata, Mumbai, Pune (India)\n- Hybrid and remote-friendly work arrangements noted in job postings\n\n**Business Model & Travel Requirements:**\n- **Product:** Agentic CRM platform for go-to-market (GTM) teams; AI-native customer relationship management\n- **B2B SaaS model:** Cloud-based software for sales and revenue operations teams\n- **Travel Requirements:** Limited direct travel indicated. Job postings show:\n  - Solutions Engineering Manager role in San Francisco\n  - Senior Platform Engineer roles marked as remote (Europe, Poland, Portugal, Ireland, Germany)\n  - Most roles appear to be remote or hybrid, not field-based\n  - No explicit field work or client site visits mentioned in available job postings\n\n**Growth & Funding:**\n- **Funding History:**\n  - Seed (Nov 2021): $7.7M (Point Nine Capital led, with Balderton, Headline, Passion Capital)\n  - Series A (Mar 2023): $23.5M (Redpoint Ventures led, with Balderton, Point Nine)\n  - Series B (Aug 2025): $52M (\u20ac44M reported)\n  - **Total raised:** $116.2M across 4 funding rounds\n- **Hiring:** Actively recruiting; 24 open positions as of November 2026, with 10 in US and 9 in UK\n\n**Onboarding & Support Complexity:**\n- **Countries/Legal Entities:** Operating across multiple jurisdictions (UK, US, Canada, Australia, Ireland, Singapore, India)\n- **Complexity indicators:**\n  - Multi-country presence suggests multiple legal entities and compliance requirements\n  - International hiring and remote workforce management\n  - No specific information found about onboarding complexity or support infrastructure\n\n**Gaps & Contradictions:**\n- **Headcount discrepancy:** Multiple sources report different employee counts (137, 184, 231) without clear dates; the most recent Revelio Labs data (June 2026) showing 184 is likely most reliable\n- **Founded date inconsistency:** One source (Intorus) lists incorporation as 2017, while most sources cite 2019 as founding year\n- **Limited travel information:** No explicit evidence of field work or client site visits in job postings; appears to be primarily a remote/hybrid software company\n- **Onboarding details:** No public information available about onboarding complexity, support infrastructure, or number of legal entities\n\n**Conclusion:**\nAttio is a well-funded, rapidly growing AI-native CRM startup headquartered in London with significant international presence. It operates as a B2B SaaS platform with minimal apparent direct travel requirements for employees. The company is in growth phase with recent Series B funding and active hiring across multiple geographies.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "search",
+      "query": "Attio attio.com company",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://attio.com/blog/the-system-that-runs-our-gtm",
+        "https://www.linkedin.com/company/attio",
+        "https://intorus.ai/startups/attio",
+        "https://attio.com/brand"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/products/attio",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Attio LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://uk.linkedin.com/company/attio",
+        "https://www.linkedin.com/company/attio",
+        "https://getleadwave.io/dossier/attio"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Attio CRM headcount employees",
+      "status": "ok",
+      "urls": [
+        "https://getleadwave.io/dossier/attio",
+        "https://battlemaps.io/company/attio",
+        "https://ziellab.com/post/attio-vs-pipedrive-2026-revops-honest-comparison",
+        "https://www.reveliolabs.com/companies/attio/employees",
+        "https://ziellab.com/post/hubspot-vs-attio-2026-crm-comparison"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 860
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/attio",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1901
+    },
+    {
+      "tool": "search",
+      "query": "Attio funding rounds Series A B C",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://komo.ai/directory/attio",
+        "https://www.zoominfo.com/financial/attio-ltd/480305742",
+        "https://yespress.io/attio",
+        "https://www.startuphub.ai/startups/attio"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/attio/offices",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Attio offices locations cities",
+      "status": "ok",
+      "urls": [
+        "https://craft.co/attio/locations",
+        "https://www.builtinsf.com/company/attio/offices",
+        "https://www.builtinla.com/company/attio/offices",
+        "https://www.builtinseattle.com/company/attio/offices"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/attio/jobs",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Attio jobs careers field work travel client sites",
+      "status": "ok",
+      "urls": [
+        "https://jobiba.com/company/attio-careers",
+        "https://attio.com/careers",
+        "https://newjob.tech/company/attio",
+        "https://www.builtinnyc.com/company/attio/jobs"
+      ]
+    }
+  ]
+}

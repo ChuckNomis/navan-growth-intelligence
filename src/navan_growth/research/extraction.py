@@ -22,7 +22,7 @@ from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
 from navan_growth.research.tools import ResearchSession
-from navan_growth.research.validation import freshness, value_in_excerpt
+from navan_growth.research.validation import freshness, range_in_excerpt, value_in_excerpt
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
 LIMITS = {"turns": 2, "structured_output_attempts": 2, "total_tokens": 20000}  # One page, one bounded retry.
@@ -86,7 +86,8 @@ def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, ev
         status = ValidationStatus.EXCERPT_MISMATCH
     value = obs.value
     if value is not None and not (value_in_excerpt(value.low, obs.supporting_excerpt)
-                                  and value_in_excerpt(value.high, obs.supporting_excerpt)):
+                                  and value_in_excerpt(value.high, obs.supporting_excerpt)
+                                  or range_in_excerpt(value.low, value.high, obs.supporting_excerpt)):
         warnings.append(f"{evidence_id}: value {value.low}-{value.high} {value.unit} is not written in the excerpt; dropped")
         value = None
     words = FACT_WORDS.get(obs.evidence_type)
@@ -101,7 +102,9 @@ def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, ev
         retrieved_at=source.retrieved_at, published_at=source.published_at,
         reliability=reliability(source, obs.scope),
         freshness=fresh,
-        inference_strength=InferenceStrength.PROXY if obs.evidence_type in PROXY_TYPES else InferenceStrength.DIRECT,
+        # A company page gives a size range or a member count, never an exact headcount (source_quality rules).
+        inference_strength=InferenceStrength.PROXY if obs.evidence_type in PROXY_TYPES
+        or source.source_type == SourceType.COMPANY_PAGE else InferenceStrength.DIRECT,
         validation_status=status), warnings
 
 

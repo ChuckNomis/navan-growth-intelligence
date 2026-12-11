@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import pytest
 
 from navan_growth.domain.enums import (
-    EntityMatch, EntityScope, EvidenceType, Freshness, Reliability, ResearchCompleteness, RetrievalStatus,
+    EntityMatch, EntityScope, EvidenceType, Freshness, InferenceStrength, Reliability, ResearchCompleteness, RetrievalStatus,
     SourceType, StageStatus, ValidationStatus,
 )
 from navan_growth.domain.schemas import ExtractedObservation, ExtractionResult, LeadSubmitEvent
@@ -16,6 +16,7 @@ from navan_growth.research import tools
 from navan_growth.research.agent import run_research
 from navan_growth.research.extraction import build_bundle, entity_match, extract_evidence, to_evidence
 from navan_growth.research.tools import ResearchSession, check_url, source_type
+from navan_growth.routing.decision_engine import resolve
 
 FIX = Path(__file__).resolve().parents[1] / "fixtures" / "synthetic"
 LEAD = normalize([LeadSubmitEvent.model_validate_json((FIX / "lead_submit_event.json").read_text(encoding="utf-8"))])[0]
@@ -30,10 +31,17 @@ PUBLIC = lambda host: ["93.184.216.34"]  # noqa: E731  A public address for any 
     ("https://user:pw@example.com/", "credentials in URL"),
     ("https://example.com:8443/", "non-standard port"),
     ("https://www.linkedin.com/in/someone", "personal profile"),
+    ("https://www.linkedin.com/company/example/people/", "not a LinkedIn company page"),
+    ("https://www.linkedin.com/posts/someone_update", "not a LinkedIn company page"),
     ("https://localhost/", "no public host name"),
 ])
 def test_check_url_blocks(url, reason):
     assert check_url(url, PUBLIC) == reason
+
+
+def test_check_url_allows_a_linkedin_company_page():
+    assert check_url("https://www.linkedin.com/company/example", PUBLIC) is None
+    assert check_url("https://uk.linkedin.com/company/example/about/", PUBLIC) is None
 
 
 def test_check_url_resolves_hosts():
@@ -127,7 +135,7 @@ def test_run_research_ok_and_failure_keeps_pages():
     s = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
     assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
-    assert outcome.prompt_version == "1.0" and outcome.usage.input_tokens == 10
+    assert outcome.prompt_version == "1.1" and outcome.usage.input_tokens == 10
     s2 = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
     assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
@@ -170,6 +178,21 @@ def test_value_must_be_written_in_the_excerpt():
     assert dropped.value is None and notes
 
 
+@pytest.mark.parametrize("excerpt, low, high, ok", [
+    ("Company size 51-200 employees", 51, 200, True),
+    ("1,001 to 5,000 employees", 1001, 5000, True),
+    ("Company size 51-200 employees", 51, 201, False),
+    ("Founded 2019-2020 with 40 employees", 2019, 2020, False),
+    ("Change of +51-200 employees", 51, 200, False),
+    ("Employee help line 020-200", 20, 200, False),
+])
+def test_range_value_must_be_written_as_a_range(excerpt, low, high, ok):
+    _, source = src()
+    item, notes = to_evidence(obs(excerpt, value={"low": low, "high": high, "unit": "employees"}),
+                              source, excerpt, "E1", AT)
+    assert (item.value is not None) == ok and bool(notes) != ok
+
+
 def test_code_sets_reliability_and_freshness():
     _, official = src()
     item, _ = to_evidence(obs("We have 120 employees"), official, PAGE, "E1", AT)
@@ -179,6 +202,27 @@ def test_code_sets_reliability_and_freshness():
     _, news = src("https://news.site/story")
     item, _ = to_evidence(obs("We have 120 employees"), news, PAGE, "E1", AT)
     assert item.reliability == Reliability.WEAK_UNKNOWN
+
+
+def test_company_page_headcount_is_a_proxy_and_cannot_supersede():
+    """SYNTHETIC LinkedIn page. A range stays a range; a member count is a proxy, never an exact count."""
+    page = "Example Travel Co. Company size 51-200 employees. 187 employees on LinkedIn."
+    url = "https://www.linkedin.com/company/example"
+    s = session({url: page})
+    s.search("q")
+    s.extract([url])
+    source = s.sources[0]
+    rng, notes = to_evidence(obs("Company size 51-200 employees", value={"low": 51, "high": 200, "unit": "employees"}),
+                             source, page, "E1", AT)
+    count, _ = to_evidence(obs("187 employees on LinkedIn", value={"low": 187, "high": 187, "unit": "employees"}),
+                           source, page, "E2", AT)
+    assert not notes and (rng.value.low, rng.value.high) == (51, 200)
+    for item in (rng, count):
+        assert item.reliability == Reliability.INDIRECT_PROXY and item.inference_strength == InferenceStrength.PROXY
+    bundle = build_bundle(LEAD, [rng, count], ResearchCompleteness.COMPLETE, AT, "synthetic", None)
+    resolution = resolve(LEAD, bundle, AT)
+    assert resolution.employees == LEAD.lead.estimated_employee_count and resolution.employee_evidence is None
+    assert not resolution.conflict_ids
 
 
 class FakeExtractor:

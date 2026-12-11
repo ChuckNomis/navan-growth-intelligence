@@ -6,11 +6,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository is a home assignment for Navan Growth: "From Signup Signals to Growth Opportunities". The candidate is Nadav Simon.
 
-Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). One live run passed: `artifacts/20261210T183042Z/P-002`. Next: Phase 4 (AWS integration). `batch` and `evaluate` are Phase 5 work.
+Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). Live P-002 runs: `artifacts/20261210T183042Z/P-002` (prompt v1.0) and `artifacts/20261210T192312Z/P-002` (v1.1, LinkedIn company page). `batch` is implemented.
+
+**Scope (ADR-012):** local PoC only. AWS stays at the design level; Phase 4 is not built. Next: the experiment on the rows (`batch` live after approval, then `evaluate`).
 
 `MASTER_PLAN.md` is the source of truth. Read it fully before you start a milestone. This file gives only the rules that you must not break and a map of the plan. When this file and the plan do not agree, the plan is correct. Then update this file.
 
-When you add tooling (`pyproject.toml`, tests, CDK), replace the "Planned commands" section with the real commands.
+When you add tooling (`pyproject.toml`, tests), replace the "Planned commands" section with the real commands.
 
 ## Commands
 
@@ -32,18 +34,18 @@ python -m navan_growth run --scenario P-002 --provider bedrock --research frozen
 python -m navan_growth run --scenario P-002 --scenario P-009 --research off   # repeat --scenario for more rows
 python -m navan_growth replay --run-id <run_id>
 python -m navan_growth report --run-id <run_id>   # writes report.html again from the stored JSON; no model call
+python -m navan_growth batch --provider shadow --research off                    # all 43 rows, one run ID; calls Bedrock and Jev (costs money); writes artifacts/<run_id>/batch_summary.json
+python -m navan_growth batch --provider shadow --research live --split development   # costs money; needs approval for a live batch
 ```
 
 Planned (MASTER_PLAN §13). Record the actual syntax when you implement it:
 
 ```bash
-python -m navan_growth batch --dataset data/prospects.csv --provider shadow
 python -m navan_growth evaluate --manifest evaluations/datasets/manifest.json --research frozen
-cdk synth
 ```
 
 - Unit tests must run offline. Integration tests that call Tavily, Bedrock, Jev or AWS must be opt-in, because they cost money.
-- Do not run `cdk deploy` or a live batch of all 43 rows without approval from the user.
+- Do not run `batch` against a real provider without approval from the user: each row calls Bedrock, Jev and (with `--research live`) Tavily. Do not run `cdk deploy`: AWS is out of scope (ADR-012).
 
 ## Architecture (planned, MASTER_PLAN §5, §7–§10)
 
@@ -61,7 +63,7 @@ CSV row -> split: LeadSubmitEvent | PostSignupEvent (held back)
         -> replay PostSignupEvent -> DecisionRevision
 ```
 
-Planned package layout is in §14 (`src/navan_growth/{domain,ingestion,research,classification,routing,feedback,guardrails,repositories,handlers}`). Prompts go in `prompts/`. Versioned rubric YAML goes in `rubrics/`.
+Planned package layout is in §14 (`src/navan_growth/{domain,ingestion,research,classification,routing,feedback,guardrails,repositories,handlers}`). `guardrails`, `repositories` and `handlers` stay at the design level (ADR-012). Prompts go in `prompts/`. Versioned rubric YAML goes in `rubrics/`.
 
 ### Rules that span modules
 

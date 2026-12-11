@@ -302,3 +302,35 @@ Source: AWS Price List API (`AmazonBedrock` and `AmazonBedrockFoundationModels`)
 - Deviation from the §13 artifact list: conflicts are in `evidence.json`, not in a separate `conflicts.json`. `batch` and `evaluate` move to Phase 5, because they serve the experiments and a live batch of 43 rows needs approval.
 - Result: `pytest` gave 257 passed and 3 deselected (the opt-in live tests).
 - Phase 3 exit: one real live Bedrock and Tavily run (P-002), a readable report, offline tests pass, no hardcoded recommendations. Next: Phase 4 (AWS integration).
+
+## 2026-12-10 — Scope change: local PoC only (deviation)
+
+- The candidate changed the scope. The system must only run locally, so that we can see the results on the rows. AWS (Step Functions, Lambda, Guardrails, S3, DynamoDB, CDK) stays at the design level. The Phase 4 build is dropped. See ADR-012.
+- The work after Phase 3 is the experiment on the rows: the `batch` command (added below), then the `evaluate` command (MASTER_PLAN §12.1, §12.2).
+- Items that this change leaves at the design level: the guardrail PII filter (names on pages still reach the models), redirect checks behind Tavily, packaging of `prompts/` and `rubrics/`, the approval store.
+
+## 2026-12-10 — LinkedIn company page in research, and the `batch` command
+
+- `prompts/research.md` v1.1: one targeted query for the LinkedIn company page (MASTER_PLAN §6.1, §6.2). The prompt says that a company size is a range, that a member count is not a headcount, and that a search snippet is not evidence. This change comes from the plan, not from the result of a row.
+- `check_url`: on LinkedIn only `/company/<name>` and `/company/<name>/about` pass. `/company/<name>/people` is an employee list, and `/posts/` and `/products/` pages are not company pages. A LinkedIn host now needs an exact `linkedin.com` suffix.
+- `to_evidence`: a value from a company page has `proxy` inference strength (`rubrics/source_quality.yaml` rule 1). It cannot supersede an input, and it cannot make a tier conflict in resolution sections A and B. Before this change, a single LinkedIn count could make an `indirect_proxy` conflict that changed the tier.
+- `range_in_excerpt`: a headcount range such as "51-200 employees" or "1,001 to 5,000 staff" is kept as a range. The headcount word must follow the range. Before, the number check refused a number next to a hyphen, so every LinkedIn range value was dropped. A range never supersedes (ADR-011 item 2).
+- Search snippets never become evidence: extraction reads only extracted pages (`ResearchSession.contents`).
+- **Live run `20261210T192312Z` (P-002 Attio, shadow, research live, prompt v1.1).** All stages ok, 50.8 s.
+  - Research: 6 searches, 2 extracts (attio.com and `linkedin.com/company/attio`). The LinkedIn extract worked (1,901 characters, no login wall). `check_url` refused `linkedin.com/products/attio` and again two builtin.com URLs with user info.
+  - Evidence: 7 items, all verified. From LinkedIn: E4 headcount "Employees Now: 197" (`indirect_proxy`, `proxy`, a single count, so not a range), E3 identity, E7 headquarters London, and E5 and E6, which name the founders. The 51-200 range was in the agent summary only (from a snippet), not in the evidence. Missing: travel.
+  - Entity: `uncertain`. The only identity evidence came from LinkedIn, and only an official-site excerpt can confirm the entity. The attio.com home page gave only a customer's funding round and "14 open AE roles", both with `unknown` scope.
+  - Decision: Tier 3 keep, follow-up medium `research_review`, rules R02 and R09. The LinkedIn count did not move the tier or make a conflict, as designed.
+  - Compared with run `20261210T183042Z` (prompt v1.0): that run confirmed the entity from an attio.com blog page and gave R09 only and a low follow-up. This run used one search for LinkedIn and extracted no attio.com page with an identity excerpt. The difference comes from the agent's choice of pages, so a single run cannot show if v1.1 is better.
+  - Measured tokens (Claude Haiku 4.5): research 16,290 in and 1,340 out; extraction 6,160 and 1,195; Bedrock classification 11,459 and 1,084 (9,137 ms). Jev 3,171 and 319 (1,583 ms). Calculated model cost at the list prices in this log: about 0.06 USD. Tavily: about 7 credits, about 0.06 USD. Not from a bill.
+  - Caution: P-002 is a holdout row in `evaluations/datasets/split.yaml`. This run is a smoke test of the tools. Do not tune on it.
+  - Open: the founder names (E5, E6) are personal data on a company page. The extraction prompt says "do not record personal information", but the model did. The regex redaction covers only e-mail addresses and phone numbers.
+- Added `batch` to the CLI: all CSV rows, or `--split development|holdout` from `split.yaml`, under one run ID. A failed row is recorded and the batch continues; exit code 1 if a row failed. It writes `artifacts/<run_id>/batch_summary.json` after each row and prints one line for each row and a total line. An existing run ID is refused. Credential values are removed from error text. A degraded row (for example R01) also gives exit code 1. With `--split`, row errors of the other split are ignored. `replay` now skips an incomplete scenario folder with exit code 1.
+- Codex review (GPT-6.1-Sol, high effort, read-only, about 6 minutes): 6 findings. 5 accepted and fixed with regression tests, 1 rejected:
+  1. Accepted: the error text was cut before redaction, so a key prefix could stay, and only two keys were covered. Now every credential-like variable is removed before the cut.
+  2. Accepted: a batch where the classifier failed on every row (R01 fallback) gave exit code 0. Now degraded rows count.
+  3. Accepted: a failed batch row left a partial folder, and `replay` stopped there. Now `replay` skips it.
+  4. Accepted: the range check accepted "2019-2020", "+51-200" and "020-200". Now a headcount word must follow the range, and a sign before it fails.
+  5. Rejected: LinkedIn numbers in a recorded `Conflict` (section C) or in an old frozen bundle. No code writes a `Conflict` (`build_bundle` sets an empty list), and no frozen bundle before v1.1 has LinkedIn evidence. Open: if research starts to write conflicts, apply the company-page exclusion in `resolve` too.
+  6. Accepted: `--split` kept row errors of the other split. Now filtered.
+- Open from the review (not fixed): `check_url` checks the submitted path only (`/company/..`, `lnkd.in` aliases and redirects are not checked; ADR-012 keeps redirect checks at the design level); `source_type` reads the raw path, so an encoded `/company/` path is typed `other` (safe side); `batch_summary.json` is not written atomically; row errors are written as text, not fields; other warnings (classifier and research agent) still keep raw exception text; the research summary can repeat a snippet, and the report does not label it as non-evidence; founder names on company pages (see above).

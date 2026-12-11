@@ -136,3 +136,65 @@ def test_report_handles_degraded_and_partial_runs(tmp_path, monkeypatch):
     html = (folder / "report.html").read_text(encoding="utf-8")
     assert "version 1 stays current" in html and "fell back to the baseline" in html
     assert "bedrock (authoritative)" in html and 'href="javascript' not in html
+
+
+def batch(tmp_path, monkeypatch, *extra, fail=None):
+    """Research off and fake classifiers. `fail`: the scenario whose classification raises (a SYNTHETIC fault)."""
+    class Faulty(Fake):
+        def classify(self, lead, bundle, rubrics):
+            if lead.lead.scenario_id == fail:
+                raise RuntimeError(f"synthetic fault {SECRET}")
+            return super().classify(lead, bundle, rubrics)
+
+    monkeypatch.setattr(cli, "load_env", lambda: None)
+    monkeypatch.setenv("TAVILY_API_KEY", SECRET)
+    monkeypatch.setattr(cli, "classifiers", lambda mode: (Faulty(Provider.BEDROCK, BEDROCK, []),
+                                                          Faulty(Provider.JEV, JEV, [])))
+    monkeypatch.setenv("BEDROCK_MODEL_ID", "fake-model")
+    return cli.main(["batch", "--research", "off", "--run-id", "b1", "--out", str(tmp_path), *extra])
+
+
+def test_batch_continues_after_a_failed_row_and_writes_a_summary(tmp_path, monkeypatch, capsys):
+    assert batch(tmp_path, monkeypatch, fail="P-003") == 1
+    summary = json.loads((tmp_path / "b1" / "batch_summary.json").read_text(encoding="utf-8"))
+    rows = {r["scenario_id"]: r for r in summary["rows"]}
+    assert len(rows) == 43 and summary["provider"] == "shadow" and not summary["row_errors"]
+    assert rows["P-003"]["status"] == "error" and SECRET not in rows["P-003"]["error"]
+    assert all(r["status"] == "ok" for sid, r in rows.items() if sid != "P-003")
+    assert (tmp_path / "b1" / "P-004" / "report.html").exists()  # The row after the failure ran.
+    assert len(capsys.readouterr().out.strip().splitlines()) == 44  # One line for each row and a total.
+    assert cli.main(["replay", "--run-id", "b1", "--out", str(tmp_path)]) == 1  # P-003 is skipped, not fatal.
+    assert (tmp_path / "b1" / "P-004" / "post_signup_revision.json").exists()
+
+
+def test_batch_error_text_has_no_key_prefix(tmp_path, monkeypatch):
+    monkeypatch.setenv("TAVILY_API_KEY", SECRET)
+    long = "x" * 290 + SECRET  # The cut at 300 characters must not keep a key prefix.
+    assert SECRET[:10] not in cli.scrub(long)[:300]
+
+
+def test_batch_exit_code_counts_degraded_rows(tmp_path, monkeypatch):
+    monkeypatch.setattr(cli, "load_env", lambda: None)
+    monkeypatch.setenv("BEDROCK_MODEL_ID", "fake-model")
+    monkeypatch.setattr(cli, "classifiers", lambda mode: (Fake(Provider.BEDROCK, None, []), None))  # Not authorized.
+    assert cli.main(["batch", "--research", "off", "--split", "holdout", "--run-id", "b2", "--out", str(tmp_path)]) == 1
+    rows = json.loads((tmp_path / "b2" / "batch_summary.json").read_text(encoding="utf-8"))["rows"]
+    assert {r["status"] for r in rows} == {"degraded"}
+
+
+def test_batch_split_ignores_row_errors_of_the_other_split(tmp_path, monkeypatch):
+    """SYNTHETIC fault: P-002 (holdout) gets a GBV that does not parse."""
+    text = (cli.ROOT / "data" / "prospects.csv").read_text(encoding="utf-8")
+    bad = tmp_path / "bad.csv"
+    bad.write_text("\n".join(l.replace('"$', '"$x', 1) if l.startswith("P-002,") else l
+                             for l in text.splitlines()), encoding="utf-8")
+    assert "$x" in bad.read_text(encoding="utf-8")
+    assert batch(tmp_path, monkeypatch, "--split", "development", "--dataset", str(bad)) == 0
+    assert batch(tmp_path / "h", monkeypatch, "--split", "holdout", "--dataset", str(bad)) == 1
+
+
+def test_batch_split_and_no_overwrite(tmp_path, monkeypatch):
+    assert batch(tmp_path, monkeypatch, "--split", "holdout") == 0
+    rows = json.loads((tmp_path / "b1" / "batch_summary.json").read_text(encoding="utf-8"))["rows"]
+    assert len(rows) == 15 and "P-002" in {r["scenario_id"] for r in rows}
+    assert batch(tmp_path, monkeypatch) == 2  # The run ID exists.

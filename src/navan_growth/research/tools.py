@@ -25,6 +25,8 @@ MAX_PAGE_CHARS = 20_000  # About 5,000 tokens (docs/architecture.md §10). Longe
 SNIPPET_CHARS = 300  # What the agent sees of a page. The full page goes to extraction only.
 # Personal profiles are out of scope (docs/security.md T9). Checked on the decoded, lower-case path.
 _PROFILE_PATH = re.compile(r"^/+(in|pub|people|profile)(/|$)")
+# On LinkedIn only the company page itself is allowed: /company/<name>/people is an employee list (MASTER_PLAN §6.1).
+_LINKEDIN_COMPANY = re.compile(r"^/+company/[^/]+(/about)?/*$")
 # shortcut: regex redaction of e-mail addresses and phone numbers only. Names stay. Phase 4 adds the guardrail PII filter.
 _EMAIL = re.compile(r"(?<![\w.+-])[\w.+-]{1,64}@[\w-]+(\.[\w-]+)+")  # Bounded: no slow scan of long pages.
 _PHONE = re.compile(r"(?<![\w.,])\+?\d[\d ().-]{7,}\d(?![\w,])")
@@ -57,8 +59,12 @@ def check_url(url: str, resolve: Callable[[str], list[str]] = _resolve) -> str |
     host = (parts.hostname or "").rstrip(".")
     if not host or "." not in host:
         return "no public host name"
-    if host.endswith("linkedin.com") and _PROFILE_PATH.match(unquote(parts.path).lower()):
-        return "personal profile"
+    if host == "linkedin.com" or host.endswith(".linkedin.com"):
+        path = unquote(parts.path).lower()
+        if _PROFILE_PATH.match(path):
+            return "personal profile"
+        if not _LINKEDIN_COMPANY.match(path):
+            return "not a LinkedIn company page"
     try:
         addresses = [host] if _is_ip(host) else resolve(host)
     except OSError:

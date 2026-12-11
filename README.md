@@ -3,7 +3,7 @@
 Home assignment: **From Signup Signals to Growth Opportunities** (AI Solutions Engineer, Growth AI Solutions).
 Candidate: Nadav Simon.
 
-Status: Phase 2 (design and contracts) done. No pipeline code and no live runs yet. See `docs/progress.md`.
+Status: Phase 3 (local pipeline and HTML report) done, and the `batch` command added. Scope: local PoC only (ADR-012). See `docs/progress.md`.
 
 Run the tests (Python 3.12 or later, `pydantic`, `PyYAML`, `pytest`):
 

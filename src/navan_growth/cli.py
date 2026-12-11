@@ -2,6 +2,7 @@
 
     python -m navan_growth run --scenario P-002 --provider shadow --research live
     python -m navan_growth run --scenario P-002 --provider bedrock --research frozen --from-run <run_id>
+    python -m navan_growth batch --provider shadow --research off [--split development|holdout]
     python -m navan_growth replay --run-id <run_id>
     python -m navan_growth report --run-id <run_id>
 
@@ -19,6 +20,7 @@ import time
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
+import yaml
 from pydantic import BaseModel
 
 from navan_growth.classification.bedrock import strands_agent
@@ -44,6 +46,7 @@ from navan_growth.routing.decision_engine import decide, resolve
 
 ROOT = Path(__file__).resolve().parents[2]
 PROMPTS = ROOT / "prompts"
+SPLIT = ROOT / "evaluations" / "datasets" / "split.yaml"
 _STATUS = {ClassificationStatus.OK: StageStatus.OK, ClassificationStatus.NOT_AUTHORIZED: StageStatus.BLOCKED}
 
 
@@ -189,16 +192,29 @@ def config_problem(args) -> str | None:
     return None
 
 
-def cmd_run(args) -> int:
+def prepare(args):
+    """The rubrics and the parsed rows, or None after a configuration problem (nothing written)."""
     if problem := config_problem(args):
         print(problem, file=sys.stderr)
-        return 2
-    rubrics = load_rubrics(ROOT / "rubrics")
+        return None
     submitted_at = now()
     if args.research == "frozen":  # The same simulated submit time as the original run.
         first = next((Path(args.out) / args.from_run).glob("*/input.json"))
         submitted_at = LeadSubmitEvent.model_validate_json(first.read_text(encoding="utf-8")).submitted_at
-    rows, errors = parse_csv(Path(args.dataset), submitted_at)
+    return load_rubrics(ROOT / "rubrics"), *parse_csv(Path(args.dataset), submitted_at)
+
+
+def summary_line(run_id: str, scenario_id: str, d: RoutingDecision) -> dict:
+    return {"run_id": run_id, "scenario_id": scenario_id, "baseline_tier": d.baseline_tier,
+            "recommended_tier": d.recommended_tier, "potential_tier": d.potential_tier,
+            "tier_action": d.tier_action, "follow_up": [d.follow_up_priority, d.follow_up_action],
+            "rules": d.rule_ids, "status": d.status}
+
+
+def cmd_run(args) -> int:
+    if (ready := prepare(args)) is None:
+        return 2
+    rubrics, rows, errors = ready
     wanted = set(args.scenario)
     selected = [r for r in rows if r.lead.scenario_id in wanted]
     missing = wanted - {r.lead.scenario_id for r in selected}
@@ -212,17 +228,59 @@ def cmd_run(args) -> int:
         except FileExistsError:
             print(f"run {run_id} already has {row.lead.scenario_id}: use a new run ID", file=sys.stderr)
             return 2
-        print(json.dumps({"run_id": run_id, "scenario_id": row.lead.scenario_id, "baseline_tier": d.baseline_tier,
-                          "recommended_tier": d.recommended_tier, "potential_tier": d.potential_tier,
-                          "tier_action": d.tier_action, "follow_up": [d.follow_up_priority, d.follow_up_action],
-                          "rules": d.rule_ids, "status": d.status}, default=str))
+        print(json.dumps(summary_line(run_id, row.lead.scenario_id, d), default=str))
     return 0
+
+
+def scrub(text: str) -> str:
+    """Remove every credential value in the environment (docs/security.md T8). Before any cut, so no key prefix stays."""
+    for key, value in os.environ.items():
+        if value and len(value) >= 8 and any(w in key.upper() for w in ("KEY", "SECRET", "TOKEN", "PASSWORD")):
+            text = text.replace(value, "[secret]")
+    return text
+
+
+def cmd_batch(args) -> int:
+    """All CSV rows (or one split) under one run ID. A failed row is recorded and the batch continues."""
+    if (ready := prepare(args)) is None:
+        return 2
+    rubrics, rows, errors = ready
+    if args.split:
+        assignments = yaml.safe_load(SPLIT.read_text(encoding="utf-8"))["assignments"]
+        rows = [r for r in rows if assignments.get(r.lead.scenario_id) == args.split]
+        errors = [e for e in errors if assignments.get(e.scenario_id) in (args.split, None)]  # No ID: keep it.
+    run_id = args.run_id or now().strftime("%Y%m%dT%H%M%SZ")
+    folder = Path(args.out) / run_id
+    if folder.exists():
+        print(f"run {run_id} exists: use a new run ID", file=sys.stderr)
+        return 2
+    summary = {"run_id": run_id, "provider": args.provider, "research": args.research, "from_run": args.from_run,
+               "split": args.split, "dataset": args.dataset, "row_errors": errors, "rows": []}
+    for row in rows:
+        try:
+            line = summary_line(run_id, row.lead.scenario_id, run_one(row.lead, args, rubrics, run_id, Path(args.out)))
+        except (Exception, SystemExit) as error:  # One bad row must not stop the experiment.
+            line = {"run_id": run_id, "scenario_id": row.lead.scenario_id, "status": "error",
+                    "error": scrub(f"{type(error).__name__}: {error}")[:300]}
+        summary["rows"].append(line)
+        write(folder, "batch_summary.json", summary)  # After each row: a stopped batch keeps its summary.
+        print(json.dumps(line, default=str))
+    failed = sum(r["status"] == "error" for r in summary["rows"])
+    degraded = sum(r["status"] not in ("error", "ok") for r in summary["rows"])  # For example R01: baseline fallback.
+    print(json.dumps({"run_id": run_id, "rows": len(rows), "failed": failed, "degraded": degraded,
+                      "row_errors": len(errors)}))
+    return 1 if failed or degraded or errors or not rows else 0
 
 
 def cmd_replay(args) -> int:
     """Load the frozen version 1 first; only then read the post-signup record (temporal isolation)."""
     out = Path(args.out) / args.run_id
+    code = 0
     for folder in sorted(p for p in out.iterdir() if p.is_dir()):
+        if gaps := missing(folder):  # A failed batch row must not stop the replay of the others.
+            print(f"skip {folder.name}: no {', '.join(gaps)}", file=sys.stderr)
+            code = 1
+            continue
         prior = RoutingDecision.model_validate_json((folder / "routing_decision.json").read_text(encoding="utf-8"))
         lead_event = LeadSubmitEvent.model_validate_json((folder / "input.json").read_text(encoding="utf-8"))
         bundle = EvidenceBundle.model_validate_json((folder / "evidence.json").read_text(encoding="utf-8"))
@@ -242,7 +300,7 @@ def cmd_replay(args) -> int:
         write_report(folder)
         print(json.dumps({"scenario_id": lead_event.scenario_id, "action": revision.action, "rules": revision.rule_ids,
                           "follow_up_changed": revision.follow_up_changed}, default=str))
-    return 0
+    return code
 
 
 def cmd_report(args) -> int:
@@ -263,18 +321,21 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     run = sub.add_parser("run", help="Initial decision for one or more scenarios.")
     run.add_argument("--scenario", action="append", required=True, help="Scenario ID, for example P-002. Repeat for more.")
-    run.add_argument("--provider", choices=[m.value for m in ProviderMode], default="shadow")
-    run.add_argument("--research", choices=[m.value for m in ResearchMode], default="off")
-    run.add_argument("--from-run", help="Run ID whose evidence.json the frozen mode reads.")
-    run.add_argument("--run-id")
+    batch = sub.add_parser("batch", help="Initial decision for every CSV row, or one split, under one run ID.")
+    batch.add_argument("--split", choices=["development", "holdout"], help="Only the rows of this split (split.yaml).")
+    for p in (run, batch):
+        p.add_argument("--provider", choices=[m.value for m in ProviderMode], default="shadow")
+        p.add_argument("--research", choices=[m.value for m in ResearchMode], default="off")
+        p.add_argument("--from-run", help="Run ID whose evidence.json the frozen mode reads.")
+        p.add_argument("--run-id")
     replay = sub.add_parser("replay", help="Post-signup revision of a stored run.")
     replay.add_argument("--run-id", required=True)
     report = sub.add_parser("report", help="Write report.html for a stored run.")
     report.add_argument("--run-id", required=True)
-    for p in (run, replay, report):
+    for p in (run, batch, replay, report):
         p.add_argument("--dataset", default=str(ROOT / "data" / "prospects.csv"))
         p.add_argument("--out", default=str(ROOT / "artifacts"))
     args = parser.parse_args(argv)
-    if args.command == "run" and args.research == "frozen" and not args.from_run:
+    if args.command in ("run", "batch") and args.research == "frozen" and not args.from_run:
         parser.error("--research frozen needs --from-run")
-    return {"run": cmd_run, "replay": cmd_replay, "report": cmd_report}[args.command](args)
+    return {"run": cmd_run, "batch": cmd_batch, "replay": cmd_replay, "report": cmd_report}[args.command](args)

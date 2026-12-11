@@ -120,3 +120,10 @@ Each ADR has a status, the context, the decision and the consequences.
   11. *Decision identity.* A decision keeps its `decision_id` through its versions. The pair `decision_id` and `version` identifies a version (`docs/architecture.md` storage table and the revision fixture).
   9. *Approval.* The PoC has no approval store. The revision compares with the prior recommended tier. Add an approval store with the CRM review flow (Phase 4 design).
 - **Consequences:** The engine abstains more often than a looser reading would: a value with a number that is not in its excerpt cannot move a tier. Disclose these choices with every result. A later policy version can move items 1 to 5 into the YAML.
+
+## ADR-012: Local PoC only; AWS stays at the design level
+
+- **Status:** Accepted (2026-12-10). The candidate changed the scope after Phase 3.
+- **Context:** The assignment needs results on the rows. The Phase 4 AWS build (Step Functions, Lambda, Guardrails, S3, DynamoDB, CDK) adds cost and time, and it does not change the results.
+- **Decision:** The system runs only on the local CLI. The AWS architecture stays in `docs/architecture.md` as a design. Phase 4 is not built. The experiment work (`batch`, `evaluate`) comes next. `cdk deploy` is out of scope.
+- **Consequences:** The controls that the design gives to AWS are not in the PoC: the guardrail PII filter, the redirect checks, the idempotency and approval stores. Disclose this with the results. The domain library keeps the shape that a Lambda handler can call (ADR-006).
