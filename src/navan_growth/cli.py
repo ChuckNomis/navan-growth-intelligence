@@ -43,6 +43,7 @@ from navan_growth.research.tools import ResearchSession
 from navan_growth.research.validation import SOURCE_QUALITY_VERSION
 from navan_growth.routing.baseline import baseline
 from navan_growth.routing.decision_engine import decide, resolve
+from navan_growth.routing.explain import evidence_summary
 
 ROOT = Path(__file__).resolve().parents[2]
 PROMPTS = ROOT / "prompts"
@@ -157,6 +158,7 @@ def run_one(lead_event: LeadSubmitEvent, args, rubrics: RubricSet, run_id: str, 
     decision = decide(lead, base, bundle, results[0], rubrics, decided_at or now())  # Only the authoritative result routes.
     stages["route"] = decision.status
     write(folder, "routing_decision.json", decision)
+    write(folder, "evidence_summary.json", evidence_summary(lead, bundle, results, decision))
     versions = {"schema": SCHEMA_VERSION, "routing_policy": decision.policy_version,
                 "source_quality": SOURCE_QUALITY_VERSION,
                 **{f"rubric.{rid}": v for rid, v in rubrics.versions().items()},

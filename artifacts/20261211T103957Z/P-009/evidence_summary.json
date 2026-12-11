@@ -1,0 +1,395 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is a UK-owned and EU-sovereign global AI cloud provider",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "NexGen Cloud offers Hyperstack, a GPUaaS platform with on-demand Kubernetes and self-serve access for cloud workloads",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "NexGen Cloud offers Secure Private Cloud, a single-tenant customised high-performance computing solution with managed Kubernetes",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "business_model",
+    "found": "NexGen Cloud operates InfraHub Compute, which finances, sources, and deploys physical compute hardware including NVIDIA GPUs, AMD processors, and storage",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "footprint",
+    "found": "NexGen Cloud has infrastructure in Europe and Canada",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock support_complexity: medium",
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is an NVIDIA Cloud Partner",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "NexGen Cloud's infrastructure uses renewable energy in European and Canadian data centres",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is a global, UK-owned leader in scalable, sustainable AI Cloud solutions founded in 2020",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is headquartered in London, United Kingdom",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock support_complexity: medium",
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is privately held",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "headcount",
+    "found": "NexGen Cloud has 117 employees",
+    "value": "117 employees",
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock misalignment_risk: possible",
+      "bedrock contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "Christopher Starkey is Chief Executive Officer & Founder of NexGen Cloud",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud is hiring for multiple positions including Financial Planning Analyst, Presales Engineer Hyperstack, Business Development Manager, L2 Support Engineer, and Product Manager",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "business_model",
+    "found": "NexGen Cloud operates Hyperstack, a full stack AI cloud platform offering Secure Private Cloud, on-demand NVIDIA VMs, and AI Studio",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud has 32 open job positions across multiple departments and locations.",
+    "value": "32 jobs",
+    "source_url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "footprint",
+    "found": "NexGen Cloud has job openings in multiple countries including the United Kingdom, Canada, Australia, and Finland.",
+    "value": null,
+    "source_url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud is a UK-owned company",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "NexGen Cloud operates data centres across Europe and Canada",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock support_complexity: medium",
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "identity",
+    "found": "NexGen Cloud operates Hyperstack, a full stack AI cloud platform",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "footprint",
+    "found": "NexGen Cloud opened a new headquarters in the City of London",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "support",
+    "found": "NexGen Cloud established a dedicated Network Operations Centre (NOC) in the UK",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock support_complexity: medium"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud has ambitious hiring plans for 2026 across multiple functions",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock evidence_sufficiency: partial",
+      "bedrock misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud appointed Prasanna Rengarajan as Chief Financial Officer",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock evidence_sufficiency: partial",
+      "bedrock misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud appointed Rob Mooney as Chief Revenue Officer",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock evidence_sufficiency: partial",
+      "bedrock misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud appointed Jessie Cannady as Head of Risk and Compliance",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock evidence_sufficiency: partial",
+      "bedrock misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "NexGen Cloud appointed Ashley Williams as Head of Partnerships",
+    "value": null,
+    "source_url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock growth: growing",
+      "bedrock evidence_sufficiency: partial",
+      "bedrock misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "The home page of nexgencloud.com names NexGen Cloud (code check, no model).",
+    "value": null,
+    "source_url": "https://nexgencloud.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "bedrock evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

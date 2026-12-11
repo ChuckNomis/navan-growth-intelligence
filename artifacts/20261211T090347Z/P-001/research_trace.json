@@ -1,0 +1,114 @@
+{
+  "prompt_version": "1.1",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 3,
+  "summary": "I've reached my search budget. Let me compile the research summary based on the information gathered.\n\n## Research Summary: Gradient Labs\n\n**Company Identity & Official Site:**\n- **Legal Name:** Gradient Labs Limited\n- **Domain:** gradient-labs.ai (confirmed)\n- **Official Website:** www.gradient-labs.ai\n- **Headquarters:** London, United Kingdom\n- **Founded:** Mid-2023\n- **Company Type:** Privately held AI startup\n\n**Business Model:**\nGradient Labs builds an operating system of AI agents that automate manual, repetitive work in customer operations, specifically targeting the financial services sector. The company develops conversational AI agents designed to handle customer service queries, dispute intake, new customer onboarding, and evidence gathering. The product aims to resolve up to 80% of customer queries autonomously.\n\n**Headcount:**\n- Revelio Labs (June 2026): ~62 employees\n- RocketReach: 56 employees\n- LinkedIn: 57 employees listed\n- Growth trajectory: From 12 employees in 2023 to 62 in 2026 (425.9% growth)\n\n**Offices & Locations:**\n- Primary: London, England (headquarters)\n- Secondary: Singapore\n- Work model: Remote by default with weekly in-person meetings in central London; hybrid roles available\n\n**Growth & Funding:**\n- Seed Round: \u00a32.8M (approximately \u20ac3.28M) led by LocalGlobe with angel investors\n- Series A: $26M (increased from $13M) led by Octopus Ventures and CommerzVentures, with participation from Redpoint Ventures and Exceptional Capital (June 2026)\n- Total raised: $29.5M across 3 funding rounds\n\n**Travel & Field Work Requirements:**\n- No evidence of direct field work or client site visits in job postings\n- Remote-first culture with flexible work arrangements\n- Hybrid London office option\n- No indication of travel-intensive roles in available job descriptions\n\n**Onboarding & Support Complexity:**\n- Operating in UK (London headquarters) and Singapore\n- Serving regulated financial services sector (requires compliance expertise)\n- Customers include: Yonder, Plum, Sling Money, Pockit, Nala, Penfold, Zego\n- No evidence of multiple legal entities or complex international operations beyond UK and Singapore presence\n\n**Gaps & Notes:**\n- LinkedIn page extraction failed (login wall), so company size range from LinkedIn could not be verified\n- No specific information on number of countries served or legal entity structure\n- No detailed information on customer support complexity or onboarding requirements\n- Job postings suggest primarily London-based roles with some remote flexibility, but no evidence of extensive travel requirements",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "search",
+      "query": "Gradient Labs gradient-labs.ai company",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://gradient-labs.ai/blog/we-re-gradient-labs",
+        "https://gradient-labs.ai/about",
+        "https://blog.gradient-labs.ai/about",
+        "https://www.crunchbase.com/organization/gradient-labs-6ea5/profiles_and_contacts"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI company headcount employees",
+      "status": "ok",
+      "urls": [
+        "https://getlatka.com/companies/gradient-labs.ai/vs/heykona.com",
+        "https://interviewos.ai/companies/gradient-labs-ai",
+        "https://best-ai-agent-development-companies-europe.com/companies/gradient-labs",
+        "https://www.reveliolabs.com/companies/gradient-labs/employees",
+        "https://rocketreach.co/gradient-labs-ai-management_b700d821c4f3c374"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://www.linkedin.com/company/gradient-labs",
+        "https://www.linkedin.com/company/gradient-labs-brno",
+        "https://www.linkedin.com/company/gradientlabsstudio",
+        "https://uk.linkedin.com/company/gradientlabs"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs funding investment",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://fundingdata.com/c/gradientlabs",
+        "https://vestbee.com/insights/articles/gradient-labs-raises-2-8-m",
+        "https://siliconcanals.com/uks-gradient-labs-secures-e3-2m-in-seed-funding",
+        "https://thepaypers.com/fintech/news/gradient-labs-raises-usd-26-mln-series-a-for-ai-agent-automation-in-financial-services"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/gradientlabs",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2541
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs offices locations London",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/gradient-labs",
+        "https://www.cbinsights.com/company/gradient-labs",
+        "https://alion.io/company/gradient-labs/jobs",
+        "https://jobs.ashbyhq.com/gradient-labs/7ce7ceba-a8c8-4dc1-8545-4b42c28896cd",
+        "https://builtinlondon.uk/company/gradient-labs-0"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/gradient-labs-jobs-worldwide",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs jobs careers travel field work",
+      "status": "ok",
+      "urls": [
+        "https://alion.io/company/gradient-labs/jobs",
+        "https://gradient-labs.ai/careers",
+        "https://www.gradient-labs.ai/careers",
+        "https://wfh.team/companies/gradient-labs"
+      ]
+    }
+  ]
+}

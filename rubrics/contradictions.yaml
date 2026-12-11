@@ -1,5 +1,5 @@
 id: contradictions
-version: '1.1'  # 1.1: a dated official value that replaces an estimate is a correction, not a contradiction.
+version: '1.3'  # 1.3 (ADR-014): also a company page member count. 1.1: a dated official value that replaces an estimate is a correction. 1.2 (ADR-013): also an undated official headcount or a company page size range.
 status: proposed  # Calibrate on the development split. Not Navan policy.
 applies_to: initial_assessment
 question: Do the lead inputs and the evidence contradict each other?
@@ -7,6 +7,7 @@ constraints:
   - Keep both items of evidence. Do not average or resolve the conflict silently.
   - A difference in scope (group vs entity) or date can explain a difference. Name the reason.
   - A dated, current, official value that replaces an undated estimate is a correction, not a contradiction.
+  - For headcount, an official count (dated or not), a company page member count ("Employees Now") or a company page size range that differs from the supplied estimate is a correction, not a contradiction. Use the lower bound of a range as a known minimum.
 choices:
   none_detected: No contradiction found.
   minor: A contradiction exists, but it cannot change the tier or the follow-up.

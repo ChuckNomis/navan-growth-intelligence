@@ -1,0 +1,71 @@
+{
+  "run_id": "20261211T103957Z",
+  "scenario_id": "P-001",
+  "created_at": "2026-12-11T10:41:13Z",
+  "code_commit": "5f1e455-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "live",
+  "input_sha256": "f69806461909bf7c5cf52171a635c0c3b03da78bccf01718de700538b238b5eb",
+  "evidence_bundle_sha256": "d321a922017f105a528ffeb56c60d47911002cda9e6ce9345dbb0e8401e8cd13",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.3",
+    "source_quality": "1.2",
+    "rubric.contradictions": "1.2",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.0",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.bedrock": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0",
+    "prompt.research": "1.2",
+    "prompt.evidence_extraction": "1.1",
+    "model.research": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "model.extraction": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "config": {
+    "submitted_at": "2026-12-11T10:39:57+00:00",
+    "time_basis": "simulated: run time",
+    "region": "us-east-1",
+    "entity_match": "confirmed",
+    "from_run": null
+  },
+  "stage_status": {
+    "research": "ok",
+    "extraction": "ok",
+    "classify_bedrock": "ok",
+    "classify_jev": "ok",
+    "route": "ok"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "research": {
+      "input_tokens": 30655,
+      "output_tokens": 1552,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "extraction": {
+      "input_tokens": 25494,
+      "output_tokens": 4341,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "classify_bedrock": {
+      "input_tokens": 9303,
+      "output_tokens": 1420,
+      "latency_ms": 10835,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 6782,
+      "output_tokens": 318,
+      "latency_ms": 766,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 76219
+}

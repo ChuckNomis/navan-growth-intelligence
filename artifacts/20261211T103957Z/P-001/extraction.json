@@ -1,0 +1,13 @@
+{
+  "prompt_version": "1.1",
+  "status": "ok",
+  "warnings": [
+    "E3: value 32000000-32000000 customers is not written in the excerpt; dropped",
+    "E4: value 80-90 % is not written in the excerpt; dropped",
+    "E12: value 13-13 USD million is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S1: The document contains repeated sections with identical content, suggesting this may be a template or rendering artifact rather than unique information",
+    "S2: Multiple funding amounts mentioned in press headlines: $13M, \u20ac11M, and \u00a32.8m - these may refer to different funding rounds or the same round reported in different currencies, but the document does not clarify"
+  ]
+}

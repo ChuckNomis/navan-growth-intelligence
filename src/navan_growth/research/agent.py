@@ -13,9 +13,9 @@ from navan_growth.domain.schemas import NormalizedLead, Usage
 from navan_growth.research.tools import ResearchSession
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "research.md"
-DEADLINE_S = 120  # ADR-007. Pages retrieved before the deadline stay in the session.
-# One turn is one model call plus its tool calls. 6 searches and 8 extracts fit in 16 turns.
-LIMITS = {"turns": 16, "total_tokens": 80000}
+DEADLINE_S = 240  # ADR-007, ADR-013. Pages retrieved before the deadline stay in the session.
+# One turn is one model call plus its tool calls. 10 searches and the agent's extracts fit in 24 turns.
+LIMITS = {"turns": 24, "total_tokens": 120_000}
 
 
 @dataclass
@@ -65,7 +65,13 @@ def run_research(lead: NormalizedLead, session: ResearchSession,
                  agent_factory: Callable[[str, ResearchSession], Any]) -> ResearchOutcome:
     """Run the agent once. It never raises: a failure is a status, and the pages already retrieved stay."""
     version, system = load_prompt(PROMPT)
+    seeded = session.seed()  # Code, not the agent, retrieves the official pages (ADR-013).
+    if session.blocked_reason:  # A credential or quota error: no model call.
+        session.close()
+        return ResearchOutcome(session, StageStatus.FAILED, None, version, warnings=[f"research blocked: {session.blocked_reason}"])
+    pages = "\n".join(f"- {r.get('source_id', '-')} {r['url']} ({r['status']})" for r in seeded) or "- none"
     task = (f"Company: {lead.lead.company_name}\nDomain: {lead.canonical_domain}\n"
+            f"Official pages that the code already extracted (do not extract them again):\n{pages}\n"
             "Research this company within the tool budget, then write the research summary.")
     try:
         agent = agent_factory(system, session)

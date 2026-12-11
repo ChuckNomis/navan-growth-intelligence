@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository is a home assignment for Navan Growth: "From Signup Signals to Growth Opportunities". The candidate is Nadav Simon.
 
-Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). Live P-002 runs: `artifacts/20261210T183042Z/P-002` (prompt v1.0) and `artifacts/20261210T192312Z/P-002` (v1.1, LinkedIn company page). `batch` is implemented.
+Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). Live P-002 runs: `artifacts/20261210T183042Z/P-002` (prompt v1.0) and `artifacts/20261210T192312Z/P-002` (v1.1, LinkedIn company page). `batch` is implemented. ADR-013 (policy v1.3): headcount ranges count by the lower bound, dates do not matter for headcount, a site map step and an entity check by code before the research agent, and `evidence_summary.json` (`routing/explain.py`).
 
 **Scope (ADR-012):** local PoC only. AWS stays at the design level; Phase 4 is not built. Next: the experiment on the rows (`batch` live after approval, then `evaluate`).
 
@@ -70,6 +70,7 @@ Planned package layout is in §14 (`src/navan_growth/{domain,ingestion,research,
 - **The LLM never sets the tier.** Classifiers return rubric labels only (spend band, travel intensity, growth, support complexity, evidence sufficiency). The deterministic policy engine (§9) sets `recommended_tier`, `tier_action` and follow-up. Tier and follow-up are separate outputs.
 - **Temporal isolation.** The initial research and classification must never see `navan_travel_activity_30d_post_signup`. Parse it into a separate `PostSignupEvent` and use it only in replay.
 - **Missing is not zero.** Keep unknown GBV, headcount and activity as `None`. Never coerce them to 0. A missing value gives a provisional baseline, not a low one.
+- **Headcount evidence (ADR-013):** use the lower bound of a range, never the midpoint. Sources: the official site, else the LinkedIn company page (a range, or the "Employees Now" member count, ADR-014). A range that spans 150 is a recommendation only (R12).
 - **Baseline rule (§1.1), exact boundaries, Tier 1 first:**
   - Tier 1: GBV >= $500,000.
   - Tier 2: $100,000 <= GBV < $500,000, or employees >= 150.

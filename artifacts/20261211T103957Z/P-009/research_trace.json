@@ -1,0 +1,187 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 4,
+  "summary": "I've reached my search budget. Let me compile the research summary based on the information gathered.\n\n## Research Summary: NexGen Cloud\n\n### Company Identity & Official Site\n- **Legal Name:** NexGen Cloud Limited (Companies House: 12556681)\n- **Domain:** nexgencloud.com\n- **Founded:** 2020\n- **Headquarters:** London, United Kingdom (City of London office opened May 2026)\n- **Company Type:** Privately held, B2B SaaS\n- **LinkedIn:** linkedin.com/company/nexgencloud (12,915 followers)\n\n### Business Model & Direct Travel Requirements\n- **Business:** AI cloud infrastructure and GPU-as-a-Service (GPUaaS) provider\n- **Product:** Hyperstack platform - full-stack AI cloud with GPU compute, managed Kubernetes, SLURM, and model inference\n- **Travel Requirements:** \n  - Field work evident: Job postings for \"Deployment Engineer - Datacentre\" with rack/stack work, hardware troubleshooting, cabling, site practices\n  - Customer sites: Sales roles require \"technical discovery, solution design, demos, architecture workshops\" for AI/GPU/HPC customers\n  - Infrastructure operations: UK Network Operations Centre for 24/7 monitoring and incident management\n\n### Headcount & Growth\n- **Employees:** Estimates vary (80-144 employees as of mid-2026)\n- **UK Companies House:** 18 employees (2025 accounts), up from 11 in 2024\n- **Geographic Distribution:** UK (42%), Spain (22%), India (5%), across 5 continents\n- **Hiring:** 31-32 open roles as of December 2026 (21% remote, 50% senior level)\n- **Growth:** 58.3% headcount growth from 91 (2023) to 144 (2026)\n\n### Offices & Locations\n- **Headquarters:** London, UK (City of London, 9-13 St Andrew St, 3rd Floor, EC4A 3AF)\n- **Secondary Office:** Marbella, Spain\n- **Infrastructure Regions:** \n  - EU1: Falkenberg, Sweden (reached full capacity in first year)\n  - EU2: Sweden (initial phase largely reserved)\n  - Vestland, Norway\n  - Quebec, Canada\n  - Texas, United States\n\n### Funding & Expansion\n- **Series A (2025):** $45M at $354M valuation\n- **Total Funding:** $77.3M+ over 18 rounds (first round Jan 2022)\n- **Recent Debt (2026):** $106M led by USDai and Silver Point Capital\n- **Expansion:** New London HQ (May 2026), UK NOC establishment, European infrastructure build-out, executive appointments (Dan Thomas as Chief Infrastructure Officer)\n\n### Onboarding & Support Complexity\n- **Legal Entity:** Single UK legal entity (NEXGEN CLOUD LIMITED)\n- **Countries:** Operations in UK, Spain, Sweden, Norway, Canada, US, India\n- **Compliance Focus:** Emphasis on sovereignty, compliance, and data residency for enterprise customers\n- **Support:** Engineer-led support, advanced support features, Kubernetes/Terraform integration\n\n### Gaps & Contradictions\n- **Headcount discrepancy:** Multiple sources report different employee counts (11-18 UK registered, 80-144 total worldwide) - likely reflects rapid growth and different measurement dates\n- **Marbella office status:** Listed as secondary office but some sources show it as HQ; appears to be operational but London is primary headquarters as of May 2026\n- **Legal entities:** Only one UK legal entity found; unclear if separate entities exist in other countries for compliance/tax purposes\n- **Travel requirements:** Not explicitly detailed in job postings reviewed; inferred from field engineering and customer engagement roles\n\n### Identity Confidence\n**High confidence** - Clear identity as NexGen Cloud Limited, UK-registered AI infrastructure company. No confusion with other \"NexGen Cloud\" entities (NexGen Cloud Services, NexGen Cloud IT, NexGen Cloud Systems are separate companies). Hyperstack is the product brand, not a separate company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7996
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.linkedin.com/company/nexgen-cloud-services",
+        "https://www.linkedin.com/company/nexgen-cloud-it",
+        "https://www.linkedin.com/company/nexgen-cloud",
+        "https://www.linkedin.com/company/nexgen-cloud-systems"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/nexgen-cloud_nexgencloud-hiring-techjobs-activity-7353040835355000832-pdlL",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud careers jobs hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/nexgen-cloud",
+        "https://www.nexgencloud.com/careers?hsLang=en-us",
+        "https://thejobsmap.com/company/nexgen-cloud",
+        "https://www.theantijobboard.com/startups/companies/nexgen-cloud"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud funding investment",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://startup-in-europe.com/nexgen-cloud-raises-e41m-to-expand-its-ai-focused-cloud-infrastructure-across-europe",
+        "https://www.soapbox.vc/feed/nexgen-cloud-35m-series-a",
+        "https://app.dealroom.co/news/feed/nexgen-cloud-raises-41m-for-ai-expansion",
+        "https://n24.com.tr/en/nexgen-cloud-raises-45m-to-expand-ai-gpu-infrastructure-across-europe"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud offices locations headquarters",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/nexgen-cloud",
+        "https://graphiq.ai/dossier/nexgen-cloud-headquarters-office-locations",
+        "https://www.nexgencloud.com/careers",
+        "https://www.nexgencloud.com/about",
+        "https://theorg.com/org/nexgen-cloud/offices/hq"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/nexgencloud",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1725
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3711
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/raise-summit_hyperstack-is-the-full-stack-ai-cloud-built-activity-7470461201810927617-5p-p",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" Hyperstack AI infrastructure",
+      "status": "ok",
+      "urls": [
+        "https://www.datacenters.com/providers/hyperstack",
+        "https://aiwiki.ai/wiki/hyperstack",
+        "https://www.hyperstack.cloud/about-us",
+        "https://www.ai-infra-summit.com/sponsor-directory/nexgen-cloud"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" Series A funding 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.zoominfo.com/financial/nexgen-cloud-ltd/558083522",
+        "https://tracxn.com/d/companies/nexgen-cloud/__dIH9zB5hbDceRftOJGFi2Sjza23c97jD2VsmCsbxjZo/founders-and-board-of-directors",
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://parsers.vc/startup/nexgencloud.com",
+        "https://app.dealroom.co/companies/nexgen_cloud"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/comparethecloud-net_nexgen-cloud-opens-city-of-london-headquarters-activity-7462517585834635264-geff",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" offices expansion Europe",
+      "status": "ok",
+      "urls": [
+        "https://www.comparethecloud.net/news/nexgen-cloud-opens-city-of-london-headquarters-as-uk-ai-sovereignty-push-gathers-pace",
+        "https://leadiq.com/c/nexgen-cloud/64904b55db692378698cb91e",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.rutlandherald.com/news/business/nexgen-cloud-appoints-dan-thomas-as-chief-infrastructure-officer-to-lead-next-phase-of-european/article_18537d1c-ff33-50d0-b79d-ab2a9315971b.html"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" field sales customer sites travel",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/nexgen-cloud-headquarters-office-locations",
+        "https://builtinlondon.uk/company/nexgen-cloud/jobs",
+        "https://app.meritt.io/company/ceb4df5b-7390-4689-97ed-566f4e94479f",
+        "https://builtin.com/company/nexgen-cloud/jobs",
+        "https://www.nexgencloud.com/hubfs/channel%20partners%20info%20pack%20-%20NexGen%20Cloud.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5741
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" legal entities subsidiaries countries",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/nexgen-cloud/__dIH9zB5hbDceRftOJGFi2Sjza23c97jD2VsmCsbxjZo",
+        "https://www.companiesintheuk.co.uk/ltd/nexgen-cloud",
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.nexgencloud.com/hubfs/channel%20partners%20info%20pack%20-%20NexGen%20Cloud.pdf",
+        "https://graphiq.ai/dossier/nexgen-cloud"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"NexGen Cloud\" headcount employees team size",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/nexgen-cloud/employees",
+        "https://leadiq.com/c/nexgen-cloud/64904b55db692378698cb91e/employee-directory?page=2",
+        "https://leadiq.com/c/nexgen-cloud/64904b55db692378698cb91e/employee-directory",
+        "https://www.trueup.io/co/nexgen-cloud",
+        "https://fundediq.co/nexgen-cloud-nexgencloud-com-funding"
+      ]
+    }
+  ]
+}

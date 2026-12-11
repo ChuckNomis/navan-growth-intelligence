@@ -22,26 +22,33 @@ from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
 from navan_growth.research.tools import ResearchSession
-from navan_growth.research.validation import freshness, range_in_excerpt, value_in_excerpt
+from navan_growth.research.validation import (
+    HEADCOUNT_WORDS, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
+)
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
 LIMITS = {"turns": 2, "structured_output_attempts": 2, "total_tokens": 20000}  # One page, one bounded retry.
 DEADLINE_S = 60
-# docs/architecture.md §10: 40,000 input and 4,000 output tokens for each lead. Pages after that are skipped.
-BUDGET_INPUT_TOKENS = 40_000
-BUDGET_OUTPUT_TOKENS = 4_000
+# docs/architecture.md §10, raised by ADR-013. Pages after the budget are skipped.
+BUDGET_INPUT_TOKENS = 80_000  # ADR-013: up to 14 pages.
+BUDGET_OUTPUT_TOKENS = 8_000
 EXCERPT_CHARS = (12, 300)  # Shorter matches anything; longer is not a short passage (the prompt says 300).
 # A value that can move a tier must name its fact next to the number, not only in the model's label.
 # shortcut: keyword check, not a parser. "500 customers" fails; an unusual wording fails closed (no value).
 FACT_WORDS = {
-    EvidenceType.HEADCOUNT: re.compile(r"\b(employees?|staff|people|headcount|workforce|team members?|colleagues)\b"),
-    EvidenceType.BOOKING_GBV: re.compile(r"(\$|\busd\b).*\b(travel|booking|bookings)\b|\b(travel|booking|bookings)\b.*(\$|\busd\b)"),
+    EvidenceType.HEADCOUNT: HEADCOUNT_WORDS,
+    # A booking word and a USD amount; a budget, an allowance, a per diem or a stipend is not bookings (ADR-011 item 1).
+    EvidenceType.BOOKING_GBV: re.compile(r"^(?!.*\b(budgets?|allowances?|per diems?|stipends?)\b)(?=.*(\$|\busd\b))"
+                                         r".*\b(booked|bookings?)\b"),
 }
 # A source that states the fact for its own dimension is direct. These types are proxies by definition.
 PROXY_TYPES = {EvidenceType.SPEND, EvidenceType.BUSINESS_MODEL, EvidenceType.OTHER}
 # The dimensions that the policy needs. A missing one is recorded in the bundle (missing is not zero).
 MATERIAL = {"headcount": {EvidenceType.HEADCOUNT}, "travel": {EvidenceType.TRAVEL},
             "footprint": {EvidenceType.FOOTPRINT}, "growth": {EvidenceType.GROWTH, EvidenceType.HIRING}}
+# A parked or for-sale domain names itself, not a company: no identity item from it.
+_PARKED = re.compile(r"\b(domain (name )?(is |may be )?for sale|\.[a-z]{2,} (is |may be )?for sale|buy this domain"
+                     r"|make an offer|parked (free|domain)|domain parking)\b")
 _QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "–": "-", "—": "-",
                          " ": " "})
 
@@ -90,6 +97,9 @@ def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, ev
                                   or range_in_excerpt(value.low, value.high, obs.supporting_excerpt)):
         warnings.append(f"{evidence_id}: value {value.low}-{value.high} {value.unit} is not written in the excerpt; dropped")
         value = None
+    if value is not None and obs.evidence_type == EvidenceType.BOOKING_GBV and not usd_in_excerpt(value.low, obs.supporting_excerpt):
+        warnings.append(f"{evidence_id}: the booking value is not written as a USD amount in the excerpt; value dropped")
+        value = None
     words = FACT_WORDS.get(obs.evidence_type)
     if value is not None and words is not None and not words.search(excerpt):
         warnings.append(f"{evidence_id}: the excerpt does not name the {obs.evidence_type.value} fact; value dropped")
@@ -100,7 +110,8 @@ def to_evidence(obs: ExtractedObservation, source: SourceDocument, text: str, ev
         evidence_id=evidence_id, source_id=source.source_id, source_url=source.url, evidence_type=obs.evidence_type,
         observation=obs.observation, excerpt=obs.supporting_excerpt, value=value, scope=obs.scope,
         retrieved_at=source.retrieved_at, published_at=source.published_at,
-        reliability=reliability(source, obs.scope),
+        # A parked or for-sale page describes no company: its items cannot confirm the entity or supersede.
+        reliability=Reliability.WEAK_UNKNOWN if _PARKED.search(normalize_text(text)) else reliability(source, obs.scope),
         freshness=fresh,
         # A company page gives a size range or a member count, never an exact headcount (source_quality rules).
         inference_strength=InferenceStrength.PROXY if obs.evidence_type in PROXY_TYPES
@@ -145,6 +156,9 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
             item, notes = to_evidence(obs, source, text, f"E{len(evidence) + 1}", as_of)
             evidence.append(item)
             warnings += notes
+    identity, note = home_identity(lead, session, f"E{len(evidence) + 1}", as_of)
+    evidence += [identity] if identity else []
+    warnings += [note] if note else []
     if not pages:
         status = StageStatus.SKIPPED
     elif failed == len(pages):
@@ -169,15 +183,46 @@ def build_bundle(lead: NormalizedLead, evidence: list[Evidence], completeness: R
 
 
 def _names(lead: NormalizedLead) -> set[str]:
-    """The lead's company name (also without a legal suffix) and its domain, normalized."""
+    """The lead's company name, also without a legal suffix, normalized. A domain alone names no company."""
     name = normalize_text(lead.lead.company_name)
     short = re.sub(r"\b(ltd|limited|llp|plc|inc|llc|gmbh)\.?$", "", name).strip(" ,.")
-    return {n for n in (name, short, lead.canonical_domain) if len(n) >= 3}
+    return {n for n in (name, short) if len(n) >= 3}
+
+
+def _name_pattern(name: str) -> str:
+    """The name as a word. 'example' in 'example.com' is the domain, not the name (a dot and a letter follow)."""
+    return rf"(?<![\w.]){re.escape(name)}(?![\w]|\.\w)"
+
+
+def home_identity(lead: NormalizedLead, session: ResearchSession, evidence_id: str,
+                  as_of: datetime) -> tuple[Evidence | None, str | None]:
+    """The entity check by code (ADR-013): a verified identity item when the home page of the supplied domain names
+    the company. No model call. A parked page, or a page that names another company (a redirect), gives no item.
+    shortcut: a name match on the page text; a short common name can match by chance. The review flow checks it.
+    """
+    source = next((s for s in session.sources if s.url == session.home_url
+                   and s.retrieval_status == RetrievalStatus.OK), None)
+    if source is None:
+        return None, "home page not retrieved: no entity check by code" if session.home_url else None
+    text = session.contents[source.source_id]
+    if _PARKED.search(normalize_text(text)):
+        return None, f"{source.source_id}: the home page is a parked or for-sale page"
+    for name in sorted(_names(lead), key=len, reverse=True):
+        if match := re.search(_name_pattern(name), text, re.IGNORECASE):
+            excerpt = " ".join(text[max(0, match.start() - 80):match.end() + 120].split())
+            obs = ExtractedObservation(source_id=source.source_id, evidence_type=EvidenceType.IDENTITY,
+                                       observation=f"The home page of {lead.canonical_domain} names "
+                                                   f"{lead.lead.company_name} (code check, no model).",
+                                       supporting_excerpt=excerpt, scope=EntityScope.ENTITY)
+            item, _ = to_evidence(obs, source, text, evidence_id, as_of)
+            if item.validation_status == ValidationStatus.VERIFIED:
+                return item, None
+    return None, f"{source.source_id}: the home page does not name {lead.lead.company_name}"
 
 
 def entity_match(lead: NormalizedLead, bundle: EvidenceBundle) -> EntityMatch:
     """Research confirms the identity (R02): a verified identity fact from the official site of the supplied
-    domain whose excerpt names the company or its domain. The model's label alone is not enough.
+    domain whose excerpt names the company (a domain alone is not enough). The model's label alone is not enough.
 
     Otherwise the match stays as it was. The code never sets `mismatch` by itself: that needs review.
     shortcut: a name match, not a registry link. A same-name group page on the domain can still confirm.
@@ -185,6 +230,6 @@ def entity_match(lead: NormalizedLead, bundle: EvidenceBundle) -> EntityMatch:
     names = _names(lead)
     confirmed = any(e.evidence_type == EvidenceType.IDENTITY and e.scope == EntityScope.ENTITY
                     and e.reliability == Reliability.DIRECT_PRIMARY and e.validation_status == ValidationStatus.VERIFIED
-                    and any(re.search(rf"(?<![\w.]){re.escape(n)}(?![\w])", normalize_text(e.excerpt)) for n in names)
+                    and any(re.search(_name_pattern(n), normalize_text(e.excerpt)) for n in names)
                     for e in bundle.evidence)
     return EntityMatch.CONFIRMED if confirmed else lead.entity_match

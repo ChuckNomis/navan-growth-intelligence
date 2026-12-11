@@ -1,0 +1,130 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.2",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261211T104231Z",
+  "evidence_bundle_sha256": "34e2f88ac6992b3a07c5ebbf72d49cf0fb34d534b1321e59b1acd270d3139b55",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, scoped, current evidence of travel spend or booking volume exists. The entered GBV of $460,000 falls within this band. Business model evidence (E2-E4, E14, E19) describes infrastructure services but provides no booking volume data. Travel field is missing from research. Band assignment is based on entered GBV only, as no direct evidence supports a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel requirements in job postings. No field operations or client on-site delivery mentioned. Business model (E2-E4, E14, E19) describes B2B cloud infrastructure platform. Travel field is explicitly missing from research (missing_fields: ['travel']). Cannot infer from funding or headcount alone. Insufficient evidence to determine travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E20",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E22 states 'ambitious hiring plans for 2026' (forward-looking). E23-E26 show recent C-suite appointments (CFO, CRO, Head of Risk & Compliance, Head of Partnerships). E20 shows new London HQ opening. E21 shows NOC establishment. These are current, scoped signals of expansion. However, no dated evidence of past growth or specific headcount growth metrics to establish a baseline. No evidence of decline. Single source (S4 company news) for most growth signals, though multiple independent appointments and initiatives are mentioned."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E9",
+        "E5",
+        "E18",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E9 confirms London HQ. E5 and E18 confirm infrastructure across Europe and Canada (multiple countries). E21 shows dedicated NOC in UK. Multiple countries and distributed infrastructure indicate medium complexity. No evidence of multiple legal entities or highly regulated environment requiring specific controls. Single entity scope confirmed."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E9",
+        "E27",
+        "E2",
+        "E3",
+        "E4",
+        "E14",
+        "E19",
+        "E5",
+        "E18",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business model are well-established. Growth signals are present but forward-looking (hiring plans, appointments). Direct travel spend data is missing (noted in missing_fields). Headcount is contradicted by official source (117 vs 280 estimate). No dated evidence of past growth trajectory."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth signals (E22-E26) suggest expansion and scaling. Official headcount of 117 (E11) is substantially lower than entered estimate of 280, suggesting the company may be smaller than estimated. Entered GBV of $460k may not align with actual spend if company is smaller or growing faster than baseline tier assumptions. However, no direct spend evidence contradicts the entered GBV band. Growth trajectory suggests possible tier misalignment, but evidence is insufficient to confirm."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The headcount difference (280 vs 117) represents a correction from an undated estimate to an official LinkedIn count, not a contradiction per the rubric constraints."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9528,
+    "output_tokens": 1807,
+    "latency_ms": 12397,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

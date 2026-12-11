@@ -193,6 +193,19 @@ def render(folder: Path) -> str:
     out.append(f"<p>End to end: {_text(manifest.get('elapsed_ms'))} ms. Commit {_text(manifest.get('code_commit'))}. "
                "Token counts are measured; no cost is calculated here.</p>")
     out.append(_table(["Version", "Value"], [[escape(k), _text(v)] for k, v in manifest["versions"].items()]))
+
+    out.append("<h2>8. Evidence summary</h2>")
+    summary = _load(folder, "evidence_summary.json")
+    if summary is not None:
+        out.append('<p class="muted">Written by code from the bundle, the classifier results and the decision. No model '
+                   "wrote it. \"Can change the tier\" judges each item alone; a conflict, a failed evidence gate or an "
+                   "official value can still stop it. \"Used\" means that the decision cites the item.</p>")
+        out.append(_table(["ID", "Type", "What it found", "Value", "Source", "Cited by", "Used", "Can change the tier"], [
+            [escape(r["evidence_id"]), _text(r["evidence_type"]), _text(r["found"]), _text(r["value"]),
+             _link(r["source_url"]), _text(r["cited_by"]), _text(r["used_by_decision"]), _text(r["can_change_tier"])]
+            for r in summary]))
+    else:
+        out.append('<p class="muted">No evidence summary: this run is older than the summary (ADR-013).</p>')
     out.append("</body></html>")
     return "\n".join(out)
 

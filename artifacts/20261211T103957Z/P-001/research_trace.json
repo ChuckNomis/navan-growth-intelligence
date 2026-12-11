@@ -1,0 +1,177 @@
+{
+  "prompt_version": "1.2",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 4,
+  "summary": "Now I have exhausted my search budget. Let me compile the research summary based on the evidence gathered:\n\n## Research Summary: Gradient Labs\n\n### Company Identity & Official Site\n**Confirmed:** Gradient Labs Limited, headquartered in London, United Kingdom. Official domain: gradient-labs.ai. Legal entity: Gradient Labs Limited (privately held). Founded: 2023.\n\n### Business Model & Direct Travel Requirements\nGradient Labs is a **conversational AI platform** building AI agents (flagship product: Otto) for customer operations in financial services. The company automates manual, repetitive tasks in customer support, lending, collections, card disputes, chargebacks, KYC verification, and onboarding for banks, fintechs, and regulated financial institutions.\n\n**Travel Requirements:** Job postings indicate:\n- Remote-first working model with flexible arrangements\n- Team offsites (e.g., recent offsite in Lisbon)\n- Preference for employees in London or NYC to attend office weekly\n- No explicit field work or client site visits mentioned in job postings\n- Global company with distributed teams across GMT and EST/EDT time zones\n\n### Headcount & Growth\n- **Headcount:** Approximately 56-62 employees as of June-October 2026 (sources vary slightly)\n- **Growth:** Headcount grew 425.9% from 12 employees in 2023 to 62 in 2026\n- **Hiring:** Actively hiring with 7-10 open positions across roles including AI Engineers, Backend Engineers, Product Data Scientists, Account Executives, and Marketing roles\n\n### Offices & Locations\n- **Headquarters:** London, England, United Kingdom\n- **Additional offices:** Singapore (expansion office), New York City (building out)\n- **Total:** 3 locations across 2+ countries\n\n### Funding & Growth Signals\n- **Total funding:** $29.5M-$30M across 3 rounds\n- **Series A:** $26M total ($13M initial + $13M extension in June 2026)\n- **Lead investors:** Octopus Ventures, CommerzVentures, Redpoint Ventures\n- **Recent recognition:** Bronze award at The Money Awards 2026 for AI Innovation in Banking\n- **Market expansion:** Entered US market in October 2025 after explosive growth in Europe\n- **Clients:** Yonder, Plum, Sling Money, Pockit, Nala, Penfold, Zego, and other European fintech innovators\n\n### Onboarding & Support Complexity\n- **Countries:** Operating in UK, Singapore, and US (3 countries)\n- **Legal entities:** Gradient Labs Limited (UK-based)\n- **Regulatory context:** Operates in regulated financial services sector\n- **Time zones:** GMT and EST/EDT\n- **Compensation:** Salary ranges vary by location (US: $100K-$250K+; UK: \u00a358K-\u00a3150K+)\n\n### Gaps & Contradictions\n- **Headcount discrepancy:** Sources report 56, 62, or unspecified employee counts; no single authoritative figure\n- **Singapore office status:** Confirmed as expansion location but limited detail on operational scope\n- **NYC office:** Described as \"building out\" but operational status unclear\n- **Travel requirements:** No explicit client site visits or field work mentioned; appears to be primarily remote/office-based with team offsites\n- **Onboarding complexity:** Limited information on multi-country legal entity structure or compliance requirements beyond financial services regulation\n\n### Identity Confidence\n**High confidence:** This is Gradient Labs Limited (gradient-labs.ai), the London-based conversational AI company founded in 2023, not to be confused with other companies named \"Gradient Labs\" (e.g., a Boston-based Gradient AI, or a Singapore-based venture studio also called Gradient Labs founded in 2021).",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://gradient-labs.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://gradient-labs.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5651
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/gradient-labs",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://www.linkedin.com/company/gradientlabs",
+        "https://uk.linkedin.com/company/gradientlabs",
+        "https://www.linkedin.com/company/gradientlabs-ai"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI funding rounds investment",
+      "status": "ok",
+      "urls": [
+        "https://fundingdata.com/c/gradientlabs",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://recentfunding.com/companies/gradient-labs",
+        "https://funding.tech.eu/companies/gradient-labs-bb9507ac",
+        "https://www.startupsraised.com/news/gradient-labs-raises-series-a"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI job postings careers hiring",
+      "status": "ok",
+      "urls": [
+        "https://newjob.tech/company/gradient-labs-limited",
+        "https://interviewos.ai/companies/gradient-labs-ai",
+        "https://aistartupslist.co.uk/company/gradient-labs",
+        "https://jobs.weekday.works/gradient-labs-ai-engineer",
+        "https://www.aijobs.com/companies/gradient-labs-7121517"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs AI offices locations headquarters",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/gradient-labs",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://alion.io/company/gradient-labs/jobs",
+        "https://www.highperformr.ai/company/gradientlabs-ai",
+        "https://www.builtinboston.com/company/gradient-ai/offices"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"gradient-labs.ai\" conversational AI financial services",
+      "status": "ok",
+      "urls": [
+        "https://aeterris.com/blog/en/gradient-labs-ai-account-manager-2026.html",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://businessnewsthisweek.com/technology/gradient-labs-the-only-conversational-ai-platform-for-finance-enters-the-us-market-after-explosive-growth-in-europe",
+        "https://ffnews.com/news/gradient-labs-the-only-conversational-ai-platform-for-finance-enters-the-us-market-after-explosive-growth-in-europe",
+        "https://gradient-labs.ai/glossary/conversational-ai"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs Limited London AI agents customer operations",
+      "status": "ok",
+      "urls": [
+        "https://letfintechgrow.com/partner/gradient-labs",
+        "https://globlematch.ai/directory/gradient-labs",
+        "https://seedtable.com/companies/gradient-labs/funding-rounds/series-a-2025",
+        "https://careers.redpoint.com/companies/gradient-labs-2?q=Performance+Marketing+Specialist",
+        "https://founderverse.weglobalstudios.com/news/1269221"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/gradientlabs",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2541
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs team size employees headcount 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/gradient-labs/employees",
+        "https://profiles.crustdata.com/company/gradient-labs",
+        "https://research.crustdata.com/company/gradient-labs",
+        "https://best-ai-agent-development-companies-europe.com/companies/gradient-labs",
+        "https://tracxn.com/d/companies/gradient-labs/__ZmHMurh5g4nNgHfKAMANcsluQ4G2uLilYCCsDFtK6hk"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs Singapore office expansion Asia",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/gradient-labs",
+        "https://pitchbook.com/profiles/investor/530185-96",
+        "https://www.prweek.com/article/1360991/w-explore-further-asia-expansion-establishing-singapore-office",
+        "https://tavily.com/knowledge/company/KCVTgSCVeH9t",
+        "https://hiredeveloper.sg/employer-blog/singapore-ai-hub-40-labs-hong-kong-1-december-2026-engineer-hiring"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/sanderbuitelaar_2025-was-huge-for-gradient-labs-series-activity-7407820832334544896-fHAa",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs press release news 2025 2026",
+      "status": "ok",
+      "urls": [
+        "https://gradient-labs.ai/about",
+        "https://www.ainativestartup.build/record/gradient-labs",
+        "https://o.parsers.vc/startup/gradient-labs.ai",
+        "https://tech.einnews.com/pr_news/950986027/gradient-labs-wins-bronze-at-the-money-awards-2026-for-ai-innovation-in-banking"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gradient Labs job postings client site field work travel requirements",
+      "status": "ok",
+      "urls": [
+        "https://api.ashbyhq.com/posting-api/job-board/gradient-labs",
+        "https://jobs.ashbyhq.com/gradient-labs/74e5ee88-2373-4db4-a52b-c82bd6c8fcbe",
+        "https://alion.io/company/gradient-labs/jobs",
+        "https://careers.redpoint.com/companies/gradient-labs-2/jobs/98792653-events-marketing-manager",
+        "https://startup.jobs/senior-ai-backend-engineer-gradient-labs-9842438"
+      ]
+    }
+  ]
+}

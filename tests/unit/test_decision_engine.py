@@ -20,6 +20,7 @@ from navan_growth.ingestion.parsing import parse_csv
 from navan_growth.routing.baseline import baseline
 from navan_growth.routing.baseline import POLICY
 from navan_growth.routing.decision_engine import decide, resolve
+from navan_growth.routing.explain import evidence_summary, tier_effect
 
 ROOT = Path(__file__).resolve().parents[2]
 FIX = ROOT / "tests" / "fixtures" / "synthetic"
@@ -121,13 +122,12 @@ def test_r05_supersedes_a_missing_estimate_but_provisional_stays():
 
 @pytest.mark.parametrize("item", [
     ev("E9", "headcount", 149),                                  # Boundary: below 150.
-    ev("E9", "headcount", 200, published_at=None, freshness="unknown"),  # Undated.
-    ev("E9", "headcount", 200, reliability="indirect_proxy"),    # A company page range or a proxy.
+    ev("E9", "headcount", 200, reliability="indirect_proxy"),    # A proxy that is not a LinkedIn company page.
     ev("E9", "headcount", 200, scope="group"),                   # Group, not the entity.
     ev("E9", "headcount", 200, validation_status="excerpt_mismatch"),
-    ev("E9", "headcount", 200) | {"value": {"low": "150", "high": "250", "unit": "employees", "period": None}},
+    ev("E9", "headcount", 200) | {"value": {"low": "150", "high": "250", "unit": "employees", "period": None}},  # Not in the excerpt.
 ])
-def test_r05_needs_a_validated_scoped_single_value(item):
+def test_r05_needs_a_validated_scoped_value(item):
     d = run(gbv="47000.00", emp=24, evidence=[item])
     assert d.tier_action == TierAction.KEEP and d.recommended_tier == Tier.GROWTH
 
@@ -313,10 +313,89 @@ def test_the_number_must_be_in_the_excerpt():
     assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
 
 
-def test_a_value_stale_at_decision_time_does_not_supersede_and_is_flagged():
-    old = ev("E9", "headcount", 200, published_at="2026-06-01")  # Labelled current, but older than 90 days.
-    d = run(gbv="47000.00", emp=24, evidence=[old], cite={"evidence_sufficiency": ["E9"]})
-    assert d.tier_action == TierAction.KEEP and "M02_STALE_EVIDENCE" in d.rule_ids and d.provisional
+@pytest.mark.parametrize("dates", [{"published_at": "2025-01-01", "freshness": "stale"},
+                                   {"published_at": None, "freshness": "unknown"}])
+def test_dates_do_not_matter_for_headcount(dates):
+    """ADR-013: an old or undated official count supersedes the estimate, and it is not stale evidence."""
+    d = run(gbv="47000.00", emp=24, evidence=[ev("E9", "headcount", 200, **dates)], cite={"evidence_sufficiency": ["E9"]})
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and "M02_STALE_EVIDENCE" not in d.rule_ids
+
+
+def test_an_undated_count_competes_with_a_dated_one():
+    items = [ev("E8", "headcount", 100), ev("E9", "headcount", 200, published_at=None, freshness="unknown")]
+    d = run(gbv="47000.00", emp=24, evidence=items)
+    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
+
+
+# Headcount ranges (ADR-013, policy v1.3). SYNTHETIC LinkedIn company page items.
+
+
+def linkedin(eid: str, low: int, high: int, **changes) -> dict:
+    return ev(eid, "headcount", low) | {
+        "source_url": "https://www.linkedin.com/company/example", "excerpt": f"Company size {low}-{high} employees",
+        "value": {"low": str(low), "high": str(high), "unit": "employees", "period": None},
+        "reliability": "indirect_proxy", "inference_strength": "proxy", "published_at": None, "freshness": "unknown",
+    } | changes
+
+
+def test_a_range_lower_bound_at_or_above_150_is_a_crossing():
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E9", 201, 500)])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+    assert (d.recommended_tier, d.tier_action, d.needs_human_approval) == (Tier.PLG_CORE, TierAction.UPGRADE, True)
+
+
+def test_a_range_that_spans_150_is_a_recommendation_only():
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E9", 51, 200)])
+    assert d.rule_ids[0] == "R12_HEADCOUNT_RANGE_SPANS" and d.supporting_evidence_ids == ["E9"]
+    assert (d.tier_action, d.recommended_tier, d.potential_tier) == (TierAction.KEEP, Tier.GROWTH, Tier.PLG_CORE)
+    assert (d.follow_up_action, d.follow_up_priority) == (FollowUpAction.SALES_QUALIFICATION, FollowUpPriority.MEDIUM)
+    assert ReasonCode.HEADCOUNT_RANGE_SPANS_THRESHOLD in d.reason_codes and not d.needs_human_approval
+
+
+def test_a_range_below_150_with_an_estimate_at_or_above_150_is_review():
+    d = run(gbv="47000.00", emp=300, supplied=2, evidence=[linkedin("E9", 11, 50)])
+    assert d.rule_ids[0] == "R11_QUALIFIED_DOWNWARD_CROSSING"
+    assert (d.tier_action, d.recommended_tier) == (TierAction.REVIEW, Tier.PLG_CORE)
+
+
+def test_a_spanning_range_does_not_contradict_an_estimate_inside_it():
+    d = run(gbv="47000.00", emp=180, supplied=2, evidence=[linkedin("E9", 51, 200)])
+    assert d.tier_action == TierAction.KEEP and "R12_HEADCOUNT_RANGE_SPANS" not in d.rule_ids
+    assert "R11_QUALIFIED_DOWNWARD_CROSSING" not in d.rule_ids
+
+
+@pytest.mark.parametrize("item", [
+    linkedin("E9", 201, 201, excerpt="201 followers on LinkedIn"),  # Followers are not employees.
+    linkedin("E9", 201, 500, source_url="https://boards.greenhouse.io/example"),  # A job board does not count.
+    linkedin("E9", 201, 500, excerpt="Company size 201 to 500 people", scope="group"),
+])
+def test_only_a_linkedin_company_page_value_counts(item):
+    assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
+
+
+def test_a_linkedin_member_count_is_the_headcount_found():
+    """ADR-014. LinkedIn 'Employees Now' moves the tier like any count, with the gates and human approval."""
+    item = linkedin("E9", 117, 117, excerpt="Employees Now: 117")
+    d = run(gbv="47000.00", emp=280, supplied=2, evidence=[item])  # Tier 2 only by employees: review.
+    assert d.rule_ids[0] == "R11_QUALIFIED_DOWNWARD_CROSSING" and d.recommended_tier == Tier.PLG_CORE
+    d = run(gbv="460000.00", emp=280, supplied=2, evidence=[item])  # P-009-shaped: GBV keeps Tier 2.
+    assert "R11_QUALIFIED_DOWNWARD_CROSSING" not in d.rule_ids and d.tier_action == TierAction.KEEP
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E9", 197, 197, excerpt="Employees Now: 197")])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.needs_human_approval
+
+
+def test_an_official_count_wins_over_a_linkedin_range():
+    d = run(gbv="47000.00", emp=24, evidence=[linkedin("E8", 201, 500), ev("E9", "headcount", 120)])
+    assert d.tier_action == TierAction.KEEP and "R05_HEADCOUNT_CROSSING" not in d.rule_ids
+
+
+def test_a_spanning_range_that_misses_a_one_side_value_is_a_conflict():
+    items = [linkedin("E8", 51, 200, reliability="direct_primary", inference_strength="direct",
+                      source_url="https://example.com/about"),
+             linkedin("E9", 201, 500, reliability="direct_primary", inference_strength="direct",
+                      source_url="https://example.com/careers")]
+    d = run(gbv="47000.00", emp=24, evidence=items)
+    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
 
 
 def test_same_date_as_a_dated_estimate_with_a_different_tier_is_a_conflict():
@@ -386,3 +465,92 @@ def test_a_recorded_conflict_resolved_by_a_newer_primary_value_is_dropped():
     conflict = {"evidence_ids": ["E1", "E2"], "field": "headcount", "materiality": "material", "reason": "date"}
     d = run(gbv="47000.00", emp=24, evidence=old + [ev("E9", "headcount", 210)], conflicts=[conflict])
     assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"
+
+
+# Evidence summary (ADR-013). SYNTHETIC.
+
+
+def lead_of(gbv="47000.00", emp=24, supplied=3):
+    lead = LeadSubmitEvent.model_validate(fixture("lead_submit_event.json") | {
+        "entered_gbv_usd": gbv, "estimated_employee_count": emp, "supplied_tier": supplied}, strict=False)
+    return normalize([lead])[0]
+
+
+@pytest.mark.parametrize("item, start", [
+    (linkedin("E1", 201, 500), "yes: lower bound 201 of 201-500 >= 150 (Tier 3 to Tier 2"),
+    (linkedin("E1", 51, 200), "no: the range 51-200 spans 150"),
+    (ev("E1", "headcount", 200), "yes: count 200 >= 150"),
+    (ev("E1", "headcount", 100), "no: count 100 < 150; the tier stays Tier 3"),
+    (linkedin("E1", 201, 201, excerpt="Employees Now: 201"), "yes: count 201 >= 150"),
+    (linkedin("E1", 201, 201, excerpt="Followers: 201"), "no: not an official count"),
+    (ev("E1", "funding", 10000000, unit="USD"), "no: funding is not a tier input"),
+    (ev("E1", "headcount", 200, validation_status="excerpt_mismatch"), "no: excerpt_mismatch"),
+    (ev("E1", "booking_gbv", 600000, unit="USD", period="annual"), "no: annual booking value 600,000 USD"),
+])
+def test_tier_effect_gives_the_code_reason(item, start):
+    e = Evidence.model_validate_json(json.dumps(item))
+    assert tier_effect(e, lead_of(gbv="600000.00" if "booking" in start else "47000.00"), AT).startswith(start)
+
+
+def test_a_range_below_150_with_a_high_estimate_is_a_review_effect():
+    e = Evidence.model_validate_json(json.dumps(linkedin("E1", 11, 50)))
+    assert tier_effect(e, lead_of(emp=300, supplied=2), AT).startswith("review: lower bound 11 of 11-50 < 150")
+
+
+def test_evidence_summary_lists_citations_and_use():
+    items = [linkedin("E1", 201, 500), ev("E2", "growth")]
+    bundle = run_bundle(items)
+    r = fixture("classification_result_bedrock.json")
+    r["evidence_bundle_sha256"] = bundle.bundle_sha256
+    r["assessments"] = {k: {"label": v, "evidence_ids": ["E2"] if k == "growth" else []} for k, v in NEUTRAL.items()}
+    result = ClassificationResult.model_validate_json(json.dumps(r))
+    lead = lead_of().model_copy(update={"entity_match": EntityMatch.CONFIRMED})
+    lead_event = LeadSubmitEvent.model_validate(fixture("lead_submit_event.json") | {
+        "entered_gbv_usd": "47000.00", "estimated_employee_count": 24, "supplied_tier": 3}, strict=False)
+    d = decide(lead, baseline(lead_event), bundle, result, RUBRICS, AT)
+    rows = evidence_summary(lead, bundle, [result], d)
+    assert [r["evidence_id"] for r in rows] == ["E1", "E2"]
+    assert rows[0]["cited_by"] == ["not cited"] and rows[0]["used_by_decision"] and rows[0]["value"] == "201-500 employees"
+    assert rows[1]["cited_by"] == ["bedrock growth: stable"] and not rows[1]["used_by_decision"]
+
+
+# Codex review of ADR-013 (2026-12-11): regression tests. SYNTHETIC.
+
+
+def test_a_lookalike_linkedin_host_does_not_count():
+    item = linkedin("E9", 201, 500, source_url="https://linkedin.com.attacker.example/company/example")
+    assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
+
+
+@pytest.mark.parametrize("excerpt", ["We have 51 to 200 employees", "We have 51 - 200 employees"])
+def test_a_point_taken_from_a_range_does_not_count(excerpt):
+    item = ev("E9", "headcount", 200, excerpt=excerpt, published_at=None, freshness="unknown")
+    assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
+
+
+def test_mixed_dated_and_undated_lower_class_counts_do_not_crash():
+    items = [ev("E1", "headcount", 100, reliability="indirect_proxy"),
+             ev("E2", "headcount", 200, reliability="indirect_proxy", published_at=None, freshness="unknown")]
+    assert run(gbv="47000.00", emp=24, evidence=items).recommended_tier == Tier.GROWTH
+
+
+def test_a_newer_dated_count_still_supersedes_an_older_one_next_to_an_undated_one():
+    items = [ev("E7", "headcount", 100, published_at="2026-01-01"), ev("E8", "headcount", 200),
+             ev("E9", "headcount", 220, published_at=None, freshness="unknown")]
+    d = run(gbv="47000.00", emp=24, evidence=items)
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and "E7" not in d.supporting_evidence_ids
+
+
+@pytest.mark.parametrize("gbv, tier", [("200000.00", 2), ("600000.00", 1)])
+def test_a_range_clash_that_cannot_change_the_tier_keeps(gbv, tier):
+    items = [linkedin(i, lo, hi, reliability="direct_primary", inference_strength="direct",
+                      source_url="https://example.com/about") for i, lo, hi in (("E8", 51, 200), ("E9", 201, 500))]
+    d = run(gbv=gbv, emp=24, supplied=tier, evidence=items)
+    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.KEEP
+
+
+def test_tier_effect_respects_a_dated_estimate():
+    lead = LeadSubmitEvent.model_validate(fixture("lead_submit_event.json") | {
+        "entered_gbv_usd": "47000.00", "estimated_employee_count": 24, "estimate_as_of": "2026-12-01"}, strict=False)
+    e = Evidence.model_validate_json(json.dumps(ev("E1", "headcount", 200)))
+    assert tier_effect(e, normalize([lead])[0], AT).startswith("no: published 2026-11-01, not newer")

@@ -67,6 +67,11 @@ class FakeTavily:
         return {"results": [{"url": u, "title": "T", "content": t, "published_date": "2026-11-01"}
                             for u, t in self.pages.items()] + [{"url": "http://insecure.example/", "content": "x"}]}
 
+    def map(self, url, **kw):
+        if self.fail:
+            raise ConnectionError("down")
+        return {"base_url": url, "results": list(self.pages)}
+
     def extract(self, urls, **kw):
         self.extract_calls.append(list(urls))
         if self.fail:
@@ -92,7 +97,7 @@ def test_search_budget_and_blocked_results():
 
 def test_extract_budget_unrequested_urls_and_truncation():
     long_page = "x" * (tools.MAX_PAGE_CHARS + 10)
-    urls = [f"https://example.com/p{i}" for i in range(10)]
+    urls = [f"https://example.com/p{i}" for i in range(tools.MAX_EXTRACTS + 2)]
     s = session({u: long_page for u in urls}, extra_url="https://evil.example/")
     s.search("q")
     out = s.extract(urls + ["http://example.com/insecure"])
@@ -135,7 +140,7 @@ def test_run_research_ok_and_failure_keeps_pages():
     s = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
     assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
-    assert outcome.prompt_version == "1.1" and outcome.usage.input_tokens == 10
+    assert outcome.prompt_version == "1.2" and outcome.usage.input_tokens == 10
     s2 = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
     assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
@@ -196,7 +201,9 @@ def test_range_value_must_be_written_as_a_range(excerpt, low, high, ok):
 def test_code_sets_reliability_and_freshness():
     _, official = src()
     item, _ = to_evidence(obs("We have 120 employees"), official, PAGE, "E1", AT)
-    assert item.reliability == Reliability.DIRECT_PRIMARY and item.freshness == Freshness.CURRENT
+    assert item.reliability == Reliability.DIRECT_PRIMARY and item.freshness == Freshness.UNKNOWN  # No window (ADR-013).
+    item, _ = to_evidence(obs("We have 120 employees", kind="hiring"), official, PAGE, "E1", AT)
+    assert item.freshness == Freshness.CURRENT
     item, _ = to_evidence(obs("We have 120 employees", scope="group"), official, PAGE, "E1", AT)
     assert item.reliability == Reliability.WEAK_UNKNOWN
     _, news = src("https://news.site/story")
@@ -204,8 +211,8 @@ def test_code_sets_reliability_and_freshness():
     assert item.reliability == Reliability.WEAK_UNKNOWN
 
 
-def test_company_page_headcount_is_a_proxy_and_cannot_supersede():
-    """SYNTHETIC LinkedIn page. A range stays a range; a member count is a proxy, never an exact count."""
+def test_company_page_headcount_is_a_proxy_and_the_member_count_is_used():
+    """SYNTHETIC LinkedIn page. A range stays a range; the member count is the headcount found (ADR-014)."""
     page = "Example Travel Co. Company size 51-200 employees. 187 employees on LinkedIn."
     url = "https://www.linkedin.com/company/example"
     s = session({url: page})
@@ -221,8 +228,8 @@ def test_company_page_headcount_is_a_proxy_and_cannot_supersede():
         assert item.reliability == Reliability.INDIRECT_PROXY and item.inference_strength == InferenceStrength.PROXY
     bundle = build_bundle(LEAD, [rng, count], ResearchCompleteness.COMPLETE, AT, "synthetic", None)
     resolution = resolve(LEAD, bundle, AT)
-    assert resolution.employees == LEAD.lead.estimated_employee_count and resolution.employee_evidence is None
-    assert not resolution.conflict_ids
+    assert resolution.employees == 187 and resolution.employee_evidence == count
+    assert not resolution.conflict_ids and resolution.employee_range is None  # 187 is inside 51-200: no clash.
 
 
 class FakeExtractor:
@@ -326,7 +333,7 @@ def test_closed_session_records_nothing():
 
 def test_concurrent_extracts_cannot_pass_the_cap():
     import threading
-    urls = [f"https://example.com/p{i}" for i in range(12)]
+    urls = [f"https://example.com/p{i}" for i in range(tools.MAX_EXTRACTS + 4)]
     s = session({u: "page" for u in urls})
     threads = [threading.Thread(target=s.extract, args=([u],)) for u in urls]
     for t in threads:
@@ -340,3 +347,118 @@ def test_refused_url_secrets_stay_out_of_the_trace():
     s = session({})
     s.extract(["https://user:SYNTHETIC_SECRET@example.com/x?token=SYNTHETIC_TOKEN"])
     assert "SYNTHETIC" not in str(s.trace) and s.trace[-1]["reason"] == "credentials in URL"
+
+
+@pytest.mark.parametrize("excerpt, kept", [
+    ("Customers booked $600,000 of travel with us last year", True),
+    ("Annual travel bookings of USD 600,000", True),
+    ("We have a travel budget of $600,000 a year", False),          # A budget is not bookings.
+    ("Bookings of $600,000 within the travel budget", False),
+    ("A per diem and travel allowance of $600,000", False),
+    ("Annual travel spend of $600,000", False),                     # No booking word.
+])
+def test_booking_gbv_needs_a_booking_word_and_no_budget_word(excerpt, kept):
+    """SYNTHETIC. A booking_gbv value is kept only when the excerpt names bookings, not a budget."""
+    _, official = src()
+    value = {"low": 600000, "high": 600000, "unit": "USD", "period": "annual"}
+    item, notes = to_evidence(obs(excerpt, kind="booking_gbv", value=value), official, PAGE, "E1", AT)
+    assert (item.value is not None) == kept and bool(notes) != kept
+
+
+# Site map step and entity check by code (ADR-013). SYNTHETIC pages.
+
+SITE = {"https://example.com": "Welcome to Example Travel Co. We plan trips for teams.",
+        "https://example.com/en/about": "About.", "https://example.com/about-us": "About us.",
+        "https://example.com/careers": "Careers.", "https://example.com/blog/post": "Blog.",
+        "https://other.example.org/about": "Other site."}
+
+
+def test_seed_maps_the_site_and_extracts_the_official_pages():
+    s = session(SITE)
+    results = s.seed()
+    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers"]]
+    assert [r["status"] for r in results] == ["ok"] * 3 and s.home_url == "https://example.com"
+    assert s.extract(["https://example.com"])["results"][0]["status"] == "already_extracted"
+    assert len(s.client.extract_calls) == 1 and s.extracts == 3  # No second credit for the same page.
+
+
+def test_a_failed_map_still_extracts_the_home_page():
+    s = ResearchSession("example.com", FakeTavily(SITE), resolve=PUBLIC, now=lambda: AT)
+    s.client.map = lambda url, **kw: (_ for _ in ()).throw(TimeoutError(30))
+    s.seed()
+    assert s.client.extract_calls == [["https://example.com"]]
+    assert any(t["tool"] == "map" and t["status"] == "failed" for t in s.trace)
+
+
+@pytest.mark.parametrize("home, confirmed", [
+    ("Welcome to Example Travel Co. We plan trips for teams.", True),
+    ("example.com is for sale! Buy this domain today. Example Travel Co", False),  # Parked.
+    ("Welcome to Othercorp, the home of great software.", False),                  # Another company.
+])
+def test_entity_check_by_code_on_the_home_page(home, confirmed):
+    s = session(SITE | {"https://example.com": home})
+    s.seed()
+    outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(ExtractionResult(observations=[])))
+    bundle = build_bundle(LEAD, outcome.evidence, ResearchCompleteness.COMPLETE, AT, "synthetic", None)
+    assert (entity_match(LEAD, bundle) == EntityMatch.CONFIRMED) == confirmed
+    if confirmed:
+        item = outcome.evidence[-1]
+        assert (item.evidence_type, item.reliability, item.source_url) == (
+            EvidenceType.IDENTITY, Reliability.DIRECT_PRIMARY, "https://example.com")
+    else:
+        assert any("home page" in w for w in outcome.warnings)
+
+
+# Codex review of ADR-013 (2026-12-11): regression tests. SYNTHETIC.
+
+
+def test_seed_does_not_map_a_non_public_or_blocked_domain():
+    s = ResearchSession("internal.example.com", FakeTavily(SITE), resolve=lambda h: ["10.0.0.1"], now=lambda: AT)
+    s.client.map = lambda *a, **kw: pytest.fail("map must not be called")
+    assert s.seed() == [] and s.client.extract_calls == []
+    s = session(SITE)
+    s.blocked_reason = "Tavily InvalidAPIKeyError"
+    s.client.map = lambda *a, **kw: pytest.fail("map must not be called")
+    assert s.seed() == []
+
+
+def test_a_blocked_seed_makes_no_agent_call():
+    s = session(SITE)
+    s.client.map = lambda *a, **kw: (_ for _ in ()).throw(type("InvalidAPIKeyError", (Exception,), {})())
+    outcome = run_research(LEAD, s, lambda system, sess: pytest.fail("no agent"))
+    assert outcome.status == StageStatus.FAILED and s.blocked_reason
+
+
+def test_lookalike_linkedin_host_is_not_a_company_page():
+    assert source_type("https://linkedin.com.attacker.example/company/example", "example.com") == SourceType.OTHER
+
+
+def test_a_later_search_date_reaches_a_seeded_page():
+    s = session(SITE)
+    s.seed()
+    s.search("q")  # FakeTavily gives published_date 2026-11-01 for every page.
+    assert s.sources[0].published_at == date(2026, 11, 1)
+
+
+@pytest.mark.parametrize("home", [
+    "Example Travel Co - example.com is for sale; make an offer",
+    "This website at example.com is under construction",  # The domain, not the name.
+])
+def test_parked_or_domain_only_home_pages_do_not_confirm(home):
+    lead = normalize([LeadSubmitEvent.model_validate_json((FIX / "lead_submit_event.json").read_text(encoding="utf-8"))
+                      .model_copy(update={"company_name": "Example"})])[0]
+    s = session(SITE | {"https://example.com": home})
+    s.seed()
+    model_identity = ExtractionResult(observations=[obs(home[:60], kind="identity")])
+    outcome = extract_evidence(lead, s, AT, lambda system: FakeExtractor(model_identity))
+    bundle = build_bundle(lead, outcome.evidence, ResearchCompleteness.COMPLETE, AT, "synthetic", None)
+    assert entity_match(lead, bundle) == EntityMatch.UNCERTAIN
+
+
+@pytest.mark.parametrize("excerpt", ["Annual bookings of 600,000 customers; support costs USD 20",
+                                     "Annual bookings worth CAD $600,000"])
+def test_booking_value_must_be_a_usd_amount(excerpt):
+    _, official = src()
+    value = {"low": 600000, "high": 600000, "unit": "USD", "period": "annual"}
+    item, _ = to_evidence(obs(excerpt, kind="booking_gbv", value=value), official, PAGE, "E1", AT)
+    assert item.value is None

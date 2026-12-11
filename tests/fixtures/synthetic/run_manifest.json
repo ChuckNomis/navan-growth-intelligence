@@ -9,7 +9,7 @@
   "evidence_bundle_sha256": "09f1a93c9fe2b1b79617dacf264e417324a02687081213fb59a31c7918cf1f26",
   "versions": {
     "schema": "1.0",
-    "routing_policy": "1.2",
+    "routing_policy": "1.4",
     "model.bedrock": "synthetic-model-id",
     "prompt.classification": "1.0",
     "rubric.gbv_band": "1.1",
@@ -18,7 +18,7 @@
     "rubric.support_complexity": "1.0",
     "rubric.evidence_sufficiency": "1.0",
     "rubric.misalignment_risk": "1.0",
-    "rubric.contradictions": "1.1"
+    "rubric.contradictions": "1.3"
   },
   "config": {
     "max_searches": 6,

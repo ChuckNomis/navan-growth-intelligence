@@ -1,0 +1,95 @@
+{
+  "provider": "bedrock",
+  "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.2",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.0",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261211T104101Z",
+  "evidence_bundle_sha256": "d321a922017f105a528ffeb56c60d47911002cda9e6ce9345dbb0e8401e8cd13",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered GBV is $28,000 (under_100k band). The evidence bundle lists 'travel' as a missing field and contains no direct, scoped, current evidence of travel spend or booking volume. Headcount (40-57 employees), funding ($13M Series A), and business model (AI-native customer operations for financial services) are proxies that cannot change the band per constraints. No direct sources provide a different band. The entered GBV remains in the record, but evidence is insufficient to support or contradict it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle explicitly lists 'travel' as a missing field. No job postings with travel requirements, no field work, no client on-site delivery evidence exists. E19 indicates London office with 'once or twice a week' in-office preference, suggesting hybrid/remote-first operations, but this is insufficient to establish a run rate for business travel intensity. The company is AI-native software (customer operations platform), which is a weak signal for travel patterns. Available evidence is insufficient."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle explicitly lists 'growth' as a missing field. E11 mentions Series A funding in 2025, but funding alone gives stable or unknown per constraints. E10 states growth to 'over 40 employees' but is undated and cannot establish a current trajectory. No dated evidence of expansion (new offices, new markets, growth hiring), layoffs, or material changes in size or footprint exists. Available evidence is insufficient and stale."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E19",
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle explicitly lists 'growth' and 'travel' as missing fields. No direct, current, scoped evidence exists for travel spend, booking volume, travel intensity, or growth trajectory. Evidence on business model, headcount, and funding exists but cannot establish the material dimensions for GBV band, growth, or travel intensity. The company identity is confirmed (E26, E21, E23), but evidence for dimensions that matter is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle explicitly lists 'growth' and 'travel' as missing fields. Without direct evidence on travel spend, growth trajectory, or support needs, misalignment risk cannot be assessed. The baseline tier cannot be evaluated against the evidence. Missing evidence is not evidence of a low tier per constraints."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E10",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead estimate of 21 employees is undated. E10 (direct_primary, undated) states 'over 40 employees' and E22 (indirect_proxy, undated) states '57 employees'. Per constraints, an official count that differs from an estimate is a correction, not a contradiction. The lower bound of E10 (40) is a known minimum that supersedes the undated estimate."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9303,
+    "output_tokens": 1420,
+    "latency_ms": 10835,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

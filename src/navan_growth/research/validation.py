@@ -28,6 +28,10 @@ _RANGE = re.compile(r"(?<![\w.,\-/+])(\d{1,3}(?:,\d{3})+|\d+)\s*(?:-|–|to)\s*(
                     r"\s+(?:employees|staff|people)\b", re.IGNORECASE)
 
 
+# The excerpt names the headcount fact next to its number. Shared by extraction and the decision engine.
+HEADCOUNT_WORDS = re.compile(r"\b(employees?|staff|people|headcount|workforce|team members?|colleagues)\b", re.IGNORECASE)
+
+
 def freshness(kind: EvidenceType, published_at: date | None, as_of: datetime) -> Freshness | None:
     """Freshness at as_of from the rubric window. None: the type has no day window."""
     if kind not in WINDOWS:
@@ -46,6 +50,25 @@ def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
         except InvalidOperation:
             continue
     return False
+
+
+def inside_a_range(value: Decimal, excerpt: str) -> bool:
+    """The number is one end (or inside) of a headcount range in the excerpt: a model took a point from a range."""
+    return any(Decimal(a.replace(",", "")) <= value <= Decimal(b.replace(",", "")) and a != b
+               for a, b in _RANGE.findall(excerpt))
+
+
+# A USD amount written next to its currency: "$600,000", "US$600,000", "USD 600,000", "600,000 USD".
+_USD = re.compile(r"(?:(?<![a-z])(?:us)?\$|\busd)\s?(\d{1,3}(?:,\d{3})+|\d+)(?![\d,]|\.\d)"
+                  r"|(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)\s?(?:usd|us dollars)\b", re.IGNORECASE)
+_OTHER_DOLLAR = re.compile(r"\b(?!us\$)[a-z]{1,3}\s?\$", re.IGNORECASE)  # CAD $, C$, A$, NZ$: not USD.
+
+
+def usd_in_excerpt(value: Decimal, excerpt: str) -> bool:
+    """The value is written as a USD amount, and no other dollar currency is in the excerpt. Fail closed."""
+    if _OTHER_DOLLAR.search(excerpt):
+        return False
+    return any(Decimal((a or b).replace(",", "")) == value for a, b in _USD.findall(excerpt))
 
 
 def range_in_excerpt(low: Decimal, high: Decimal, excerpt: str) -> bool:

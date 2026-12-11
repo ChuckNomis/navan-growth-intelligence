@@ -54,7 +54,7 @@ def test_run_writes_artifacts_and_shadow_cannot_change_the_decision(tmp_path, mo
     assert "navan_travel_activity" not in seen[0] and "21 bookings" not in seen[0]  # No post-signup data.
     names = {p.name for p in folder.iterdir()}
     assert {"manifest.json", "input.json", "baseline.json", "evidence.json", "bedrock_assessment.json",
-            "jev_assessment.json", "routing_decision.json"} <= names
+            "jev_assessment.json", "routing_decision.json", "evidence_summary.json"} <= names
     manifest = json.loads((tmp_path / "r2" / "P-002" / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["stage_status"]["classify_jev"] == "blocked" and manifest["blocked_reasons"]
     for path in tmp_path.rglob("*"):  # docs/security.md T8: no key in any artifact.
@@ -104,7 +104,7 @@ def test_report_shows_the_decision_and_escapes_untrusted_text(tmp_path, monkeypa
     folder, _, _ = run(tmp_path, monkeypatch, JEV, "r1")
     html = (folder / "report.html").read_text(encoding="utf-8")
     assert "Attio (P-002)" in html and "bedrock (authoritative)" in html and "jev (shadow, recorded only)" in html
-    assert "No replay yet" in html
+    assert "No replay yet" in html and "8. Evidence summary" in html and "older than the summary" not in html
     assert cli.main(["replay", "--run-id", "r1", "--out", str(tmp_path)]) == 0
     assert "Post-signup revision" in (folder / "report.html").read_text(encoding="utf-8")
     assert "No replay yet" not in (folder / "report.html").read_text(encoding="utf-8")

@@ -19,8 +19,14 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 from navan_growth.domain.enums import EntityScope, RetrievalStatus, SourceType
 from navan_growth.domain.schemas import SourceDocument
 
-MAX_SEARCHES = 6
-MAX_EXTRACTS = 8  # Counted in URLs, not in calls.
+# ADR-013: the budget that the research needs. The site map step uses up to MAX_SEED_PAGES of MAX_EXTRACTS.
+MAX_SEARCHES = 10
+MAX_EXTRACTS = 14  # Counted in URLs, not in calls.
+MAX_SEED_PAGES = 5  # The home page and one page of each SEED_KINDS kind.
+MAP_LIMIT = 60  # URLs that the site map returns. shortcut: one level deep; a large site can hide a page.
+# The site map step picks the shortest official path whose segment starts with one of these words.
+SEED_KINDS = {"about": ("about", "company", "who-we-are", "our-story"), "careers": ("careers", "jobs", "join"),
+              "locations": ("locations", "offices"), "press": ("press", "news")}
 MAX_PAGE_CHARS = 20_000  # About 5,000 tokens (docs/architecture.md §10). Longer pages are cut.
 SNIPPET_CHARS = 300  # What the agent sees of a page. The full page goes to extraction only.
 # Personal profiles are out of scope (docs/security.md T9). Checked on the decoded, lower-case path.
@@ -108,7 +114,7 @@ def source_type(url: str, domain: str) -> SourceType:
     host, path = (parts.hostname or "").lower(), parts.path.lower()
     if host.endswith(REGISTRY_HOSTS):
         return SourceType.COMPANY_REGISTRY
-    if "linkedin.com" in host and path.startswith("/company/"):
+    if (host == "linkedin.com" or host.endswith(".linkedin.com")) and path.startswith("/company/"):
         return SourceType.COMPANY_PAGE
     if any(k in host or k in path for k in ("careers", "jobs", "greenhouse.io", "lever.co", "ashbyhq", "workable")):
         return SourceType.JOB_POSTING
@@ -123,7 +129,7 @@ class ResearchSession:
 
     domain: str
     client: Any  # tavily.TavilyClient or a test double.
-    deadline_s: float = 120
+    deadline_s: float = 300  # The site map step, then the agent (agent.DEADLINE_S).
     resolve: Callable[[str], list[str]] = _resolve
     now: Callable[[], datetime] = lambda: datetime.now(UTC)
     searches: int = 0
@@ -131,6 +137,7 @@ class ResearchSession:
     sources: list[SourceDocument] = field(default_factory=list)
     contents: dict[str, str] = field(default_factory=dict)  # source_id -> page text, for extraction.
     trace: list[dict] = field(default_factory=list)  # Queries and tool results metadata, no page text.
+    home_url: str | None = None  # Set by seed(). Extraction checks the entity on this page.
     blocked_reason: str | None = None  # Set by a credential or quota error. Then every tool call stops.
     closed: bool = False  # Set at the agent deadline. A tool still running then records nothing.
     _lock: threading.Lock = field(default_factory=threading.Lock)  # Budget checks and updates are atomic.
@@ -159,6 +166,32 @@ class ResearchSession:
         with self._lock:
             return self._extract(urls)
 
+    def seed(self) -> list[dict]:
+        """The site map step, before the agent: map the official site, then extract the home page and the first
+        page of each SEED_KINDS kind. A failed map still extracts the home page. Returns the extract results."""
+        with self._lock:
+            self.home_url = f"https://{self.domain}"
+            found: list[str] = []
+            if self.blocked_reason or self._over_time():
+                return []
+            if reason := check_url(self.home_url, self.resolve):
+                self.trace.append({"tool": "map", "url": safe_url(self.home_url), "status": "blocked", "reason": reason})
+                return []
+            try:
+                response = self.client.map(self.home_url, max_depth=1, limit=MAP_LIMIT, timeout=30)
+                found = [u for u in response.get("results", []) if isinstance(u, str) and on_domain(u, self.domain)]
+                self.trace.append({"tool": "map", "url": self.home_url, "status": "ok", "urls": len(found)})
+            except Exception as error:
+                self.trace.append({"tool": "map", "url": self.home_url, "status": "failed", "error": self._failed(error)})
+            picks = [self.home_url]
+            for words in SEED_KINDS.values():
+                for url in sorted(found, key=lambda u: (len(urlsplit(u).path), u)):
+                    segments = urlsplit(url).path.lower().strip("/").split("/")
+                    if url not in picks and any(seg.startswith(w) for seg in segments for w in words):
+                        picks.append(url)
+                        break
+            return self._extract(picks[:MAX_SEED_PAGES]).get("results", [])
+
     def _search(self, query: str) -> dict:
         if self.blocked_reason:
             return {"error": f"research tools unavailable ({self.blocked_reason}): stop and write the summary"}
@@ -181,6 +214,7 @@ class ResearchSession:
                 self.trace.append({"tool": "search_result", "url": safe_url(url), "status": "blocked", "reason": reason})
                 continue
             self._seen[url] = r
+            self._date_from_search(url, r)
             results.append({"url": url, "title": r.get("title"), "snippet": redact(r.get("content") or "")[:SNIPPET_CHARS]})
         self.trace.append({"tool": "search", "query": query, "status": "ok", "urls": [r["url"] for r in results]})
         return {"results": results, "searches_left": MAX_SEARCHES - self.searches}
@@ -189,8 +223,11 @@ class ResearchSession:
         if self.blocked_reason:
             return {"error": f"research tools unavailable ({self.blocked_reason}): stop and write the summary"}
         out, allowed = [], []
+        tried = {s.url: s.source_id for s in self.sources}
         for url in dict.fromkeys(urls):
-            if reason := check_url(url, self.resolve):
+            if url in tried:  # No second credit for a page already retrieved (or failed).
+                out.append({"url": url, "source_id": tried[url], "status": "already_extracted"})
+            elif reason := check_url(url, self.resolve):
                 self.trace.append({"tool": "extract", "url": safe_url(url), "status": "blocked", "reason": reason})
                 out.append({"url": safe_url(url), "status": "blocked", "reason": reason})
             elif self.extracts + len(allowed) >= MAX_EXTRACTS or self._over_time():
@@ -222,6 +259,13 @@ class ResearchSession:
                     self._record(url, RetrievalStatus.FAILED, None, errors.get(url, "not retrieved"))
                     out.append({"url": url, "status": "failed"})
         return {"results": out, "extracts_left": MAX_EXTRACTS - self.extracts}
+
+    def _date_from_search(self, url: str, meta: dict) -> None:
+        """A page that the site map step retrieved before any search gets the date that a later search gives."""
+        published = _date(meta.get("published_date"))
+        for i, s in enumerate(self.sources):
+            if s.url == url and s.published_at is None and published is not None and published <= s.retrieved_at.date():
+                self.sources[i] = s.model_copy(update={"published_at": published})
 
     def _record(self, url: str, status: RetrievalStatus, text: str | None, reason: str | None,
                 truncated: bool = False) -> str:

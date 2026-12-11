@@ -2,8 +2,10 @@
 
 Stages:
   1. Resolve evidence: a verified, dated, current, direct, direct_primary, entity-scoped single value supersedes
-     an older or undated estimate, or the entered GBV (only booking_gbv, never a budget). The newest values win;
-     same-date values that give different baselines are an unresolved conflict.
+     the entered GBV (only booking_gbv, never a budget). For headcount (ADR-013) dates do not matter: an official
+     count or range, else a LinkedIn company-page count or range (ADR-014), supersedes the estimate by its lower bound, but only when
+     the whole range is on one side of 150. A range that spans 150 gives R12 only. The newest dated values win;
+     values that give different baselines are an unresolved conflict.
   2. Tier gate: R04, R05 and R11 need the evidence_gates and a superseding value. A model label alone never moves a tier.
   3. Rules in policy order: the first match sets tier_action and the follow-up; each later match adds its reason codes.
   4. Modifiers and derived fields: reason codes, priority, provisional, risk, uncertainties, review triggers.
@@ -33,6 +35,7 @@ from navan_growth.domain.enums import (
     MisalignmentRisk,
     ReasonCode,
     Reliability,
+    SourceType,
     StageStatus,
     SupportComplexity,
     Tier,
@@ -50,7 +53,8 @@ from navan_growth.domain.schemas import (
     RoutingDecision,
 )
 
-from navan_growth.research.validation import freshness, value_in_excerpt
+from navan_growth.research.tools import source_type
+from navan_growth.research.validation import HEADCOUNT_WORDS, freshness, inside_a_range, range_in_excerpt, value_in_excerpt
 
 from .baseline import POLICY, POLICY_VERSION, TIER_1_GBV, TIER_2_EMPLOYEES, TIER_2_GBV, baseline, compute_tier
 
@@ -77,6 +81,7 @@ _UNCERTAINTY_TEXT = {
     ReasonCode.STALE_EVIDENCE: "Cited evidence is older than its freshness window.",
     ReasonCode.PROVIDER_UNAVAILABLE: "No valid classifier result. The decision is the baseline.",
     ReasonCode.TIER_DISCREPANCY: "The supplied tier differs from the computed baseline.",
+    ReasonCode.HEADCOUNT_RANGE_SPANS_THRESHOLD: "A cited headcount range spans the 150-employee threshold.",
 }
 
 
@@ -91,9 +96,10 @@ class Resolution:
     employee_evidence: Evidence | None = None
     conflict_ids: list[str] = field(default_factory=list)  # Unresolved, verified operands only.
     conflict_changes_tier: bool = False  # R03: review if true, keep if the tier is the same for every value.
+    employee_range: Evidence | None = None  # R12: a range that spans 150. It supersedes nothing.
 
 
-def _values(bundle: EvidenceBundle, as_of: datetime, kind: EvidenceType, unit: str, period: str | None,
+def _values(items: list[Evidence], as_of: datetime, kind: EvidenceType, unit: str, period: str | None,
             reliability: Reliability = Reliability.DIRECT_PRIMARY) -> list[Evidence]:
     """Comparable single values of one reliability class. Only direct_primary values supersede an input.
 
@@ -101,13 +107,15 @@ def _values(bundle: EvidenceBundle, as_of: datetime, kind: EvidenceType, unit: s
     `verified` checks the excerpt against the page, this checks the extracted number against the excerpt.
     """
     return [
-        e for e in bundle.evidence
+        e for e in items
         if e.evidence_type == kind
         and e.validation_status == ValidationStatus.VERIFIED
         and e.reliability == reliability
         and e.inference_strength == InferenceStrength.DIRECT
-        and e.freshness == Freshness.CURRENT  # The schema allows current only with a publication date.
-        and freshness(e.evidence_type, e.published_at, as_of) == Freshness.CURRENT  # Still current at as_of; no window fails.
+        # Headcount has no window (ADR-013); this lower-class conflict scan still compares dated values only.
+        and (kind == EvidenceType.HEADCOUNT and e.published_at is not None
+             or e.freshness == Freshness.CURRENT  # The schema allows current only with a publication date.
+             and freshness(e.evidence_type, e.published_at, as_of) == Freshness.CURRENT)  # Still current at as_of.
         and e.scope == EntityScope.ENTITY
         and e.value is not None
         and e.value.low == e.value.high
@@ -122,16 +130,43 @@ def _values(bundle: EvidenceBundle, as_of: datetime, kind: EvidenceType, unit: s
 _BOOKING = (EvidenceType.BOOKING_GBV, "usd", "annual")
 
 
+def _headcounts(items: list[Evidence], domain: str) -> list[Evidence]:
+    """ADR-013, ADR-014. Headcount values that can replace the estimate: official values first, else LinkedIn company-page values.
+
+    Dates do not matter for headcount. A range counts by its lower bound (a known minimum), never by its midpoint.
+    ADR-014: the LinkedIn "Employees Now" member count is the headcount found when no official value exists.
+    """
+    ok = [e for e in items
+          if e.evidence_type == EvidenceType.HEADCOUNT
+          and e.validation_status == ValidationStatus.VERIFIED
+          and e.scope == EntityScope.ENTITY
+          and e.value is not None
+          and e.value.unit.strip().lower() == "employees"
+          and HEADCOUNT_WORDS.search(e.excerpt)  # "201 followers" is not a headcount, also in a stored bundle.
+          and 0 <= e.value.low <= e.value.high
+          and e.value.low == e.value.low.to_integral_value() and e.value.high == e.value.high.to_integral_value()
+          and (value_in_excerpt(e.value.low, e.excerpt) and not inside_a_range(e.value.low, e.excerpt)
+               if e.value.low == e.value.high else range_in_excerpt(e.value.low, e.value.high, e.excerpt))]
+    official = [e for e in ok if e.reliability == Reliability.DIRECT_PRIMARY
+                and e.inference_strength == InferenceStrength.DIRECT]
+    return official or [e for e in ok if source_type(e.source_url, domain) == SourceType.COMPANY_PAGE]
+
+
+def _one_side(e: Evidence) -> bool:
+    """The whole value is on one side of the employee threshold, so its lower bound decides the criterion."""
+    return e.value.low >= TIER_2_EMPLOYEES or e.value.high < TIER_2_EMPLOYEES
+
+
 def _newest(values: list[Evidence], after: date | None) -> list[Evidence]:
     """A newer dated value supersedes an older one (evidence_resolution.superseded). Ties stay, sorted by ID."""
-    values = [e for e in values if after is None or e.published_at > after]
+    values = [e for e in values if after is None or e.published_at is None or e.published_at > after]
     newest = max((e.published_at for e in values), default=None)
     return sorted((e for e in values if e.published_at == newest), key=lambda e: e.evidence_id)
 
 
 def _superseded(e: Evidence, newer: Evidence | None) -> bool:
     return (newer is not None and newer.evidence_id != e.evidence_id
-            and (e.published_at is None or e.published_at < newer.published_at))
+            and (e.published_at is None or newer.published_at is None or e.published_at < newer.published_at))
 
 
 def _tiers(gbvs: list, counts: list) -> set[Tier]:
@@ -143,9 +178,16 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
     if bundle is None:
         return Resolution(gbv, employees)
     estimate_date = lead.lead.estimate_as_of
-    all_counts = _values(bundle, as_of, EvidenceType.HEADCOUNT, "employees", None)
-    counts = _newest(all_counts, estimate_date)
-    bookings = _newest(_values(bundle, as_of, *_BOOKING), None)
+    all_counts = _headcounts(bundle.evidence, lead.canonical_domain)
+    # The newest dated set (newer than a dated estimate), plus every undated value, which competes with it (ADR-013).
+    fresh = _newest([e for e in all_counts if e.published_at], estimate_date) + [e for e in all_counts if not e.published_at]
+    counts = [e for e in fresh if _one_side(e)]
+    spanning = [e for e in fresh if not _one_side(e)]
+    # A spanning range that does not overlap a one-side value disagrees with it: keep both, do not choose.
+    clash = list(dict.fromkeys(i for s in spanning for c in counts
+                               if c.value.low > s.value.high or c.value.high < s.value.low
+                               for i in (s.evidence_id, c.evidence_id)))
+    bookings = _newest(_values(bundle.evidence, as_of, *_BOOKING), None)
     gbv_options = [e.value.low for e in bookings] or [gbv]
     count_options = [int(e.value.low) for e in counts] or [employees]
 
@@ -155,8 +197,11 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
         resolution = Resolution(gbv, employees, conflict_ids=ids, conflict_changes_tier=True)
     else:
         resolution = Resolution(gbv_options[0], count_options[0], bookings[0] if bookings else None,
-                                counts[0] if counts else None)
-    ids, changes = list(resolution.conflict_ids), resolution.conflict_changes_tier
+                                counts[0] if counts else None,
+                                employee_range=spanning[0] if spanning and not counts else None)
+    ids = list(resolution.conflict_ids) + clash
+    bounds = [int(b) for e in fresh if e.evidence_id in clash for b in (e.value.low, e.value.high)]
+    changes = resolution.conflict_changes_tier or len(_tiers(gbv_options, bounds)) > 1
 
     # A value with the same date as a dated estimate does not supersede it. A different tier is a conflict.
     if not counts and estimate_date is not None:
@@ -168,9 +213,9 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
     # B. Same-class conflicts below direct_primary (evidence_resolution.unresolved). They supersede nothing.
     # A field that a direct_primary value resolved keeps that value; the other field uses this class's values.
     for reliability in (Reliability.CORROBORATED_INDEPENDENT, Reliability.INDIRECT_PROXY):
-        g = [] if resolution.gbv_evidence else _newest(_values(bundle, as_of, *_BOOKING, reliability), None)
+        g = [] if resolution.gbv_evidence else _newest(_values(bundle.evidence, as_of, *_BOOKING, reliability), None)
         n = [] if resolution.employee_evidence else _newest(
-            _values(bundle, as_of, EvidenceType.HEADCOUNT, "employees", None, reliability), None)
+            _values(bundle.evidence, as_of, EvidenceType.HEADCOUNT, "employees", None, reliability), None)
         if len(_tiers([e.value.low for e in g] or [resolution.gbv],
                       [int(e.value.low) for e in n] or [resolution.employees])) > 1:
             ids += [e.evidence_id for e in g + n]
@@ -266,6 +311,11 @@ def _rules(
                                action=FollowUpAction.AE_REVIEW, evidence_ids=ids))
 
     if a is not None:
+        r = res.employee_range
+        if r and tier != Tier.SLG and compute_tier(res.gbv, int(r.value.high))[0] < tier:
+            out.append(Outcome("R12_HEADCOUNT_RANGE_SPANS", [ReasonCode.HEADCOUNT_RANGE_SPANS_THRESHOLD],
+                               potential_tier=Tier(tier - 1), priority=FollowUpPriority.MEDIUM,
+                               action=FollowUpAction.SALES_QUALIFICATION, evidence_ids=[r.evidence_id]))
         growing = a.growth.label in (Growth.GROWING, Growth.RAPIDLY_GROWING)
         high_travel = a.travel_intensity.label == TravelIntensity.HIGH
         if tier != Tier.SLG and (growing or high_travel):
@@ -300,7 +350,8 @@ def _stale(bundle: EvidenceBundle | None, material: set[str], as_of: datetime) -
     if bundle is None:
         return False
     return any(e.freshness == Freshness.STALE or freshness(e.evidence_type, e.published_at, as_of) == Freshness.STALE
-               for e in bundle.evidence if e.evidence_id in material)
+               for e in bundle.evidence if e.evidence_id in material
+               and e.evidence_type != EvidenceType.HEADCOUNT)  # ADR-013: dates do not matter for headcount.
 
 
 def _review_triggers(tier: Tier) -> list[str]:
@@ -363,7 +414,7 @@ def decide(
     elif ids & {"R03_MATERIAL_CONFLICT", "R04_QUALIFIED_GBV_CROSSING", "R05_HEADCOUNT_CROSSING",
                 "R11_QUALIFIED_DOWNWARD_CROSSING"}:
         risk = MisalignmentRisk.LIKELY
-    elif ids & {"R02_ENTITY_UNCERTAIN", "R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED", "R08_EMPLOYEE_CRITERION_ONLY"} \
+    elif ids & {"R02_ENTITY_UNCERTAIN", "R12_HEADCOUNT_RANGE_SPANS", "R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED", "R08_EMPLOYEE_CRITERION_ONLY"} \
             or {ReasonCode.NEAR_THRESHOLD, ReasonCode.NEAR_THRESHOLD_ABOVE, ReasonCode.TIER_DISCREPANCY} & set(codes):
         risk = MisalignmentRisk.POSSIBLE
     elif "R09_MISSING_DATA" in ids:
