@@ -2,10 +2,10 @@
 
 Stages:
   1. Resolve evidence: a verified, dated, current, direct, direct_primary, entity-scoped single value supersedes
-     the entered GBV (only booking_gbv, never a budget). For headcount (ADR-013) dates do not matter: an official
-     count or range, else a LinkedIn company-page count or range (ADR-014), supersedes the estimate by its lower bound, but only when
-     the whole range is on one side of 150. A range that spans 150 gives R12 only. The newest dated values win;
-     values that give different baselines are an unresolved conflict.
+     the entered GBV (only booking_gbv, never a budget). For headcount (ADR-013, ADR-018) dates do not matter: every
+     official or LinkedIn company-page count or range is a known minimum, and the largest one supersedes the estimate
+     when it is on one side of 150. A range that spans 150 gives R12 only. Booking values that give different
+     baselines are an unresolved conflict.
   2. Tier gate: R04, R05 and R11 need the evidence_gates and a superseding value. A model label alone never moves a tier.
   3. Rules in policy order: the first match sets tier_action and the follow-up; each later match adds its reason codes.
   4. Modifiers and derived fields: reason codes, priority, provisional, risk, uncertainties, review triggers.
@@ -51,11 +51,12 @@ from navan_growth.domain.schemas import (
     EvidenceBundle,
     NormalizedLead,
     RoutingDecision,
+    ValueRange,
 )
 
-from navan_growth.research.tools import on_domain, source_type
+from navan_growth.research.tools import effective_scope, on_domain, source_type
 from navan_growth.research.validation import (
-    HEADCOUNT_WORDS, count_in_excerpt, freshness, inside_a_range, range_in_excerpt, value_in_excerpt)
+    HEADCOUNT_WORDS, count_in_excerpt, excerpt_count, freshness, inside_a_range, range_in_excerpt, value_in_excerpt)
 
 from .baseline import POLICY, POLICY_VERSION, TIER_1_GBV, TIER_2_EMPLOYEES, TIER_2_GBV, baseline, compute_tier
 
@@ -65,6 +66,7 @@ _BELOW = Decimal(100 - _near["gbv_pct_below"]) / 100
 _BELOW_EMP = Decimal(100 - _near["employees_pct_below"]) / 100
 _ABOVE = Decimal(100 + _near["pct_above"]) / 100
 _GATE_SUFFICIENCY = {EvidenceSufficiency(v) for v in _params["evidence_gates"]["evidence_sufficiency"]}
+_GATE_HEADCOUNT_SUFFICIENCY = {EvidenceSufficiency(v) for v in _params["evidence_gates"]["headcount_evidence_sufficiency"]}
 _GATE_CONTRADICTIONS = {Contradictions(v) for v in _params["evidence_gates"]["contradictions"]}
 _DEFAULT_FOLLOW_UP = {Tier(k): FollowUpAction(v) for k, v in POLICY["default_follow_up_by_tier"].items()}
 INITIAL_RULE_ORDER = [r["id"] for r in POLICY["initial_rules"]]  # The YAML list order is the precedence.
@@ -123,24 +125,33 @@ def _values(items: list[Evidence], as_of: datetime, kind: EvidenceType, unit: st
         and e.value.low >= 0
         and e.value.unit.strip().lower() == unit
         and (period is None or (e.value.period or "").strip().lower() == period)
-        and value_in_excerpt(e.value.low, e.excerpt)
-        and (kind != EvidenceType.HEADCOUNT or e.value.low == e.value.low.to_integral_value())
+        and (value_in_excerpt(e.value.low, e.excerpt) if kind != EvidenceType.HEADCOUNT  # ADR-015: no 0, word next to it.
+             else count_in_excerpt(e.value.low, e.excerpt) and e.value.low == e.value.low.to_integral_value())
     ]
 
 
 _BOOKING = (EvidenceType.BOOKING_GBV, "usd", "annual")
 
 
-def _headcounts(items: list[Evidence], domain: str) -> list[Evidence]:
-    """ADR-013, ADR-014. Headcount values that can replace the estimate: official values first, else LinkedIn company-page values.
+def _with_count(e: Evidence) -> Evidence:
+    """ADR-018: a headcount item without a value ("grown to 120+ people") gets the one count written in its excerpt."""
+    if e.evidence_type != EvidenceType.HEADCOUNT or e.value is not None or (n := excerpt_count(e.excerpt)) is None:
+        return e
+    return e.model_copy(update={"value": ValueRange(low=n, high=n, unit="employees")})
+
+
+def _headcounts(items: list[Evidence], domain: str, company_name: str) -> list[Evidence]:
+    """ADR-013, ADR-014, ADR-018. Headcount values that can replace the estimate: official values and LinkedIn
+    company-page values. Each is a known minimum: resolve uses the largest.
 
     Dates do not matter for headcount. A range counts by its lower bound (a known minimum), never by its midpoint.
-    ADR-014: the LinkedIn "Employees Now" member count is the headcount found when no official value exists.
+    ADR-018: a LinkedIn company page whose slug is the domain or the company name is the lead's page, also when the
+    model set the scope unknown.
     """
-    ok = [e for e in items
+    ok = [e for e in map(_with_count, items)
           if e.evidence_type == EvidenceType.HEADCOUNT
           and e.validation_status == ValidationStatus.VERIFIED
-          and e.scope == EntityScope.ENTITY
+          and effective_scope(e, domain, company_name) == EntityScope.ENTITY
           and e.value is not None
           and e.value.unit.strip().lower() == "employees"
           and HEADCOUNT_WORDS.search(e.excerpt)  # "201 followers" is not a headcount, also in a stored bundle.
@@ -150,11 +161,11 @@ def _headcounts(items: list[Evidence], domain: str) -> list[Evidence]:
                if e.value.low == e.value.high else range_in_excerpt(e.value.low, e.value.high, e.excerpt))]
     # ADR-015: an official careers page is a job posting by its URL (indirect_proxy), but its count is still official.
     # A parked page gives weak_unknown, so it never counts.
-    official = [e for e in ok if e.inference_strength == InferenceStrength.DIRECT and (
-        e.reliability == Reliability.DIRECT_PRIMARY
-        or e.reliability == Reliability.INDIRECT_PROXY and on_domain(e.source_url, domain)
-        and source_type(e.source_url, domain) == SourceType.JOB_POSTING)]
-    return official or [e for e in ok if source_type(e.source_url, domain) == SourceType.COMPANY_PAGE]
+    return [e for e in ok if source_type(e.source_url, domain) == SourceType.COMPANY_PAGE
+            or e.inference_strength == InferenceStrength.DIRECT and (
+                e.reliability == Reliability.DIRECT_PRIMARY
+                or e.reliability == Reliability.INDIRECT_PROXY and on_domain(e.source_url, domain)
+                and source_type(e.source_url, domain) == SourceType.JOB_POSTING)]
 
 
 def _one_side(e: Evidence) -> bool:
@@ -183,30 +194,27 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
     if bundle is None:
         return Resolution(gbv, employees)
     estimate_date = lead.lead.estimate_as_of
-    all_counts = _headcounts(bundle.evidence, lead.canonical_domain)
-    # The newest dated set (newer than a dated estimate), plus every undated value, which competes with it (ADR-013).
-    fresh = _newest([e for e in all_counts if e.published_at], estimate_date) + [e for e in all_counts if not e.published_at]
-    counts = [e for e in fresh if _one_side(e)]
-    spanning = [e for e in fresh if not _one_side(e)]
-    # A spanning range that does not overlap a one-side value disagrees with it: keep both, do not choose.
-    clash = list(dict.fromkeys(i for s in spanning for c in counts
-                               if c.value.low > s.value.high or c.value.high < s.value.low
-                               for i in (s.evidence_id, c.evidence_id)))
+    all_counts = _headcounts(bundle.evidence, lead.canonical_domain, lead.lead.company_name)
+    # Values newer than a dated estimate, and every undated value (ADR-013). Each is a known minimum (ADR-018).
+    fresh = [e for e in all_counts if not (e.published_at and estimate_date and e.published_at <= estimate_date)]
+    # The largest known minimum wins; ties by ID. A range that spans 150 is R12 only while no count reaches 150.
+    one_side = sorted((e for e in fresh if _one_side(e)), key=lambda e: (-e.value.low, e.evidence_id))
+    counts = one_side[:1]
+    spanning = sorted((e for e in fresh if not _one_side(e)), key=lambda e: (-e.value.high, e.evidence_id))
     bookings = _newest(_values(bundle.evidence, as_of, *_BOOKING), None)
     gbv_options = [e.value.low for e in bookings] or [gbv]
     count_options = [int(e.value.low) for e in counts] or [employees]
 
-    # A. direct_primary. Values of the same date that give different full baselines are an unresolved conflict: no supersession.
+    # A. direct_primary. Booking values of the same date that give different full baselines are an unresolved conflict.
     if len(_tiers(gbv_options, count_options)) > 1:
-        ids = [e.evidence_id for vals in (bookings, counts) if len({e.value.low for e in vals}) > 1 for e in vals]
-        resolution = Resolution(gbv, employees, conflict_ids=ids, conflict_changes_tier=True)
+        resolution = Resolution(gbv, employees, conflict_ids=[e.evidence_id for e in bookings], conflict_changes_tier=True)
     else:
         resolution = Resolution(gbv_options[0], count_options[0], bookings[0] if bookings else None,
                                 counts[0] if counts else None,
-                                employee_range=spanning[0] if spanning and not counts else None)
-    ids = list(resolution.conflict_ids) + clash
-    bounds = [int(b) for e in fresh if e.evidence_id in clash for b in (e.value.low, e.value.high)]
-    changes = resolution.conflict_changes_tier or len(_tiers(gbv_options, bounds)) > 1
+                                employee_range=spanning[0] if spanning and not (
+                                    counts and counts[0].value.low >= TIER_2_EMPLOYEES) else None)
+    ids = list(resolution.conflict_ids)
+    changes = resolution.conflict_changes_tier
 
     # A value with the same date as a dated estimate does not supersede it. A different tier is a conflict.
     if not counts and estimate_date is not None:
@@ -229,10 +237,13 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
     # C. Material conflicts from research. Operands that are not verified are dropped (docs/architecture.md §9).
     verified = {e.evidence_id: e for e in bundle.evidence if e.validation_status == ValidationStatus.VERIFIED}
     resolver = {EvidenceType.BOOKING_GBV: resolution.gbv_evidence, EvidenceType.HEADCOUNT: resolution.employee_evidence}
+    counted = {e.evidence_id for e in fresh}
     for c in bundle.conflicts:
         if c.materiality != ConflictMateriality.MATERIAL or not all(i in verified for i in c.evidence_ids):
             continue
         ops = [verified[i] for i in c.evidence_ids]
+        if all(e.evidence_id in counted for e in ops):
+            continue  # ADR-018: a disagreement between eligible headcounts is resolved by the largest known minimum.
         if all(_superseded(e, resolver.get(e.evidence_type)) for e in ops):
             continue  # A newer direct_primary value resolved this field (evidence_resolution.superseded).
         ids += c.evidence_ids
@@ -257,9 +268,11 @@ class Outcome:
     evidence_ids: list[str] = field(default_factory=list)
 
 
-def evidence_gates_pass(a: Assessments | None) -> bool:
-    """The shared tier gate (ADR-004) for R04, R05, R11 and P02. The validated value is checked by the caller."""
-    return (a is not None and a.evidence_sufficiency.label in _GATE_SUFFICIENCY
+def evidence_gates_pass(a: Assessments | None, headcount: bool = False) -> bool:
+    """The shared tier gate (ADR-004) for R04, R05, R11 and P02. The validated value is checked by the caller.
+    `headcount`: the move rests on a code-validated headcount only, which also passes with partial (ADR-018)."""
+    sufficiency = _GATE_HEADCOUNT_SUFFICIENCY if headcount else _GATE_SUFFICIENCY
+    return (a is not None and a.evidence_sufficiency.label in sufficiency
             and a.contradictions.label in _GATE_CONTRADICTIONS)
 
 
@@ -298,19 +311,25 @@ def _rules(
                            priority=FollowUpPriority.MEDIUM, action=FollowUpAction.AE_REVIEW,
                            evidence_ids=res.conflict_ids))
 
-    if evidence_gates_pass(a) and (res.gbv_evidence or res.employee_evidence):
+    # A booking value needs the full gate; a headcount also passes with partial (ADR-018). A value that fails its
+    # gate supersedes nothing here, so the recomputed tier uses the lead's own value for that field.
+    gbv_ev = res.gbv_evidence if evidence_gates_pass(a) else None
+    emp_ev = res.employee_evidence if evidence_gates_pass(a, headcount=True) else None
+    if gbv_ev or emp_ev:
         entered_gbv, estimate = lead.lead.entered_gbv_usd, lead.lead.estimated_employee_count
-        recomputed = compute_tier(res.gbv, res.employees)[0]
-        if res.gbv_evidence and compute_tier(res.gbv, estimate)[0] < tier:
+        gbv_used = res.gbv if gbv_ev else entered_gbv
+        employees_used = res.employees if emp_ev else estimate
+        recomputed = compute_tier(gbv_used, employees_used)[0]
+        if gbv_ev and compute_tier(gbv_used, estimate)[0] < tier:
             out.append(Outcome("R04_QUALIFIED_GBV_CROSSING", [ReasonCode.QUALIFIED_GBV_CROSSING], TierAction.UPGRADE,
                                recomputed, priority=FollowUpPriority.HIGH, action=FollowUpAction.AE_REVIEW,
-                               evidence_ids=[res.gbv_evidence.evidence_id]))
-        if res.employee_evidence and compute_tier(entered_gbv, res.employees)[0] < tier:
+                               evidence_ids=[gbv_ev.evidence_id]))
+        if emp_ev and compute_tier(entered_gbv, employees_used)[0] < tier:
             out.append(Outcome("R05_HEADCOUNT_CROSSING", [ReasonCode.HEADCOUNT_CROSSING], TierAction.UPGRADE,
                                recomputed, priority=FollowUpPriority.HIGH, action=FollowUpAction.AE_REVIEW,
-                               evidence_ids=[res.employee_evidence.evidence_id]))
+                               evidence_ids=[emp_ev.evidence_id]))
         if recomputed > tier:  # Never downgrade at the initial decision.
-            ids = [e.evidence_id for e in (res.gbv_evidence, res.employee_evidence) if e]
+            ids = [e.evidence_id for e in (gbv_ev, emp_ev) if e]
             out.append(Outcome("R11_QUALIFIED_DOWNWARD_CROSSING", [ReasonCode.QUALIFIED_DOWNWARD_CROSSING],
                                TierAction.REVIEW, priority=FollowUpPriority.MEDIUM,
                                action=FollowUpAction.AE_REVIEW, evidence_ids=ids))

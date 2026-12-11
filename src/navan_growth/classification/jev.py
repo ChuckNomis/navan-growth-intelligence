@@ -8,7 +8,7 @@ from typing import Any
 from pydantic import ValidationError
 
 from navan_growth.classification.interface import (
-    RubricSet, error_status, failed_result, question_text, render_input, run_with_deadline,
+    RubricSet, error_status, failed_result, question_text, render_input, run_with_deadline, scrub,
 )
 from navan_growth.domain.enums import ClassificationStatus, Provider
 from navan_growth.domain.schemas import Assessments, ClassificationResult, EvidenceBundle, NormalizedLead, Usage
@@ -41,7 +41,7 @@ class JevClassifier:
             state = render_input(lead, bundle)
             result = run_with_deadline(lambda: model.ask(state, questions), TIMEOUT_S)
         except Exception as error:  # ADR-008: a provider failure is a status, not an exception.
-            return failed_result(**fail, status=error_status(error), warning=f"{type(error).__name__}: {error}")
+            return failed_result(**fail, status=error_status(error), warning=scrub(f"{type(error).__name__}: {error}"))
         meta = result.metadata
         tokens = result.usage or {}
         usage = Usage(input_tokens=tokens.get("inputTokens"), output_tokens=tokens.get("outputTokens"),

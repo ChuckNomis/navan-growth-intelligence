@@ -132,10 +132,23 @@ def test_r05_needs_a_validated_scoped_value(item):
     assert d.tier_action == TierAction.KEEP and d.recommended_tier == Tier.GROWTH
 
 
-@pytest.mark.parametrize("labels", [{"evidence_sufficiency": "partial"}, {"contradictions": "unknown"},
+@pytest.mark.parametrize("labels", [{"evidence_sufficiency": "insufficient"}, {"contradictions": "unknown"},
                                     {"contradictions": "material"}])
 def test_tier_gate_blocks_the_upgrade(labels):
     assert run(gbv="47000.00", emp=24, evidence=[HEADCOUNT_200], labels=labels).tier_action == TierAction.KEEP
+
+
+def test_a_validated_headcount_passes_the_gate_with_partial():  # ADR-018 (candidate decision)
+    d = run(gbv="47000.00", emp=24, evidence=[HEADCOUNT_200], labels={"evidence_sufficiency": "partial"})
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.needs_human_approval
+
+
+def test_a_booking_value_still_needs_sufficient():
+    booking = ev("E7", "booking_gbv", 600000, unit="USD", period="annual",
+                 excerpt="We booked $600,000 of travel in the last year.")
+    d = run(gbv="47000.00", emp=24, evidence=[booking], labels={"evidence_sufficiency": "partial"})
+    assert "R04_QUALIFIED_GBV_CROSSING" not in d.rule_ids and d.tier_action == TierAction.KEEP
+    assert run(gbv="47000.00", emp=24, evidence=[booking]).rule_ids[0] == "R04_QUALIFIED_GBV_CROSSING"
 
 
 def test_a_model_label_alone_never_moves_the_tier():
@@ -143,12 +156,10 @@ def test_a_model_label_alone_never_moves_the_tier():
     assert d.recommended_tier == Tier.GROWTH and d.tier_action == TierAction.KEEP
 
 
-def test_r03_values_that_give_different_tiers_are_a_conflict():
+def test_the_largest_known_minimum_wins_over_a_smaller_count():  # ADR-018: no R03 between headcounts.
     d = run(gbv="47000.00", emp=24, evidence=[ev("E8", "headcount", 100), HEADCOUNT_200])
-    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT"
-    assert (d.tier_action, d.recommended_tier, d.needs_human_approval) == (TierAction.REVIEW, Tier.GROWTH, True)
-    assert d.supporting_evidence_ids == ["E8", "E9"] and d.provisional
-    assert "R05_HEADCOUNT_CROSSING" not in d.rule_ids
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+    assert "R03_MATERIAL_CONFLICT" not in d.rule_ids and d.needs_human_approval
 
 
 def test_r03_from_a_material_bundle_conflict():
@@ -176,11 +187,11 @@ def test_r04_needs_direct_annual_booking_gbv(item):
 
 
 @pytest.mark.parametrize("order", [1, -1])
-def test_conflict_uses_the_full_recomputed_baseline(order):
-    # Both counts give Tier 2 with the entered $300,000, but the booking GBV of $50,000 makes 100 a Tier 3.
+def test_the_largest_count_holds_the_tier_with_a_lower_booking_gbv(order):
+    # ADR-018: 200 wins over 100 in any order, so the booking GBV of $50,000 still gives Tier 2: no conflict.
     items = [ev("E8", "headcount", 100), HEADCOUNT_200, ev("E7", "booking_gbv", 50000, unit="USD", period="annual")]
     d = run(gbv="300000.00", emp=24, supplied=2, evidence=items[::order])
-    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW and d.provisional
+    assert "R03_MATERIAL_CONFLICT" not in d.rule_ids and d.recommended_tier == Tier.PLG_CORE
 
 
 def test_a_newer_value_supersedes_an_older_one():
@@ -321,10 +332,10 @@ def test_dates_do_not_matter_for_headcount(dates):
     assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and "M02_STALE_EVIDENCE" not in d.rule_ids
 
 
-def test_an_undated_count_competes_with_a_dated_one():
+def test_an_undated_larger_count_wins_over_a_dated_one():
     items = [ev("E8", "headcount", 100), ev("E9", "headcount", 200, published_at=None, freshness="unknown")]
     d = run(gbv="47000.00", emp=24, evidence=items)
-    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
 
 
 # Headcount ranges (ADR-013, policy v1.3). SYNTHETIC LinkedIn company page items.
@@ -384,18 +395,18 @@ def test_a_linkedin_member_count_is_the_headcount_found():
     assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.needs_human_approval
 
 
-def test_an_official_count_wins_over_a_linkedin_range():
+def test_a_larger_linkedin_range_wins_over_a_smaller_official_count():  # ADR-018
     d = run(gbv="47000.00", emp=24, evidence=[linkedin("E8", 201, 500), ev("E9", "headcount", 120)])
-    assert d.tier_action == TierAction.KEEP and "R05_HEADCOUNT_CROSSING" not in d.rule_ids
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E8"]
 
 
-def test_a_spanning_range_that_misses_a_one_side_value_is_a_conflict():
+def test_a_one_side_range_above_a_spanning_range_wins():
     items = [linkedin("E8", 51, 200, reliability="direct_primary", inference_strength="direct",
                       source_url="https://example.com/about"),
              linkedin("E9", 201, 500, reliability="direct_primary", inference_strength="direct",
                       source_url="https://example.com/careers")]
     d = run(gbv="47000.00", emp=24, evidence=items)
-    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and "R12_HEADCOUNT_RANGE_SPANS" not in d.rule_ids
 
 
 def test_same_date_as_a_dated_estimate_with_a_different_tier_is_a_conflict():
@@ -542,11 +553,11 @@ def test_a_newer_dated_count_still_supersedes_an_older_one_next_to_an_undated_on
 
 
 @pytest.mark.parametrize("gbv, tier", [("200000.00", 2), ("600000.00", 1)])
-def test_a_range_clash_that_cannot_change_the_tier_keeps(gbv, tier):
+def test_ranges_that_cannot_change_the_tier_keep(gbv, tier):
     items = [linkedin(i, lo, hi, reliability="direct_primary", inference_strength="direct",
                       source_url="https://example.com/about") for i, lo, hi in (("E8", 51, 200), ("E9", 201, 500))]
     d = run(gbv=gbv, emp=24, supplied=tier, evidence=items)
-    assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.KEEP
+    assert d.tier_action == TierAction.KEEP and "R03_MATERIAL_CONFLICT" not in d.rule_ids
 
 
 def test_tier_effect_respects_a_dated_estimate():
@@ -569,11 +580,53 @@ def test_a_single_count_needs_its_headcount_word_next_to_it(item):
     assert run(gbv="47000.00", emp=24, evidence=[item]).tier_action == TierAction.KEEP
 
 
-def test_an_official_careers_page_count_wins_over_the_linkedin_count():
+def test_a_larger_linkedin_count_wins_over_an_official_careers_page_count():  # ADR-018 (P-020 shape)
     careers = ev("E8", "headcount", 120, source_url="https://example.com/careers", reliability="indirect_proxy",
                  excerpt="We have 120 employees in London.")
     d = run(gbv="47000.00", emp=24, evidence=[careers, linkedin("E9", 500, 500, excerpt="Employees Now: 500")])
-    assert d.tier_action == TierAction.KEEP and "R05_HEADCOUNT_CROSSING" not in d.rule_ids
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+
+
+# ADR-018: the LinkedIn link by code and the count read from the excerpt. SYNTHETIC.
+
+
+def test_a_linked_linkedin_page_counts_when_the_model_set_scope_unknown():  # P-025, P-026 shape
+    item = linkedin("E9", 176, 176, excerpt="Employees\nNow: 176", scope="unknown", reliability="weak_unknown")
+    d = run(gbv="18000.00", emp=None, evidence=[item])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+
+
+def test_an_unlinked_linkedin_page_with_scope_unknown_does_not_count():
+    item = linkedin("E9", 176, 176, excerpt="Employees\nNow: 176", scope="unknown", reliability="weak_unknown",
+                    source_url="https://www.linkedin.com/company/other-studio")
+    assert "R05_HEADCOUNT_CROSSING" not in run(gbv="18000.00", emp=None, evidence=[item]).rule_ids
+
+
+def test_a_headcount_without_a_value_uses_the_one_count_in_its_excerpt():
+    item = ev("E9", "headcount", excerpt="The team has recently grown to 200+ people") | {"value": None}
+    d = run(gbv="47000.00", emp=24, evidence=[item])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.supporting_evidence_ids == ["E9"]
+
+
+@pytest.mark.parametrize("excerpt, count", [("grown to 120+ people", 120), ("Employees\nNow: 176", 176),
+                                            ("from 50 employees to 200 employees", None), ("a staff of over 700", None),
+                                            ("Employees Now: 0", None), ("Headcount: 200.5 employees", None),
+                                            ("Headcount: 2026/11/01", None), ("51-200 employees", None)])
+def test_excerpt_count(excerpt, count):
+    from decimal import Decimal
+    from navan_growth.research.validation import excerpt_count
+    assert excerpt_count(excerpt) == (None if count is None else Decimal(count))
+
+
+@pytest.mark.parametrize("url, linked", [
+    ("https://uk.linkedin.com/company/bionical-limited", True), ("https://www.linkedin.com/company/example-ltd", True),
+    ("https://www.linkedin.com/company/acme-retail", True), ("https://www.linkedin.com/company/example-studio", False),
+    ("https://example.com/company/example", False), ("https://www.linkedin.com/company/example/people", False),
+    ("https://www.linkedin.com/company/acme-retail-ltd.", True)])
+def test_linked_company_page(url, linked):
+    from navan_growth.research.tools import linked_company_page
+    domain = "bionical.com" if "bionical" in url else "example.com"
+    assert linked_company_page(url, domain, "Acme Retail Ltd.") is linked
 
 
 @pytest.mark.parametrize("excerpt", ["Gradient Labs has grown to over 40 employees", "Employees\nNow: 40",
@@ -582,3 +635,33 @@ def test_count_in_excerpt_keeps_the_known_forms(excerpt):
     from decimal import Decimal
     from navan_growth.research.validation import count_in_excerpt
     assert count_in_excerpt(Decimal(40), excerpt)
+
+
+def test_a_linkedin_count_of_zero_gives_no_review():
+    item = linkedin("E9", 0, 0, excerpt="Employees Now: 0")
+    d = run(gbv="47000.00", emp=280, supplied=2, evidence=[item])
+    assert "R11_QUALIFIED_DOWNWARD_CROSSING" not in d.rule_ids and d.tier_action == TierAction.KEEP
+
+
+def test_a_zero_count_makes_no_conflict_in_the_lower_class_scan():
+    zero = ev("E1", "headcount", 0, reliability="corroborated_independent", excerpt="Employees Now: 0")
+    d = run(gbv="300000.00", emp=200, supplied=2, evidence=[zero, ev("E2", "headcount", 200,
+                                                                    reliability="corroborated_independent")])
+    assert "R03_MATERIAL_CONFLICT" not in d.rule_ids
+
+
+def test_a_recorded_conflict_between_eligible_headcounts_is_resolved_by_the_largest():  # Codex review of ADR-018
+    conflict = {"evidence_ids": ["E8", "E9"], "field": "headcount", "materiality": "material", "reason": "values differ"}
+    d = run(gbv="47000.00", emp=24, evidence=[ev("E8", "headcount", 100), HEADCOUNT_200], conflicts=[conflict])
+    assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and "R03_MATERIAL_CONFLICT" not in d.rule_ids
+
+
+def test_the_classifier_sees_and_may_cite_a_linked_linkedin_item_of_unknown_scope():  # Codex review of ADR-018
+    from navan_growth.classification.interface import render_input
+    item = linkedin("E9", 176, 176, excerpt="Employees\nNow: 176", scope="unknown", reliability="weak_unknown")
+    lead = LeadSubmitEvent.model_validate(fixture("lead_submit_event.json") | {
+        "entered_gbv_usd": "18000.00", "estimated_employee_count": None, "supplied_tier": 3}, strict=False)
+    rendered = json.loads(render_input(normalize([lead])[0], run_bundle([item])))["evidence_bundle"]["evidence"]
+    assert [(e["evidence_id"], e["scope"]) for e in rendered] == [("E9", "entity")]
+    d = run(gbv="18000.00", emp=None, evidence=[item], cite={"evidence_sufficiency": ["E9"]})
+    assert "R01_DEGRADED_FALLBACK" not in d.rule_ids and d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"

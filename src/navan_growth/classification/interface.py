@@ -8,6 +8,7 @@ a non-ok status, and it does not raise.
 
 import asyncio
 import json
+import os
 import threading
 from collections.abc import Awaitable, Callable
 from pathlib import Path
@@ -16,7 +17,10 @@ from typing import Protocol
 import yaml
 from pydantic import Field
 
-from navan_growth.domain.enums import ClassificationStatus, Provider, ValidationStatus
+from navan_growth.domain.enums import (
+    ClassificationStatus, EntityScope, EvidenceType, Freshness, Growth, Provider, ValidationStatus,
+)
+from navan_growth.research.tools import _NOT_OPEN, effective_scope, job_page, observed_open
 from navan_growth.domain.schemas import (
     Assessments, ClassificationResult, EvidenceBundle, NormalizedLead, StrictModel, Usage,
 )
@@ -83,6 +87,8 @@ def result_problems(
         unverified = {e.evidence_id for e in bundle.evidence if e.validation_status != ValidationStatus.VERIFIED}
         if bad := unverified & set(cited):
             problems.append(f"unverified evidence cited: {sorted(bad)}")
+        if bad := {e.evidence_id for e in bundle.evidence if not usable(e, lead)} & set(cited) - unverified:
+            problems.append(f"evidence of unknown scope cited: {sorted(bad)}")
     return problems
 
 
@@ -105,18 +111,75 @@ def question_text(rubric: Rubric, choices: list[str] | None = None) -> str:
     return "\n".join(lines)
 
 
+def usable(e, lead: NormalizedLead) -> bool:
+    """A classifier may see and cite the item. Unknown scope: it can be about another company (ADR-017),
+    unless it is from the lead's linked LinkedIn page (ADR-018, effective_scope).
+    Parent, group, subsidiary and brand items stay: they are labeled context about this company's group."""
+    return (e.validation_status == ValidationStatus.VERIFIED
+            and effective_scope(e, lead.canonical_domain, lead.lead.company_name) != EntityScope.UNKNOWN)
+
+
+def _shown(e, lead: NormalizedLead) -> dict:
+    """One item as the classifier sees it: the effective scope (ADR-018) and, for a live job page, the date
+    the code observed it open (ADR-019). The stored item does not change, so the bundle digest stays."""
+    item = e.model_dump(mode="json") | {"scope": effective_scope(e, lead.canonical_domain, lead.lead.company_name).value}
+    if (seen := observed_open(e, lead.canonical_domain, lead.lead.company_name)) is not None:
+        item["observed_open_on"] = seen.isoformat()
+    return item
+
+
+def current_roles(verified: list, lead: NormalizedLead) -> dict:
+    """ADR-020: the distinct current roles of the company, counted by code, so the model does not count (P-003,
+    run 20261211T211119Z: five current roles, the model saw two). A role is current when its item is fresh or was
+    observed open on a live job page. Entity scope only: a parent's roles are not this company's growth. Only a role
+    from a job page counts, never a closed one, and its first line must look like a title, not a hiring statement.
+    shortcut: the first excerpt line is the role key. One title in two cities counts once; one role in two wordings
+    counts twice (P-010: 'Regional Marketing Specialist (Chicago)'). Add a model dedupe step if counts near 3 matter.
+    The title test is a shape check (short, no sentence end); a short slogan on a careers page can still pass."""
+    roles: dict[str, list[str]] = {}
+    for e in verified:
+        domain, name = lead.canonical_domain, lead.lead.company_name
+        if (e.evidence_type == EvidenceType.HIRING and job_page(e.source_url, domain, name)
+                and not _NOT_OPEN.search(e.excerpt)
+                and effective_scope(e, domain, name) == EntityScope.ENTITY
+                and (e.freshness == Freshness.CURRENT or observed_open(e, domain, name))):
+            title = " ".join(next((line for line in e.excerpt.splitlines() if line.strip()), "").lower().split())
+            if title and len(title) <= 80 and not title.endswith((".", "!", "?")):
+                roles.setdefault(title, []).append(e.evidence_id)
+    return {"distinct_current_roles": len(roles), "evidence_ids": [ids[0] for ids in roles.values()]}
+
+
+def growth_problem(assessments: Assessments, lead: NormalizedLead, bundle: EvidenceBundle) -> str | None:
+    """ADR-020: growth from open roles alone needs 3 or more distinct current roles (rubric growth v1.4). The two
+    country branch must cite the footprint items of the countries, so it does not come here. P-007, run
+    20261211T221702Z: growing on two roles, against the rubric. None when the label is consistent.
+    shortcut: model output only; Jev gives no evidence IDs, so its label is not checked (also in the jev mode)."""
+    growth = assessments.growth
+    if growth.label not in (Growth.GROWING, Growth.RAPIDLY_GROWING):
+        return None
+    items = {e.evidence_id: e for e in bundle.evidence}
+    cited = [items[i] for i in growth.evidence_ids if i in items]
+    if any(e.evidence_type != EvidenceType.HIRING for e in cited):
+        return None  # Other growth evidence: the model's judgment stands.
+    roles = current_roles([e for e in bundle.evidence if usable(e, lead)], lead)["distinct_current_roles"]
+    if roles >= 3:
+        return None
+    return (f"growth {growth.label.value} cites only hiring items, but there are {roles} distinct current roles "
+            "(3 needed): label set to unknown")
+
+
 def render_input(lead: NormalizedLead, bundle: EvidenceBundle) -> str:
     """The sanitized lead and the verified evidence, as JSON. Both providers get this same text.
 
     No supplied tier (it would anchor the answer) and no post-signup data (temporal isolation).
-    Only verified evidence: `result_problems` refuses a citation of any other item. A conflict goes in
+    Only usable evidence (verified, scope not unknown): `result_problems` refuses a citation of any other item. A conflict goes in
     only when all its operands are verified, so an unverified claim cannot reach the model through it.
     Raises ValueError for a changed bundle or a bundle of another company: call it in the adapter's try.
     """
     bundle.verify_sha256()
     if bundle.company_id != lead.canonical_company_id:
         raise ValueError(f"bundle company {bundle.company_id} is not lead company {lead.canonical_company_id}")
-    verified = [e for e in bundle.evidence if e.validation_status == ValidationStatus.VERIFIED]
+    verified = [e for e in bundle.evidence if usable(e, lead)]
     verified_ids = {e.evidence_id for e in verified}
     payload = {
         "lead": {
@@ -130,7 +193,8 @@ def render_input(lead: NormalizedLead, bundle: EvidenceBundle) -> str:
         "evidence_bundle": bundle.model_dump(
             mode="json", include={"bundle_id", "as_of", "missing_fields", "research_completeness"})
         | {"conflicts": [c.model_dump(mode="json") for c in bundle.conflicts if set(c.evidence_ids) <= verified_ids],
-           "evidence": [e.model_dump(mode="json") for e in verified]},
+           "current_hiring": current_roles(verified, lead),
+           "evidence": [_shown(e, lead) for e in verified]},
     }
     return json.dumps(payload, indent=1, ensure_ascii=False)
 
@@ -143,6 +207,14 @@ def failed_result(provider: Provider, model_id: str, bundle: EvidenceBundle, rub
         prompt_version=prompt_version, evidence_bundle_id=bundle.bundle_id,
         evidence_bundle_sha256=bundle.bundle_sha256, status=status, assessments=None, warnings=[warning],
         usage=usage or Usage())
+
+
+def scrub(text: str) -> str:
+    """Remove every credential value in the environment (docs/security.md T8). Before any cut, so no key prefix stays."""
+    for key, value in os.environ.items():
+        if value and len(value) >= 8 and any(w in key.upper() for w in ("KEY", "SECRET", "TOKEN", "PASSWORD")):
+            text = text.replace(value, "[secret]")
+    return text
 
 
 def error_status(error: BaseException) -> ClassificationStatus:

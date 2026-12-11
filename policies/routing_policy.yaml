@@ -1,5 +1,10 @@
 id: routing_policy
-version: '1.4'
+version: '1.5'
+# 1.5 (2026-12-11, ADR-018, candidate decision after the live batch 20261211T130534Z): every official or LinkedIn
+#   company-page headcount is a known minimum, and the largest one wins. An official value no longer hides a larger
+#   LinkedIn value, and different headcounts are not an R03 conflict. A LinkedIn page whose URL slug is the domain or
+#   the company name is the lead's page, also when the model set the scope unknown. A code-validated headcount
+#   passes the sufficiency gate with partial (evidence_gates.headcount_evidence_sufficiency); booking GBV keeps sufficient.
 # 1.4 (2026-12-11, ADR-014, candidate decision): the LinkedIn company page member count ("Employees Now: N") is the
 #   headcount found when the official site gives none. It goes through R05, R11 and the evidence gates like any count.
 # 1.3 (2026-12-11, ADR-013, candidate decision): headcount ranges and undated headcount.
@@ -36,6 +41,9 @@ parameters:  # Proposed. Calibrate on the development split.
     pct_above: 10            # M05: $500,000-$550,000, $100,000-$110,000, 150-165 employees.
   evidence_gates:  # Shared by R04, R05, R11 and P02.
     evidence_sufficiency: [sufficient]
+    # ADR-018 (candidate decision): a headcount that the code validated (R05, and R11 from headcount) also passes
+    # with partial. One LinkedIn count is one source, so the rubric gives partial. Contradictions and approval stay.
+    headcount_evidence_sufficiency: [sufficient, partial]
     contradictions: [none_detected, minor]  # unknown fails the gate.
     validated_value: true  # The value comes from a validated Evidence item (ID, excerpt, scope, unit, period, freshness), not from a model label.
   tier_change_needs_human_approval: true
@@ -46,10 +54,11 @@ evidence_resolution:
     A direct_primary, dated, current and scoped value supersedes the supplied enrichment estimate, which has no date,
     and any older value. Record the old value and the reason. This is not a contradiction.
   headcount: >-
-    Dates do not matter for headcount (ADR-013). An official count or range (direct_primary), else a LinkedIn
-    company-page count ("Employees Now", ADR-014) or range, supersedes the estimate when the whole value is on one side of 150. A range counts by its
-    lower bound, a known minimum. A range that spans 150 supersedes nothing (R12). A newer dated value supersedes an
-    older dated one; an undated value competes with all others.
+    Dates do not matter for headcount (ADR-013). Each official count or range and each LinkedIn company-page count
+    ("Employees Now", ADR-014) or range is a known minimum, its lower bound. The largest known minimum that is on
+    one side of 150 supersedes the estimate (ADR-018). A range that spans 150 supersedes nothing (R12), and gives R12
+    only while no value reaches 150. Different headcounts are not a conflict. A value with a date on or before a
+    dated estimate does not supersede it.
   entered_gbv: >-
     The entered GBV is the lead's own statement. A validated annual USD booking value supersedes it only through R04 or R11.
     The entered value stays in the record.

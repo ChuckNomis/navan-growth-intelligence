@@ -7,9 +7,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from navan_growth.classification.interface import error_status, load_prompt, run_with_deadline
-from navan_growth.domain.enums import StageStatus
+from navan_growth.classification.interface import error_status, load_prompt, run_with_deadline, scrub
+from navan_growth.domain.enums import Provider, StageStatus
 from navan_growth.domain.schemas import NormalizedLead, Usage
+from navan_growth.llm import strands_model
 from navan_growth.research.tools import ResearchSession
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "research.md"
@@ -28,14 +29,10 @@ class ResearchOutcome:
     warnings: list[str] = field(default_factory=list)
 
 
-def strands_research_agent(model_id: str, region: str) -> Callable[[str, ResearchSession], Any]:
+def strands_research_agent(provider: Provider, model_id: str) -> Callable[[str, ResearchSession], Any]:
     """Build the agent factory. The import is here, so the offline tests need no `research` extra."""
-    from botocore.config import Config
     from strands import Agent, tool
-    from strands.models import BedrockModel
     from strands.tools.executors import SequentialToolExecutor
-
-    config = Config(read_timeout=60, connect_timeout=5, retries={"max_attempts": 2, "mode": "standard"})
 
     def make(system_prompt: str, session: ResearchSession):
         @tool
@@ -48,8 +45,7 @@ def strands_research_agent(model_id: str, region: str) -> Callable[[str, Researc
             """Retrieve the text of public pages. Returns a source ID and a short snippet for each URL."""
             return json.dumps(session.extract(urls))
 
-        model = BedrockModel(model_id=model_id, region_name=region, boto_client_config=config,
-                             temperature=0, max_tokens=2000)
+        model = strands_model(provider, model_id, timeout_s=60, max_tokens=4000, parallel_tools=False)  # 2000 cut a long tool call (run 20261211T122603Z, P-010).
         # Sequential: the default concurrent executor could run two extracts at once (the session lock also guards it).
         return Agent(model=model, system_prompt=system_prompt, tools=[web_search, web_extract],
                      tool_executor=SequentialToolExecutor(), callback_handler=None)
@@ -66,12 +62,13 @@ def run_research(lead: NormalizedLead, session: ResearchSession,
     """Run the agent once. It never raises: a failure is a status, and the pages already retrieved stay."""
     version, system = load_prompt(PROMPT)
     seeded = session.seed()  # Code, not the agent, retrieves the official pages (ADR-013).
+    seeded += session.jobs(lead.lead.company_name)  # ADR-019: the company's job board, by code. Before the guard.
     if session.blocked_reason:  # A credential or quota error: no model call.
         session.close()
         return ResearchOutcome(session, StageStatus.FAILED, None, version, warnings=[f"research blocked: {session.blocked_reason}"])
     pages = "\n".join(f"- {r.get('source_id', '-')} {r['url']} ({r['status']})" for r in seeded) or "- none"
     task = (f"Company: {lead.lead.company_name}\nDomain: {lead.canonical_domain}\n"
-            f"Official pages that the code already extracted (do not extract them again):\n{pages}\n"
+            f"Pages that the code already extracted (do not extract them again):\n{pages}\n"
             "Research this company within the tool budget, then write the research summary.")
     try:
         agent = agent_factory(system, session)
@@ -81,7 +78,7 @@ def run_research(lead: NormalizedLead, session: ResearchSession,
         session.close()  # A tool thread that still runs after the deadline records nothing more.
         status = error_status(error).value
         return ResearchOutcome(session, StageStatus.DEGRADED if session.contents else StageStatus.FAILED, None,
-                               version, warnings=[f"research agent {status}: {type(error).__name__}: {error}"])
+                               version, warnings=[scrub(f"research agent {status}: {type(error).__name__}: {error}")])
     session.fill()  # ADR-015: code extracts the search results that the agent did not extract.
     session.close()
     tokens = result.metrics.accumulated_usage

@@ -10,19 +10,23 @@ import re
 import socket
 import threading
 import time
+from email.utils import parsedate_to_datetime
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
 from typing import Any
 from urllib.parse import unquote, urlsplit, urlunsplit
 
-from navan_growth.domain.enums import EntityScope, RetrievalStatus, SourceType
+from navan_growth.domain.enums import EntityScope, EvidenceType, RetrievalStatus, SourceType, ValidationStatus
 from navan_growth.domain.schemas import SourceDocument
 
 # ADR-013: the budget that the research needs. The site map step uses up to MAX_SEED_PAGES of MAX_EXTRACTS.
 MAX_SEARCHES = 10
 MAX_EXTRACTS = 14  # Counted in URLs, not in calls.
 MAX_SEED_PAGES = 5  # The home page and one page of each SEED_KINDS kind.
+# ADR-019: job boards whose first path segment is the company slug. The board root lists the open roles.
+JOB_BOARDS = ("greenhouse.io", "lever.co", "ashbyhq.com", "workable.com")
+MAX_JOB_BOARDS = 2  # Board roots that the job step extracts, from the MAX_EXTRACTS budget.
 MAP_LIMIT = 60  # URLs that the site map returns. shortcut: one level deep; a large site can hide a page.
 # The site map step picks the shortest official path whose segment starts with one of these words.
 SEED_KINDS = {"about": ("about", "company", "who-we-are", "our-story"), "careers": ("careers", "jobs", "join"),
@@ -123,6 +127,83 @@ def source_type(url: str, domain: str) -> SourceType:
     return SourceType.OTHER
 
 
+# ADR-019: words that show a role that is not open now. A match fails closed.
+_NOT_OPEN = re.compile(r"\b(closed|expired|no longer|filled|archived)\b", re.IGNORECASE)
+
+
+# A whole path segment of an official careers page. A story segment ("blog", "press-releases") fails closed.
+_JOB_SEGMENTS = {"careers", "career", "jobs", "job", "vacancies", "vacancy", "join", "join-us", "work-with-us"}
+_STORY_SEGMENTS = ("press", "news", "blog", "media", "stories", "insights")
+
+
+def job_page(url: str, domain: str, company_name: str) -> bool:
+    """ADR-019: an official careers page (a careers or jobs host or path segment on the domain), or this company's
+    job board (`job_board`). Aggregators and other sites fail closed."""
+    host = (urlsplit(url).hostname or "").lower()
+    segments = [s for s in unquote(urlsplit(url).path).lower().split("/") if s]
+    if any(s.startswith(_STORY_SEGMENTS) for s in segments):
+        return False
+    if job_board(url, domain, company_name):
+        return True
+    return on_domain(url, domain) and (host.split(".")[0] in ("careers", "jobs")
+                                       or any(s in _JOB_SEGMENTS for s in segments))
+
+
+def observed_open(e, domain: str, company_name: str) -> date | None:
+    """ADR-019: a verified hiring item from a live job page of this company is current hiring evidence, observed
+    open on its retrieval date. It is not a publication date: published_at and the freshness label stay unknown.
+    None if any check fails, or if the excerpt says that the role is closed, expired or filled.
+    shortcut: the words check reads the excerpt only; read the page status if closed roles show as open."""
+    if (e.validation_status == ValidationStatus.VERIFIED and e.evidence_type == EvidenceType.HIRING
+            and e.published_at is None and job_page(e.source_url, domain, company_name)
+            and not _NOT_OPEN.search(e.excerpt)):
+        return e.retrieved_at.date()
+    return None
+
+
+_LEGAL = re.compile(r"(?:[-\s](?:ltd|limited|inc|llc|plc|gmbh|uk|hq)\.?)+$")
+
+
+def _key(text: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", _LEGAL.sub("", text.strip().lower()))
+
+
+def linked_company_page(url: str, domain: str, company_name: str) -> bool:
+    """A LinkedIn company page whose slug is the domain or the company name (ADR-018), by code.
+    The Tavily text of the page has no website link, so the model cannot see the link and often sets scope unknown.
+    shortcut: a slug match, not a website link; a same-name company with the same slug passes. Human approval is the guard."""
+    path = unquote(urlsplit(url).path).lower()
+    match = re.match(r"^/+company/([^/]+)", path)
+    if source_type(url, domain) != SourceType.COMPANY_PAGE or not match or not _LINKEDIN_COMPANY.match(path):
+        return False  # The same exact-path rule as check_url: no /people, no showcase page.
+    slug = _key(match.group(1))
+    return bool(slug) and slug in {_key(domain), _key(domain.split(".")[0]), _key(company_name)}
+
+
+def job_board(url: str, domain: str, company_name: str) -> str | None:
+    """ADR-019: the board root of a job board page whose slug is the domain or the company name, else None.
+    shortcut: a slug match, as linked_company_page; a same-name company with the same slug passes."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    if parts.scheme != "https" or not any(host == b or host.endswith("." + b) for b in JOB_BOARDS):
+        return None
+    slug = parts.path.strip("/").split("/")[0]  # Not decoded: "%23" or "%2F" must not change the tenant.
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", slug):
+        return None
+    key = _key(slug)
+    if key and key in {_key(domain), _key(domain.split(".")[0]), _key(company_name)}:
+        return f"https://{host}/{slug}"
+    return None
+
+
+def effective_scope(e, domain: str, company_name: str) -> EntityScope:
+    """ADR-018: the scope that every stage uses. A linked LinkedIn page item of scope unknown is entity.
+    The stored item keeps its original scope for the audit."""
+    if e.scope == EntityScope.UNKNOWN and linked_company_page(e.source_url, domain, company_name):
+        return EntityScope.ENTITY
+    return e.scope
+
+
 @dataclass
 class ResearchSession:
     """One lead. `search` and `extract` are the agent's only tools. They never raise."""
@@ -193,26 +274,41 @@ class ResearchSession:
                         break
             return self._extract(picks[:MAX_SEED_PAGES]).get("results", [])
 
+    def jobs(self, company_name: str) -> list[dict]:
+        """ADR-019: one search on the job boards, then extract the board root of this company (its open roles and
+        their places). Uses the search and extract budgets. Returns the extract results."""
+        with self._lock:
+            if self.blocked_reason or self._over_time():
+                return []
+            response = self._search(f"{company_name} jobs", include_domains=list(JOB_BOARDS))
+            boards = [b for r in response.get("results", []) if (b := job_board(r["url"], self.domain, company_name))]
+            boards = list(dict.fromkeys(boards))[:MAX_JOB_BOARDS]
+            if not boards:
+                return []
+            self.trace.append({"tool": "jobs", "status": "ok", "urls": boards})
+            return self._extract(boards).get("results", [])
+
     def fill(self) -> list[dict]:
         """After the agent (ADR-015): extract the search results that nobody extracted, up to the remaining extract
         budget. Official pages first, then one LinkedIn company page, then job boards. Other sites are left out."""
         with self._lock:
             if self.blocked_reason or self._over_time():
                 return []
-            tried = {s.url for s in self.sources}
+            tried = {_page_key(s.url) for s in self.sources}
             has_linkedin = any(s.source_type == SourceType.COMPANY_PAGE for s in self.sources)
             ranked: list[tuple[int, str]] = []
             for url in self._seen:  # Search order: the best result of each query first.
-                kind = source_type(url, self.domain)
-                if url in tried:
+                kind, key = source_type(url, self.domain), _page_key(url)
+                if key in tried or unquote(urlsplit(url).path).rstrip("/").lower().endswith(_NOT_PAGES):
                     continue
+                tried.add(key)  # One copy of a page: www and apex, a query or a slash are the same page.
                 if on_domain(url, self.domain):
-                    ranked.append((0, url))
+                    ranked.append((0 if _seed_kind(url) else 1, url))
                 elif kind == SourceType.COMPANY_PAGE and not has_linkedin:
-                    ranked.append((1, url))
+                    ranked.append((2, url))
                     has_linkedin = True  # One only: a search can also give the page of a company with a similar name.
                 elif kind == SourceType.JOB_POSTING:
-                    ranked.append((2, url))
+                    ranked.append((3, url))
             picks = [url for _, url in sorted(ranked, key=lambda r: r[0])][:max(MAX_EXTRACTS - self.extracts, 0)]
             if not picks:
                 return []
@@ -243,14 +339,16 @@ class ResearchSession:
             return {"error": "search budget used: stop searching and write the summary"}
         self.searches += 1
         try:
-            response = self.client.search(query, search_depth="basic", max_results=5, timeout=20, **options)
+            # ADR-019: Tavily returns published_date only when asked, except for topic "news".
+            response = self.client.search(query, search_depth="basic", max_results=5, timeout=20,
+                                          include_published_date=True, **options)
         except Exception as error:
             name = self._failed(error)
             self.trace.append({"tool": "search", "query": query, "status": "failed", "error": name})
             return {"error": f"search failed: {name}"}
         if self.closed:
             return {"error": "research deadline reached"}
-        results = []
+        results, dates = [], []
         for r in response.get("results", []):
             url = r.get("url", "")
             if reason := check_url(url, self.resolve):
@@ -259,7 +357,9 @@ class ResearchSession:
             self._seen[url] = r
             self._date_from_search(url, r)
             results.append({"url": url, "title": r.get("title"), "snippet": redact(r.get("content") or "")[:SNIPPET_CHARS]})
-        self.trace.append({"tool": "search", "query": query, "status": "ok", "urls": [r["url"] for r in results]})
+            dates.append(r.get("published_date"))  # ADR-020: the raw Tavily value, to see why dates are missing.
+        self.trace.append({"tool": "search", "query": query, "status": "ok", "urls": [r["url"] for r in results],
+                           "published_dates": dates})
         return {"results": results, "searches_left": MAX_SEARCHES - self.searches}
 
     def _extract(self, urls: list[str]) -> dict:
@@ -294,7 +394,7 @@ class ResearchSession:
                 done.add(url)
                 status = RetrievalStatus.OK if text.strip() else RetrievalStatus.FAILED
                 sid = self._record(url, status, text, None if text.strip() else "empty page",
-                                   truncated=len(raw) > MAX_PAGE_CHARS)
+                                   truncated=len(raw) > MAX_PAGE_CHARS, raw_text=raw[:MAX_PAGE_CHARS])
                 out.append({"url": url, "source_id": sid, "status": status.value, "snippet": text[:SNIPPET_CHARS]})
             errors = {r.get("url"): str(r.get("error"))[:200] for r in response.get("failed_results", [])}
             for url in allowed:
@@ -307,11 +407,11 @@ class ResearchSession:
         """A page that the site map step retrieved before any search gets the date that a later search gives."""
         published = _date(meta.get("published_date"))
         for i, s in enumerate(self.sources):
-            if s.url == url and s.published_at is None and published is not None and published <= s.retrieved_at.date():
+            if _page_key(s.url) == _page_key(url) and s.published_at is None and published is not None and published <= s.retrieved_at.date():
                 self.sources[i] = s.model_copy(update={"published_at": published})
 
     def _record(self, url: str, status: RetrievalStatus, text: str | None, reason: str | None,
-                truncated: bool = False) -> str:
+                truncated: bool = False, raw_text: str = "") -> str:
         sid = f"S{len(self.sources) + 1}"
         meta = self._seen.get(url, {})
         ok = status == RetrievalStatus.OK
@@ -319,6 +419,8 @@ class ResearchSession:
         published = _date(meta.get("published_date"))
         if published is not None and published > retrieved.date():
             published = None  # A future date is not known yet.
+        if published is None and ok:  # Before redaction: the phone mask hides an ISO date. Only the date is kept.
+            published = page_date(raw_text, retrieved.date())
         self.sources.append(SourceDocument(
             source_id=sid, url=url,
             title=meta.get("title"), source_type=source_type(url, self.domain), publisher=urlsplit(url).hostname,
@@ -333,9 +435,60 @@ class ResearchSession:
         return sid
 
 
+_NOT_PAGES = (".txt", ".xml", ".json", ".csv", ".png", ".jpg", ".jpeg", ".svg", ".zip")  # Not a page to read.
+
+
+def _page_key(url: str) -> tuple[str, str]:
+    """The same page: no www, no query, no fragment, no end slash. The path keeps its case (it can be case-sensitive)."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").removeprefix("www.")
+    return host, parts.path.rstrip("/")
+
+
+def _seed_kind(url: str) -> bool:
+    """The path has an about, careers, locations or press segment (SEED_KINDS)."""
+    segments = urlsplit(url).path.lower().strip("/").split("/")
+    return any(seg.startswith(w) for seg in segments for words in SEED_KINDS.values() for w in words)
+
+
+_MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+_MONTH = (r"(january|february|march|april|may|june|july|august|september|october|november|december"
+          r"|jan|feb|mar|apr|jun|jul|aug|sept|sep|oct|nov|dec)\.?")
+# ADR-019: a label at the start of a line, then the date: "Published 3 March 2026", "Date posted: 2026-03-03",
+# "FOR IMMEDIATE RELEASE 31 March 2026". "Last updated" is a change date, not a publication date.
+# A date in a sentence ("the plan, published in 2019") or a numeric d/m date does not match: fail closed.
+_PAGE_DATE = re.compile(
+    r"^[ \t]*(?:(?:date[ \t]+)?(?:published|posted)(?:[ \t]+(?:on|date))?|(?:for[ \t]+)?immediate[ \t]+release)[ \t]*:?[ \t]*"
+    r"(?:(\d{4})-(\d{2})-(\d{2})"
+    rf"|(\d{{1,2}})(?:st|nd|rd|th)?[ \t]+{_MONTH},?[ \t]+(\d{{4}})"
+    rf"|{_MONTH}[ \t]+(\d{{1,2}})(?:st|nd|rd|th)?,?[ \t]+(\d{{4}}))(?![\w/-])", re.IGNORECASE | re.MULTILINE)
+PAGE_DATE_CHARS = 2000  # Near the title only. A date lower on the page can be about another item.
+
+
+def page_date(text: str, retrieved: date) -> date | None:
+    """The page's own publication date from its text, or None. Two different dates, an invalid date or a date
+    after the retrieval date give None."""
+    found = set()
+    for m in _PAGE_DATE.finditer(text[:PAGE_DATE_CHARS]):
+        y1, m1, d1, d2, mon2, y2, mon3, d3, y3 = m.groups()
+        try:
+            found.add(date(int(y1), int(m1), int(d1)) if y1 else
+                      date(int(y2), _MONTHS.index(mon2[:3].lower()) + 1, int(d2)) if y2 else
+                      date(int(y3), _MONTHS.index(mon3[:3].lower()) + 1, int(d3)))
+        except ValueError:
+            return None
+    return found.pop() if len(found) == 1 and min(found) <= retrieved else None
+
+
 def _date(value: Any) -> date | None:
     """Tavily gives a publication date for some results. Anything that does not parse is unknown."""
+    if not value:
+        return None
     try:
-        return datetime.fromisoformat(str(value).replace("Z", "+00:00")).date() if value else None
+        return datetime.fromisoformat(str(value).replace("Z", "+00:00")).date()
     except ValueError:
+        pass
+    try:  # ADR-020: Tavily search sends RFC 2822, for example "Thu, 09 Jul 2026 00:00:00 GMT".
+        return parsedate_to_datetime(str(value)).date()
+    except (TypeError, ValueError, IndexError, OverflowError):
         return None

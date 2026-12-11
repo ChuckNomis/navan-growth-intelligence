@@ -1,13 +1,21 @@
 id: growth
-version: '1.0'
+version: '1.4'
+# 1.4 (2026-12-12, ADR-020): growth from open roles alone needs 3 roles; the two-country branch cites the footprint items.
+# 1.3 (2026-12-12, ADR-020): use the code count current_hiring.distinct_current_roles; do not count again.
+# 1.2 (2026-12-11, ADR-020): 3 or more distinct current roles, or 2 or more distinct roles in 2 or more countries, are growth hiring.
+# 1.1 (2026-12-11, ADR-019): a job post observed open on a date is current hiring evidence.
 status: proposed  # Calibrate on the development split. Not Navan policy.
 applies_to: initial_assessment
 horizon_months: [6, 12]  # Proposed horizon.
 question: What growth trajectory does the evidence support for the next 6 to 12 months?
 constraints:
   - Use only dated evidence. Keep past growth and projected growth separate.
+  - A hiring item with observed_open_on is a job post that was open on that date. It is current hiring evidence. The date is not a publication date.
   - Funding alone gives stable or unknown, not growing.
   - A count of job postings can include stale or repeated posts. Count distinct current roles.
+  - One open role can replace a person who left. One role alone does not show growth.
+  - current_hiring.distinct_current_roles is the number of distinct current roles of the company, counted by code (one evidence ID for each role). Use this number. Do not count the roles again.
+  - Three or more distinct current roles, or two or more distinct current roles in two or more countries, are growth hiring. They are one current, scoped source of expansion. For the countries, also cite the footprint item of each country. Code sets growing on hiring items alone to unknown when there are fewer than 3 roles.
   - Do not use post-signup activity.
 choices:
   declining: Current evidence shows a reduction, for example layoffs, office closures or fewer roles.

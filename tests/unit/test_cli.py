@@ -1,5 +1,6 @@
 """The CLI end to end with research off and fake classifiers. No network. Uses the real CSV rows."""
 
+import argparse
 import json
 
 import pytest
@@ -36,6 +37,7 @@ def run(tmp_path, monkeypatch, jev_labels, run_id, extra=()):
     monkeypatch.setattr(cli, "load_env", lambda: None)  # Do not read the developer's .env.
     monkeypatch.setenv("TAVILY_API_KEY", SECRET)
     monkeypatch.setenv("BEDROCK_MODEL_ID", "fake-model")
+    monkeypatch.setenv("MODEL_PROVIDER", "bedrock")
     monkeypatch.setattr(cli, "classifiers", lambda mode: (Fake(Provider.BEDROCK, BEDROCK, seen),
                                                           Fake(Provider.JEV, jev_labels, seen)))
     code = cli.main(["run", "--scenario", "P-002", "--provider", "shadow", "--research", "off",
@@ -95,9 +97,28 @@ def test_frozen_run_keeps_the_original_decision_time(tmp_path, monkeypatch):
 
 def test_missing_model_configuration_writes_nothing(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "load_env", lambda: None)
+    monkeypatch.setenv("MODEL_PROVIDER", "bedrock")
     monkeypatch.delenv("BEDROCK_MODEL_ID", raising=False)
     assert cli.main(["run", "--scenario", "P-002", "--research", "off", "--run-id", "r9", "--out", str(tmp_path)]) == 2
     assert not (tmp_path / "r9").exists()
+
+
+@pytest.mark.parametrize("env, problem", [
+    ({"MODEL_PROVIDER": "openai", "OPENAI_MODEL_ID": "m"}, "set OPENAI_API_KEY"),
+    ({"MODEL_PROVIDER": "openai", "OPENAI_API_KEY": "sk-SYNTHETIC"}, "set OPENAI_MODEL_ID"),
+    ({"MODEL_PROVIDER": "azure"}, "set MODEL_PROVIDER to openai or bedrock"),
+    ({"MODEL_PROVIDER": "jev"}, "set MODEL_PROVIDER to openai or bedrock"),  # Jev is a shadow, not a model provider.
+    ({"MODEL_PROVIDER": "openai", "OPENAI_MODEL_ID": "  ", "OPENAI_API_KEY": "sk-SYNTHETIC"}, "set OPENAI_MODEL_ID"),
+    ({"MODEL_PROVIDER": "openai", "OPENAI_MODEL_ID": "m", "OPENAI_API_KEY": " "}, "set OPENAI_API_KEY"),
+])
+def test_openai_configuration_is_checked_before_a_run(env, problem, monkeypatch):
+    """ADR-016. SYNTHETIC values; no model call."""
+    for name in ("MODEL_PROVIDER", "OPENAI_MODEL_ID", "OPENAI_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    for name, value in env.items():
+        monkeypatch.setenv(name, value)
+    args = argparse.Namespace(provider="shadow", research="off", from_run=None, out="artifacts")
+    assert cli.config_problem(args) == problem
 
 
 def test_report_shows_the_decision_and_escapes_untrusted_text(tmp_path, monkeypatch):
@@ -105,6 +126,7 @@ def test_report_shows_the_decision_and_escapes_untrusted_text(tmp_path, monkeypa
     html = (folder / "report.html").read_text(encoding="utf-8")
     assert "Attio (P-002)" in html and "bedrock (authoritative)" in html and "jev (shadow, recorded only)" in html
     assert "No replay yet" in html and "8. Evidence summary" in html and "older than the summary" not in html
+    assert "Summary for sales" in html and "What to do" in html
     assert cli.main(["replay", "--run-id", "r1", "--out", str(tmp_path)]) == 0
     assert "Post-signup revision" in (folder / "report.html").read_text(encoding="utf-8")
     assert "No replay yet" not in (folder / "report.html").read_text(encoding="utf-8")
@@ -151,6 +173,7 @@ def batch(tmp_path, monkeypatch, *extra, fail=None):
     monkeypatch.setattr(cli, "classifiers", lambda mode: (Faulty(Provider.BEDROCK, BEDROCK, []),
                                                           Faulty(Provider.JEV, JEV, [])))
     monkeypatch.setenv("BEDROCK_MODEL_ID", "fake-model")
+    monkeypatch.setenv("MODEL_PROVIDER", "bedrock")
     return cli.main(["batch", "--research", "off", "--run-id", "b1", "--out", str(tmp_path), *extra])
 
 
@@ -176,6 +199,7 @@ def test_batch_error_text_has_no_key_prefix(tmp_path, monkeypatch):
 def test_batch_exit_code_counts_degraded_rows(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "load_env", lambda: None)
     monkeypatch.setenv("BEDROCK_MODEL_ID", "fake-model")
+    monkeypatch.setenv("MODEL_PROVIDER", "bedrock")
     monkeypatch.setattr(cli, "classifiers", lambda mode: (Fake(Provider.BEDROCK, None, []), None))  # Not authorized.
     assert cli.main(["batch", "--research", "off", "--split", "holdout", "--run-id", "b2", "--out", str(tmp_path)]) == 1
     rows = json.loads((tmp_path / "b2" / "batch_summary.json").read_text(encoding="utf-8"))["rows"]
@@ -198,3 +222,23 @@ def test_batch_split_and_no_overwrite(tmp_path, monkeypatch):
     rows = json.loads((tmp_path / "b1" / "batch_summary.json").read_text(encoding="utf-8"))["rows"]
     assert len(rows) == 15 and "P-002" in {r["scenario_id"] for r in rows}
     assert batch(tmp_path, monkeypatch) == 2  # The run ID exists.
+
+
+def test_batch_counts_a_row_with_a_degraded_stage(tmp_path, monkeypatch, capsys):
+    """SYNTHETIC: P-019's research stage ran degraded, but its decision status is ok (ADR-018)."""
+    original = cli.run_one
+
+    def run_one(lead, args, rubrics, run_id, out):
+        decision = original(lead, args, rubrics, run_id, out)
+        if lead.scenario_id == "P-019":
+            path = out / run_id / "P-019" / "manifest.json"
+            manifest = json.loads(path.read_text(encoding="utf-8"))
+            manifest["stage_status"]["research"] = "degraded"
+            path.write_text(json.dumps(manifest), encoding="utf-8")
+        return decision
+
+    monkeypatch.setattr(cli, "run_one", run_one)
+    assert batch(tmp_path, monkeypatch) == 1
+    rows = {r["scenario_id"]: r for r in json.loads((tmp_path / "b1" / "batch_summary.json").read_text(encoding="utf-8"))["rows"]}
+    assert rows["P-019"]["status"] == "ok" and rows["P-019"]["degraded_stages"] == ["research"]
+    assert json.loads(capsys.readouterr().out.strip().splitlines()[-1])["degraded"] == 1

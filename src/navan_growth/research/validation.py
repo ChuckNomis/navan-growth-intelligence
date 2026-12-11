@@ -59,8 +59,17 @@ def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
 
 
 def count_in_excerpt(value: Decimal, excerpt: str) -> bool:
-    """The single headcount is written next to a headcount word in the excerpt (ADR-015). Fail closed."""
-    return any(Decimal((a or b).replace(",", "")) == value for a, b in _COUNT.findall(excerpt))
+    """The single headcount is written next to a headcount word in the excerpt (ADR-015). Fail closed.
+    A count of 0 ("Employees Now: 0") is an empty page, not a company size."""
+    return value > 0 and any(Decimal((a or b).replace(",", "")) == value for a, b in _COUNT.findall(excerpt))
+
+
+def excerpt_count(excerpt: str) -> Decimal | None:
+    """The one headcount written in the excerpt ("grown to 120+ people"), or None if there is none or more than one."""
+    found = {Decimal((a or b).replace(",", "")) for a, b in _COUNT.findall(excerpt)}
+    # The same checks as a model value: written as a whole number (not 200.5, not a date), not one end of a range.
+    found = {n for n in found if n > 0 and value_in_excerpt(n, excerpt) and not inside_a_range(n, excerpt)}
+    return found.pop() if len(found) == 1 else None
 
 
 def inside_a_range(value: Decimal, excerpt: str) -> bool:

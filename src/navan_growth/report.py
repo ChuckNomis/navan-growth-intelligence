@@ -1,6 +1,6 @@
 """The human report for one scenario (MASTER_PLAN §13): `artifacts/<run_id>/<scenario_id>/report.html`.
 
-A view of the JSON artifacts only. It computes nothing new. All text is escaped, because model output and
+A view of the JSON artifacts only. It computes nothing new; the sales summary at the top (brief.py) puts them in plain words. All text is escaped, because model output and
 page excerpts are untrusted. Only http(s) URLs become links.
 """
 
@@ -8,11 +8,17 @@ import json
 from html import escape
 from pathlib import Path
 
+from navan_growth.brief import brief
+from navan_growth.domain.schemas import Evidence
+from navan_growth.ingestion.entity_resolution import canonical_domain
+from navan_growth.research.tools import observed_open
+
 CSS = """body{font:14px/1.45 system-ui,sans-serif;max-width:1100px;margin:2em auto;padding:0 1em;color:#222}
 h1{margin-bottom:.2em}h2{border-bottom:1px solid #ccc;padding-bottom:.2em;margin-top:1.8em}
 table{border-collapse:collapse;width:100%;margin:.5em 0}th,td{border:1px solid #ddd;padding:4px 6px;
 text-align:left;vertical-align:top}th{background:#f4f4f4}.note{background:#fff8e1;border:1px solid #f0d27a;
-padding:.6em}.bad{color:#a00;font-weight:600}.ok{color:#070}.muted{color:#777}code{font-size:12px}"""
+padding:.6em}.bad{color:#a00;font-weight:600}.ok{color:#070}.muted{color:#777}code{font-size:12px}
+.brief{background:#f3f8ff;border:1px solid #b6d0f0;padding:0 1em 1em;margin:1em 0}.brief li{margin:.2em 0}"""
 DECISION_FIELDS = ("baseline_tier", "recommended_tier", "potential_tier", "tier_action", "follow_up_priority",
                    "follow_up_action", "misalignment_risk", "provisional", "needs_human_approval", "status",
                    "rule_ids", "reason_codes", "supporting_evidence_ids", "uncertainties", "review_triggers",
@@ -68,7 +74,7 @@ def render(folder: Path) -> str:
     revision = _load(folder, "post_signup_revision.json")
     results = {p.name.removesuffix("_assessment.json"): json.loads(p.read_text(encoding="utf-8"))
                for p in sorted(folder.glob("*_assessment.json"))}
-    authoritative = "jev" if manifest["provider_mode"] == "jev" else "bedrock"
+    authoritative = "jev" if manifest["provider_mode"] == "jev" else next((p for p in results if p != "jev"), "bedrock")
     out = [f"<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>{escape(lead['scenario_id'])} "
            f"{escape(lead['company_name'])}</title><style>{CSS}</style></head><body>",
            f"<h1>{escape(lead['company_name'])} ({escape(lead['scenario_id'])})</h1>",
@@ -80,6 +86,27 @@ def render(folder: Path) -> str:
            "sources at run time. This is a proof of concept, not a sales instruction.</p>"]
     if manifest.get("blocked_reasons"):
         out.append('<p class="bad">Blocked: ' + _text(manifest["blocked_reasons"]) + "</p>")
+
+    b = brief(lead, decision, revision, bundle, results)
+    out.append('<div class="brief"><h2>Summary for sales</h2>')
+    out.append("<h3>What we found</h3><p>" + " ".join(escape(s) for s in b["found"]) + "</p>")
+    out.append("<h3>What to do</h3><ul>" + "".join(f"<li><b>{escape(s)}</b></li>" for s in b["todo"]) + "</ul>")
+    if b["worth_knowing"]:
+        out.append("<h3>Worth knowing</h3><ul>" + "".join(f"<li>{escape(s)}</li>" for s in b["worth_knowing"])
+                   + "</ul>")
+    out.append("<h3>Key evidence</h3>")
+    if b["evidence"]:
+        topics: dict[str, list] = {}
+        for e in b["evidence"]:
+            topics.setdefault(e["topic"], []).append(e)
+        for topic, items in topics.items():
+            out.append(f"<p><b>{escape(topic)}</b></p><ul>" + "".join(
+                f"<li>{escape(e['text'])} <span class=muted>({escape(e['source'])}, {_link(e['url'])}, "
+                f"{escape(e['id'])})</span></li>" for e in items) + "</ul>")
+    else:
+        out.append('<p class="muted">No verified evidence was used.</p>')
+    out.append('<p class="muted">Code wrote this summary from the decision and the verified evidence below. No model '
+               "wrote it. The details for review follow.</p></div>")
 
     out.append("<h2>1. Decision</h2>")
     out.append(f"<p><b>Tier {escape(str(decision['baseline_tier']))} (baseline) &rarr; Tier "
@@ -144,7 +171,7 @@ def render(folder: Path) -> str:
                            "Inference", "Validation", "Source"], [
             [escape(e["evidence_id"]), _text(e["evidence_type"]), _text(e["observation"]),
              f"<q>{escape(e['excerpt'])}</q>", _text(json.dumps(e["value"]) if e.get("value") else None),
-             _text(e["scope"]), _text(e["reliability"]), _text(e["freshness"]), _text(e["inference_strength"]),
+             _text(e["scope"]), _text(e["reliability"]), _freshness(e, lead), _text(e["inference_strength"]),
              (f'<span class="ok">{escape(e["validation_status"])}</span>' if e["validation_status"] == "verified"
               else f'<span class="bad">{escape(e["validation_status"])}</span>'), _link(e.get("source_url"))]
             for e in bundle["evidence"]]))
@@ -208,6 +235,13 @@ def render(folder: Path) -> str:
         out.append('<p class="muted">No evidence summary: this run is older than the summary (ADR-013).</p>')
     out.append("</body></html>")
     return "\n".join(out)
+
+
+def _freshness(e: dict, lead: dict) -> str:
+    """ADR-019: a live job page shows the date the code observed it open. That is not a publication date."""
+    seen = observed_open(Evidence.model_validate_json(json.dumps(e)), canonical_domain(lead["company_domain"]),
+                         lead["company_name"])
+    return _text(e["freshness"]) + (f"; observed open on {seen.isoformat()}" if seen else "")
 
 
 def write_report(folder: Path) -> Path:

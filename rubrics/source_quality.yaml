@@ -1,5 +1,6 @@
 id: source_quality
-version: '1.3'
+version: '1.4'
+# 1.4 (2026-12-11, ADR-019): a live job page is current hiring evidence, observed open on its retrieval date.
 # 1.3 (2026-12-11, ADR-014): the LinkedIn company page member count is the headcount found when no official value exists.
 # 1.2 (2026-12-11, ADR-013): no freshness window for headcount. Dates do not matter for headcount.
 # 1.1 (2026-12-10, ADR-011): booking_gbv window. An annual figure covers one year.
@@ -29,4 +30,5 @@ freshness_days:  # Proposed windows. Unknown publication date gives unknown fres
 rules:
   - Do not use the midpoint of a range as a verified count. The lower bound of a company page size range is a known minimum (ADR-013). When the official site gives no headcount, the company page member count ("Employees Now") is the headcount found (ADR-014). Cite it as a company page value, not an official count.
   - A filed U.K. average employee count (Companies Act 2006 s.411) is direct_primary for the legal entity and its financial year (docs/research.md S12).
+  - A hiring item from a job page (source type job_posting, not a press or news host or path) is current hiring evidence, observed open on its retrieval date (ADR-019). It is not a publication date: published_at and the freshness label stay unknown. A closed, expired or filled role does not count.
   - If the scope (parent, subsidiary, brand, local entity) is not clear, mark the item weak_unknown and send the entity for review. Do not merge.

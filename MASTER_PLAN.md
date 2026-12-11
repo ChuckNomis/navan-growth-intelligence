@@ -1,5 +1,7 @@
 # Navan Growth — Master Plan & Coding Agent Brief
 
+> **Model provider (ADR-016, 2026-12-11):** the local PoC uses the OpenAI API by default (`MODEL_PROVIDER`); Bedrock stays as an option. Where this plan says Bedrock for research, extraction or classification, read "the model provider". The AWS design (ADR-012) is unchanged.
+
 **Project:** From Signup Signals to Growth Opportunities  
 **Candidate:** Nadav Simon  
 **Role:** AI Solutions Engineer / Full-Stack Software Engineer — Growth AI Solutions  

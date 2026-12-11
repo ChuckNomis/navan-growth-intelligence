@@ -29,9 +29,11 @@ def tier_effect(e: Evidence, lead: NormalizedLead, as_of: datetime) -> str:
         return f"no: {e.validation_status.value}, not verified"
     gbv, emp = lead.lead.entered_gbv_usd, lead.lead.estimated_employee_count
     if e.evidence_type == EvidenceType.HEADCOUNT:
-        if not _headcounts([e], lead.canonical_domain):
+        found = _headcounts([e], lead.canonical_domain, lead.lead.company_name)
+        if not found:
             return ("no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt"
                     " and entity scope")
+        e = found[0]  # ADR-018: it can have the count read from its excerpt.
         estimate_date = lead.lead.estimate_as_of
         if e.published_at and estimate_date and e.published_at <= estimate_date:
             return f"no: published {e.published_at}, not newer than the dated estimate of {estimate_date}"
@@ -40,7 +42,7 @@ def tier_effect(e: Evidence, lead: NormalizedLead, as_of: datetime) -> str:
             return f"no: the range {low}-{high} spans {TIER_2_EMPLOYEES}; a recommendation only (R12)"
         what = f"count {low}" if low == high else f"lower bound {low} of {low}-{high}"
         what += f" {'>=' if low >= TIER_2_EMPLOYEES else '<'} {TIER_2_EMPLOYEES}"
-        return _move(lead, compute_tier(gbv, low)[0], what)
+        return _move(lead, compute_tier(gbv, low)[0], what) + " (the largest known minimum wins, ADR-018)"
     if e.evidence_type == EvidenceType.BOOKING_GBV:
         if not _values([e], as_of, *_BOOKING):
             return "no: not a verified, dated, current, official annual USD booking value"

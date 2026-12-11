@@ -505,7 +505,7 @@ class RunManifest(StrictModel):
         for provider in Provider:
             if self.stage_status.get(f"classify_{provider.value}") in called:
                 required |= {f"model.{provider.value}"} | {f"rubric.{r}" for r in Assessments.model_fields}
-        if self.stage_status.get("classify_bedrock") in called:
+        if any(self.stage_status.get(f"classify_{p.value}") in called for p in Provider if p != Provider.JEV):
             required.add("prompt.classification")
         if missing := required - set(self.versions):
             raise ValueError(f"versions must record {sorted(missing)}")

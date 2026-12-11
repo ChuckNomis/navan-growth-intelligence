@@ -187,9 +187,9 @@ These are caps for Phase 3. Measure the real values and replace this table with 
 | Research | 6 searches, 8 extracts, 2 follow-up queries, 120 s | MASTER_PLAN §6.1 |
 | Extraction input | 40,000 tokens for each lead | 8 extracts at about 5,000 tokens each, after trimming |
 | Classification | 8,000 input and 1,500 output tokens for each provider call | 7 rubric questions and the bundle. Measured once on the 2-item synthetic bundle (Claude Haiku 4.5, 2026-12-10): 6,293 input, 1,121 output tokens, 7 s. A real bundle is larger. |
-| Strands call limits | `turns` 3, `structured_output_attempts` 2, `total_tokens` 30,000 for each classifier call | Without limits, a schema error made Strands retry with a growing context: 81 calls and 2.5M input tokens before the run was stopped (2026-12-10). Every Strands call sets `limits`. |
-| Classifier timeout | 30 s for each provider | Bounded retry: 1 |
-| End-to-end enrichment | p95 under 180 s | Research plus 2 model stages |
+| Strands call limits | `turns` 3, `structured_output_attempts` 2, `total_tokens` 100,000 for each classifier call (30,000 failed on an 86-item bundle, run `20261211T113104Z`). `total_tokens` is checked before the next call, so it is a soft cap. | Without limits, a schema error made Strands retry with a growing context: 81 calls and 2.5M input tokens before the run was stopped (2026-12-10). Every Strands call sets `limits`. |
+| Classifier timeout | 30 s for Bedrock and Jev; 60 s for OpenAI, which reasons (ADR-017). OpenAI output: 2,000 answer + 8,000 reasoning tokens | Bounded retry: 1 |
+| End-to-end enrichment | p95 under 180 s (a target: no deadline enforces it) | Research plus 2 model stages. Measured live: 66 s to 160 s for each row (2026-12-11). |
 | Model cost for each lead | About 0.08 USD with Claude Haiku 4.5 at the caps | Calculated: (40,000 + 8,000) × 1.10 / 1M + (4,000 + 1,500) × 5.50 / 1M, list prices in `docs/progress.md`. Not measured. |
 | Tavily cost for each lead | 8 to 16 credits at the caps: 0.06 to 0.13 USD at 0.008 USD for each credit | 6 searches at 1 (basic) or 2 (advanced) credits, 8 extracts at 1 or 2 credits for each 5 successful URLs. Prices from tavily.com/pricing and docs.tavily.com, read on 2026-12-10. The free plan gives 1,000 credits each month, which covers 43 leads at 16 credits (688). |
 | Full batch of 43 rows | About 3.60 USD model cost at the caps, plus Tavily | Needs approval from the candidate before the run (CLAUDE.md). |

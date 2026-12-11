@@ -23,11 +23,11 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel
 
-from navan_growth.classification.bedrock import strands_agent
+from navan_growth.classification.model import strands_agent
 from navan_growth.classification.factory import classifiers
-from navan_growth.classification.interface import RubricSet, load_prompt, load_rubrics
+from navan_growth.classification.interface import RubricSet, load_prompt, load_rubrics, scrub
 from navan_growth.domain.enums import (
-    ClassificationStatus, ProviderMode, ResearchCompleteness, ResearchMode, StageStatus,
+    ClassificationStatus, Provider, ProviderMode, ResearchCompleteness, ResearchMode, StageStatus,
 )
 from navan_growth.domain.schemas import (
     SCHEMA_VERSION, ClassificationResult, EvidenceBundle, LeadSubmitEvent, NormalizedLead, RoutingDecision,
@@ -36,6 +36,7 @@ from navan_growth.domain.schemas import (
 from navan_growth.feedback.reassessment import reassess
 from navan_growth.ingestion.entity_resolution import normalize
 from navan_growth.ingestion.parsing import parse_csv
+from navan_growth.llm import MODEL_ENV, model_id, model_provider
 from navan_growth.report import missing, write_report
 from navan_growth.research import agent as research_agent
 from navan_growth.research import extraction
@@ -84,9 +85,9 @@ def research_live(lead: NormalizedLead, folder: Path, stages: dict, usage: dict,
         stages["research"], stages["extraction"] = StageStatus.BLOCKED, StageStatus.SKIPPED
         blocked.append("research: TAVILY_API_KEY is not set")
         return [], ResearchCompleteness.FAILED
-    model_id, region = os.environ["BEDROCK_MODEL_ID"], os.environ.get("AWS_REGION", "us-east-1")
+    provider = model_provider()
     session = ResearchSession(lead.canonical_domain, research_agent.tavily_client())
-    outcome = research_agent.run_research(lead, session, research_agent.strands_research_agent(model_id, region))
+    outcome = research_agent.run_research(lead, session, research_agent.strands_research_agent(provider, model_id(provider)))
     stages["research"], usage["research"] = outcome.status, outcome.usage
     if session.blocked_reason:
         stages["research"], stages["extraction"] = StageStatus.BLOCKED, StageStatus.SKIPPED
@@ -101,10 +102,11 @@ def research_live(lead: NormalizedLead, folder: Path, stages: dict, usage: dict,
     for sid, text in session.contents.items():  # Raw pages: git ignores artifacts/**/raw/.
         (folder / "raw").mkdir(parents=True, exist_ok=True)
         (folder / "raw" / f"{sid}.txt").write_text(text, encoding="utf-8")
-    found = extraction.extract_evidence(lead, session, now(), strands_agent(model_id, region))
+    found = extraction.extract_evidence(lead, session, now(), strands_agent(provider, model_id(provider), max_tokens=extraction.MAX_OUTPUT_TOKENS))
     stages["extraction"], usage["extraction"] = found.status, found.usage
     write(folder, "extraction.json", {"prompt_version": found.prompt_version, "status": found.status,
-                                      "warnings": found.warnings, "possible_conflicts": found.possible_conflicts})
+                                      "warnings": found.warnings, "possible_conflicts": found.possible_conflicts,
+                                      "missing_information": found.missing_information})
     ok = outcome.status == StageStatus.OK and found.status == StageStatus.OK
     if not found.evidence and outcome.status == StageStatus.FAILED:
         return [], ResearchCompleteness.FAILED
@@ -168,14 +170,15 @@ def run_one(lead_event: LeadSubmitEvent, args, rubrics: RubricSet, run_id: str, 
     if mode == ResearchMode.LIVE:  # Frozen evidence keeps the versions in the manifest of its own run.
         versions |= {"prompt.research": load_prompt(PROMPTS / "research.md")[0],
                      "prompt.evidence_extraction": load_prompt(PROMPTS / "evidence_extraction.md")[0],
-                     "model.research": os.environ["BEDROCK_MODEL_ID"], "model.extraction": os.environ["BEDROCK_MODEL_ID"]}
+                     "model.research": f"{model_provider()}:{model_id(model_provider())}",
+                     "model.extraction": f"{model_provider()}:{model_id(model_provider())}"}
     write(folder, "manifest.json", RunManifest(
         run_id=run_id, scenario_id=lead_event.scenario_id, created_at=now(), code_commit=commit(),
         provider_mode=ProviderMode(args.provider), research_mode=mode, input_sha256=canonical_sha256(lead_event),
         evidence_bundle_sha256=bundle.bundle_sha256, versions=versions,
         config={"submitted_at": lead_event.submitted_at.isoformat(),
                 "time_basis": "frozen: original run" if decided_at else "simulated: run time",
-                "region": os.environ.get("AWS_REGION", "us-east-1"),
+                "region": os.environ.get("AWS_REGION", "us-east-1"), "model_provider": model_provider().value,
                 "entity_match": lead.entity_match.value, "from_run": args.from_run},
         stage_status=stages, blocked_reasons=blocked, usage=usage,
         elapsed_ms=int((time.monotonic() - start) * 1000)))
@@ -185,8 +188,18 @@ def run_one(lead_event: LeadSubmitEvent, args, rubrics: RubricSet, run_id: str, 
 
 def config_problem(args) -> str | None:
     """Check the configuration before any artifact is written, so a run is never half written."""
-    if (args.provider != "jev" or args.research == "live") and not os.environ.get("BEDROCK_MODEL_ID"):
-        return "set BEDROCK_MODEL_ID"
+    try:
+        provider = model_provider()
+    except ValueError:
+        return "set MODEL_PROVIDER to openai or bedrock"
+    needed = {Provider(args.provider)} if args.provider in ("openai", "bedrock") else set()
+    if args.provider == "shadow" or args.research == "live":
+        needed.add(provider)  # Shadow: the MODEL_PROVIDER classifier. Live research: the research and extraction model.
+    for p in sorted(needed):
+        if not model_id(p):
+            return f"set {MODEL_ENV[p]}"
+        if p == Provider.OPENAI and not os.environ.get("OPENAI_API_KEY", "").strip():
+            return "set OPENAI_API_KEY"
     if args.research == "live" and not all(importlib.util.find_spec(m) for m in ("strands", "tavily")):
         return 'install the research extra: pip install -e ".[research]"'
     if args.research == "frozen" and not (Path(args.out) / args.from_run).is_dir():
@@ -234,14 +247,6 @@ def cmd_run(args) -> int:
     return 0
 
 
-def scrub(text: str) -> str:
-    """Remove every credential value in the environment (docs/security.md T8). Before any cut, so no key prefix stays."""
-    for key, value in os.environ.items():
-        if value and len(value) >= 8 and any(w in key.upper() for w in ("KEY", "SECRET", "TOKEN", "PASSWORD")):
-            text = text.replace(value, "[secret]")
-    return text
-
-
 def cmd_batch(args) -> int:
     """All CSV rows (or one split) under one run ID. A failed row is recorded and the batch continues."""
     if (ready := prepare(args)) is None:
@@ -261,6 +266,8 @@ def cmd_batch(args) -> int:
     for row in rows:
         try:
             line = summary_line(run_id, row.lead.scenario_id, run_one(row.lead, args, rubrics, run_id, Path(args.out)))
+            manifest = json.loads((folder / row.lead.scenario_id / "manifest.json").read_text(encoding="utf-8"))
+            line["degraded_stages"] = [k for k, v in manifest["stage_status"].items() if v in ("degraded", "failed")]
         except (Exception, SystemExit) as error:  # One bad row must not stop the experiment.
             line = {"run_id": run_id, "scenario_id": row.lead.scenario_id, "status": "error",
                     "error": scrub(f"{type(error).__name__}: {error}")[:300]}
@@ -268,7 +275,8 @@ def cmd_batch(args) -> int:
         write(folder, "batch_summary.json", summary)  # After each row: a stopped batch keeps its summary.
         print(json.dumps(line, default=str))
     failed = sum(r["status"] == "error" for r in summary["rows"])
-    degraded = sum(r["status"] not in ("error", "ok") for r in summary["rows"])  # For example R01: baseline fallback.
+    # For example R01 (baseline fallback), or a stage that ran degraded (P-019: the research agent hit max_tokens).
+    degraded = sum(r["status"] not in ("error", "ok") or bool(r.get("degraded_stages")) for r in summary["rows"])
     print(json.dumps({"run_id": run_id, "rows": len(rows), "failed": failed, "degraded": degraded,
                       "row_errors": len(errors)}))
     return 1 if failed or degraded or errors or not rows else 0

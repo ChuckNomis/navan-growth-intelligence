@@ -10,10 +10,10 @@ from pathlib import Path
 
 import pytest
 
-from navan_growth.classification.bedrock import BedrockClassifier
+from navan_growth.classification.model import ModelClassifier
 from navan_growth.classification.interface import load_rubrics, result_problems
 from navan_growth.classification.jev import JevClassifier
-from navan_growth.domain.enums import ClassificationStatus
+from navan_growth.domain.enums import ClassificationStatus, Provider
 from navan_growth.domain.schemas import EvidenceBundle, LeadSubmitEvent
 from navan_growth.ingestion.entity_resolution import normalize
 
@@ -28,7 +28,7 @@ LEAD = normalize([LeadSubmitEvent.model_validate_json((FIX / "lead_submit_event.
 
 
 @pytest.mark.parametrize("make", [
-    lambda: BedrockClassifier(os.environ["BEDROCK_MODEL_ID"], os.environ.get("AWS_REGION", "us-east-1")),
+    lambda: ModelClassifier(Provider.BEDROCK, os.environ["BEDROCK_MODEL_ID"]),
     lambda: JevClassifier(os.environ.get("JEV_MODEL_ID", "jev-latest")),
 ], ids=["bedrock", "jev"])
 def test_live_adapter(make):

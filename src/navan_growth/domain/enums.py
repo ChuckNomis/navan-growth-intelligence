@@ -129,13 +129,15 @@ class ReasonCode(StrEnum):
 
 class Provider(StrEnum):
     BEDROCK = "bedrock"
+    OPENAI = "openai"
     JEV = "jev"
 
 
 class ProviderMode(StrEnum):
     BEDROCK = "bedrock"
+    OPENAI = "openai"
     JEV = "jev"
-    SHADOW = "shadow"  # Bedrock is authoritative. Jev is recorded only.
+    SHADOW = "shadow"  # The MODEL_PROVIDER model (OpenAI or Bedrock, ADR-016) is authoritative. Jev is recorded only.
 
 
 class ResearchMode(StrEnum):

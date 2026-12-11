@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This repository is a home assignment for Navan Growth: "From Signup Signals to Growth Opportunities". The candidate is Nadav Simon.
 
-Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the Bedrock and Jev classifier adapters (`classification/{interface,bedrock,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). Live P-002 runs: `artifacts/20261210T183042Z/P-002` (prompt v1.0) and `artifacts/20261210T192312Z/P-002` (v1.1, LinkedIn company page). `batch` is implemented. ADR-013 (policy v1.3): headcount ranges count by the lower bound, dates do not matter for headcount, a site map step and an entity check by code before the research agent, and `evidence_summary.json` (`routing/explain.py`). ADR-014 (policy v1.4): the LinkedIn "Employees Now" count is the headcount found when the official site has none. ADR-015 (research prompt v1.3): a www and domain-search fallback for an empty site map, and a fill step that extracts the search results the agent did not extract.
+Phases 1, 2 and 3 are done (`docs/progress.md`). The code has the domain contracts (`src/navan_growth/domain/`), the CSV parser and event split (`ingestion/`), the §1.1 baseline (`routing/baseline.py`), the initial decision engine (`routing/decision_engine.py`), the post-signup revision (`feedback/reassessment.py`), the model (OpenAI or Bedrock) and Jev classifier adapters (`classification/{interface,model,jev,factory}.py`), the research stage (`research/{tools,agent,extraction,validation}.py`), the CLI `run`, `replay` and `report` with per-run artifacts (`cli.py`) and the HTML report (`report.py`). Live P-002 runs: `artifacts/20261210T183042Z/P-002` (prompt v1.0) and `artifacts/20261210T192312Z/P-002` (v1.1, LinkedIn company page). `batch` is implemented. ADR-013 (policy v1.3): headcount ranges count by the lower bound, dates do not matter for headcount, a site map step and an entity check by code before the research agent, and `evidence_summary.json` (`routing/explain.py`). ADR-014 (policy v1.4): the LinkedIn "Employees Now" count is the headcount found when the official site has none. ADR-015 (research prompt v1.3): a www and domain-search fallback for an empty site map, and a fill step that extracts the search results the agent did not extract. ADR-018 (policy v1.5): the largest known headcount wins, and a LinkedIn page counts by its slug. ADR-019 (rubric growth v1.1, source_quality v1.4): a hiring item from a live job page is current hiring evidence, observed open on its retrieval date (`research.tools.observed_open`); it is not a publication date. ADR-019 also: Tavily searches send `include_published_date`, `page_date` reads a labelled page date, and a job board step (one search, up to 2 extracts, research prompt v1.4, extraction prompt v1.3). ADR-020 (rubric growth v1.4, extraction prompt v1.4): 3 or more distinct current roles, or 2 or more distinct roles in 2 or more countries, are growth hiring; job page extraction is capped at 12 roles and 6 countries (3,000 output tokens); search trace entries keep `published_dates`; `_date` reads the RFC 2822 Tavily form; rubric growth v1.4: the classifier input has `current_hiring`, a code count of distinct current roles, and `growth_problem` sets a model `growing` on fewer than 3 roles alone to `unknown`. ADR-016: `MODEL_PROVIDER` (`openai` default, or `bedrock`) selects the model of research, extraction and the authoritative classifier (`navan_growth/llm.py`).
 
 **Scope (ADR-012):** local PoC only. AWS stays at the design level; Phase 4 is not built. Next: the experiment on the rows (`batch` live after approval, then `evaluate`).
 
@@ -30,11 +30,11 @@ CLI (reads `.env`; an exported variable wins):
 
 ```bash
 python -m navan_growth run --scenario P-002 --provider shadow --research live   # costs money
-python -m navan_growth run --scenario P-002 --provider bedrock --research frozen --from-run <run_id>
+python -m navan_growth run --scenario P-002 --provider openai --research frozen --from-run <run_id>
 python -m navan_growth run --scenario P-002 --scenario P-009 --research off   # repeat --scenario for more rows
 python -m navan_growth replay --run-id <run_id>
 python -m navan_growth report --run-id <run_id>   # writes report.html again from the stored JSON; no model call
-python -m navan_growth batch --provider shadow --research off                    # all 43 rows, one run ID; calls Bedrock and Jev (costs money); writes artifacts/<run_id>/batch_summary.json
+python -m navan_growth batch --provider shadow --research off                    # all 43 rows, one run ID; calls the model provider and Jev (costs money); writes artifacts/<run_id>/batch_summary.json
 python -m navan_growth batch --provider shadow --research live --split development   # costs money; needs approval for a live batch
 ```
 
@@ -44,8 +44,8 @@ Planned (MASTER_PLAN §13). Record the actual syntax when you implement it:
 python -m navan_growth evaluate --manifest evaluations/datasets/manifest.json --research frozen
 ```
 
-- Unit tests must run offline. Integration tests that call Tavily, Bedrock, Jev or AWS must be opt-in, because they cost money.
-- Do not run `batch` against a real provider without approval from the user: each row calls Bedrock, Jev and (with `--research live`) Tavily. Do not run `cdk deploy`: AWS is out of scope (ADR-012).
+- Unit tests must run offline. Integration tests that call Tavily, OpenAI, Bedrock, Jev or AWS must be opt-in, because they cost money.
+- Do not run `batch` against a real provider without approval from the user: each row calls the model provider (OpenAI or Bedrock), Jev and (with `--research live`) Tavily. Do not run `cdk deploy`: AWS is out of scope (ADR-012).
 
 ## Architecture (planned, MASTER_PLAN §5, §7–§10)
 
@@ -56,8 +56,8 @@ CSV row -> split: LeadSubmitEvent | PostSignupEvent (held back)
         -> normalize + entity resolution
         -> baseline tier (deterministic)
         -> Strands agent + Tavily Search/Extract (bounded research)
-        -> Bedrock extraction -> excerpt and ID validation -> EvidenceBundle (frozen)
-        -> classifiers: Bedrock (authoritative) | Jev (shadow only)
+        -> model extraction (OpenAI or Bedrock) -> excerpt and ID validation -> EvidenceBundle (frozen)
+        -> classifiers: MODEL_PROVIDER model (authoritative) | Jev (shadow only)
         -> deterministic policy engine -> RoutingDecision
         -> artifacts/<run_id>/<scenario_id>/ (JSON + report.html)
         -> replay PostSignupEvent -> DecisionRevision
@@ -70,14 +70,14 @@ Planned package layout is in §14 (`src/navan_growth/{domain,ingestion,research,
 - **The LLM never sets the tier.** Classifiers return rubric labels only (spend band, travel intensity, growth, support complexity, evidence sufficiency). The deterministic policy engine (§9) sets `recommended_tier`, `tier_action` and follow-up. Tier and follow-up are separate outputs.
 - **Temporal isolation.** The initial research and classification must never see `navan_travel_activity_30d_post_signup`. Parse it into a separate `PostSignupEvent` and use it only in replay.
 - **Missing is not zero.** Keep unknown GBV, headcount and activity as `None`. Never coerce them to 0. A missing value gives a provisional baseline, not a low one.
-- **Headcount evidence (ADR-013):** use the lower bound of a range, never the midpoint. Sources: the official site, else the LinkedIn company page (a range, or the "Employees Now" member count, ADR-014). A range that spans 150 is a recommendation only (R12).
+- **Headcount evidence (ADR-013, ADR-018):** use the lower bound of a range, never the midpoint. Sources: the official site and the LinkedIn company page (a range, or the "Employees Now" member count, ADR-014). Each value is a known minimum; the largest wins (policy v1.5). A LinkedIn page whose slug is the domain or the company name is the lead's page. A range that spans 150 is a recommendation only (R12).
 - **Baseline rule (§1.1), exact boundaries, Tier 1 first:**
   - Tier 1: GBV >= $500,000.
   - Tier 2: $100,000 <= GBV < $500,000, or employees >= 150.
   - Tier 3: all other companies.
   - Keep `supplied_tier` and `computed_tier` separate. Flag a difference. Do not overwrite.
 - **Model output is untrusted.** Validate the schema, check that each evidence ID is in the bundle, and match each excerpt against the retrieved text. If validation fails after a bounded retry, abstain and fall back to the baseline.
-- **Provider modes:** `bedrock`, `jev`, `shadow`. In `shadow`, Bedrock is authoritative and the system only records Jev. Both providers get the same frozen evidence and the same rubric.
+- **Provider modes:** `openai`, `bedrock`, `jev`, `shadow`. In `shadow`, the `MODEL_PROVIDER` model (OpenAI by default, ADR-016) is authoritative and the system only records Jev. Both providers get the same frozen evidence and the same rubric.
 - **Contracts:** Pydantic v2 with `extra='forbid'` and strict mode. Use `Decimal` for money, timezone-aware UTC timestamps and enums for tier, band, action and reason code. Version the prompts, rubrics and policies, and record the versions in each `RunManifest`.
 
 ## Data notes

@@ -1,6 +1,6 @@
 """Evidence extraction and the frozen bundle (MASTER_PLAN §6.1, §7; docs/security.md T2).
 
-One structured Bedrock call for each retrieved page. The model output is untrusted: the code checks the
+One structured model call (OpenAI or Bedrock, ADR-016) for each retrieved page. The model output is untrusted: the code checks the
 source ID and matches the excerpt against the retrieved text. The code, not the model, sets the URL, the
 dates, the reliability, the inference strength and the freshness.
 """
@@ -21,7 +21,7 @@ from navan_growth.domain.enums import (
 from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
-from navan_growth.research.tools import ResearchSession
+from navan_growth.research.tools import ResearchSession, linked_company_page
 from navan_growth.research.validation import (
     HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
@@ -29,9 +29,11 @@ from navan_growth.research.validation import (
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
 LIMITS = {"turns": 2, "structured_output_attempts": 2, "total_tokens": 20000}  # One page, one bounded retry.
 DEADLINE_S = 60
+MAX_OUTPUT_TOKENS = 3000  # ADR-020: 2,000 cut 11 job pages (run 20261211T155824Z); the prompt also caps the roles.
 # docs/architecture.md §10, raised by ADR-013. Pages after the budget are skipped.
-BUDGET_INPUT_TOKENS = 80_000  # ADR-013: up to 14 pages.
-BUDGET_OUTPUT_TOKENS = 8_000
+BUDGET_INPUT_TOKENS = 100_000  # ADR-013, ADR-015: 14 pages of about 5,300 input tokens.
+BUDGET_OUTPUT_TOKENS = 24_000  # ADR-015: 1,200 to 1,900 output tokens a page; 8,000 stopped after 5 to 7 pages.
+OFFICIAL_CHARS = 600  # Enough for the home page title and description.
 EXCERPT_CHARS = (12, 300)  # Shorter matches anything; longer is not a short passage (the prompt says 300).
 # A value that can move a tier must name its fact next to the number, not only in the model's label.
 # shortcut: keyword check, not a parser. "500 customers" fails; an unusual wording fails closed (no value).
@@ -61,6 +63,7 @@ class ExtractionOutcome:
     usage: Usage = field(default_factory=Usage)
     warnings: list[str] = field(default_factory=list)
     possible_conflicts: list[str] = field(default_factory=list)  # Model text. For review, not a Conflict.
+    missing_information: list[str] = field(default_factory=list)  # Model text, for example the role total of a capped page.
 
 
 def normalize_text(text: str) -> str:
@@ -127,18 +130,31 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
                      agent_factory: Callable[[str], Any]) -> ExtractionOutcome:
     """Never raises. A page whose call fails gives no evidence and a warning (docs/architecture.md §9)."""
     version, system = load_prompt(PROMPT)
-    evidence, warnings, conflicts = [], [], []
+    evidence, warnings, conflicts, missing = [], [], [], []
     tokens_in = tokens_out = 0
     pages = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK]
     failed = 0
+    home = next((s for s in pages if s.url == session.home_url), None)
+    # The official site's own words, so the model can see when an off-domain page is about another business.
+    official = " ".join(session.contents[home.source_id].split())[:OFFICIAL_CHARS] if home else "not retrieved"
+    official = re.sub(r"</?\s*(official_site|document)\s*>", " ", official, flags=re.IGNORECASE)  # Data cannot close its tag.
+    names = _names(lead)
     for source in pages:
         if tokens_in >= BUDGET_INPUT_TOKENS or tokens_out >= BUDGET_OUTPUT_TOKENS:
             failed += 1
             warnings.append(f"{source.source_id}: skipped, the extraction token budget for this lead is used")
             continue
         text = session.contents[source.source_id]
+        on_domain = source.scope == EntityScope.ENTITY
         prompt = (f"Company: {lead.lead.company_name}\nDomain: {lead.canonical_domain}\n"
-                  f"source_id: {source.source_id}\nURL: {source.url}\n<document>\n{text}\n</document>")
+                  f"source_id: {source.source_id}\nURL: {source.url}\n"
+                  f"On the supplied domain: {'yes' if on_domain else 'no'}\n"
+                  + ("" if on_domain else f"<official_site>\n{official}\n</official_site>\n")
+                  + f"<document>\n{text}\n</document>")
+        # An off-domain page that does not name the company is not about it (a job board of a same-word company).
+        named = on_domain or any(re.search(_name_pattern(n), normalize_text(text)) for n in names)
+        # ADR-018: the LinkedIn page of the lead by its URL slug. Its Tavily text has no website link to compare.
+        linked = linked_company_page(source.url, lead.canonical_domain, lead.lead.company_name)
         try:
             agent = agent_factory(system)
             result = run_with_deadline(lambda: agent.invoke_async(
@@ -156,7 +172,16 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
             warnings.append(f"{source.source_id}: no valid ExtractionResult ({result.stop_reason})")
             continue
         conflicts += [f"{source.source_id}: {c}" for c in out.possible_conflicts]
+        missing += [f"{source.source_id}: {m}" for m in out.missing_information]
+        if linked and any(o.scope == EntityScope.UNKNOWN for o in out.observations):
+            warnings.append(f"{source.source_id}: the LinkedIn slug matches the lead; scope unknown set to entity")
+        elif not named and any(o.scope == EntityScope.ENTITY for o in out.observations):
+            warnings.append(f"{source.source_id}: the page does not name {lead.lead.company_name}; scope set to unknown")
         for obs in out.observations:
+            if linked and obs.scope == EntityScope.UNKNOWN:
+                obs = obs.model_copy(update={"scope": EntityScope.ENTITY})
+            elif not named and not linked and obs.scope == EntityScope.ENTITY:
+                obs = obs.model_copy(update={"scope": EntityScope.UNKNOWN})
             item, notes = to_evidence(obs, source, text, f"E{len(evidence) + 1}", as_of)
             evidence.append(item)
             warnings += notes
@@ -170,7 +195,7 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
     else:
         status = StageStatus.DEGRADED if failed else StageStatus.OK
     return ExtractionOutcome(evidence, status, version, Usage(input_tokens=tokens_in, output_tokens=tokens_out),
-                             warnings, conflicts)
+                             warnings, conflicts, missing)
 
 
 def build_bundle(lead: NormalizedLead, evidence: list[Evidence], completeness: ResearchCompleteness,

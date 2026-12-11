@@ -17,7 +17,7 @@ dependencies = [
 dev = ["pytest==9.0.3"]
 # Verified on 2026-12-10 with Python 3.14.0 (ADR-007). Used from Phase 3.
 research = [
-    "strands-agents==1.69.0",
+    "strands-agents[openai]==1.69.0",
     "strands-agents-evals==1.13.2",
     "tavily-python==0.8.5",
 ]
