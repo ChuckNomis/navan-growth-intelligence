@@ -1,0 +1,290 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## IMU Biosciences \u2014 research summary\n\n- **Identity:** The supplied domain, **imubiosciences.com**, is IMU Biosciences\u2019 official site. Its terms identify the website owner as **MELIO HEALTHCARE LTD.**, company number 11881827, with a registered office in London (S14). This is the clearest company-level legal identity found; I did not verify it against a registry.\n- **Business and model:** IMU describes a high-resolution immune-profiling platform combining biological measurements with AI/ML analytics. Its work includes research collaborations with UK Biobank and technology partners, indicating a business centered on research and platform partnerships rather than ordinary consumer sales (S6, S12\u2013S13).\n- **Headcount:** LinkedIn\u2019s extracted company page identifies the industry as Biotechnology Research and describes the company\u2019s platform, but the extracted text does **not** provide a company-size range (S6). Search results showed a LinkedIn range of 11\u201350, but that snippet is not extracted evidence, so I have not treated it as verified. The company\u2019s headcount remains uncertain.\n- **Locations and travel signals:** The evidence points to London as the main location. Two extracted open-role postings are London-based: an on-site Scientist II role and a hybrid Corporate Counsel role (S7\u2013S8). The lab role implies on-site work, but the postings reviewed do not establish routine travel to client sites or field work. No additional office locations were confirmed.\n- **Growth:** IMU announced that its Series A financing reached **over $53 million** (S9). It also announced a large-scale UK Biobank collaboration involving an initial cohort of 80,000 samples and partnerships with Waters Corporation and Ultima Genomics (S12). These indicate funding and research activity, but do not by themselves establish office expansion or a particular hiring trajectory.\n- **Onboarding and support complexity:** The extracted evidence shows a London-centered operation and UK research collaboration. It does not establish multiple operating countries or legal entities. The website terms name one legal entity, while a search result from a secondary source gave a different legal-name variant; that discrepancy was not resolved.\n\n**Gaps and caveats:** The LinkedIn page extraction did not expose its size range; no verified total headcount, additional offices, multi-country operations, or routine client-site travel were established. The legal-name discrepancy between the official terms and a secondary search result warrants caution.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://imubiosciences.com",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4915
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1383
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 882
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8817
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/imvtcorporation",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/immunic-therapeutics"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 420
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/melio-health",
+        "https://uk.linkedin.com/company/imubiosciences",
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://telescoped.com/company/imu-biosciences",
+        "https://biobase.whitefordresearch.com/companies/imu-biosciences"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/imubiosciences",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2529
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/imubiosciences IMU Biosciences jobs location",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/imubiosciences/3162f062-fe31-4028-962b-d65a860f0323",
+        "https://jobs.ashbyhq.com/imubiosciences",
+        "https://jobs.ashbyhq.com/imubiosciences/3f39ac1e-87fb-4481-9ded-6be735f17b22"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6429
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4170
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences funding expansion office hiring 2024 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://afterraise.com/company/imu-biosciences",
+        "https://seedtable.com/companies/imu-biosciences",
+        "https://www.fundz.net/fundings/imu-biosciences-funding-round-9bf56a",
+        "https://superaijobs.ai/company/imu-biosciences",
+        "https://dealroom.co/companies/imu-1"
+      ],
+      "published_dates": [
+        "Sat, 28 Nov 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "site:imubiosciences.com/news IMU Biosciences funding Series A 2024",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+        "https://www.imubiosciences.com/news/53-million-in-series-a-funding-secured",
+        "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+        "https://imubiosciences.com/news/nvidia-inception-programme"
+      ],
+      "published_dates": [
+        "Mon, 01 Jun 2026 00:00:00 GMT",
+        null,
+        "Mon, 16 Mar 2026 00:00:00 GMT",
+        "Sun, 01 Feb 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8363
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/formation-of-scientific-advisory-board-copy",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3001
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/nvidia-inception-programme",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2460
+    },
+    {
+      "tool": "search",
+      "query": "site:imubiosciences.com/news IMU Biosciences office London UK Biobank partnership locations",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+        "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+        "https://imubiosciences.com/news",
+        "https://www.imubiosciences.com/news",
+        "https://imubiosciences.com/news/new-strategic-partnership-with-waters-corporation"
+      ],
+      "published_dates": [
+        "Mon, 19 Oct 2026 15:37:39 GMT",
+        "Mon, 19 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        "Wed, 24 Jun 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7370
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/new-strategic-partnership-with-waters-corporation",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5328
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences company legal entity countries offices London Companies House Melio Health Ltd",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://imubiosciences.com/terms",
+        "https://www.imubiosciences.com/terms-of-service",
+        "https://akta.pro/company-profiles/000289w/imu-biosciences",
+        "https://www.imubiosciences.com/terms-of-use"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 30 Apr 2025 00:00:00 GMT",
+        null,
+        "Mon, 19 Oct 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/terms",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2010
+    }
+  ]
+}

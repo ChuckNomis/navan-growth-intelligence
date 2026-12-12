@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261212T000408Z",
+  "evidence_bundle_sha256": "cbfde8d7caaf733ad3f7be1c101a32595e5c53b0ea31e6017567bfbe583556b7",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000; no direct evidence of annual travel bookings or spend was provided, so the entered band is not independently validated."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E97",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel described is operational between depots/sites for a particular role, not company-wide travel volume or platform booking run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E70",
+        "E80",
+        "E89",
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Four distinct current roles meet the growth-hiring threshold, but do not establish a longer-term growth rate."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E4",
+        "E23",
+        "E42",
+        "E43",
+        "E70",
+        "E71",
+        "E80",
+        "E81",
+        "E95",
+        "E96"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates nationwide delivery operations, multiple depot locations and site-based teams; it does not establish multiple legal entities or regulated travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E70",
+        "E80",
+        "E89",
+        "E95",
+        "E97",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current evidence gives hiring and operational travel signals but no direct annual travel spend/booking data; some footprint evidence is stale."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E70",
+        "E80",
+        "E89",
+        "E95",
+        "E97",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and role-based site travel may indicate needs not captured by the entered GBV, but there is no direct travel-spend evidence to establish a likely tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting comparable travel-spend or booking values are supplied; entered GBV lacks direct supporting evidence, which is not itself a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 19558,
+    "output_tokens": 428,
+    "latency_ms": 3423,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

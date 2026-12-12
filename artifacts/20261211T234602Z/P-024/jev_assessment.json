@@ -1,0 +1,104 @@
+{
+  "provider": "jev",
+  "model_id": "jev-latest",
+  "model_version": "jev-1.14.0",
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": null,
+  "evidence_bundle_id": "bundle-drinkswholesalegroup.com-20261212T001004Z",
+  "evidence_bundle_sha256": "7ee8311f6d5a6dbaf408778c361538982b3cc9d0f58a8092961429cf203b8bbc",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": 0.91,
+      "probabilities": {
+        "under_100k": 0.94,
+        "100k_to_under_500k": 0.04,
+        "500k_plus": 0.02
+      },
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "low",
+      "evidence_ids": [],
+      "provider_confidence": 0.67,
+      "probabilities": {
+        "low": 0.78,
+        "medium": 0.21,
+        "high": 0.01
+      },
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "stable",
+      "evidence_ids": [],
+      "provider_confidence": 0.99,
+      "probabilities": {
+        "declining": 0.0,
+        "stable": 0.99,
+        "growing": 0.01,
+        "rapidly_growing": 0.0
+      },
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [],
+      "provider_confidence": 0.55,
+      "probabilities": {
+        "low": 0.7,
+        "medium": 0.29,
+        "high": 0.01
+      },
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [],
+      "provider_confidence": 0.73,
+      "probabilities": {
+        "insufficient": 0.82,
+        "partial": 0.17,
+        "sufficient": 0.01
+      },
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": 0.97,
+      "probabilities": {
+        "none_detected": 0.98,
+        "minor": 0.01,
+        "material": 0.01
+      },
+      "uncertainty": []
+    }
+  },
+  "warnings": [
+    "misalignment_risk: Jev answered Uncertain; mapped to unknown"
+  ],
+  "usage": {
+    "input_tokens": 4725,
+    "output_tokens": 321,
+    "latency_ms": 543,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

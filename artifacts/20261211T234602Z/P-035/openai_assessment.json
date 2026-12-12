@@ -1,0 +1,119 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ackermanengineering.co.uk-20261212T001943Z",
+  "evidence_bundle_sha256": "8dd73ea19d8d2e3ced4549db0b500a99bd09ab2fe0fd5c5300c9b6f60ce5c5ae",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but the bundle contains no direct current evidence of annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E4",
+        "E12",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Business model, location and customers across broad geographies do not establish the frequency of employee travel; travel evidence is explicitly missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No distinct current roles are counted; general CV submissions and apprenticeship information are not evidence of growth hiring. No dated forward-looking expansion evidence is available."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E3",
+        "E25",
+        "E32",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates one UK entity and one operating location, but does not directly document travel operations or support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E8",
+        "E13",
+        "E25",
+        "E36",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business/location information are available, but there is no direct current travel-spend or travel-frequency evidence; sources are largely company-published and several have unknown or stale freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E2",
+        "E4",
+        "E12",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Internationally distributed products/customers and work across varied industries may imply travel needs unlike the baseline, but there is no evidence of employee travel frequency or spend to establish a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable evidence in the bundle directly conflicts with the entered GBV or other lead inputs; the off-domain LinkedIn headcount is not confirmed as this entity and is not a comparable verified count."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13465,
+    "output_tokens": 431,
+    "latency_ms": 3444,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

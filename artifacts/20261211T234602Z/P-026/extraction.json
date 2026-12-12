@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E34: value 2-3 working days is not written in the excerpt; dropped",
+    "S8: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E47: value 8-8 GBP million is not written in the excerpt; dropped",
+    "E51: value 5-5 GBP million is not written in the excerpt; dropped",
+    "E55: value 30-40 card transactions per day is not written in the excerpt; dropped",
+    "S1: the home page does not name Retail Merchant Services"
+  ],
+  "possible_conflicts": [
+    "S9: The retrieved document's company category is \u201cManagement Services,\u201d whereas the official-site text describes card machines, online payments, phone payments, and EPOS; the supplied material does not establish whether they refer to the same business.",
+    "S13: The document is on jobs.lever.co and displays IDT branding, while the supplied official-site text is for Retail Merchant Services; the role's relationship to Retail Merchant Services is unclear.",
+    "S14: The supplied job page is for IDT, while the official-site text describes Retail Merchant Services; the document does not establish that the role belongs to Retail Merchant Services."
+  ],
+  "missing_information": [
+    "S4: No company headcount, hiring, office footprint, staff travel, travel spend, annual travel booking value, funding, or growth figures are stated.",
+    "S5: The LinkedIn document is off the supplied domain, and the supplied official-site text is too limited to confirm whether the LinkedIn profile describes the same business; scope is therefore unknown.",
+    "S5: No quantified growth rate, funding amount, travel activity, travel spend, or annual travel booking value is stated.",
+    "S6: No employee headcount, hiring, office footprint, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S9: The document is from uk.globaldatabase.com, not the supplied company domain. The official-site text describes payment terminals, online and phone payments, and EPOS, while the retrieved document describes a company categorized as Management Services; the relationship between these businesses is unclear.",
+    "S9: The document contains no information about business travel, travel spend, annual travel booking value, or open job roles.",
+    "S11: The document does not state employee headcount, hiring, offices or locations, funding, business travel, travel spend, or annual travel booking value.",
+    "S13: The retrieved document does not state a location or whether the role is open or closed. The page may contain additional role details not included in the supplied text.",
+    "S14: The document does not state the role's location or whether it is open or closed; no location-specific footprint can be extracted."
+  ]
+}

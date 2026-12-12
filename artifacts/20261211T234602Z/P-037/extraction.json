@@ -1,0 +1,27 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E39: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S8: The supplied document is for Right Formula, a sports marketing agency, while the official-site text describes Creiform Ltd, a design and manufacturing business; the document does not appear to describe the company at the supplied domain.",
+    "S9: The supplied document is for Right Formula LTD, a sports-marketing business, while the official-site text describes Creiform Ltd as a design and manufacturing business.",
+    "S10: The supplied document identifies Right Formula LTD, while the official-site text identifies Creiform Ltd; the document appears to concern a different company.",
+    "S11: The job listing is for Right Formula LTD, while the supplied company is Creiform Ltd; the official-site text describes Creiform as a design and manufacturing company in Rotherham, South Yorkshire.",
+    "S12: The retrieved job listing is for Right Formula, while the supplied company and official-site text identify Creiform Ltd; the document appears to describe a different company."
+  ],
+  "missing_information": [
+    "S2: No numeric employee headcount is stated.",
+    "S2: No business travel by the company's own staff is stated.",
+    "S2: No funding, spend, or annual travel booking value is stated.",
+    "S6: The incorporation date and accounts/confirmation-statement dates are redacted as [phone] in the supplied document.",
+    "S7: No numeric values or units are stated.",
+    "S7: No headcount, hiring, footprint, funding, travel, spend, booking value, or other operational details are provided.",
+    "S9: The supplied job-board document describes Right Formula LTD, not Creiform Ltd; no Creiform-specific facts can be extracted from it.",
+    "S9: The document does not state the role's location or whether the role is currently open.",
+    "S10: The supplied job application page is for Right Formula LTD, not Creiform Ltd, and contains no factual observations about Creiform Ltd.",
+    "S10: No open role location is stated, so no hiring or country-footprint item can be extracted."
+  ]
+}

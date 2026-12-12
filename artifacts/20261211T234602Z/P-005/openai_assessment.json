@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261211T235232Z",
+  "evidence_bundle_sha256": "8a69352401a4277bb03d535f863335882f212e5f325667d4306ec03b354ab134",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000; no direct, scoped, current travel-spend or booking-volume evidence supports changing the entered band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes current frequency or volume of business travel. Global customers and office footprint are not a travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E16",
+        "E18",
+        "E19",
+        "E20",
+        "E37",
+        "E45",
+        "E46",
+        "E49",
+        "E70",
+        "E77"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Reported growth metrics are undated or stale; the listed hiring postings are stale and current_hiring counts zero current roles.",
+        "No dated current 6–12 month expansion signal."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E28",
+        "E62",
+        "E66",
+        "E67",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple offices and international presence indicate some operational complexity, but evidence does not establish multiple legal entities, regulated travel controls, or distributed field operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E12",
+        "E28",
+        "E62",
+        "E66",
+        "E67",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint evidence exists, but is partly undated and does not directly establish GBV, travel intensity, or current growth; therefore it does not support a confident baseline change across material dimensions."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E28",
+        "E62",
+        "E66",
+        "E67",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International offices and markets could affect support needs, but travel spend and intensity are unsubstantiated and current evidence is insufficient to conclude the baseline is wrong."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E26",
+        "E61",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures differ from the lead estimate but are covered by the rubric's headcount correction rule; no comparable conflicting annual travel-spend values are supplied."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16339,
+    "output_tokens": 462,
+    "latency_ms": 4228,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

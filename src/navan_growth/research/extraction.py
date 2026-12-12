@@ -21,7 +21,7 @@ from navan_growth.domain.enums import (
 from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
-from navan_growth.research.tools import ResearchSession, linked_company_page
+from navan_growth.research.tools import ResearchSession, _page_key, linked_company_page
 from navan_growth.research.validation import (
     HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
@@ -133,6 +133,7 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
     evidence, warnings, conflicts, missing = [], [], [], []
     tokens_in = tokens_out = 0
     pages = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK]
+    copies: set[tuple] = set()  # ADR-022: www and apex often give the same text. One good model call is sufficient.
     failed = 0
     home = next((s for s in pages if s.url == session.home_url), None)
     # The official site's own words, so the model can see when an off-domain page is about another business.
@@ -140,6 +141,11 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
     official = re.sub(r"</?\s*(official_site|document)\s*>", " ", official, flags=re.IGNORECASE)  # Data cannot close its tag.
     names = _names(lead)
     for source in pages:
+        # The date is in the key: the phone mask hides an ISO date in the text.
+        copy = (_page_key(source.url), source.published_at, normalize_text(session.contents[source.source_id]))
+        if copy in copies:
+            warnings.append(f"{source.source_id}: the same text as another copy of this page; not extracted again")
+            continue
         if tokens_in >= BUDGET_INPUT_TOKENS or tokens_out >= BUDGET_OUTPUT_TOKENS:
             failed += 1
             warnings.append(f"{source.source_id}: skipped, the extraction token budget for this lead is used")
@@ -171,6 +177,7 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
             failed += 1
             warnings.append(f"{source.source_id}: no valid ExtractionResult ({result.stop_reason})")
             continue
+        copies.add(copy)  # Only after a valid result: a failed call leaves the other copy as the second try.
         conflicts += [f"{source.source_id}: {c}" for c in out.possible_conflicts]
         missing += [f"{source.source_id}: {m}" for m in out.missing_information]
         if linked and any(o.scope == EntityScope.UNKNOWN for o in out.observations):

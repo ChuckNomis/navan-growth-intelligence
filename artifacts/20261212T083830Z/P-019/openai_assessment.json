@@ -1,0 +1,157 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-cloudnc.com-20261212T083935Z",
+  "evidence_bundle_sha256": "46f794b84c8a9eea83a1e24116b8ffd18cbbe0ce59d73b682ccf3dfe683840c2",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $44,000, but no direct, current, scoped evidence of annual travel spend or booking volume supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E9",
+        "E10",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E42",
+        "E43",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel field is explicitly missing; footprints and geographically located roles do not establish business-travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Seven distinct current roles, with roles spanning the UK, US, and Germany, indicate growth hiring; roles are a short-term expansion signal and do not establish its longer-term pace."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E42",
+        "E43",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The London and Chelmsford sites and roles across multiple countries indicate some geographic complexity, but the evidence does not establish multiple legal entities or detailed operating requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E42",
+        "E43",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and footprint evidence supports some growth and geographic-complexity assessment, but travel-spend and travel-frequency evidence is missing; the material dimensions are not fully supported."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E42",
+        "E43",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current growth hiring and multinational footprint may affect the baseline follow-up, but no direct travel spend or intensity evidence establishes a different likely tier."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct annual travel-spend evidence is available to check the entered GBV against; the bundle's conflict list is empty, but that does not resolve the missing travel evidence."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14715,
+    "output_tokens": 545,
+    "latency_ms": 3336,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

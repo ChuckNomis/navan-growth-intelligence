@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ageas.co.uk-20261212T000726Z",
+  "evidence_bundle_sha256": "601ef61252d2befde62c990799d429a9f3c9eb0101d9e3d1d7653fc6959fa898",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $140,000, but entity match is uncertain and no direct, scoped, current travel spend or booking-volume evidence supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel field is missing; the bundle has no direct evidence of employee business-travel frequency or dependence."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E29",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Acquisition integration is evidence of organizational change, but the sources are from 2025 and do not establish a current 6–12-month expansion trajectory.",
+        "Current hiring reports zero distinct roles; routine annual recruitment does not establish growth hiring."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E23",
+        "E26",
+        "E29",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Acquisition integration involves a separate subsidiary and continuing distinct leadership/governance structures; office listings conflict internally (six locations listed versus four offices stated), but both indicate multiple locations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E19",
+        "E20",
+        "E21",
+        "E23",
+        "E29",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is relevant entity and footprint material, but travel evidence is missing, entity match is uncertain, and current spend and growth evidence are not established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E23",
+        "E26",
+        "E29",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Acquisition integration and a separate subsidiary may affect support needs, but evidence does not establish a different travel-spend tier or sufficient current basis to change follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit lead-versus-evidence conflict is listed, but the uncertain entity match and absence of direct GBV evidence prevent a defensible contradiction check."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9652,
+    "output_tokens": 429,
+    "latency_ms": 3375,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

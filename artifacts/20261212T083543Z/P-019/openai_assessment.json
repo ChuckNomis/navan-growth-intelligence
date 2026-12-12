@@ -1,0 +1,136 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-cloudnc.com-20261212T083710Z",
+  "evidence_bundle_sha256": "4795e9e0f172c35882c522d5ccf913a62f54abbf1bf2f2f8113394546dd5e430",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, current, scoped evidence of annual travel spend or booking volume; entered GBV has no corroborating direct evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel field is missing; no direct evidence establishes travel frequency or run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring shows growth hiring in multiple countries, but hiring is a short-term signal and does not quantify overall trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports UK locations and roles across UK, US, and Germany; open-role locations do not establish staffed offices or legal entities."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E11",
+        "E12",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E35",
+        "E47",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and there is current hiring evidence, but direct current travel spend, travel intensity, and operational-support details are absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current cross-country hiring may imply a different growth-related follow-up, but travel-spend and travel-needs evidence is missing."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit conflict is provided; incomplete and undated material prevents a confident contradiction check across the entered GBV and other dimensions."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16647,
+    "output_tokens": 438,
+    "latency_ms": 4956,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

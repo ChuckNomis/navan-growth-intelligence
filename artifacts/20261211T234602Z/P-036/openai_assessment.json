@@ -1,0 +1,111 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-metsolengineering.co.uk-20261212T002117Z",
+  "evidence_bundle_sha256": "b0570765e8ff3746fc0a9e25fc8a9f6fa6da75794cdf2bcea15e09a384e5eefb",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $14,000, but there is no direct evidence of current annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E21",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Industrial oil-and-gas subcontracting and European customer reach are proxies, not evidence of frequent company travel; no travel frequency or requirement is documented."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E8"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The growth statement is undated and describes growth since 1990, not the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E20",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows a single listed facility/location, but does not definitively establish the full entity/country footprint or operating complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E6",
+        "E20",
+        "E24",
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and some entity-level operational details are present, but current travel spend, intensity, growth, and full operational scope are not established; official filing information is stale."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend, travel-intensity, or support-needs evidence establishes whether the baseline matches."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E2",
+        "E6"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Supplied employee estimate is 10; company sources report 8 and 12. Under the headcount rules, differing company headcounts are treated as known minimums/corrections, not contradictions."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 7202,
+    "output_tokens": 392,
+    "latency_ms": 2968,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

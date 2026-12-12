@@ -1,0 +1,37 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E4: value 20-20 times is not written in the excerpt; dropped",
+    "E14: value 100-100 USD is not written in the excerpt; dropped",
+    "E15: value 25-25 million end-customers is not written in the excerpt; dropped",
+    "E17: value 28-28 USD is not written in the excerpt; dropped",
+    "E28: value 4-4 offices is not written in the excerpt; dropped",
+    "E33: value 2017-2017 year is not written in the excerpt; dropped",
+    "E39: value 5-5 offices is not written in the excerpt; dropped",
+    "E43: value 60-60 USD is not written in the excerpt; dropped",
+    "E44: value 51-51 EUR is not written in the excerpt; dropped",
+    "E47: value 3-3 offices is not written in the excerpt; dropped",
+    "E48: value 3-3 offices is not written in the excerpt; dropped",
+    "S7: no valid ExtractionResult (limit_turns)",
+    "E62: value 4-4 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S14: The deck says FintechOS has offices in Amsterdam and Bucharest, while a separate regional staffing plan lists London, Amsterdam, Bucharest, Warsaw, Dubai and Singapore; the latter is labeled FTE in place Q4\u201921 and does not establish that all listed locations are offices."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, official filing, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S2: The document does not state employee headcount, staff travel, travel spend, annual travel booking value, or open roles.",
+    "S3: The page indicates additional job listings may be available via \u201cLoad More\u201d; only three distinct roles are included in the supplied document.",
+    "S5: The document does not state FintechOS's employee headcount or business-travel activity.",
+    "S5: The document says customers are in more than 20 countries; the exact number is not stated.",
+    "S9: The supplied document contains no distinct open job roles, employee headcount, office or country footprint, funding, business-travel, travel-spend, or annual travel-booking value information.",
+    "S10: The supplied document contains no factual information about the Digital Business Analyst opening, including role status, location, or other open roles.",
+    "S10: No company headcount, office or country footprint, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S11: The supplied document contains no factual observations about FintechOS staff headcount, hiring, offices or countries, funding, official filings, staff business travel, travel spend, or annual travel booking value.",
+    "S13: The supplied document contains no factual content from the specified press-release URL about FintechOS being recognized as the winner of the 2021 Microsoft Romania Partner of the Year; the document instead consists primarily of general product and marketing copy.",
+    "S14: The deck says new offices in APAC, the Middle East and North America would be established over the course of 2021, but does not confirm that they were subsequently established.",
+    "S14: The 80M investment figure does not specify a currency.",
+    "S14: The deck does not state a business-travel count, travel budget, or annual travel booking value."
+  ]
+}

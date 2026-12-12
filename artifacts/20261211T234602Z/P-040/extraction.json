@@ -1,0 +1,28 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 1961-1961 year is not written in the excerpt; dropped",
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S5: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown",
+    "E27: value 3-3 offices is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E42: value 3-3 days per week is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S8: The job posting describes Observable Space and a Los Angeles role, while the supplied official-site text describes Precision Engineers (Pontefract) Ltd and its engineering services; the document appears unrelated to the named company.",
+    "S9: The retrieved document describes a HARIBO job in Pontefract, not a role at Precision Engineers (Pontefract) Ltd; the company relationship is not established.",
+    "S11: The job-board document is for Infinitesima, while the supplied company and official-site text identify Precision Engineers (Pontefract) Ltd."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring, business travel, travel spend, or annual travel booking value is stated.",
+    "S4: No headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S6: The predicted salary is incomplete; the document shows '[phone] \u00a3 per year' without a numeric amount.",
+    "S7: The supplied document describes Fab2, while the official-site text describes Precision Engineers (Pontefract) Ltd; the document does not establish a connection between them.",
+    "S8: The supplied job posting is for Observable Space, not Precision Engineers (Pontefract) Ltd; no facts about the named company are established by this document.",
+    "S9: The retrieved Indeed page lists multiple roles, but the supplied document does not provide a complete, reliably countable set of distinct open roles; only the detailed Packing Engineer listing is extractable.",
+    "S10: The supplied document is for MEC Precision Engineering at mecprecisionengineering.co.uk, not the supplied company domain; the official-site text describes Precision Engineers (Pontefract) Ltd, so the document's company identity and hiring facts cannot be attributed to the supplied company.",
+    "S10: The job listings do not state role locations, so country-level footprint items cannot be extracted.",
+    "S11: The supplied job-board document describes Infinitesima, not Precision Engineers (Pontefract) Ltd; no hiring or company facts for Precision Engineers are established by this document."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 10000-10000 USD is not written in the excerpt; dropped",
+    "E6: value 41-41 employees is not written in the excerpt; dropped",
+    "E9: value 0-98 percent is not written in the excerpt; dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E31: value 26-26 USD is not written in the excerpt; dropped",
+    "E38: value 80-90 percent is not written in the excerpt; dropped",
+    "E45: value 30-30 times is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E64: value 26-26 USD is not written in the excerpt; dropped",
+    "E78: value 30-30.0000001 languages and regional accents is not written in the excerpt; dropped",
+    "E80: value 20-20.0000001 guardrails is not written in the excerpt; dropped",
+    "E82: value 4-6 weeks is not written in the excerpt; dropped",
+    "E93: value 60-60 percent is not written in the excerpt; dropped",
+    "E105: value 1-1 countries is not written in the excerpt; dropped",
+    "E107: value 1-1 location is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The page gives two different descriptions of team meetups: weekly in central London and once or twice a week in London.",
+    "S5: The document gives the same approximate team size in two places: \u201cAround 46 people\u201d and \u201caround 46 people\u201d; these are consistent, not contradictory.",
+    "S5: The document states $26M raised and says the Series A increased to $26M in 2026; it does not clarify whether the total raised includes any earlier funding or whether the Series A amount is the full cumulative total.",
+    "S10: The retrieved page is for Gradient Robotics, which describes autonomous robots for datacenter construction; the supplied official-site text describes Gradient Labs' agent harness for regulated operations. The businesses appear different, so observations are scoped unknown.",
+    "S12: The document is for Guide Labs, while the supplied company is Gradient Labs; the official-site text describes Gradient Labs as an agent harness for regulated operations, whereas the document describes Guide Labs as building modular, auditable AI systems.",
+    "S13: The document identifies the employer as \u201cGradient AI,\u201d while the supplied company is Gradient Labs and the official-site text describes a regulated-operations agent product. The document may concern a different business; scope is unknown.",
+    "S14: The job board identifies the company as Gradient AI, while the supplied company is Gradient Labs; the official-site text describes a regulated-operations agent product, so the document may concern a different business."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office footprint, business travel, annual travel booking value, or travel-and-expense budget is stated.",
+    "S1: The page includes several performance and customer outcome claims without numerical values in the supplied text.",
+    "S3: The page lists no open positions or role titles.",
+    "S3: The 'At a glance' section labels Founded, Humans, AI Agents, and Users helped but provides no values.",
+    "S4: The supplied LinkedIn document is not on gradient-labs.ai; the official-site text describes a regulated-operations agent harness, while the LinkedIn document describes a conversational AI platform for financial-services customer operations. Scope is therefore unknown.",
+    "S4: No business-travel, hiring, funding, spend, or annual travel booking value is stated.",
+    "S9: The document gives only lower-bound quantities for guardrails and languages, not exact totals.",
+    "S9: The document reports results for other organizations, but does not identify the large European digital bank; those results are scoped unknown.",
+    "S10: The document lists 10 open positions; the company identity differs from Gradient Labs in the supplied official-site text, so the relationship and any Gradient Labs hiring information are not established.",
+    "S11: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role details.",
+    "S12: The document is a general-interest application rather than a distinct open role; it does not establish a specific open position.",
+    "S12: The document describes Guide Labs, not Gradient Labs, so no Gradient Labs hiring or footprint facts can be established from it.",
+    "S13: The document lists 6 jobs; the country for the Remote and Boston locations is not stated, so country-level footprint cannot be established.",
+    "S14: The job board lists 6 jobs, but the supplied document does not identify the country for the Boston roles or the country associated with remote roles; country-level footprint cannot be established."
+  ]
+}

@@ -23,7 +23,7 @@ from navan_growth.domain.schemas import SourceDocument
 # ADR-013: the budget that the research needs. The site map step uses up to MAX_SEED_PAGES of MAX_EXTRACTS.
 MAX_SEARCHES = 10
 MAX_EXTRACTS = 14  # Counted in URLs, not in calls.
-MAX_SEED_PAGES = 5  # The home page and one page of each SEED_KINDS kind.
+MAX_SEED_PAGES = 6  # The home page, one page of each SEED_KINDS kind, and the www or apex copy of the careers page (ADR-022).
 # ADR-019: job boards whose first path segment is the company slug. The board root lists the open roles.
 JOB_BOARDS = ("greenhouse.io", "lever.co", "ashbyhq.com", "workable.com")
 MAX_JOB_BOARDS = 2  # Board roots that the job step extracts, from the MAX_EXTRACTS budget.
@@ -251,6 +251,8 @@ class ResearchSession:
         """The site map step, before the agent: map the official site, then extract the home page and the first
         page of each SEED_KINDS kind. A failed map still extracts the home page. Returns the extract results.
 
+        ADR-022: the careers page is extracted from both hosts (www and apex): Tavily can give the open roles on one only.
+
         ADR-015: if the map gives no URL, map https://www.<domain>; if still none, one search limited to the
         domain (from the search budget) gives the candidate pages."""
         with self._lock:
@@ -272,6 +274,10 @@ class ResearchSession:
                     if url not in picks and any(seg.startswith(w) for seg in segments for w in words):
                         picks.append(url)
                         break
+            # After the loop: the careers page can be the "about" pick (/company/careers).
+            careers = next((u for u in picks if _seed_kind(u, "careers")), None)
+            if careers and (other := _other_host(careers, self.domain)):
+                picks.append(other)
             return self._extract(picks[:MAX_SEED_PAGES]).get("results", [])
 
     def jobs(self, company_name: str) -> list[dict]:
@@ -445,10 +451,17 @@ def _page_key(url: str) -> tuple[str, str]:
     return host, parts.path.rstrip("/")
 
 
-def _seed_kind(url: str) -> bool:
-    """The path has an about, careers, locations or press segment (SEED_KINDS)."""
+def _other_host(url: str, domain: str) -> str | None:
+    """The same URL on www.<domain> or on <domain>. None for another subdomain (jobs.<domain>)."""
+    parts = urlsplit(url)
+    other = {domain: f"www.{domain}", f"www.{domain}": domain}.get((parts.hostname or "").lower())
+    return parts._replace(netloc=other).geturl() if other else None
+
+
+def _seed_kind(url: str, *kinds: str) -> bool:
+    """The path has a segment of one of these SEED_KINDS. No kinds: about, careers, locations or press."""
     segments = urlsplit(url).path.lower().strip("/").split("/")
-    return any(seg.startswith(w) for seg in segments for words in SEED_KINDS.values() for w in words)
+    return any(seg.startswith(w) for seg in segments for kind in kinds or SEED_KINDS for w in SEED_KINDS[kind])
 
 
 _MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")

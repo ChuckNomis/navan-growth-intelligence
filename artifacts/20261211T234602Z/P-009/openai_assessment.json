@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261211T235548Z",
+  "evidence_bundle_sha256": "b342dee25e57439b151a47fa05719be4d77d508dc34cb1cb5045e3c09152cf1f",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $460,000; no direct booking-volume or travel-spend evidence independently verifies or contradicts this band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Event attendance is mentioned without frequency or travel run-rate; no direct evidence of frequent business travel."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E110"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current dated expansion plans for Finland and added 2027 capacity support growth, but hiring-count rules do not independently establish growth beyond the stated planned infrastructure expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E74",
+        "E75",
+        "E76",
+        "E77",
+        "E80"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows infrastructure deployments in multiple countries and SOC 2 controls; deployments do not necessarily establish employee or legal-entity footprint."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E22",
+        "E74",
+        "E75",
+        "E76",
+        "E77",
+        "E80",
+        "E110"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful scoped footprint, growth and occasional-travel evidence exists, but there is no direct current annual travel booking or spend data and travel intensity remains unestablished."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E22",
+        "E74",
+        "E75",
+        "E76",
+        "E77",
+        "E110"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of occasional event attendance, multi-country infrastructure and expansion could affect travel needs, but does not establish a different likely travel-spend tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Supplied employee estimate and company-page size range are not a contradiction under the headcount rules; no comparable conflicting current GBV or travel-spend values appear."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 20109,
+    "output_tokens": 414,
+    "latency_ms": 3159,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

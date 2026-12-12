@@ -1,0 +1,32 @@
+{
+  "decision_id": "decision-lead-P-021-v1",
+  "version": 1,
+  "event_id": "lead-P-021",
+  "company_id": "balfourbeatty.com",
+  "baseline_tier": 1,
+  "prior_approved_tier": null,
+  "recommended_tier": 1,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "ae_review",
+  "misalignment_risk": "unlikely",
+  "supporting_evidence_ids": [
+    "E93"
+  ],
+  "uncertainties": [],
+  "reason_codes": [],
+  "rule_ids": [
+    "R10_BASELINE_SUPPORTED"
+  ],
+  "provisional": false,
+  "review_triggers": [],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.6",
+  "decided_at": "2026-12-12T00:05:56Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {}
+}

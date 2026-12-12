@@ -11,7 +11,7 @@ import pytest
 
 from navan_growth.classification.model import ModelClassifier
 from navan_growth.classification.factory import classifiers
-from navan_growth.classification.interface import load_rubrics, render_input, result_problems
+from navan_growth.classification.interface import current_roles, load_rubrics, render_input, result_problems
 from navan_growth.classification import jev as jev_module
 from navan_growth.classification.jev import JevClassifier
 from navan_growth.domain.enums import ClassificationStatus, ConflictMateriality, EntityScope, EvidenceType, Freshness, Provider, ProviderMode, ValidationStatus
@@ -250,6 +250,17 @@ def test_growing_on_open_roles_alone_needs_three_current_roles(roles, cite, labe
     assert result.assessments.travel_intensity.label == "high"  # The other labels stay.
     assert any("distinct current roles" in w for w in result.warnings) == (label == "unknown")
     assert result_problems(result, LEAD, bundle, RUBRICS) == []
+
+
+def test_two_copies_of_a_careers_page_do_not_double_the_roles():
+    """Codex review of ADR-022. SYNTHETIC: the same two roles on both hosts, with another first line. Page 2 is not a copy."""
+    base = BUNDLE.evidence[1].model_copy(update={"evidence_type": EvidenceType.HIRING})
+    apex, www = "https://example.com/careers", "https://www.example.com/careers"
+    rows = [("E2", apex, "Engineer\nUK"), ("E3", apex, "Designer\nUK"), ("E4", www, "### Engineer UK"), ("E5", www, "### Designer UK")]
+    items = [base.model_copy(update={"evidence_id": i, "source_url": u, "excerpt": x}) for i, u, x in rows]
+    assert current_roles(items, LEAD) == {"distinct_current_roles": 2, "evidence_ids": ["E2", "E3"]}
+    page_2 = base.model_copy(update={"evidence_id": "E6", "source_url": www + "?page=2", "excerpt": "Analyst\nUK"})
+    assert current_roles(items + [page_2], LEAD)["distinct_current_roles"] == 3
 
 
 def test_the_classifier_gets_the_code_count_of_distinct_current_roles():

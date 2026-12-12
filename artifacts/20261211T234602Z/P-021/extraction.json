@@ -1,0 +1,45 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 400000000-400000000 GBP is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E20: value 3-3 countries is not written in the excerpt; dropped",
+    "E21: value 3-3 countries is not written in the excerpt; dropped",
+    "E22: value 3-3 countries is not written in the excerpt; dropped",
+    "E47: value 1-1 countries is not written in the excerpt; dropped",
+    "E48: value 1-1 countries is not written in the excerpt; dropped",
+    "E51: the count is not next to a headcount word in the excerpt; value dropped",
+    "E53: value 746-746 USD is not written in the excerpt; dropped",
+    "E57: value 1.012-1.012 GBP is not written in the excerpt; dropped",
+    "E59: value 833-833 GBP is not written in the excerpt; dropped",
+    "E60: value 22.7-22.7 GBP is not written in the excerpt; dropped",
+    "E61: value 10767-10767 GBP is not written in the excerpt; dropped",
+    "E62: value 291-291 GBP is not written in the excerpt; dropped",
+    "E67: value 25001-25001 employees is not written in the excerpt; dropped",
+    "E75: value 991-991 GBP million is not written in the excerpt; dropped",
+    "E76: value 3000-3000 GBP million is not written in the excerpt; dropped",
+    "E82: value 2-2 years is not written in the excerpt; dropped",
+    "E83: value 2-2 residentials is not written in the excerpt; dropped",
+    "E85: value 8-8 weeks is not written in the excerpt; dropped",
+    "E86: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The document gives two different employee figures: 27,000 in the description and 15,182 under Employees Now."
+  ],
+  "missing_information": [
+    "S1: No distinct open job titles or locations are listed in the supplied document.",
+    "S2: The supplied document contains no job listings or distinct open roles, so hiring and role-location footprint items cannot be extracted.",
+    "S3: The document does not establish whether the LinkedIn page describes the company at the supplied domain; scope is unknown.",
+    "S3: The excerpt truncates the name of the BuildForce program and provides no further context for the \u00a31,000.",
+    "S4: No distinct open job titles, locations, or role-specific vacancy listings are provided in the supplied document; the spotlight role labels are categories, not specific open roles.",
+    "S4: No numeric travel volume, office count, or specific office locations are stated.",
+    "S5: No distinct open job roles or role locations are listed in the supplied document, so hiring items and country footprint items cannot be extracted.",
+    "S6: The document does not provide employee headcount, hiring information, business travel, travel spend, or annual travel booking value.",
+    "S6: The \u00a36 billion target is mentioned without specifying what the target measures or its time period.",
+    "S6: The document says the UK business achieved its 2030 waste-reduction target, but the year and numerical result are missing or corrupted in the supplied text ('in [phone]').",
+    "S11: The document says early careers opportunities are live but does not provide distinct open role titles or locations.",
+    "S11: The document does not state employee headcount, office footprint, travel spend, or annual travel booking value.",
+    "S12: No distinct open job titles or role locations are listed in the supplied document."
+  ]
+}

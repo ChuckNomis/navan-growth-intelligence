@@ -1,0 +1,106 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-jemprecisionengineeringltd.co.uk-20261212T002317Z",
+  "evidence_bundle_sha256": "87cc6b7f8c8df83e91340429f24d8f9bdcac47e0c3b1816b913e63d79319f219",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend or booking-volume evidence; entered GBV is not independently validated."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E6"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Single UK location and subcontract machining describe footprint/business model but do not establish travel frequency; travel evidence is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E4",
+        "E5"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The expansion reference is dated 2013 and there is no current growth evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One UK base is indicated, but current operational scope and onboarding/support requirements are not established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E6",
+        "E7"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business-model evidence is available, but is mostly undated and there is no travel or current booking evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Insufficient current evidence on spend, travel intensity, growth, or support needs to assess baseline alignment."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E10"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The LinkedIn employee count differs from the supplied estimate, but under the rubric differing company headcounts are corrections/known minima, not contradictions. No material booking or travel conflict is shown."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 5164,
+    "output_tokens": 336,
+    "latency_ms": 2503,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

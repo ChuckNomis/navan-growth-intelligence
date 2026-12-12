@@ -1,0 +1,31 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S5: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "E16: the count is not next to a headcount word in the excerpt; value dropped",
+    "E20: value 50-50 GBP thousand is not written in the excerpt; dropped",
+    "S1: the home page does not name J.E.M. Precision Engineering Ltd"
+  ],
+  "possible_conflicts": [
+    "S2: The LinkedIn document describes the company as a consumer services company, while the supplied official-site text describes J.E.M Precision Engineering Ltd as a sub-contract machine shop specializing in precision-machined components; because the source is off-domain and the business descriptions differ, the observations have unknown scope.",
+    "S5: The document says the company has 6 staff, while the official-site text describes it as a small machine shop but gives no numeric headcount; no direct numeric contradiction is stated.",
+    "S9: The retrieved document concerns a different Taunton location and unrelated employers, so it does not support observations about J.E.M. Precision Engineering Ltd.",
+    "S11: The retrieved job listing is for ASM, which appears to be a different company from J.E.M. Precision Engineering Ltd described in the official_site text; therefore the observations have unknown scope."
+  ],
+  "missing_information": [
+    "S1: No numeric employee headcount is stated.",
+    "S1: The document does not state current hiring, travel, funding, spend, or annual travel booking value.",
+    "S4: The document does not provide a usable incorporation date, accounts dates, or confirmation statement dates; those fields contain '[phone]'.",
+    "S4: No headcount, hiring, staff travel, spend, or annual travel booking value is stated.",
+    "S6: The document does not state a complete address, headcount, hiring, footprint, funding, travel, spend, or annual travel booking value.",
+    "S7: The retrieved job listing is for MP Solutions Ltd., not J.E.M. Precision Engineering Ltd.; it states that the job is no longer available, so it provides no current open-role hiring item for the supplied company.",
+    "S8: The supplied job listing is marked unavailable, so it does not provide an open role to report.",
+    "S8: The document describes Activate Interactive Pte Ltd, not J.E.M. Precision Engineering Ltd; no facts about the target company are established.",
+    "S9: The Indeed listing describes employers and jobs in Taunton, Massachusetts and nearby locations, while the official-site text describes J.E.M. Precision Engineering Ltd in Taunton, Somerset, UK; no matching company role or company-specific facts are established by the retrieved document.",
+    "S10: The retrieved page describes MEC Precision Engineering, while the supplied company is J.E.M. Precision Engineering Ltd; the businesses appear different, so the observations have unknown scope.",
+    "S10: The page does not provide a location for the open roles.",
+    "S10: The page says it is recruiting the following positions but does not specify how many vacancies exist for each role."
+  ]
+}

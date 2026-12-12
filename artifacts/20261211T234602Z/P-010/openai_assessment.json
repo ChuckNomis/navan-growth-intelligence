@@ -1,0 +1,116 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-qargo.com-20261211T235656Z",
+  "evidence_bundle_sha256": "7d5893be655b3b2d2d9bfebd9f6b762c5bc185bf27bfaa6c59c0aaed765922dc",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $76,000, but no direct current scoped booking/spend evidence substantiates or materially contradicts that value."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E31",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel requirements are in two role postings; aggregate company-wide travel volume is not quantified."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E28",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One distinct current hiring role alone does not establish growth hiring; E28 is a company-stated expansion claim, not independent corroboration."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E26",
+        "E33",
+        "E38",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates three-country offices but does not establish legal entities or broader operating complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E31",
+        "E36",
+        "E26",
+        "E28",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful scoped travel, footprint and growth signals exist, but evidence is largely indirect and lacks current direct booking values or corroborated current growth evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E31",
+        "E36",
+        "E26",
+        "E33",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Business travel and multi-country support needs suggest possible mismatch, but no booking spend evidence or sufficient basis to establish a likely baseline mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable direct booking values or other material conflicting lead/evidence claims are present; absence of such evidence limits the check."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 10385,
+    "output_tokens": 377,
+    "latency_ms": 2952,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

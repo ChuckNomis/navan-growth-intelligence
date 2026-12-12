@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 24-24 hours is not written in the excerpt; dropped",
+    "E11: value 6.9-6.9 million customers is not written in the excerpt; dropped",
+    "E21: value 4-4 offices is not written in the excerpt; dropped",
+    "E36: value 8-8 rank is not written in the excerpt; dropped",
+    "E37: value 4-4 years is not written in the excerpt; dropped",
+    "S1: the home page does not name Ageas Retail"
+  ],
+  "possible_conflicts": [
+    "S6: The page lists six locations (Bournemouth, Eastleigh, Gloucester, London, Glasgow, and Manchester) but states that the company has four offices."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office footprint, funding, business travel, travel spend, or annual travel booking value is stated.",
+    "S3: The document does not establish whether the LinkedIn page represents the company at ageas.co.uk; scope is therefore unknown.",
+    "S3: The conference post does not establish that company staff attend or travel.",
+    "S4: No active job openings are listed on the supplied careers page, so no hiring roles or country footprint can be extracted.",
+    "S5: The document describes the recruitment process but does not list any distinct open roles, employee headcount, locations, travel, or other quantified company facts.",
+    "S6: The page lists six office locations but also says 'Our four offices'; the number of offices corresponding to the listed locations is unclear.",
+    "S12: No distinct open roles or role locations are listed on this page; current opportunities are referred to the careers page."
+  ]
+}

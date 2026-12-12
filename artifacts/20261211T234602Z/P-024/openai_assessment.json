@@ -1,0 +1,97 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-drinkswholesalegroup.com-20261212T001004Z",
+  "evidence_bundle_sha256": "7ee8311f6d5a6dbaf408778c361538982b3cc9d0f58a8092961429cf203b8bbc",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $35,000, but there is no direct, current evidence of annual travel spend or booking volume; the entity match is uncertain."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence describes business travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion, reduction, or stability is provided; current hiring roles are zero."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two location environments are listed, but they do not establish travel operations or broader organizational complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entity match is uncertain, and no direct current evidence addresses GBV, travel intensity, or growth. Repeated location listings do not resolve this."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is insufficient evidence to compare the baseline tier or follow-up with likely travel spend, growth, or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence bundle does not supply material travel-spend or organizational values against which to check the entered GBV; entity match is uncertain."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 5291,
+    "output_tokens": 321,
+    "latency_ms": 2223,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

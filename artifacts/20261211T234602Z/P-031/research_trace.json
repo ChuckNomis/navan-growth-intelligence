@@ -1,0 +1,334 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Research summary \u2014 Thomas Brown Engineering Ltd\n\n- **Identity:** The supplied domain belongs to Thomas Brown Engineering Ltd, a Huddersfield-based subcontract precision-machining business. The company says it was established in 1982 and is independent and family-run. Companies House lists an active private limited company, no. 05083015, with a registered office at Crosland Moor Mills, Huddersfield. [Official site, already extracted; company profile PDF; Companies House]\n- **Headcount:** LinkedIn\u2019s extracted company page lists **11\u201350 employees** and the industry as Industrial Machinery Manufacturing. This is a range, not an exact headcount. [LinkedIn company page]\n- **Locations:** Evidence points to one operating base in Huddersfield, West Yorkshire. The company says it serves customers across Yorkshire, the Midlands, the South East and the UK; that describes its market reach, not additional offices. [Official site, already extracted]\n- **Business and travel signals:** It makes precision components and offers technical advice, prototyping and related services. The careers page advertises a CNC Programmer/Setter/Operator role and says the CNC milling team is growing; the listed work is production-floor machining. No extracted evidence indicates routine employee travel or field work. [Official vacancies page; technical-services page]\n- **Growth:** The vacancies page indicates hiring, and an industry report describes added production capacity from a new Citizen Miyano lathe. The company also published a 2019 account of investment in CNC technology to target aerospace work. These support investment and capacity growth, but do not establish funding or a new office. [Official vacancies page; MTDCNC report; official 2019 article]\n- **Onboarding/support complexity:** The evidence reviewed indicates a UK company operating from one Huddersfield site. No evidence found of overseas offices, multiple operating countries or a complex multi-entity structure.\n\n**Gaps and caveats:** The job-board posting found in search could not be extracted, so its details were not used. LinkedIn extraction succeeded, but the available evidence does not establish an exact employee count. No evidence of international operations or routine business travel was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 978
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/news",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4020
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/xometry/jobs/5261836007",
+        "https://apply.workable.com/thomas-5a/j/7581DDD067",
+        "https://jobs.lever.co/tandh/b70c72f5-be24-4025-914d-2a6d1214a8c0",
+        "https://jobs.lever.co/tandh/7aebc427-2e8e-4bc5-8060-254e0ccec520",
+        "https://jobs.lever.co/tandh/72043afc-1e07-499a-923f-894a8d8d4a3b"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering Ltd\" LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/thomasbrownengineering",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/thomasbrownengineering",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2470
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk careers jobs \"Thomas Brown Engineering\"",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/vacancies",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/our-community",
+        "https://www.thomas-brown-engineering.co.uk/contact",
+        "https://www.thomas-brown-engineering.co.uk/technical-advice-and-prototype-development"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/vacancies",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1919
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-team",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 820
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/contact",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 949
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Huddersfield expansion investment hiring news precision machining",
+      "status": "ok",
+      "urls": [
+        "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://mtdcnc.com/news/citizen-machinery/thomas-brown-engineering-expands-capacity-with-miyano-lathe",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.linkedin.com/company/thomasbrownengineering"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 29 Oct 2026 11:14:58 GMT",
+        "Thu, 02 Apr 2026 22:23:57 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://mtdcnc.com/news/citizen-machinery/thomas-brown-engineering-expands-capacity-with-miyano-lathe",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1231
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Thomas Brown Engineering\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/05083015",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/05083015/more",
+        "https://find-and-update.company-information.service.gov.uk/company/SC509407"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 786
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk \"customers\" \"UK\" travel client site Thomas Brown Engineering jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/vacancies",
+        "https://www.thomas-brown-engineering.co.uk/our-community",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/contact",
+        "https://www.thomas-brown-engineering.co.uk/technical-advice-and-prototype-development"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Huddersfield new machine expansion hiring 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/thomas-brown-engineering/cnc-miller-cnc-machinist-59537268",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://www.thomas-brown-engineering.co.uk/news",
+        "https://talents.studysmarter.co.uk/companies/thomas-brown-engineering",
+        "https://www.linkedin.com/company/thomasbrownengineering"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Huddersfield \"Miyano ANX-42SYY\"",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/news",
+        "https://mtdcnc.com/news/citizen-machinery/thomas-brown-engineering-expands-capacity-with-miyano-lathe",
+        "https://cmj.citizen.co.jp/product/miyano/anx-syy.html",
+        "https://www.citizenmachines.com/miyano-anx-42syy",
+        "https://www.marucit.com/products/anx-42syy.html"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 29 Oct 2026 11:14:58 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9316
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk \"serving\" \"UK\" \"Huddersfield\" Thomas Brown Engineering customers",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/precision-machining",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+        "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+        "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/NQA-cert-July-24.pdf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Sun, 17 Feb 2019 15:59:48 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2006
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9262
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2639
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/our-community"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-community",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1677
+    }
+  ]
+}

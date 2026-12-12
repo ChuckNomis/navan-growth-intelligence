@@ -1,0 +1,107 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-quantummotion.com-20261211T235838Z",
+  "evidence_bundle_sha256": "cd9704bf4d47b99a91a0adad4c2d06f6fb1817904b3195daca3fa896229b76f7",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000; no direct current booking/spend evidence contradicts or supports changing it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One role requiring international travel to customer sites indicates some client travel, but does not establish frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current primary evidence reports newly opened offices and operations across regions, but provides no quantified near-term growth rate."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Several-country operations are evidenced; number of legal entities and extent of travel controls are not stated."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E50",
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant but does not establish current annual booking value or travel frequency; several other bundle entries are undated or stale."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E50",
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International customer-site travel and multi-region operations may indicate additional travel/support needs, but there is no direct spend evidence and support requirements are not detailed."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting lead inputs and evidence identified; there is no direct current spend value against which to test the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11879,
+    "output_tokens": 348,
+    "latency_ms": 3106,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

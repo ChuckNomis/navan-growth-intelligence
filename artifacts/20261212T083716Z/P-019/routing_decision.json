@@ -1,0 +1,68 @@
+{
+  "decision_id": "decision-lead-P-019-v1",
+  "version": 1,
+  "event_id": "lead-P-019",
+  "company_id": "cloudnc.com",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": 2,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E34",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+  ],
+  "uncertainties": [
+    "A cited headcount range spans the 150-employee threshold."
+  ],
+  "reason_codes": [
+    "HEADCOUNT_RANGE_SPANS_THRESHOLD",
+    "QUALIFY_GROWTH"
+  ],
+  "rule_ids": [
+    "R12_HEADCOUNT_RANGE_SPANS",
+    "R06_QUALIFY_GROWTH"
+  ],
+  "provisional": false,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.6",
+  "decided_at": "2026-12-12T08:38:30Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "R12_HEADCOUNT_RANGE_SPANS": [
+      "E34"
+    ],
+    "R06_QUALIFY_GROWTH": [
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24"
+    ]
+  }
+}

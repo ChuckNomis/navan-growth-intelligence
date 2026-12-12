@@ -1,0 +1,350 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## FintechOS \u2014 research summary\n\n- **Identity:** The supplied domain, **fintechos.com**, is FintechOS\u2019s official site. Its LinkedIn company page describes a financial-technology platform serving banks, insurers, credit unions and building societies. The company says it was founded in 2017. The LinkedIn page was extracted, but the available extracted text did not provide a company-size range.\n- **Headcount:** No reliable, extracted company-level headcount was established. Third-party search results gave inconsistent ranges, so I have not treated them as verified.\n- **Offices and reach:** An official FintechOS announcement about IFC\u2019s 2021 investment says the company had offices in **London, Amsterdam, Bucharest, Copenhagen and Vienna**, and served **20 markets across four continents**. This is a dated snapshot, not confirmation of current office status.\n- **Business model and travel relevance:** FintechOS sells a platform to financial institutions. An extracted posting for a **Forward Deployed Technical Consultant** describes embedding with customers and working alongside their teams to shape solutions. That supports direct customer-site work as a role requirement, though the extracted text did not establish how often travel is required.\n- **Growth:** Extracted funding announcements report a **\u00a310.7 million ($14 million) Series A in 2019**, intended to support growth and expansion, and a **$60 million Series B in 2021**. The official 2021 IFC announcement also reports a **$10 million investment**.\n- **Onboarding/support complexity:** The reported customer footprint across 20 markets and four continents suggests geographically distributed customer support. The sources reviewed did not establish the number of legal entities or current country-by-country operating structure.\n\n**Gaps and caveats:** Current headcount, current office footprint, open-role countries beyond the UK-based Sales Operations Lead surfaced in search, and legal-entity count remain unverified. The office and market figures are historical. No identity doubt surfaced; the evidence points to the company operating the supplied domain.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/freenow/jobs/7031455",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/boxinc/jobs/7201477",
+        "https://job-boards.greenhouse.io/tekion/jobs/7478760003",
+        "https://job-boards.greenhouse.io/vonage/jobs/8346447002",
+        "https://job-boards.greenhouse.io/intercom/jobs/7522636"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company FintechOS company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/fintechos",
+        "https://nl.linkedin.com/company/fintechos",
+        "https://fr.linkedin.com/company/fintechos",
+        "https://www.linkedin.com/company/finthos",
+        "https://www.linkedin.com/company/fintech-net"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Wed, 09 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/careers FintechOS jobs location country 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechos.com/careers",
+        "https://fintechos.com/careers",
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst",
+        "https://fintechos.com/careers/life-at-fintechos"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs Greenhouse Lever Ashby Workable open roles country",
+      "status": "ok",
+      "urls": [
+        "https://apify.com/bibian/multi-ats-jobs-scraper",
+        "https://github.com/shanto12/open-roles-mcp",
+        "https://www.landed.jobs/auto-apply",
+        "https://dev.to/neverempty/greenhouse-lever-ashby-workable-4-job-apis-1-dangerous-bug-5b5h",
+        "https://jobs.whatrunsindia.com/home"
+      ],
+      "published_dates": [
+        "Tue, 06 Oct 2026 04:15:46 GMT",
+        null,
+        "Wed, 04 Nov 2026 00:00:00 GMT",
+        "Fri, 28 Aug 2026 13:35:17 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS Sales Operations Lead UK based job travel client site careers",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/careers",
+        "https://revopscareers.com/job/fintechos-sales-operations-lead-london-england-united-kingdom",
+        "https://simplify.jobs/p/83e20db2-6931-48e9-b4e7-903ac95fa284/Sales-Operations-Lead",
+        "https://talents.studysmarter.co.uk/companies/fintechos/sales-operations-manager-5323579",
+        "https://fintechos.com/careers#job-openings"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 11 Nov 2026 09:04:05 GMT",
+        null,
+        null,
+        "Wed, 25 Mar 2026 11:03:28 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS office locations countries London Bucharest Amsterdam press office expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/fintechos-raises-gbp-10-7-million-usd-14-million-series-a-for-global-expansion-300971588.html",
+        "https://graphiq.ai/dossier/fintechos",
+        "https://www.slideshare.net/slideshow/fintechos-corporate-deck-202/243484542",
+        "https://partner.fintechos.com/hubfs/partner-assets/fintechos-corporate-deck-for-partners.pdf?hsLang=en",
+        "https://www.prnewswire.com/ae/news-releases/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-301271723.html"
+      ],
+      "published_dates": [
+        "Tue, 10 Dec 2019 08:00:00 GMT",
+        "Thu, 10 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        "Tue, 20 Apr 2021 08:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/fintechos-raises-gbp-10-7-million-usd-14-million-series-a-for-global-expansion-300971588.html",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5984
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/ae/news-releases/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-301271723.html",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6915
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com FintechOS offices London Bucharest Amsterdam countries legal entities",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://info.fintechos.com/hubfs/customer-case-studies/fintechos-brd-socgen-case-study.pdf",
+        "https://fintechos.com/in-the-news/ifc-invests-10m-in-fintechos-to-boost-financial-inclusion-globally",
+        "https://fintechos.com/press-release/fintechos-recognized-as-the-winner-of-2021-microsoft-romania-partner-of-the-year",
+        "https://partner.fintechos.com/hubfs/partner-assets/fintechos-corporate-deck-for-partners.pdf?hsLang=en"
+      ],
+      "published_dates": [
+        null,
+        "Sat, 04 Apr 2026 13:34:18 GMT",
+        "Mon, 05 Jul 2021 12:39:00 GMT",
+        "Fri, 09 Jul 2021 10:46:48 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/ifc-invests-10m-in-fintechos-to-boost-financial-inclusion-globally",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6949
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company size employees 51-200 201-500",
+      "status": "ok",
+      "urls": [
+        "https://www.zoominfo.com/c/fintechos-srl/452296489",
+        "https://leadiq.com/c/fintechos/5b9d16431d0000a2c92c0838",
+        "https://prospeo.io/c/fintechos-email-format",
+        "https://getlatka.com/companies/fintechos.com/funding",
+        "https://www.linkedin.com/company/fintech-net"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Wed, 09 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/forward-deployed-technical-consultant-banking-insurance-at-fintechos-4488168430",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/owensjp_hiring-fintechos-financialservices-activity-7526251218940252160-nONQ",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS job posting consultant travel client site implementation careers FintechOS",
+      "status": "ok",
+      "urls": [
+        "https://simplify.jobs/p/7d2b1f13-4a5d-40ed-bca5-d9fb733082f6/Forward-Deployed-Technical-Consultant",
+        "https://bebee.com/gb/companies/fintechos",
+        "https://builtin.com/company/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://simplify.jobs/p/7d2b1f13-4a5d-40ed-bca5-d9fb733082f6/Forward-Deployed-Technical-Consultant",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3068
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/fintechos \"employees\" FintechOS 51-200",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/fintechos",
+        "https://www.linkedin.com/company/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst",
+        "https://fintechos.com/careers/life-at-fintechos",
+        "https://fintechos.com/press-release/fintechos-recognized-as-the-winner-of-2021-microsoft-romania-partner-of-the-year",
+        "https://partner.fintechos.com/hubfs/partner-assets/fintechos-corporate-deck-for-partners.pdf?hsLang=en",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/openings",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11200
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/opening/digital-business-analyst",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11215
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/life-at-fintechos",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11139
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 933
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-recognized-as-the-winner-of-2021-microsoft-romania-partner-of-the-year",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13987
+    },
+    {
+      "tool": "extract",
+      "url": "https://partner.fintechos.com/hubfs/partner-assets/fintechos-corporate-deck-for-partners.pdf?hsLang=en",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19910
+    }
+  ]
+}

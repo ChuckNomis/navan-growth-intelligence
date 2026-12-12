@@ -1,0 +1,23 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E2: value 2-2 countries is not written in the excerpt; dropped",
+    "E7: value 2-2 countries is not written in the excerpt; dropped",
+    "E8: value 0-99 employees is not written in the excerpt; dropped",
+    "E13: value 701-701 employees is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S7: No open roles are listed, so no role-specific hiring or country footprint items can be extracted.",
+    "S9: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, or annual travel booking value is stated.",
+    "S10: The document provides no headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing figures.",
+    "S11: The document lists 47 jobs, but only 20 job entries are shown in the supplied text; the remaining roles cannot be extracted. The listings are for other named employers, not Bionical Solutions.",
+    "S12: The document lists 13 roles; only 12 hiring items are returned, as limited by the role cap.",
+    "S12: The document does not establish whether the listed roles belong to Bionical Solutions or a different company.",
+    "S13: The document lists more than 12 roles; only 12 hiring items are returned. One additional role is omitted: Senior Business Development Representative, Payer Sales.",
+    "S13: The document does not state whether the listed roles are currently open or provide a retrieval date."
+  ]
+}

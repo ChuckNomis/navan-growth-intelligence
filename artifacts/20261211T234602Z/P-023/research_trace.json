@@ -1,0 +1,260 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 14,
+  "summary": "## Dalkia Facilities (dalkia.co.uk) \u2014 research summary\n\n- **Identity:** The supplied domain is Dalkia UK\u2019s official site. The company describes itself as a UK technical and energy-services provider, combining engineering, facilities management and energy services. Its LinkedIn company page was extracted; it identifies Dalkia UK and describes its work in technical and energy services. The page\u2019s company-size range was not available in the extracted text, so I can\u2019t report one.\n- **Scale and locations:** Dalkia\u2019s official site and LinkedIn description refer to a UK-wide operation; LinkedIn\u2019s search result describes a team of \u201c+5,000,\u201d but that figure was not confirmed in the extracted page and should not be treated as verified headcount. The official locations page was among the pages already extracted. The evidence reviewed does not establish a precise employee count or a complete office list.\n- **Business model and travel:** Evidence from extracted job postings shows direct, site-based work. A Building Services Engineer role is based at Imperial College London and supports facilities across a complex estate; an HVAC Engineer role involves maintenance across a site and travel between sites in a company vehicle. A Senior Energy Engineer posting describes client, contractor and supplier liaison and project-delivery work. These roles indicate operational travel and client/site contact, though not necessarily frequent overnight travel.\n- **Growth and organizational change:** Official Dalkia pages document Imtech\u2019s acquisition of SPIE UK, announced in 2022, and the subsequent rebrand that brought engineering, facilities and energy-service brands together as Dalkia. The official rebrand notice says entity names changed while company registration numbers and head-office addresses remained the same. This supports a history of integration and organizational change, but the sources reviewed do not establish current hiring growth or new office expansion.\n- **Onboarding and support complexity:** The extracted rebrand notice lists multiple affected legal entities, indicating some entity complexity. The evidence reviewed is UK-focused and does not establish a multi-country operating footprint or the number of countries in which open roles are based.\n\n**Gaps and caveats:** The LinkedIn page was extracted, but its company-size range was not available in the returned text; no exact headcount is verified. Job postings provide examples of site travel, not a company-wide travel policy. I found no extracted evidence of recent funding or office expansion. No material identity doubt emerged: the official domain, Dalkia UK LinkedIn page and official rebrand materials align.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://dalkia.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9125
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5200
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/locations",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1085
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2260
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/synerg/jobs/6009151004",
+        "https://jobs.ashbyhq.com/radiant-industries/5810fe8b-6a43-4917-a025-8a68bdf501b2",
+        "https://jobs.ashbyhq.com/d-Matrix/c05342ef-654b-4562-9698-e82fb3600402",
+        "https://jobs.lever.co/dexterity/a2dce298-e867-4fc4-93e5-fd62227a2003",
+        "https://resources.workable.com/facilities-manager-job-description"
+      ],
+      "published_dates": [
+        "Mon, 08 Jun 2026 17:01:00 GMT",
+        null,
+        null,
+        null,
+        "Fri, 06 Nov 2015 16:12:09 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Dalkia Facilities UK dalkia.co.uk company size",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/spie-uk",
+        "https://uk.linkedin.com/company/dalkia-uk",
+        "https://uk.linkedin.com/company/inviron-ltd",
+        "https://uk.linkedin.com/company/imtech",
+        "https://www.linkedin.com/company/dalkia-inc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/dalkia-uk",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3372
+    },
+    {
+      "tool": "search",
+      "query": "site:dalkia.co.uk careers jobs Dalkia UK engineer travel client sites field service",
+      "status": "ok",
+      "urls": [
+        "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+        "https://dalkia.co.uk/working-for-us/opportunities",
+        "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+        "https://dalkia.co.uk/vacancies/energy-engineer"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5285
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6687
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2449
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/working-for-us/opportunities",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK expansion hiring acquisition 2024 2025 offices funding official press release",
+      "status": "ok",
+      "urls": [
+        "https://custommapposter.com/article/dalkia-profits-jump-nuclear-expansion-to-drive-uk-m-e-growth-in-2025/13748",
+        "https://www.constructionnews.co.uk/peoplemoves/dalkia-hires-new-managing-director-from-me-rival-25-09-2025",
+        "https://akta.pro/company-profiles/003gx6y/dalkia",
+        "https://dalkia.co.uk/information-legal/section-s172-statement"
+      ],
+      "published_dates": [
+        "Fri, 01 May 2026 01:10:15 GMT",
+        "Thu, 25 Sep 2025 11:22:04 GMT",
+        "Mon, 07 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:dalkia.co.uk Dalkia UK acquisition SPIE UK 2022 rebrand Imtech 5000 employees",
+      "status": "ok",
+      "urls": [
+        "https://dalkia.co.uk/news-insights/imtech-formalise-acquisition-of-spie-uk",
+        "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+        "https://dalkia.co.uk/information-legal/section-s172-statement",
+        "https://dalkia.co.uk/news-insights/dalkia-uk-completes-rebrand",
+        "https://cmslive.dalkia.co.uk/wp-content/uploads/2025/09/Dalkia-UK-2023-CSR-Report.pdf"
+      ],
+      "published_dates": [
+        null,
+        "Mon, 10 Jul 2023 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/imtech-formalise-acquisition-of-spie-uk",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1915
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1902
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/dalkia-uk-completes-rebrand",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1592
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 10281
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK careers jobs locations country UK Dalkia official vacancies 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.zeliq.com/company/united-kingdom/professional-services/engineering-services/dalkia-uk",
+        "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+        "https://dalkia.co.uk/working-for-us/early-careers",
+        "https://careers.dalkia.co.uk/jobs/faqs",
+        "https://www.dalkiasolutions.com/en/careers"
+      ],
+      "published_dates": [
+        "Sun, 01 Nov 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4650
+    }
+  ]
+}

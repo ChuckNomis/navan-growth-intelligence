@@ -1,0 +1,18 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E7: value 13-13 languages is not written in the excerpt; dropped",
+    "S2: extraction invalid_output: MaxTokensReachedException",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E18: value 2015-2015 year is not written in the excerpt; dropped",
+    "E37: value 0-2 licenses per location is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, company office footprint, funding, annual travel booking value, or company travel activity is stated.",
+    "S3: The careers page lists no distinct open roles or role locations, so no hiring or country-footprint items can be extracted.",
+    "S6: The page contains generic application links but no distinct open role titles or locations, so no role-specific hiring or country footprint can be extracted.",
+    "S13: The document lists newsroom headlines and dates but does not state employee headcount, open roles, office locations, business travel, travel spend, annual travel booking value, or funding amounts."
+  ]
+}

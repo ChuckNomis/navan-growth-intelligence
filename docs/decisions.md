@@ -249,3 +249,13 @@ Each ADR has a status, the context, the decision and the consequences.
   4. A run older than this ADR has no `rule_evidence`: a label rule (R06, R07) shows its labels' cited items, and the first rule shows the decision's supporting items.
   5. *After the Codex review* (gpt-6.1-sol, high; five findings, all accepted). An old run attaches no items to a rule whose link is not known (it said that the first rule used all the supporting items); the report says the link is not recorded. The R03 text is neutral (a conflict that cannot change the tier keeps it). A revision sets `rule_evidence` to empty (its initial rules no longer matched). M01 shows the travel or growth label that raises the priority. "Reads the form numbers" is shown only for R08, M01, M03 and M05; other rules without items say that no item is recorded.
 - **Consequences:** The sales person can follow each rule to its sources. The model's labels and notes are shown also when code decided against them (P-025: contradictions `minor`, R03 by code).
+
+## ADR-022: The careers page from both hosts (www and apex)
+
+- **Status:** Accepted (2026-12-12). The candidate approved it after the live batch `20261211T234602Z`.
+- **Context:** P-019 lost R06 in that batch. Tavily gives `cloudnc.com/careers` without the open roles and `www.cloudnc.com/careers` with 7 roles in 3 countries. The site map step retrieved only the first copy. The second copy was retrieved only when the research agent selected it (runs `200626Z` and `224146Z`, not `234602Z`).
+- **Decisions:**
+  1. The site map step extracts the careers page from `<domain>` and from `www.<domain>` (`MAX_SEED_PAGES` 5 to 6). Another subdomain has no second copy. `MAX_EXTRACTS` stays 14.
+  2. If two copies of a page have the same text and the same publication date, the extraction stage reads one of them and records a warning.
+  3. *After the Codex review* (gpt-6.1-sol, high; four findings, all accepted). A careers page that is the "about" pick (`/company/careers`) also gets its second copy. The publication date is part of the copy check, because the phone mask hides an ISO date. A copy is skipped only after a valid result of the first copy. `current_roles` counts only the copy with the most roles, because one role can have two wordings on the two copies.
+- **Consequences:** At most one more page extract in the site map step, so the agent has one less. No policy, rubric or prompt change. The agent still selects its own searches, so other differences between runs can remain.

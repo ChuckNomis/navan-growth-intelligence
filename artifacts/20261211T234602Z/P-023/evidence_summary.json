@@ -1,0 +1,922 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Dalkia UK is a technical and energy services provider.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Dalkia provides engineering, facilities management, energy services, and advanced systems integration.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "Dalkia has offices throughout the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "Dalkia is a subsidiary of the EDF Group.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "Dalkia describes itself as a technical and energy services company in the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "Dalkia delivers technical and energy services to private- and public-sector clients across the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "support",
+    "found": "Dalkia says it is backed by EDF.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "Dalkia states it has offices throughout the UK; no office count is provided in the document.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "other",
+    "found": "Dalkia states a commitment to help the UK achieve net zero by 2050.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "Dalkia Group is described as a subsidiary of the EDF Group and a provider of energy services in France.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "headcount",
+    "found": "EDF employs around 13,000 people in the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/about-us",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The company states that its national coverage extends across the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/locations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The company lists its head office in London, UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/locations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "identity",
+    "found": "The company describes itself as a subsidiary of the EDF Group.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/locations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "The company says it supports customers in energy and digital transformations through local renewable energy development and energy savings.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/locations",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "identity",
+    "found": "The company is identified as Dalkia and described as a subsidiary of the EDF Group.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "Dalkia states that it has offices throughout the UK.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "business_model",
+    "found": "Dalkia describes its business lines as developing local renewable energies and energy savings.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as Dalkia UK, a technical and energy services provider.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "headcount",
+    "found": "The profile states that Dalkia UK has a team of more than 5,000 people.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "headcount",
+    "found": "The profile lists 1,316 employees now.",
+    "value": "1316 employees",
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 1316 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "The profile lists the headquarters as London, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "The company provides energy, engineering, facilities management, and specialist services.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "A Dalkia Scotland Helpdesk Manager is described as having received three promotions in just over two years.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/dalkia-uk",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "headcount",
+    "found": "Dalkia UK reports more than 5,000 employees.",
+    "value": "5000 employees",
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 5000 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "Senior Energy Engineer role in London is listed as open; closing date is 26 November 2026.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "footprint",
+    "found": "The listed role is located in London.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "travel",
+    "found": "The Senior Energy Engineer role requires travel to client sites across the UK as required.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "business_model",
+    "found": "Dalkia Energy Services delivers energy efficiency and decarbonisation projects for clients.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/senior-energy-engineer-0660-angel-court-/677/description",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Open role: Building Services Engineer \u2013 Mechanical Bias, based at Imperial College London, White City.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "footprint",
+    "found": "The role is located in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "travel",
+    "found": "The role includes occasional job travel to Imperial College London's South Kensington and Hammersmith sites when required.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "Dalkia UK provides facilities management services across approximately 30 buildings within Imperial College London's estate.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The role's working hours are Monday\u2013Friday, 08:00\u201317:00.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "The role offers 23 days of holiday, increasing with length of service, plus Bank Holidays and a birthday off, with an option to purchase additional 5 days.",
+    "value": "23 days",
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/site-service-engineer-0325-imperial-college-/342/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "headcount",
+    "found": "Dalkia UK reports more than 5,000 employees.",
+    "value": "5000 employees",
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 5000 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "An HVAC Engineer role is listed; the page also describes recruitment for a Senior HVAC Craftsperson at British Steel, Scunthorpe.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The role is located in the United Kingdom (Scunthorpe).",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "travel",
+    "found": "The role involves travel across the site using a company vehicle.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "travel",
+    "found": "The role participates in an on-call rota approximately once every 3\u20134 weeks and may respond to out-of-hours call-outs.",
+    "value": "3-4 weeks",
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "spend",
+    "found": "Dalkia UK reports turnover exceeding \u00a3600 million.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "identity",
+    "found": "Imtech is jointly owned by Dalkia and EDF.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-formalise-acquisition-of-spie-uk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "identity",
+    "found": "SPIE UK is wholly owned by Imtech following completion of the acquisition.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-formalise-acquisition-of-spie-uk",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "Dalkia describes its business lines as development of local renewable energies and energy savings, supporting customers in energy and digital transformations.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-formalise-acquisition-of-spie-uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "identity",
+    "found": "The UK business rebranded Imtech to Dalkia, aligning Imtech Engineering Services, Inviron, Breathe and SPIE UK under the Dalkia brand.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "footprint",
+    "found": "Dalkia brand presence is stated to extend to six countries.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "headcount",
+    "found": "Dalkia is stated to have around 20,000 employees.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "identity",
+    "found": "Imtech Inviron Limited changed its name to Dalkia Facilities Limited.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/dalkia-uk-completes-rebrand",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "headcount",
+    "found": "The company describes its team as 4,000-strong.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/news-insights/dalkia-uk-completes-rebrand",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "growth",
+    "found": "Dalkia UK\u2019s strategy to 2026 aims to increase UK activities above \u00a3750 million.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "headcount",
+    "found": "Dalkia UK employed over 5,200 people in the UK at the end of 2025.",
+    "value": "5200 employees",
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 5200 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "headcount",
+    "found": "Apprentices represented 7% of Dalkia UK\u2019s existing workforce.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "Dalkia UK completed over 60,000 learning modules during 2025.",
+    "value": "60000 learning modules",
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "Dalkia UK recorded 42,000 hours of skills development during 2025.",
+    "value": "42000 hours",
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "Dalkia UK reported a 5.64% decrease in CO2 emissions in 2025 from restated 2024 figures.",
+    "value": "5.64 percent",
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "business_model",
+    "found": "Dalkia UK operates in mechanical and electrical engineering, technical maintenance, and systems integration.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "support",
+    "found": "Dalkia has a supplier credit facility with Santander, underwritten by its parent company EDF Energy Services Ltd.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "identity",
+    "found": "Dalkia UK is part of the EDF Group.",
+    "value": null,
+    "source_url": "https://dalkia.co.uk/information-legal/section-s172-statement",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "headcount",
+    "found": "Dalkia reports over 5,000 employees.",
+    "value": "5000 employees",
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 5000 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "growth",
+    "found": "Dalkia reports turnover exceeding \u00a3600 million.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "business_model",
+    "found": "The Service Administrator role supports service contracts and staff administration, scheduling reactive, planned and installation work between clients and engineering staff.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "business_model",
+    "found": "The role includes assigning jobs to field engineers and contractors.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "business_model",
+    "found": "The role includes booking maintenance appointments directly with end users.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "The role includes raising purchase orders and sending them to contractors.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "identity",
+    "found": "The role is in the Fire & Security (Service) business area.",
+    "value": null,
+    "source_url": "https://careers.dalkia.co.uk/jobs/vacancy/service-administrator--0341-all-locations/358/description",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

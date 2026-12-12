@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E5: value 1-1 countries is not written in the excerpt; dropped",
+    "E17: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E20: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E27: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E33: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E39: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E43: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E44: value 100000000-100000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: The document does not state employee headcount, open roles, office locations, funding, business travel, spend, or annual travel booking value.",
+    "S2: The document does not state any distinct open roles, employee headcount, office locations, business travel, funding, or other quantified company facts.",
+    "S3: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S4: The supplied document is not on callosum.com, and the official-site text does not establish that this LinkedIn page is the same entity; scope is therefore unknown.",
+    "S4: No specific open role titles or role locations are provided in the document.",
+    "S9: The supplied document is hosted on an external jobs platform, and the listing alone does not establish whether it describes the Callosum at callosum.com or a different business with a similar name; scope is unknown.",
+    "S9: No distinct internship role titles beyond the general expression-of-interest listing are stated."
+  ]
+}

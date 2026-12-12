@@ -1,0 +1,112 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-agbarr.co.uk-20261212T001437Z",
+  "evidence_bundle_sha256": "75e0621aa6a0efef5d8ef71ba756760a27f6d92f3500f55aa7127f0c8baa8949",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV of $250,000 has no direct scoped current booking/spend evidence validating or changing its band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Bundle explicitly lacks travel evidence; offices/sites and business activity do not establish frequency of employee travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E78 projects low-double-digit revenue growth but is stale for a 6–12 month current trajectory; no current growth hiring or other sufficiently fresh expansion evidence."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E26",
+        "E27",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence documents multiple UK sites and worldwide export markets, but does not establish legal-entity structure or operational support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E75",
+        "E76",
+        "E78",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and substantial scoped company information exists, but there is no travel-spend evidence and key footprint/growth evidence is stale or insufficient to support changing the baseline tier/follow-up."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E24",
+        "E26",
+        "E27",
+        "E76",
+        "E78"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Large workforce and distributed UK operations, plus a stated growth outlook, may imply different support needs, but none establishes booking volume or travel intensity; evidence is not sufficient to conclude baseline mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E4",
+        "E77",
+        "E94"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct disagreement with the entered GBV or other lead inputs is shown. FY25/26 figures (E77/E94) supersede older FY2024/25 figures (E4) by period; they are not contradictory."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 23966,
+    "output_tokens": 418,
+    "latency_ms": 3397,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

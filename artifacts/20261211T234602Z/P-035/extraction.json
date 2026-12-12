@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 1-1 country is not written in the excerpt; dropped",
+    "E5: value 5-5 generation is not written in the excerpt; dropped",
+    "E18: value 5-5 years is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E31: value 300-300 m\u00b2 is not written in the excerpt; dropped",
+    "E32: value 1600-1600 m\u00b2 is not written in the excerpt; dropped",
+    "E42: value 1600-1600 m\u00b2 is not written in the excerpt; dropped",
+    "E43: value 900-900 m\u00b2 is not written in the excerpt; dropped",
+    "E44: value 180-180 m\u00b2 is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S12: The job-board document concerns ARCO/ARCO-Murray Engineering, a construction/design-build business, whereas the official-site text identifies Ackerman Engineering Ltd as a Dorset precision sheet-metal and light-fabrication company. Per scope rules, observations are marked unknown."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open-role titles or locations, travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S3: No distinct open roles or role locations are specified on the careers page.",
+    "S4: No monetary amount for the equipment investment programme is stated.",
+    "S4: No number of employees or open job roles is stated.",
+    "S7: No employee headcount, hiring roles, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S8: Incorporation date and accounts/confirmation-statement dates are obscured as [phone] in the supplied document.",
+    "S8: No employee headcount, hiring, staff travel, travel spend, or annual travel booking value is stated.",
+    "S11: No specific open roles or role locations are provided in the supplied document.",
+    "S12: The supplied job-board document describes ARCO/ARCO-Murray Engineering, while the official-site text describes Ackerman Engineering Ltd; the document does not establish a relationship between them. The role's current open status is not explicitly stated."
+  ]
+}

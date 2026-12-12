@@ -1,0 +1,453 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "J.E.M Precision Engineering Ltd is a precision engineering company.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "identity",
+    "found": "The company was established in 1999.",
+    "value": "1999 year",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The company is based in Taunton, Somerset, UK.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The company operates from a 3,200-square-foot building.",
+    "value": "3200 sq ft",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "footprint",
+    "found": "A 1,000-square-foot extension was being built in 2013.",
+    "value": "1000 sq ft",
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "The company produces one-off and small-batch high-quality precision-machined components.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "business_model",
+    "found": "The company offers subcontract machining and can supply a package including processes provided by subcontractors.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "headcount",
+    "found": "The company describes its workforce as highly skilled and experienced engineers; no employee count is stated.",
+    "value": null,
+    "source_url": "https://jemprecisionengineeringltd.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies JEM PRECISION ENGINEERING LIMITED as a consumer services company based in Taunton, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/jem-precision-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "The document reports 2 employees for the LinkedIn-listed company.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/jem-precision-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as JEM PRECISION ENGINEERING LIMITED, company number 03782703.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company status as Active and type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in Taunton, Somerset, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The listed nature of business is machining (SIC 25620).",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/03782703",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "The company is identified as Jem Precision Engineering Ltd, a CNC machining, turning, and precision grinding subcontractor.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "headcount",
+    "found": "The company has 6 staff.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "The company is located in Taunton, Somerset, UK.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The company operates from a 3,200 sq ft building.",
+    "value": "3200 sq ft",
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "growth",
+    "found": "The company\u2019s net assets increased 103% on the previous year.",
+    "value": "103 percent",
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "growth",
+    "found": "The company\u2019s fixed assets increased by \u00a350k in a year.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "growth",
+    "found": "The company\u2019s cash increased 79%.",
+    "value": "79 percent",
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "business_model",
+    "found": "The company specializes in producing one-off and small-batch high-quality precision-machined components.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active at Companies House.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "official_filing",
+    "found": "The company number is 03782703.",
+    "value": "3782703 company number",
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "official_filing",
+    "found": "The company was incorporated in June 1999.",
+    "value": null,
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "official_filing",
+    "found": "The company has two directors.",
+    "value": "2 directors",
+    "source_url": "https://subservs.com/suppliers/jem-precision-engineering-ltd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "The supplied-domain contact page identifies the business as J.E.M. Precision Engineering Ltd.",
+    "value": null,
+    "source_url": "https://www.jemprecisionengineeringltd.co.uk/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "MEC Precision Engineering is recruiting for a Skilled Manual & CNC Machinists role; the document does not state a location for this role.",
+    "value": null,
+    "source_url": "https://www.mecprecisionengineering.co.uk/jobs",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "MEC Precision Engineering is recruiting for a Skilled Manual Machinist role; the document does not state a location for this role.",
+    "value": null,
+    "source_url": "https://www.mecprecisionengineering.co.uk/jobs",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "MEC Precision Engineering is recruiting for a Skilled CNC Machinist/Programmer role; the document does not state a location for this role.",
+    "value": null,
+    "source_url": "https://www.mecprecisionengineering.co.uk/jobs",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "ASM has an open Engineer, Software Engineering role in Singapore.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/asm/jobs/5000751101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies Singapore as a location for an open role.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/asm/jobs/5000751101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

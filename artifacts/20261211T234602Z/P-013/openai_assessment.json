@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261212T000017Z",
+  "evidence_bundle_sha256": "bc09218115c45fd7a96a9c470b57bfb639504ab6f8f4b30b8880fb0340cf247b",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E66",
+        "E67"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Product order-volume thresholds are not annual booking or travel spend values; entered GBV has no direct corroboration or contradiction."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; manufacturing locations and business model do not establish employee travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E46"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is one open role, while current_hiring counts zero distinct current roles; no qualifying growth hiring or current expansion signal establishes a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E60",
+        "E64",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity reports facilities across UK, EU and US and integrated custom operations; number of legal entities and precise operating complexity are not stated."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E60",
+        "E66",
+        "E67",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and operational footprint/product model are supported, but current travel and direct booking-spend evidence are absent; current hiring data also does not establish growth."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E60",
+        "E66",
+        "E67",
+        "E74"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The multi-region manufacturing footprint and substantial product-order thresholds could imply complexity or travel needs unlike the baseline, but neither establishes travel spend or a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E66",
+        "E67"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable evidence contradicts the entered GBV; order quantities are product volumes, not booking values."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14731,
+    "output_tokens": 383,
+    "latency_ms": 2873,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

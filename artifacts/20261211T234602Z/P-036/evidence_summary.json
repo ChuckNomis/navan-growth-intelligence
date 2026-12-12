@@ -1,0 +1,945 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Metsol Engineering is a subcontract machining company serving the oil and gas industry.",
+    "value": null,
+    "source_url": "https://metsolengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "headcount",
+    "found": "The company employs 8 employees.",
+    "value": null,
+    "source_url": "https://metsolengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "headcount",
+    "found": "The company has 2 apprentices and trainees ongoing.",
+    "value": null,
+    "source_url": "https://metsolengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "The company was established in 1990 as a small private limited company.",
+    "value": "1990 year",
+    "source_url": "https://metsolengineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "Metsol Engineering has operated since 1990 and provides machined parts.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "headcount",
+    "found": "Metsol Engineering reports 12 experienced employees.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "headcount",
+    "found": "Metsol Engineering currently has two apprentices.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "growth",
+    "found": "The company says it has grown steadily since 1990 and continues to add machines.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "business_model",
+    "found": "Metsol Engineering manufactures machined parts for small local businesses and large global companies.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "Parts manufactured at Metsol are used in wind farms and on oil pipelines as far away as Australia.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "The website identifies the company as Metsol Engineering.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as Metsol Engineering CNC.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The LinkedIn page lists headquarters in West Bromwich, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The LinkedIn page lists 3 followers.",
+    "value": "3 followers",
+    "source_url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "headcount",
+    "found": "The LinkedIn page reports 0 employees now.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "The page associates the company with engineering/manufacturing, oil and gas, CNC machining, precision engineering, and sub-contract machining.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "Metsol Engineering is a sub-contract machining company serving the Oil and Gas industry.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "headcount",
+    "found": "The company employs 8 employees.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "headcount",
+    "found": "The company has 2 apprentices and trainees ongoing.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "footprint",
+    "found": "The company operates from a production facility in West Bromwich, England.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "business_model",
+    "found": "The company provides sub-contract machining services to the Oil and Gas industry.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The company was established in 1990 as a small private limited company.",
+    "value": "1990 year",
+    "source_url": "https://www.metsolengineering.co.uk/services/oil",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "identity",
+    "found": "The contact page identifies the company as Metsol Engineering.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "footprint",
+    "found": "Metsol Engineering lists a location in West Bromwich, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as METSOL ENGINEERING CNC LIMITED, company number 13160564.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "official_filing",
+    "found": "METSOL ENGINEERING CNC LIMITED is listed as dissolved, with dissolution dated 6 June 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "official_filing",
+    "found": "The company was incorporated on 27 January 2021 as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "The listed nature of business is manufacture of tubes, pipes, hollow profiles and related fittings, of steel (SIC 24200).",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as METSOL ENGINEERING LTD, company number 09428578.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09428578",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "official_filing",
+    "found": "The document lists the last accounts as made up to 28 February 2018.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09428578",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "identity",
+    "found": "Metsol Engineering is described as a subcontract machining company serving the oil and gas industry.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "headcount",
+    "found": "The company states it employs 8 employees.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "headcount",
+    "found": "The company states it has 2 apprentices and trainees ongoing, in addition to the employees.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "identity",
+    "found": "The company states it was established in 1990 as a small private limited company.",
+    "value": "1990 year",
+    "source_url": "https://www.metsolengineering.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "footprint",
+    "found": "The company describes its industry reach as Europe.",
+    "value": null,
+    "source_url": "https://www.metsolengineering.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "Miter has an open Engineering Manager role in New York City and San Francisco.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "The job posting lists New York City as a work location for Miter.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The job posting lists San Francisco as a work location for Miter.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "spend",
+    "found": "The Engineering Manager role has an estimated base salary range.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "growth",
+    "found": "Miter reports having thousands of customers.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "growth",
+    "found": "Miter reports tens of millions in ARR.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "funding",
+    "found": "Miter reports raising more than $78 million.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "Miter says it uses AI and embedded payments to rebuild HR, finance, and operations systems for contractors.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "travel",
+    "found": "Miter says employees travel a few times a year for onboarding and company-wide and team-specific off-sites.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/miter/75eb2162-5016-459d-831b-ce5024943a7e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "hiring",
+    "found": "Open role: Sr. Mechanical Engineer Design in New York City.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/smith-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "hiring",
+    "found": "Open role: Sr. Commissioning Engineer Energy in New York City.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/smith-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "hiring",
+    "found": "Open role: Sr. Energy Engineer Energy in New York City.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/smith-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "hiring",
+    "found": "Open role: Director of Business Development / Sales in New York City.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/smith-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "hiring",
+    "found": "Open role: Technical Trainer (Part-Time) in New York City.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/smith-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "hiring",
+    "found": "Solcoa has an open Mechanical Engineer role in Alameda, California.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/solcoa/f01f2dea-c4de-4acc-a8a8-8180f2edfca3",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "hiring",
+    "found": "Solcoa has an open Senior Mechanical Engineer role in Alameda, California.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/solcoa/f01f2dea-c4de-4acc-a8a8-8180f2edfca3",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "hiring",
+    "found": "Solcoa has an open Staff Mechanical Engineer role in Alameda, California.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/solcoa/f01f2dea-c4de-4acc-a8a8-8180f2edfca3",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "The job listing is located in California, United States.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/solcoa/f01f2dea-c4de-4acc-a8a8-8180f2edfca3",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "business_model",
+    "found": "Solcoa says it is developing a process to convert rare earth oxides into high-purity metals and is scaling toward annual production.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/solcoa/f01f2dea-c4de-4acc-a8a8-8180f2edfca3",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "hiring",
+    "found": "Ashby has an open Engineering Manager - Americas role with remote US and listed US city locations.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "footprint",
+    "found": "The job posting lists the United States as a location for the role.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "The job posting lists Canada as a location for the role.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "spend",
+    "found": "The role's posted compensation range for the US average is $200K\u2013$300K.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "spend",
+    "found": "The role's posted compensation range for San Francisco or New York City is $225K\u2013$325K.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "spend",
+    "found": "The role's posted compensation range for Canada is CA$250K\u2013CA$370K.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "hiring",
+    "found": "The posting says Ashby plans to hire three to five additional engineers.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "growth",
+    "found": "The posting states Ashby has tens of millions in ARR and is growing more than 100% year over year.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "travel",
+    "found": "The posting says the engineering team meets in person at least twice a year, once as a department and once as a company.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "spend",
+    "found": "The posting offers a $100 per month education budget.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "spend",
+    "found": "The posting offers a $250 per month tool budget.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "headcount",
+    "found": "The posting says 25% of Ashby's engineers are from underrepresented groups.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "headcount",
+    "found": "The posting says 50% of Ashby's engineering leaders are from underrepresented groups.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/ashby/695b1ce6-c375-4fad-94ef-61b50a3fbd28",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  }
+]

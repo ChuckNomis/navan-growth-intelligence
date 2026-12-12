@@ -1,0 +1,760 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "footprint",
+    "found": "The site offers a Southall environment/location.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "The site offers a Mitcham environment/location.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The document lists Southall as a location option.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The document lists Mitcham as a location option.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies Drinks Wholesale Group as a food and beverage services company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "headcount",
+    "found": "The profile lists a company size of 51\u2013200 employees.",
+    "value": "51-200 employees",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The profile lists locations in Mitcham, Southall, and Croydon, England.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company profile states it stocks over 8,000 products.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "other",
+    "found": "The profile states the company has over 30 years of experience in food and drink.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "The profile lists the company as founded in 1984.",
+    "value": "1984 year",
+    "source_url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "Elbrook Cash & Carry was rebranded as Drinks Wholesale Group.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "footprint",
+    "found": "The wholesaler is based in Mitcham, Southall and Croydon.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The wholesaler stocks over 8,000 products.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "funding",
+    "found": "The London-based wholesale business was sold to the Chawla and Gulati family in 2022.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "The firm\u2019s focus is expected to remain on the cash and carry model.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "business_model",
+    "found": "The wholesaler supplies trade customers including convenience stores, pubs, bars and restaurants.",
+    "value": null,
+    "source_url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "The registered company is DRINKS WHOLESALE GROUP LTD, company number 01839722.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in Mitcham, Surrey, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated business activities include wholesale of alcoholic beverages and retail sale in non-specialised stores where food, beverages or tobacco predominate.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "identity",
+    "found": "The company is DRINKS WHOLESALE GROUP LTD, an active private limited company incorporated in 1984.",
+    "value": "1984 year",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated business is wholesale of wine, beer, spirits and other alcoholic beverages.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "headcount",
+    "found": "The company reported an average of 75 employees in its latest accounts to 30 June 2025.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "Turnover rose by 57%, from \u00a345.7m to \u00a371.6m a year, in accounts to 30 June 2025.",
+    "value": "57 percent",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "growth",
+    "found": "Turnover increased from \u00a345.8 million in June 2024 to \u00a371.6 million in June 2025.",
+    "value": "45.8-71.6 GBP million",
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "The company\u2019s registered office is in Mitcham, Surrey.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "The company holds an A-rated Home Office licence to sponsor Skilled Worker visas.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "official_filing",
+    "found": "The latest accounts are made up to 30 June 2025.",
+    "value": null,
+    "source_url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The site offers a Southall location environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/category",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "footprint",
+    "found": "The site offers a Mitcham location environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/category",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Open role: Account Development Manager - North NJ, hybrid, full time, Elizabeth, New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Open role: Beverage Room Coordinator, on-site, full time, Elizabeth, New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Associate Portfolio Manager, hybrid, full time, Elizabeth, New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "Open role: OSR Coordinator, on-site, full time, Elizabeth, New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: Warehouse Assistant Manager - Night Shift, on-site, full time, Elizabeth, New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "A listed open role is located in New Jersey.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/alliedbeverage",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "Faire has an open Staff Engineer - Experimentation Platform role in San Francisco.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The job posting identifies San Francisco as a location for the open role.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "spend",
+    "found": "The posted annual salary range for the role is $231,000 to $318,000 per year.",
+    "value": "231000-318000 USD",
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "travel",
+    "found": "Hybrid Faire employees currently go into the office three days per week.",
+    "value": "3 days per week",
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "travel",
+    "found": "Hybrid in-office roles allow remote work up to four weeks per year.",
+    "value": "4 weeks",
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "Faire states it has headquarters in San Francisco and Kitchener-Waterloo.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "Faire states it has offices in Toronto, London, and New York.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "funding",
+    "found": "Faire states it is backed by named investors.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "business_model",
+    "found": "Faire describes itself as a technology wholesale platform connecting independent retailers with products.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "The job posting is for Faire, not Drinks Wholesale Group.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "identity",
+    "found": "The document describes Convelo as a managing general agent and wholesale broker, not Drinks Wholesale Group; because the source is off-domain and describes a different business, its scope is unknown.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/convelocareers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "The site offers a Southall environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/fanta-grape-bottles-12x500ml-7752",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "footprint",
+    "found": "The site offers a Mitcham environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/fanta-grape-bottles-12x500ml-7752",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "footprint",
+    "found": "The document lists Southall as a location option for the company environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/san-miguel-multipack-nrb-6x4x330ml-2132",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "footprint",
+    "found": "The document lists Mitcham as a location option for the company environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/san-miguel-multipack-nrb-6x4x330ml-2132",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "footprint",
+    "found": "The site offers a Southall location/environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/privacy-policy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "The site offers a Mitcham location/environment.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/privacy-policy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "footprint",
+    "found": "The page offers Southall and Mitcham as location environments.",
+    "value": null,
+    "source_url": "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

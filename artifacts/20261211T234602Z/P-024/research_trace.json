@@ -1,0 +1,355 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Drinks Wholesale Group\n\n- **Identity:** The supplied domain, drinkswholesalegroup.com, is the company\u2019s official site. Companies House identifies **DRINKS WHOLESALE GROUP LTD** as an active UK private limited company, company no. **01839722**, registered in Mitcham. The company was formerly Elbrook Cash & Carry; trade press reported its rebrand to Drinks Wholesale Group.\n- **Business and locations:** The official site presents Southall and Mitcham as location options. LinkedIn\u2019s extracted company page describes a London wholesaler based in Mitcham, Southall and Croydon, supplying trade customers and stocking over 8,000 products. Trade press likewise describes customers including convenience stores, pubs, bars and restaurants. The Companies House record lists wholesale of alcoholic beverages and retail of food, beverages or tobacco as business activities.\n- **Headcount:** LinkedIn lists a **51\u2013200 employee range**. A third-party company profile reports 75 average employees, but that figure was not confirmed from an extracted filing; it should not be treated as an exact current headcount.\n- **Travel and hiring:** The evidence supports a multi-site wholesale operation, but I found no extracted company job postings establishing field work, client-site visits or employee travel requirements.\n- **Growth and complexity:** The rebrand article mentions expansion plans, but the extracted evidence does not establish specific new offices, hiring growth or funding. Evidence points to UK locations only; the number of legal entities and any international operating footprint remain unverified.\n- **Gaps and identity confidence:** The official site\u2019s extracted pages mainly showed a location-selection screen, limiting detail. The LinkedIn page uses the legacy Elbrook Cash & Carry URL but identifies itself as Drinks Wholesale Group; the rebrand report and matching Companies House name support the connection. No material identity contradiction found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://drinkswholesalegroup.com",
+      "status": "ok",
+      "urls": 3
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/luckybeverageco",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/convelocareers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/alliedbeverage",
+        "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+        "https://job-boards.greenhouse.io/convelocareers"
+      ],
+      "published_dates": [
+        null,
+        "Sun, 09 Aug 2026 17:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com Drinks Wholesale Group about locations careers jobs expansion",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com",
+        "https://drinkswholesalegroup.com/contact-us",
+        "https://drinkswholesalegroup.com/privacy-policy",
+        "https://drinkswholesalegroup.com/category"
+      ],
+      "published_dates": [
+        "Tue, 07 Apr 2026 21:02:50 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/contact-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://kr.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://uk.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX",
+        "https://www.linkedin.com/company/wholesale-drinks-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7005
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com/jobs OR site:drinkswholesalegroup.com/careers \"Drinks Wholesale Group\" jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.oregonmetro.gov/about-metro/jobs",
+        "https://jobs.utsouthwestern.edu",
+        "https://www.governmentjobs.com/careers/harriscountytx",
+        "https://www.nc.gov/working/finding-job",
+        "https://www.ohsu.edu/human-resources"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 14 Apr 2017 00:00:00 GMT",
+        "Fri, 13 Nov 2026 11:00:00 GMT",
+        "Mon, 01 Jun 2015 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" Southall Mitcham Croydon news expansion hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX",
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://www.linkedin.com/company/elbrook-cash-%26-carry-limited",
+        "https://sponsorlicensechecker.uk/sponsors/drinks-wholesale-group-ltd"
+      ],
+      "published_dates": [
+        "Fri, 25 Apr 2025 14:07:42 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1989
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group Ltd Companies House company number accounts employees",
+      "status": "ok",
+      "urls": [
+        "https://pomanda.com/company/01839722/drinks-wholesale-group-ltd",
+        "https://www.formationdata.co.uk/company/drinks-wholesale-group-ltd-01839722",
+        "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+        "https://find-and-update.company-information.service.gov.uk/company/01839722",
+        "https://sponsorlicensechecker.uk/sponsors/drinks-wholesale-group-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01839722",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 901
+    },
+    {
+      "tool": "search",
+      "query": "site:drinkswholesalegroup.com \"Southall\" \"Mitcham\" \"Croydon\" wholesale delivery",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com",
+        "https://drinkswholesalegroup.com/contact-us",
+        "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+        "https://drinkswholesalegroup.com/san-miguel-multipack-nrb-6x4x330ml-2132",
+        "https://drinkswholesalegroup.com/fanta-grape-bottles-12x500ml-7752"
+      ],
+      "published_dates": [
+        "Tue, 07 Apr 2026 21:02:50 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/warehouse-operative-at-lwc-drinks-4360797472",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" hiring jobs driver warehouse UK",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lwc-drinks.co.uk/LWCDrinks/ApplyNow/s70kfg9pB7k",
+        "https://www.adzuna.co.uk/jobs/search?cat=10&cmp=88967&loc=86383&sf=20000",
+        "https://jobs.lwc-drinks.co.uk/LWCDrinks/JobDescription/tH7Ux1BinWM",
+        "https://www.adzuna.co.uk/jobs/company/lwc-drinks"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Drinks Wholesale Group\" \"job\" Mitcham Southall Croydon vacancy",
+      "status": "ok",
+      "urls": [
+        "https://sponsorlicensechecker.uk/sponsors/drinks-wholesale-group-ltd",
+        "https://www.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://uk.linkedin.com/company/elbrook-cash-&-carry-limited",
+        "https://tavily.com/knowledge/company/KlEiw17NzeMX",
+        "https://www.asiantrader.biz/elbrook-cash-carry-rebrands-drinks-wholesale-group-expansion"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Fri, 25 Apr 2025 14:07:42 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Drinks Wholesale Group Ltd annual report 2025 average employees 75 Companies House accounts",
+      "status": "ok",
+      "urls": [
+        "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+        "https://uk.globaldatabase.com/company/elbrook-cash-carry-limited",
+        "https://find-and-update.company-information.service.gov.uk/company/01839722",
+        "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2025-to-2026/companies-house-annual-report-and-accounts-2025-to-2026",
+        "https://tinytax.co.uk/company/drinks-wholesale-group-01839722"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Thu, 16 Jul 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://scoriff.co.uk/company/01839722-DRINKS-WHOLESALE-GROUP-LTD",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9978
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/category",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://drinkswholesalegroup.com/privacy-policy",
+        "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+        "https://drinkswholesalegroup.com/san-miguel-multipack-nrb-6x4x330ml-2132",
+        "https://drinkswholesalegroup.com/fanta-grape-bottles-12x500ml-7752",
+        "https://jobs.lever.co/alliedbeverage",
+        "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+        "https://job-boards.greenhouse.io/convelocareers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/alliedbeverage",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 612
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/faire/jobs/8691384002",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6819
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/convelocareers",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 635
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/fanta-grape-bottles-12x500ml-7752",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/san-miguel-multipack-nrb-6x4x330ml-2132",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/privacy-policy",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "extract",
+      "url": "https://drinkswholesalegroup.com/mogu-mogu-strawberry-int-24x320ml-5508",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 309
+    }
+  ]
+}

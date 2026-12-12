@@ -1,0 +1,48 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E9: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E12: value 30-31 countries is not written in the excerpt; dropped",
+    "E15: value 140-140 USD is not written in the excerpt; dropped",
+    "E16: value 60-60 USD is not written in the excerpt; dropped",
+    "E20: value 1-1 trillion genes is not written in the excerpt; dropped",
+    "E25: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E26: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E27: value 2-2 offices is not written in the excerpt; dropped",
+    "E29: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E32: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E33: value 2-2 offices is not written in the excerpt; dropped",
+    "E34: value 140-140 USD is not written in the excerpt; dropped",
+    "E41: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E45: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E47: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E54: value 121-121 locations is not written in the excerpt; dropped",
+    "E55: value 26-26 countries is not written in the excerpt; dropped",
+    "E57: value 3-3 pharmaceutical companies is not written in the excerpt; dropped",
+    "S11: extraction invalid_output: MaxTokensReachedException",
+    "E59: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E60: value 100000000-100000000 species is not written in the excerpt; dropped",
+    "E67: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E69: value 100-100 fold is not written in the excerpt; dropped",
+    "E70: value 6-6 years is not written in the excerpt; dropped",
+    "S1: the home page does not name Basecamp Research"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied official_site text says BaseData has over 100 billion novel genes, while this job document says over 10B genes. These figures may refer to different descriptions or versions; the document does not reconcile them.",
+    "S6: The job document states a September 2026 Series C, a future date relative to the current date (2026-12-11) is not implied; no conflict identified.",
+    "S7: The job-board document is not on the supplied company domain; its claims are treated as about Basecamp Research because the document identifies the company and its description aligns with the supplied official-site text. The stated September 2026 funding date is later than the current date (2026-12-11) but is not independently verified.",
+    "S8: The job document says the company has offices and labs in London and Boston, while the supplied official-site text does not state office locations; this is not a direct contradiction."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office footprint, funding amount, travel by company staff, spend, or annual travel booking value is stated.",
+    "S2: No specific open roles or role locations are provided.",
+    "S2: The document does not state employee headcount, travel activity, travel spend, or annual travel booking value.",
+    "S4: The retrieved page contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no job listings, role locations, or other extractable company facts.",
+    "S10: The document is not on the supplied company domain; the observations are scoped unknown because the supplied official-site text does not establish that this external document describes the same business.",
+    "S10: The document does not state a company headcount, business-travel activity, travel spend, or annual travel booking value.",
+    "S12: The document includes unlabeled metric fragments for public-data concentration, database annual growth, Trillion Gene Atlas growth on the current BaseData corpus, ABS agreements, royalties paid, and scientists trained; their numeric values are not stated in the supplied text.",
+    "S12: No staff headcount, hiring, offices, business travel, travel spend, or annual travel booking value is stated.",
+    "S14: Incorporation date and accounts/confirmation statement dates are obscured as [phone] in the supplied document."
+  ]
+}

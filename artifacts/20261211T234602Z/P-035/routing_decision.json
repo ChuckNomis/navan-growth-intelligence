@@ -1,0 +1,46 @@
+{
+  "decision_id": "decision-lead-P-035-v1",
+  "version": 1,
+  "event_id": "lead-P-035",
+  "company_id": "ackermanengineering.co.uk",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "self_service",
+  "misalignment_risk": "unlikely",
+  "supporting_evidence_ids": [
+    "E20"
+  ],
+  "uncertainties": [
+    "Cited evidence is older than its freshness window."
+  ],
+  "reason_codes": [
+    "STALE_EVIDENCE"
+  ],
+  "rule_ids": [
+    "R10_BASELINE_SUPPORTED",
+    "M02_STALE_EVIDENCE"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.6",
+  "decided_at": "2026-12-12T00:19:47Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "M02_STALE_EVIDENCE": [
+      "E3",
+      "E4"
+    ]
+  }
+}

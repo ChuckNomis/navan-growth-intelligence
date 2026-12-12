@@ -1,0 +1,31 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E12: value 2023-2023 year is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E24: value 17-20 GBP is not written in the excerpt; dropped",
+    "S10: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E46: value 1-1 offices is not written in the excerpt; dropped",
+    "E49: value 2-2 staff attendees is not written in the excerpt; dropped",
+    "E63: value 30-30 minutes is not written in the excerpt; dropped",
+    "E64: value 900-900 kg is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S10: The LinkedIn document lists ISO9001:2015 and AS9100D in its overview, but its specialties list older accreditations ISO 9001:2008 and AS9100C."
+  ],
+  "missing_information": [
+    "S5: No employee headcount, travel volume, travel budget or booking value is stated.",
+    "S5: The page refers to current vacancies and apprenticeship opportunities but does not list specific open roles.",
+    "S6: No employee headcount, hiring roles, office or country footprint, funding, travel, travel spend, or annual travel booking value is stated.",
+    "S7: The document does not state the investment amount, production-hour figures, operating-hour figures, component volumes, or anticipated output increases.",
+    "S9: The document does not state employee headcount, hiring, business travel, travel spend, annual travel booking value, funding, or number of offices.",
+    "S10: The hiring post does not give a distinct formal role title with a location, so it cannot be extracted as a role-specific hiring item.",
+    "S10: The document does not state a business-travel budget, T&E spend, or annual travel booking value.",
+    "S12: No employee headcount is stated.",
+    "S12: No hiring or open roles are stated.",
+    "S12: No business travel by company staff, travel spend, or annual travel booking value is stated.",
+    "S12: No funding information is stated.",
+    "S12: No number of offices or countries of operation is stated."
+  ]
+}

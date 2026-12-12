@@ -1,0 +1,48 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: the count is not next to a headcount word in the excerpt; value dropped",
+    "E3: the excerpt does not name the headcount fact; value dropped",
+    "E6: the count is not next to a headcount word in the excerpt; value dropped",
+    "E7: value 2-2 employees is not written in the excerpt; dropped",
+    "E15: the count is not next to a headcount word in the excerpt; value dropped",
+    "E18: the count is not next to a headcount word in the excerpt; value dropped",
+    "E19: the excerpt does not name the headcount fact; value dropped",
+    "E32: the count is not next to a headcount word in the excerpt; value dropped",
+    "E33: the excerpt does not name the headcount fact; value dropped",
+    "E39: value 240000-260000 USD is not written in the excerpt; dropped",
+    "E42: value 78-78 USD million is not written in the excerpt; dropped",
+    "E58: value 200000-300000 USD is not written in the excerpt; dropped",
+    "E59: value 225000-325000 USD is not written in the excerpt; dropped",
+    "E60: value 250000-370000 CAD is not written in the excerpt; dropped",
+    "E61: value 3-5 employees is not written in the excerpt; dropped",
+    "E63: value 2-2 meetings is not written in the excerpt; dropped",
+    "E64: value 100-100 USD is not written in the excerpt; dropped",
+    "E65: value 250-250 USD is not written in the excerpt; dropped",
+    "E66: the excerpt does not name the headcount fact; value dropped",
+    "E67: the excerpt does not name the headcount fact; value dropped",
+    "S1: the home page does not name Metsol Engineering"
+  ],
+  "possible_conflicts": [
+    "S4: The LinkedIn page reports 0 employees now, while the supplied official_site text says the company employs 8 employees and has 2 apprentices and trainees ongoing. The LinkedIn page is not on the supplied domain, and its identity/scope is unknown, so these figures may not refer to the same entity.",
+    "S7: The supplied official_site text describes a machining subcontractor established in 1990, while this document concerns METSOL ENGINEERING CNC LIMITED, incorporated in 2021 and dissolved in 2023; the document is not on the supplied domain, so the relationship to Metsol Engineering at metsolengineering.co.uk is unclear.",
+    "S10: The supplied domain is metsolengineering.co.uk, while the job posting describes Miter, a different business; therefore the scope of the extracted claims is unknown.",
+    "S11: The retrieved job page is for Smith Engineering, while the supplied company is Metsol Engineering; the document appears to describe a different company, so the observations have unknown scope.",
+    "S12: The document identifies itself as \u201cLime Jobs,\u201d while the supplied company and official_site text describe Metsol Engineering, a subsea oil and gas subcontract machining company.",
+    "S13: The supplied official-site text describes a European oil-and-gas subcontract machining company, whereas the retrieved document describes Solcoa, an American rare-earth metalmaking company.",
+    "S14: The official_site text describes Metsol Engineering as a subsea oil and gas subcontract machining company in Europe, while the retrieved document describes Ashby, a talent acquisition software company; therefore all observations are scoped unknown."
+  ],
+  "missing_information": [
+    "S3: No posts or factual company details beyond the company name are provided in the document.",
+    "S6: No employee headcount, hiring, travel, funding, spend, or annual travel booking value is stated.",
+    "S8: The document does not state employee headcount, hiring, footprint, travel, funding, spend, or annual travel booking value.",
+    "S12: The supplied document is a Lime jobs page, not a Metsol Engineering page; it lists 48 open positions, but the roles and locations are for Lime and are not attributable to Metsol Engineering.",
+    "S12: No observations were extracted because the document is off-domain and describes a different company from the supplied official_site text.",
+    "S13: The document describes Solcoa, while the supplied company and official-site text describe Metsol Engineering/Subsea Oil; the document therefore does not establish facts about Metsol Engineering.",
+    "S13: The document has three distinct open role levels; the role titles appear in the salary passage, but the excerpt for each role must include its title and location. The supplied document does not place the location and role title in one short passage.",
+    "S13: The document does not state a numeric annual production value; it says \u201cthousands of tonnes.\u201d",
+    "S14: The supplied document is an Ashby job posting, not a document about Metsol Engineering; its claims cannot be attributed to Metsol Engineering.",
+    "S14: The posting lists one distinct open role."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E8: value 500-500 USD is not written in the excerpt; dropped",
+    "E12: value 1-1 weeks is not written in the excerpt; dropped",
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "E19: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 6-6 organizations is not written in the excerpt; dropped",
+    "E38: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E40: value 1-1 countries is not written in the excerpt; dropped",
+    "E45: value 1-1 offices is not written in the excerpt; dropped",
+    "E46: value 5-5 offices is not written in the excerpt; dropped",
+    "E51: value 6-6 organizations is not written in the excerpt; dropped",
+    "E56: value 25-50 % is not written in the excerpt; dropped",
+    "E77: value 2-2 offices is not written in the excerpt; dropped",
+    "E80: value 9-9 x is not written in the excerpt; dropped",
+    "E81: value 10-10 x is not written in the excerpt; dropped",
+    "E108: value 1-1 countries is not written in the excerpt; dropped",
+    "E109: value 1-1 countries is not written in the excerpt; dropped",
+    "E110: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: No distinct open roles or role locations are listed in the supplied document.",
+    "S2: No employee headcount, office count, annual travel booking value, or travel budget is stated.",
+    "S4: No employee headcount, hiring roles, office or country footprint, funding, staff travel, travel spend, or annual travel booking value is stated.",
+    "S5: The page lists more than 12 distinct roles; only the first 12 roles are included, as required. The total number of roles is not stated in the supplied document.",
+    "S5: The supplied job-board document is not on anthropic.com; the official-site text describes Anthropic, but the supplied document's relationship to the company cannot be independently verified from the provided text.",
+    "S6: The LinkedIn source is not on the supplied domain; the profile's identity and company-size claims are attributed to Anthropic based on the matching company description, but the supplied official-site text does not independently state a headcount.",
+    "S6: No employee business-travel trips, conferences attended by staff, field or site visits, or job travel requirements are stated.",
+    "S6: No annual travel booking value or travel-and-expense budget is stated.",
+    "S6: No hiring roles are listed in the supplied document.",
+    "S9: The job listing does not specify the role's location, so no country-specific footprint item can be extracted.",
+    "S13: The page lists more than 12 distinct roles; only 12 hiring items are included. The total number of distinct roles is not stated explicitly.",
+    "S13: The page lists roles in more than 6 countries; footprint items are limited to the countries evidenced in the included role excerpts.",
+    "S14: The page lists more than 12 distinct open roles; only a selection is included here. The total number of roles is not stated in the supplied document.",
+    "S14: The document does not state employee headcount, travel volume, travel spend, or annual travel booking value."
+  ]
+}

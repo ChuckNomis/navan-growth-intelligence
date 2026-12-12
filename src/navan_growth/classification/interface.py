@@ -135,8 +135,9 @@ def current_roles(verified: list, lead: NormalizedLead) -> dict:
     from a job page counts, never a closed one, and its first line must look like a title, not a hiring statement.
     shortcut: the first excerpt line is the role key. One title in two cities counts once; one role in two wordings
     counts twice (P-010: 'Regional Marketing Specialist (Chicago)'). Add a model dedupe step if counts near 3 matter.
-    The title test is a shape check (short, no sentence end); a short slogan on a careers page can still pass."""
-    roles: dict[str, list[str]] = {}
+    The title test is a shape check (short, no sentence end); a short slogan on a careers page can still pass.
+    ADR-022: of the www and apex copies of one page, only the copy with the most roles counts."""
+    pages: dict[str, dict[str, str]] = {}  # URL -> title -> the first evidence ID.
     for e in verified:
         domain, name = lead.canonical_domain, lead.lead.company_name
         if (e.evidence_type == EvidenceType.HIRING and job_page(e.source_url, domain, name)
@@ -145,8 +146,16 @@ def current_roles(verified: list, lead: NormalizedLead) -> dict:
                 and (e.freshness == Freshness.CURRENT or observed_open(e, domain, name))):
             title = " ".join(next((line for line in e.excerpt.splitlines() if line.strip()), "").lower().split())
             if title and len(title) <= 80 and not title.endswith((".", "!", "?")):
-                roles.setdefault(title, []).append(e.evidence_id)
-    return {"distinct_current_roles": len(roles), "evidence_ids": [ids[0] for ids in roles.values()]}
+                pages.setdefault(e.source_url, {}).setdefault(title, e.evidence_id)
+    best: dict[str, dict[str, str]] = {}
+    for url, titles in pages.items():
+        key = url.replace("://www.", "://", 1)  # The query stays: ?page=2 lists other roles.
+        best[key] = max(best.get(key, {}), titles, key=len)
+    roles: dict[str, str] = {}
+    for titles in best.values():
+        for title, evidence_id in titles.items():
+            roles.setdefault(title, evidence_id)
+    return {"distinct_current_roles": len(roles), "evidence_ids": list(roles.values())}
 
 
 def growth_problem(assessments: Assessments, lead: NormalizedLead, bundle: EvidenceBundle) -> str | None:

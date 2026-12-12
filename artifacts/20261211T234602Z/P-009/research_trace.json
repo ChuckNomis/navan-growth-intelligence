@@ -1,0 +1,289 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## NexGen Cloud \u2014 research summary\n\n- **Identity:** The supplied domain belongs to NexGen Cloud, a UK-owned AI cloud and infrastructure business. Its official materials describe Hyperstack as its self-service, on-demand platform for AI, HPC and compute-intensive workloads. LinkedIn identifies the company in the Technology, Information and Internet industry and lists London.\n- **Headcount:** LinkedIn lists a **51\u2013200 employee range**. Its extracted page also shows **120 associated LinkedIn members**; that is a member count, not an official employee total.\n- **Locations and operating footprint:** The company announced a new London headquarters and hiring plans in a previously extracted official news release. Its official 2024 announcement describes a European data-centre collaboration with AQ Compute. A 2026 official announcement concerns GPU deployment in Sweden. These indicate a European infrastructure footprint, but the evidence reviewed does not establish a complete list of company offices or legal entities.\n- **Business model and travel relevance:** NexGen Cloud sells cloud and GPU-compute infrastructure, including Hyperstack. The extracted Australia Infrastructure Security Engineer posting and Security Operations Engineer posting provide evidence of hiring across Australia and Europe. The roles reviewed do not establish routine fieldwork or client-site travel; travel requirements remain unclear.\n- **Growth and funding:** An official 2025 release reports a **$45 million Series A** at a **$354 million valuation**, intended to support expansion of sovereign AI infrastructure in Europe. The London HQ announcement also describes ambitious hiring plans. The 2026 Sweden financing announcement concerns GPU deployment, not necessarily company office expansion.\n- **Onboarding/support complexity:** The company\u2019s European infrastructure and roles in multiple countries suggest cross-border operational complexity. The sources reviewed do not confirm the number of countries with employees, legal entities, or a full office list.\n\n**Gaps and caveats:** LinkedIn provides a size range, not a verified headcount. The job postings reviewed show country-specific hiring but do not establish travel expectations. No complete legal-entity or office inventory was found. The 2026 announcements are later than the current date supplied for this research (2026-12-11), so they are chronologically possible; however, the Sweden announcement\u2019s date should be treated as reported in the extracted page, not independently verified. No material identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "search",
+      "query": "nexgencloud.com about careers locations",
+      "status": "ok",
+      "urls": [
+        "https://careers.nexgencloud.com/jobs/5619502-sales-development-representative",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://careers.nexgencloud.com/jobs/5958854-gpu-accounts-executive",
+        "https://www.nexgencloud.com/careers?hsLang=en-us",
+        "https://nexgencloud.com/careers"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Wed, 21 May 2025 12:22:19 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7996
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11753
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5741
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/nexgencloud?error=true",
+        "https://job-boards.greenhouse.io/nexgencloud?error=true",
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/4678513101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4839505101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4770506101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/nexgencloud",
+        "https://job-boards.greenhouse.io/nexgencloud"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1280
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3770
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud LinkedIn company page linkedin.com/company/nexgencloud company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/nexgen-cloud",
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.linkedin.com/company/nexgen-cloud-services",
+        "https://graphiq.ai/dossier/nexgen-cloud",
+        "https://uk.linkedin.com/company/nexgencloud"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 10 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/nexgen-cloud",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6258
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com NexGen Cloud offices locations data centre countries legal entities",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/about",
+        "https://www.nexgencloud.com",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.nexgencloud.com/contact",
+        "https://www.nexgencloud.com/terms-and-conditions-servers-services"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 19 Feb 2026 00:00:00 GMT",
+        "Tue, 19 May 2026 09:03:26 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/about",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 10334
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/contact",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4417
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/terms-and-conditions-servers-services",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud jobs careers hiring roles country site:job-boards.greenhouse.io/nexgencloud OR site:job-boards.eu.greenhouse.io/nexgencloud",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/nexgen-cloud",
+        "https://job-boards.greenhouse.io/nexgencloud",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/5059978101",
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/5049580101"
+      ],
+      "published_dates": [
+        "Sat, 05 Dec 2026 12:00:00 GMT",
+        null,
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Mon, 07 Dec 2026 14:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud/jobs/5059978101",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6418
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/5049580101",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4813
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud funding investment expansion data centres 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://startupwired.com/2025/04/08/nexgen-cloud-secures-45-million",
+        "https://www.globenewswire.com/search/organization/NexGen%2520Cloud?page=1&utm_adgroup=wv_360_np",
+        "https://parsers.vc/startup/nexgencloud.com",
+        "https://www.storagenewsletter.com/2025/04/10/nexgen-cloud-secures-45-million-in-series-a-funding",
+        "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe"
+      ],
+      "published_dates": [
+        "Tue, 08 Apr 2025 12:44:24 GMT",
+        null,
+        "Mon, 02 Nov 2026 00:00:00 GMT",
+        "Thu, 10 Apr 2025 00:00:00 GMT",
+        "Tue, 08 Apr 2025 04:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2637
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com/news NexGen Cloud data centre Berlin Milan Stockholm expansion 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+        "https://www.nexgencloud.com/news/usd.ai-provides-34m-facility-to-finance-nexgen-clouds-gpu-deployment-in-sweden",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.nexgencloud.com/news/nexgen-cloud-and-aq-compute-advance-towards-net-zero-ai-supercloud",
+        "https://www.nexgencloud.com/news/nexgen-cloud-and-aq-compute-advance-towards-net-zero-ai-supercloud?hsLang=en"
+      ],
+      "published_dates": [
+        "Tue, 08 Apr 2025 04:00:00 GMT",
+        "Thu, 25 Jun 2026 00:30:00 GMT",
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Tue, 27 Feb 2024 13:00:00 GMT",
+        "Tue, 27 Feb 2024 13:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/usd.ai-provides-34m-facility-to-finance-nexgen-clouds-gpu-deployment-in-sweden",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3291
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-and-aq-compute-advance-towards-net-zero-ai-supercloud",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5013
+    }
+  ]
+}

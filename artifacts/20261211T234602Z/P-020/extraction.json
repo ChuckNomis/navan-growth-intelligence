@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E7: value 0-76 percent is not written in the excerpt; dropped",
+    "E8: value 99-100 percent is not written in the excerpt; dropped",
+    "E9: value 0-2 minutes is not written in the excerpt; dropped",
+    "E10: value 60-80 percent is not written in the excerpt; dropped",
+    "E19: value 151-151 employees is not written in the excerpt; dropped",
+    "E22: value 42-42 USD is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E41: value 8-8 locations is not written in the excerpt; dropped",
+    "E50: value 8-8 locations is not written in the excerpt; dropped",
+    "E51: value 6500000-6500000 parcels is not written in the excerpt; dropped",
+    "E52: value 99-100 percent is not written in the excerpt; dropped",
+    "E53: value 42-42 USD is not written in the excerpt; dropped",
+    "E57: value 1-1 offices is not written in the excerpt; dropped",
+    "E58: value 1-1 months is not written in the excerpt; dropped",
+    "S9: no valid ExtractionResult (limit_turns)",
+    "E86: value 4-4 employees is not written in the excerpt; dropped",
+    "E93: value 2-4 years is not written in the excerpt; dropped",
+    "E94: value 42-42 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, business travel, travel spend, annual travel booking value, or funding amount is stated.",
+    "S3: The careers page contains no specific open job titles or locations, so no distinct open-role hiring items can be extracted.",
+    "S4: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no role listings or other factual company observations.",
+    "S6: The document says HIVED expanded into eight new cities and towns but names only seven: Brighton, Bristol, Bath, Bournemouth, Poole, Southampton, and Portsmouth.",
+    "S10: The document contains one distinct open role; no additional roles are shown."
+  ]
+}

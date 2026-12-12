@@ -1,0 +1,28 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E9: value 1-1 offices is not written in the excerpt; dropped",
+    "E10: value 1-1 offices is not written in the excerpt; dropped",
+    "E12: value 2015-2015 year is not written in the excerpt; dropped",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "E24: value 1-1 countries is not written in the excerpt; dropped",
+    "E27: value 20-20 USD is not written in the excerpt; dropped",
+    "E28: value 1-1 offices is not written in the excerpt; dropped",
+    "E35: the excerpt does not name the headcount fact; value dropped",
+    "E44: value 40-60 % is not written in the excerpt; dropped",
+    "E52: value 1000-1000 businesses is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No company employee headcount, hiring roles, office or country footprint, funding, business-travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S3: The careers page lists no distinct open roles or role locations; no hiring or country-footprint items can be extracted.",
+    "S6: The document does not state employee business-travel activity, travel spend, annual travel booking value, or a numeric funding amount.",
+    "S6: The document does not provide a numeric office count; it mentions London headquarters and a factory in Chelmsford.",
+    "S7: The document does not state a headcount, annual travel booking value, travel activity, or a specific number of offices.",
+    "S7: The hiring statement does not identify distinct open roles or their locations.",
+    "S13: No fixed price or numeric pricing amount is stated.",
+    "S14: The page shows five generic \u201cSee job description & apply\u201d links but provides no role titles or locations, so distinct open roles and hiring-country footprints cannot be identified."
+  ]
+}

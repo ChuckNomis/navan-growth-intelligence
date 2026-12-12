@@ -384,10 +384,11 @@ SITE = {"https://example.com": "Welcome to Example Travel Co. We plan trips for 
 def test_seed_maps_the_site_and_extracts_the_official_pages():
     s = session(SITE)
     results = s.seed()
-    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers"]]
-    assert [r["status"] for r in results] == ["ok"] * 3 and s.home_url == "https://example.com"
+    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers",
+                                       "https://www.example.com/careers"]]  # ADR-022: both hosts.
+    assert [r["status"] for r in results] == ["ok"] * 3 + ["failed"] and s.home_url == "https://example.com"
     assert s.extract(["https://example.com"])["results"][0]["status"] == "already_extracted"
-    assert len(s.client.extract_calls) == 1 and s.extracts == 3  # No second credit for the same page.
+    assert len(s.client.extract_calls) == 1 and s.extracts == 4  # No second credit for the same page.
 
 
 def test_the_role_total_of_a_capped_job_page_is_kept():
@@ -396,6 +397,61 @@ def test_the_role_total_of_a_capped_job_page_is_kept():
     out = ExtractionResult(observations=[], missing_information=["30 open roles; 12 returned"])
     outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(out))
     assert outcome.missing_information == [f"S{i}: 30 open roles; 12 returned" for i in (1, 2, 3)]
+
+
+@pytest.mark.parametrize("www_text, calls", [
+    ("Careers.\n### Engineer\nUK", 4),  # P-019, run 20261211T234602Z: only the www copy listed the open roles.
+    ("Careers. ", 3),                   # The same text: no second model call and no double items.
+])
+def test_the_careers_page_is_read_from_both_hosts(www_text, calls):
+    """ADR-022. SYNTHETIC."""
+    s = session(SITE | {"https://www.example.com/careers": www_text})
+    s.seed()
+    assert "https://www.example.com/careers" in [x.url for x in s.sources]
+    asked = []
+    outcome = extract_evidence(LEAD, s, AT, lambda system: (asked.append(1), FakeExtractor(ExtractionResult(observations=[])))[1])
+    assert len(asked) == calls and outcome.status == StageStatus.OK
+    assert any("another copy" in w for w in outcome.warnings) == (calls == 3)
+
+
+def test_a_careers_page_picked_as_about_still_gets_both_hosts():
+    """Codex review of ADR-022. SYNTHETIC."""
+    s = session({"https://example.com": "Home", "https://example.com/company/careers": "Careers."})
+    s.seed()
+    assert s.client.extract_calls == [["https://example.com", "https://example.com/company/careers",
+                                       "https://www.example.com/company/careers"]]
+
+
+def test_the_seed_step_reads_six_pages_at_most():
+    s = session({f"https://example.com{p}": p for p in ("", "/about", "/careers", "/locations", "/press")})
+    s.seed()
+    assert len(s.client.extract_calls[0]) == tools.MAX_SEED_PAGES == 6
+    assert s.client.extract_calls[0][-1] == "https://www.example.com/careers"
+
+
+def test_a_failed_first_copy_leaves_the_second_copy():
+    """Codex review of ADR-022. SYNTHETIC."""
+    both = ["https://example.com/careers", "https://www.example.com/careers"]
+    s = session({u: "The same careers text." for u in both})
+    s.extract(both)
+    agents = iter([FakeExtractor(error=TimeoutError()), FakeExtractor(ExtractionResult(observations=[], missing_information=["ok"]))])
+    outcome = extract_evidence(LEAD, s, AT, lambda system: next(agents))
+    assert outcome.missing_information == ["S2: ok"] and outcome.status == StageStatus.DEGRADED
+
+
+def test_copies_with_different_dates_are_both_read():
+    """Codex review of ADR-022. SYNTHETIC: the phone mask makes the two texts the same."""
+    s = session({"https://example.com/careers": "Published: 2026-01-01\nEngineer",
+                 "https://www.example.com/careers": "Published: 2026-12-01\nEngineer"})
+    s.extract(["https://example.com/careers", "https://www.example.com/careers"])
+    assert [x.published_at for x in s.sources] == [date(2026, 1, 1), date(2026, 12, 1)]
+    asked = []
+    extract_evidence(LEAD, s, AT, lambda system: (asked.append(1), FakeExtractor(ExtractionResult(observations=[])))[1])
+    assert len(asked) == 2
+
+
+def test_a_careers_subdomain_has_no_other_host():
+    assert tools._other_host("https://jobs.example.com/careers", "example.com") is None
 
 
 def test_a_failed_map_still_extracts_the_home_page():
@@ -513,7 +569,7 @@ def test_an_empty_map_falls_back_to_www():
                                       ["https://www.example.com/about-us", "https://www.example.com/careers"]}
     s.seed()
     assert s.client.extract_calls == [["https://example.com", "https://www.example.com/about-us",
-                                       "https://www.example.com/careers"]]
+                                       "https://www.example.com/careers", "https://example.com/careers"]]
     assert [t["url"] for t in s.trace if t["tool"] == "map"] == ["https://example.com", "https://www.example.com"]
     assert s.searches == 0
 
@@ -526,7 +582,8 @@ def test_a_second_empty_map_falls_back_to_one_domain_search():
     s.client.search = lambda query, **kw: asked.append(kw.get("include_domains")) or search(query, **kw)
     s.seed()
     assert asked == [["example.com"]] and s.searches == 1  # The search counts against the budget.
-    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers"]]
+    assert s.client.extract_calls == [["https://example.com", "https://example.com/about-us", "https://example.com/careers",
+                                       "https://www.example.com/careers"]]  # ADR-022: both hosts.
 
 
 def test_a_failed_map_on_a_blocked_key_makes_no_fallback():

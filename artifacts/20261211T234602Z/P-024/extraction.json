@@ -1,0 +1,38 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E7: value 3-3 locations is not written in the excerpt; dropped",
+    "E12: value 3-3 offices is not written in the excerpt; dropped",
+    "E14: value 2022-2022 year is not written in the excerpt; dropped",
+    "E23: value 75-75 employees is not written in the excerpt; dropped",
+    "E36: value 1-1 countries is not written in the excerpt; dropped",
+    "S1: the home page does not name Drinks Wholesale Group"
+  ],
+  "possible_conflicts": [
+    "S8: The job-board URL is for Allied Beverage, while the supplied company is Drinks Wholesale Group and the official-site text describes Southall and Mitcham locations; the document's company identity and relationship to the supplied domain are unclear.",
+    "S9: The supplied domain's official-site text refers to Southall and Mitcham, while the retrieved job posting describes Faire and its locations; the document appears to concern a different company.",
+    "S10: The supplied off-domain job board identifies Convelo, while the supplied company is Drinks Wholesale Group."
+  ],
+  "missing_information": [
+    "S1: The document does not state a numeric footprint (such as number of offices or countries).",
+    "S2: The document does not state whether these locations are offices or other company sites.",
+    "S2: The document provides no headcount, hiring, travel, funding, spend, or annual travel booking value.",
+    "S3: The supplied document is a LinkedIn profile at a domain other than drinkswholesalegroup.com. The official-site text only presents Southall and Mitcham location-selection options, so the profile's relationship to the supplied-domain company cannot be confirmed.",
+    "S3: No company-staff business travel, travel spend, or annual travel booking value is stated.",
+    "S5: The supplied document does not state employee headcount, hiring, staff business travel, travel spend, annual travel booking value, funding, or growth.",
+    "S5: The supplied domain is drinkswholesalegroup.com, while the supplied document is a Companies House register page; the official_site text only identifies Southall and Mitcham environments and does not establish that the registered company is the same entity.",
+    "S6: The supplied document is not on drinkswholesalegroup.com, and the official_site text only presents Southall and Mitcham location choices; the relationship between that site and the registered company is not established, so observations are scoped unknown.",
+    "S6: No business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S7: The document does not state the number of offices or countries, or provide company identity, headcount, hiring, travel, funding, spend, or booking value information.",
+    "S8: The document lists 5 open roles; no additional roles are shown.",
+    "S9: The supplied job-board document is for Faire, not Drinks Wholesale Group; it provides no verified hiring, footprint, or other company facts for Drinks Wholesale Group.",
+    "S10: No open job titles or locations are stated in the supplied document.",
+    "S10: The document is about Convelo, not Drinks Wholesale Group; no facts about Drinks Wholesale Group are established.",
+    "S11: The document does not state whether these environments are offices or other physical locations.",
+    "S12: The document does not state the number of offices or countries, or clarify whether Southall and Mitcham are physical company locations.",
+    "S13: The document does not state whether Southall or Mitcham are company offices or other physical locations.",
+    "S13: No headcount, hiring, travel, funding, spend, or annual travel booking value is stated.",
+    "S14: The document does not state whether Southall and Mitcham are company offices or other footprint locations."
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 12,
+  "summary": "## Creiform Ltd \u2014 research summary\n\n- **Identity:** The supplied domain, **creiform.com**, is the official site for Creiform Ltd, a bespoke design and manufacturing business. Companies House identifies **CREIFORM LTD** as an active UK private limited company, number **12388326**, with a registered office in Manvers, Rotherham. This supports the match between the domain and the legal company.\n- **Business and travel relevance:** The company describes itself as a small, family-run business in Rotherham serving customers across the UK. Its work includes bespoke design, prototyping, subcontract machining and fabrication, and one-off or small-batch production for commercial, industrial and domestic customers. This suggests possible UK customer or project travel, but the sources reviewed do not establish that employees regularly travel to client sites or perform field work.\n- **Headcount and locations:** The official site calls the business small but gives no employee count. The LinkedIn company page was extracted, but the available page text did not provide a company-size range. The evidence points to one Rotherham-area base; no additional offices or countries were identified.\n- **Growth and hiring:** Searches did not surface extracted evidence of current vacancies, expansion, or funding. No job postings were found in the results reviewed.\n- **Onboarding and support complexity:** The evidence indicates a UK-based operation serving UK customers. No evidence of multiple countries or legal entities was found.\n\n**Gaps and caveats:** Exact headcount, LinkedIn size range, current hiring, and the extent of employee travel remain unverified. The LinkedIn page\u2019s extracted text did not expose its size or location fields. No material identity contradiction surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://creiform.com",
+      "status": "ok",
+      "urls": 13
+    },
+    {
+      "tool": "extract",
+      "url": "https://creiform.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1647
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3073
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9",
+        "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9/apply",
+        "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+        "https://jobs.lever.co/rightformula/ed511bc2-4bdc-4939-8e18-64843e53a200/apply",
+        "https://jobs.lever.co/rightformula/3d3a3091-e709-4c32-9246-47bb82c54608/apply"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd creiform.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://www.linkedin.com/company/creiform-ltd",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://uk.linkedin.com/company/creiform-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 20 Nov 2026 16:19:14 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/creiform-ltd",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2312
+    },
+    {
+      "tool": "search",
+      "query": "site:creiform.com careers jobs Creiform Ltd Rotherham",
+      "status": "ok",
+      "urls": [
+        "https://www.creiform.com/about",
+        "https://www.creiform.com",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+        "https://www.creiform.com/bespoke-design-and-manufactured-solutions"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4951
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2601
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd Rotherham hiring jobs expansion funding news",
+      "status": "ok",
+      "urls": [
+        "https://www.instagram.com/creiformltd",
+        "https://www.linkedin.com/company/creiform-ltd",
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd Companies House company number registered office",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/12388326",
+        "https://find-and-update.company-information.service.gov.uk/company/12388326/filing-history",
+        "https://tavily.com/knowledge/company/S3CxZA5ZcAWY",
+        "https://find-and-update.company-information.service.gov.uk/company/12388326/more",
+        "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 750
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/creiform-ltd \"Company size\"",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/creiform-ltd",
+        "https://www.linkedin.com/company/creiform-ltd"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd job vacancy Rotherham manufacturing engineer",
+      "status": "ok",
+      "urls": [
+        "https://nextdoor.co.uk/pages/creiform-ltd-sheerness-gb-eng",
+        "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://www.businessmagnet.co.uk/company/creiformltd-332710.htm",
+        "https://www.linkedin.com/company/creiform-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 20 Nov 2026 16:19:14 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:creiform.com \"careers\" OR \"vacancy\" OR \"jobs\" Creiform",
+      "status": "ok",
+      "urls": [
+        "https://www.creiform.com/about",
+        "https://www.creiform.com",
+        "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+        "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+        "https://www.creiform.com/bespoke-design-and-manufactured-solutions"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Creiform Ltd Rotherham expansion new premises investment funding manufacturing",
+      "status": "ok",
+      "urls": [
+        "https://www.instagram.com/creiformltd",
+        "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+        "https://www.manufacturershub.co.uk/manufacturers-and-suppliers-1/creiform-ltd",
+        "https://www.creiform.com",
+        "https://www.linkedin.com/company/creiform-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 446
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9",
+        "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9/apply",
+        "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+        "https://jobs.lever.co/rightformula/ed511bc2-4bdc-4939-8e18-64843e53a200/apply",
+        "https://jobs.lever.co/rightformula/3d3a3091-e709-4c32-9246-47bb82c54608/apply"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5791
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2785
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/rightformula/3d3a3091-e709-4c32-9246-47bb82c54608/apply",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 933
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9/apply",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 603
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/rightformula/ed511bc2-4bdc-4939-8e18-64843e53a200/apply",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 618
+    }
+  ]
+}

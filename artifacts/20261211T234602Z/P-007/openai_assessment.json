@@ -1,0 +1,117 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261211T235357Z",
+  "evidence_bundle_sha256": "2959b65da5421355007d6efa2e4ccce35ff55263050fba4c6326f36a0f949b6f",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $48,000, but no direct current scoped evidence of annual travel spend or booking volume verifies it or supports another band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E25",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two conference-related items indicate occasional events but do not establish current or recurring travel intensity; no direct run-rate evidence."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E14",
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two distinct current roles are below the rubric threshold for growth hiring. Projected sample-cohort expansion is not evidence of company growth over the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E17",
+        "E24",
+        "E29",
+        "E35",
+        "E65"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence points to London/UK and an entity/trade-name relationship, but does not establish operational footprint, travel processes, or complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E17",
+        "E23",
+        "E25",
+        "E26",
+        "E38",
+        "E58",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some company context are supported, but material travel spend, intensity, growth trajectory, and support needs lack direct, sufficiently scoped evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence does not establish travel spend or needs well enough to assess whether the baseline tier or follow-up is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied employee estimate (155) differs from LinkedIn's 79, but company-page employee counts are treated as known minimums, not contradictions under the rubric. No comparable annual travel-booking values are present."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14595,
+    "output_tokens": 425,
+    "latency_ms": 3143,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

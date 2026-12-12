@@ -1,0 +1,112 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-callosum.com-20261211T235041Z",
+  "evidence_bundle_sha256": "b2594b09b367e120e1927db65cc2e3b2c5130fe72b055cc224e64f2fa77ae991",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000, but no direct evidence of current annual travel spend or booking volume is provided. Funding and business-model evidence are not booking values."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle marks travel evidence missing; there is no direct scoped evidence of travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E31",
+        "E37"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current roles are documented, below the rubric threshold of three distinct roles; no other current evidence of expansion or reduction supports a trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E11",
+        "E21",
+        "E38",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK registration and a London-based footprint, but does not establish the company’s full operating footprint, legal-entity structure, or travel-support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E11",
+        "E31",
+        "E37",
+        "E38",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and current hiring/location evidence exist, but the key travel spend and travel-intensity dimensions lack direct evidence; hiring evidence alone does not establish them."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes likely travel spend, intensity, or support needs against which to assess the baseline."
+      ]
+    },
+    "contradictions": {
+      "label": "material",
+      "evidence_ids": [
+        "E15",
+        "E17",
+        "E20",
+        "E39",
+        "E43"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current-dated sources report $10.25 million funding while undated sources report $100 million. The $100 million items are not dated sufficiently to establish whether they supersede the older stated round or reflect comparable current claims; this funding discrepancy does not establish travel GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 7604,
+    "output_tokens": 418,
+    "latency_ms": 3193,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,23 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E11: value 2-2 team gatherings is not written in the excerpt; dropped",
+    "E12: value 0-5000 GBP is not written in the excerpt; dropped",
+    "E22: value 25-25 USD is not written in the excerpt; dropped",
+    "E28: value 1600000-1600000 USD is not written in the excerpt; dropped",
+    "E31: value 2-2 countries is not written in the excerpt; dropped",
+    "E40: value 25-25 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: The document does not state employee headcount, open roles, staff business travel, funding, offices, or annual travel booking value.",
+    "S2: The document does not state a numeric headcount, hiring, office or country footprint, funding amount, business-travel activity, spend, or annual travel booking value.",
+    "S3: No open roles or role locations are stated in the supplied document.",
+    "S3: The document does not state employee headcount.",
+    "S9: The document does not state a numeric employee headcount, specific open roles, or role locations.",
+    "S9: The document does not state an actual annual travel booking value or a travel budget.",
+    "S12: No employee headcount, hiring, company office footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S14: The pre-seed funding amount is not stated."
+  ]
+}

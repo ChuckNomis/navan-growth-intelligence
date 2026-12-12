@@ -1,0 +1,35 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E14: value 2015-2015 year is not written in the excerpt; dropped",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "E24: value 1-1 countries is not written in the excerpt; dropped",
+    "E27: value 20-20 USD is not written in the excerpt; dropped",
+    "E28: value 1-1 offices is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E41: value 2015-2015 year is not written in the excerpt; dropped",
+    "E49: value 1001-1001 machine shops is not written in the excerpt; dropped",
+    "E52: value 2015-2015 year is not written in the excerpt; dropped",
+    "E57: value 2015-2015 year is not written in the excerpt; dropped",
+    "E62: value 2015-2015 year is not written in the excerpt; dropped",
+    "E68: value 2-2 machines is not written in the excerpt; dropped",
+    "E69: value 5-5 times is not written in the excerpt; dropped",
+    "E73: the excerpt does not name the headcount fact; value dropped",
+    "E80: value 40-60 percent is not written in the excerpt; dropped",
+    "E84: value 70-70.0000001 employees is not written in the excerpt; dropped",
+    "E85: value 11.5-11.5000001 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S13: The supplied document is a LinkedIn company page, not on cloudnc.com. Per the supplied official-site comparison, it appears to describe the same CloudNC CAM software business, but the source is off-domain; scope is therefore unknown."
+  ],
+  "missing_information": [
+    "S3: The careers page lists no distinct open roles or role locations, so no hiring or country-footprint items can be extracted.",
+    "S11: The document does not state CloudNC's employee headcount, hiring, travel, annual travel booking value, or the location of its CNC facility.",
+    "S11: The six-figure investment amount has no stated currency or period.",
+    "S13: No open job roles or staff business-travel activity are stated in the supplied document.",
+    "S13: Funding amounts and round details are listed as N/A.",
+    "S13: The page reports a 51\u2013200 employee range and separately 101 associated LinkedIn members; these are different measures."
+  ]
+}

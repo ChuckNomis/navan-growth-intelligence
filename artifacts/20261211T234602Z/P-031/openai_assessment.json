@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-thomas-brown-engineering.co.uk-20261212T001615Z",
+  "evidence_bundle_sha256": "9410d33bce3f6812573c3c3c217cac8009c3813e666b92646f7b11e24913fbfc",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $12,000, but there is no direct current evidence of annual travel bookings or spend; workforce, business model and travel events cannot establish a GBV band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E16",
+        "E20",
+        "E21",
+        "E49"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence shows several conference/industry events, including one international week-long visit, but does not establish a recurring travel run rate; some source dates or scope are unclear."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E23",
+        "E51",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Only one current distinct role is listed, which is insufficient growth-hiring evidence under the rubric; capacity expansion evidence lacks clear current dating, while the explicit expansion report is stale."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E5",
+        "E34",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Single Huddersfield site is evidenced, but certified aerospace/quality standards may require specific travel controls; evidence does not establish actual onboarding requirements or multiple entities/countries."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E16",
+        "E20",
+        "E23",
+        "E41",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and relevant scoped material exists, but key dimensions lack direct current evidence: annual bookings, repeat travel cadence and complexity requirements; some evidence is stale or undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E16",
+        "E20",
+        "E21",
+        "E23",
+        "E31",
+        "E49"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel activity and a stated travel allowance suggest potential needs beyond a baseline inferred from entered GBV, but do not establish booking spend or sustained intensity."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E18",
+        "E45",
+        "E1",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable conflicting current booking or spend values appear; the supplied employee estimate differs from company-profile counts/range, which the rubric treats as a correction rather than a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16828,
+    "output_tokens": 468,
+    "latency_ms": 4409,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

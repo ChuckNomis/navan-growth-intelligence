@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-axle.energy-20261212T000125Z",
+  "evidence_bundle_sha256": "4a34d1003004e1f16f706d1d3ee00c31eeb103da427a325201057e4cc45d87b3",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $46,000, but there is no direct, current evidence of annual travel spend or booking volume; operational scale and funding are not substitutes."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The twice-yearly whole-team gatherings indicate occasional travel, but no regularity or volume beyond that is stated."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The hiring statement is stale and current_hiring reports zero distinct current roles; dated expansion evidence for the next 6–12 months is absent. Funding alone does not establish growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Commercial presence in UK and France indicates cross-country operational complexity, but this partnership footprint may not describe Axle's internal offices or legal entities."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E18",
+        "E19",
+        "E22",
+        "E24",
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Useful scoped evidence exists, including travel, footprint, and company scale proxies, but there is no direct current booking/spend evidence and several material pages have unknown freshness."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11",
+        "E18",
+        "E22",
+        "E24",
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of twice-yearly team gatherings, international partnership footprint, and business expansion suggests needs may differ from baseline, but it does not establish travel spend or a definite tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No supplied lead estimate for headcount or other comparable value conflicts with the evidence; entered GBV lacks a direct comparable travel-spend source."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9661,
+    "output_tokens": 417,
+    "latency_ms": 3189,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

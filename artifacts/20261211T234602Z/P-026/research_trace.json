@@ -1,0 +1,343 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Research summary \u2014 Retail Merchant Services\n\n- **Identity:** The supplied domain is the official site for Retail Merchant Services (RMS). Its official pages describe a payment-services provider serving small businesses, with card machines, online and phone payments, payment integrations, EPOS/POS, and same-day settlement. The official contact page names **Retail Merchant Services Ltd** and gives a Milton Keynes address.\n- **Headcount:** I could not verify a reliable headcount from extracted evidence. LinkedIn\u2019s company page was extracted, but the available text did not expose its employee-size range. A third-party search result gave a figure of 283, but its extracted page did not substantiate that number, so I have not treated it as evidence.\n- **Locations and operating footprint:** The official contact page lists a Milton Keynes address and separate UK and Republic of Ireland customer-support numbers. This indicates support coverage for both markets, but does not establish offices or legal entities in both countries.\n- **Business model and travel needs:** RMS sells payment products and related software/services to small businesses. The official support and terminal setup pages indicate customer assistance and device onboarding needs. I found no extracted RMS job posting establishing field work, client-site visits, or routine employee travel.\n- **Growth and ownership:** The official LinkedIn description calls RMS \u201cfast-growing,\u201d but I found no extracted primary-source evidence of recent hiring, office expansion, funding, or an acquisition. Third-party results suggested an acquisition, but this was not verified from a primary source.\n- **Onboarding/support complexity:** The product range includes physical terminals, online payments, integrations, and POS, suggesting varied merchant onboarding and support. The UK/ROI support references imply some cross-border service complexity; the number of countries and legal entities remains unverified.\n\n**Gaps and caveats:** No usable employee-size range, job postings, verified growth event, or confirmed multi-country legal-entity structure was found. The company identity is consistent with the supplied domain; no material identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://retailmerchantservices.co.uk",
+      "status": "ok",
+      "urls": 8
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6089
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+        "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f",
+        "https://jobs.lever.co/idt/64aaa341-a06d-4f8f-ae27-2af5220105ee",
+        "https://job-boards.greenhouse.io/wolt/jobs/8154334",
+        "https://jobs.lever.co/idt/0845b457-fa0e-4b3c-a1df-8dc130e52ccf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:retailmerchantservices.co.uk Retail Merchant Services about careers locations offices jobs",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+        "https://retailmerchantservices.co.uk/en/developers",
+        "https://retailmerchantservices.co.uk/en/privacy-policy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/contact-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 638
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/about-us",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2867
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/developers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13641
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services LinkedIn company page retailmerchantservices.co.uk company size",
+      "status": "ok",
+      "urls": [
+        "https://www.tamtam.ai/c/retail-merchant-services",
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://uk.linkedin.com/company/retail-merchant-services",
+        "https://www.linkedin.com/company/retail-merchant-services",
+        "https://uy.linkedin.com/company/retail-merchant-services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/retail-merchant-services",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2817
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/retail-merchant-services \"employees\" Retail Merchant Services",
+      "status": "ok",
+      "urls": [
+        "https://jo.linkedin.com/company/retail-merchant-services",
+        "https://ru.linkedin.com/company/retail-merchant-services",
+        "https://uy.linkedin.com/company/retail-merchant-services",
+        "https://www.linkedin.com/company/retail-merchant-services",
+        "https://uk.linkedin.com/company/retail-merchant-services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs careers hiring UK sales field account manager",
+      "status": "ok",
+      "urls": [
+        "https://www.cardandpaymentjobs.com/details/field-account-manager-merchant-services/93234",
+        "https://globalmerchantservices.com/careers/partner-programs/sales-account-manager",
+        "https://www.pgcareers.com/global/en/sales",
+        "https://careers.mastercard.com/us/en/c/sales-jobs",
+        "https://acosta.jobs"
+      ],
+      "published_dates": [
+        "Wed, 28 Sep 2022 00:00:00 GMT",
+        null,
+        "Thu, 20 Mar 2025 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Retail Merchant Services\" \"careers\" jobs UK RMS payments",
+      "status": "ok",
+      "urls": [
+        "https://uk.indeed.com/cmp/Retail-Merchant-Services-Limited",
+        "https://retailmerchantservices.co.uk",
+        "https://www.retailmerchantservices.co.uk",
+        "https://www.rmservicing.com/careers/field-careers/open-positions-merchandiser",
+        "https://mwbsolutions.co.uk/talent-attraction"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 03 Apr 2026 03:30:45 GMT",
+        "Sat, 04 Apr 2026 14:32:45 GMT",
+        null,
+        "Thu, 28 Aug 2025 14:55:25 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd expansion office Milton Keynes hiring funding acquisition news",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/retailmerchantservices/__jDr6fEg_43M0Yo7pM52xSFPxYWTRaNxlZpOfnBvgjSc",
+        "https://tracxn.com/d/companies/retail-merchant-services/__jDr6fEg_43M0Yo7pM52xSFPxYWTRaNxlZpOfnBvgjSc",
+        "https://www.preqin.com/data/profile/asset/retail-merchant-services-limited/226491",
+        "https://pitchbook.com/profiles/company/171001-99",
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT"
+      ],
+      "published_dates": [
+        "Mon, 27 Apr 2026 00:00:00 GMT",
+        "Tue, 25 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:retailmerchantservices.co.uk/en \"Retail Merchant Services\" \"UK\" \"ROI\" locations",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://retailmerchantservices.co.uk/en/verifone-v240m-setup-guide-elavon",
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk/en/support",
+        "https://retailmerchantservices.co.uk/en/retail-pos-system"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/support",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3307
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/verifone-v240m-setup-guide-elavon",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8957
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd acquired by Elavon acquisition 2021 official press release",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://pitchbook.com/profiles/company/171001-99",
+        "https://infinicept.com/payment-facilitator/archive/elavon-drives-digital-with-sage-acquisition",
+        "https://www.paymentsdive.com/ex/mpt/news/us-bancorps-elavon-acquires-sage-pay-for-300m",
+        "https://pitchbook.com/profiles/company/162763-03"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 20 Nov 2019 19:53:32 GMT",
+        "Mon, 18 Nov 2019 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Retail Merchant Services Ltd\" employees company size UK 2024",
+      "status": "ok",
+      "urls": [
+        "https://uk.globaldatabase.com/company/retail-merchant-services-limited",
+        "https://leadiq.com/c/retail-merchant-services/5a1d7ebc2400002400597978",
+        "https://www.signalhire.com/companies/retail-merchant-services",
+        "https://akta.pro/company-profiles/00093ju/retail-merchant-services",
+        "https://pitchbook.com/profiles/company/171001-99"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 11 Sep 2026 00:00:01 GMT",
+        "Tue, 30 Nov 2021 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/retail-merchant-services",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2817
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.globaldatabase.com/company/retail-merchant-services-limited",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8209
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+        "https://retailmerchantservices.co.uk/en/privacy-policy",
+        "https://retailmerchantservices.co.uk/en/retail-pos-system",
+        "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+        "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 708
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/privacy-policy",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9283
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/retail-pos-system",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3738
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 122
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 107
+    }
+  ]
+}

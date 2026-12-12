@@ -1,0 +1,321 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## Qargo (qargo.com) \u2014 research summary\n\n- **Identity and business:** The official site and matching LinkedIn company page identify Qargo as a transport-management software business. Its product is a cloud-based SaaS platform for road transport companies, covering workflows from order entry through invoicing. This is distinct from unrelated businesses also named Qargo.\n- **Size:** LinkedIn extraction confirmed the company page but did not provide a usable employee-size range. A third-party Dealroom result surfaced in search with a **201\u2013500** employee estimate, but it was not extracted, so treat that figure as unverified rather than established headcount.\n- **Offices and reach:** Qargo\u2019s careers locations page describes offices in **London, Ghent and Chicago**. Its job postings also refer to expansion across Europe and the US. The official contact-page search result describes customers across the US and Europe, but that page was not extracted.\n- **Business model and travel signals:** The SaaS model is clear. Roles found include customer onboarding in the Netherlands and Chicago, a Chicago business-development role, and a Chicago integration-engineering role. These indicate customer implementation and commercial work, but the extracted material does not establish how often employees travel or whether work is routinely performed at client sites.\n- **Growth:** Job postings describe rapid expansion in Europe and the US, including Chicago-based hiring. Search results also surfaced reports of a **\u20ac28 million Series B in December 2025**, but no funding article was extracted; treat the funding detail as unverified here.\n- **Onboarding and support complexity:** The onboarding roles explicitly own customer transitions to Qargo\u2019s TMS, suggesting implementation and customer-support work. Hiring in the Netherlands and Chicago, alongside offices in the UK, Belgium and US, points to cross-border operations. The evidence reviewed does not establish the number of legal entities or the full set of countries where roles are open.\n\n**Gaps and caveats:** No verified employee-size range, legal-entity count, or direct evidence of routine business travel was established. The LinkedIn page extraction returned only limited text. The office locations are consistent across the careers page and job postings; no material identity contradiction was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://qargo.com",
+      "status": "ok",
+      "urls": 5
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4996
+    },
+    {
+      "tool": "search",
+      "query": "Qargo jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/flexport/jobs/6733464?gh_jid=6733464",
+        "https://job-boards.greenhouse.io/flexport/jobs/7311835?gh_jid=",
+        "https://job-boards.greenhouse.io/flexport/jobs/7654705",
+        "https://job-boards.greenhouse.io/Flexport/jobs/7305884",
+        "https://job-boards.greenhouse.io/flexport/jobs/7418422?gh_jid=7418422"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo qargo.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/immodealio",
+        "https://careers.qargo.com/locations",
+        "https://app.dealroom.co/companies/qargo_tms",
+        "https://www.linkedin.com/company/qargo-coffee",
+        "https://qa.linkedin.com/company/qargo-for-car-brokerage"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 01 Sep 2022 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo transport management software LinkedIn company qargo.com Ghent London Chicago",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/8497732-software-engineer",
+        "https://careers.qargo.com/jobs/7506471-solutions-engineer-chicago",
+        "https://qargo-1711385673.teamtailor.com/jobs/7462825-business-development-manager-chicago",
+        "https://www.qargo.com/contact",
+        "https://app.dealroom.co/companies/qargo_tms"
+      ],
+      "published_dates": [
+        "Mon, 05 Oct 2026 09:22:42 GMT",
+        "Thu, 02 Apr 2026 07:23:42 GMT",
+        "Wed, 25 Mar 2026 17:24:43 GMT",
+        null,
+        "Thu, 01 Sep 2022 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"Qargo\" \"Transport Management\"",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/qargo-tms",
+        "https://za.linkedin.com/company/qargo-management",
+        "https://nl.linkedin.com/company/qargo-packers-bv",
+        "https://be.linkedin.com/company/dashdoc-eu",
+        "https://uk.linkedin.com/company/mandata"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/qargo-tms",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2894
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo-1711385673.teamtailor.com/jobs/7462825-business-development-manager-chicago",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3912
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/locations",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1796
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8497732-software-engineer",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6517
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/7506471-solutions-engineer-chicago",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS funding Series A expansion office Chicago hiring 2024 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://www.airframe.ai/product/qargo-com/analysis",
+        "https://www.trysignalbase.com/news/funding/revolutionizing-transportation-management-qargo-tms-secures-11-million-in-series-a-funding",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco",
+        "https://tracxn.com/d/companies/qargo/__mXNiBJDGAvPzON84K_OEpuEbuk8Fwj51hq_4HR5183s",
+        "https://www.eu-startups.com/2025/12/belgian-tms-startup-qargo-secures-e28-million-to-scale-operations-and-product-development"
+      ],
+      "published_dates": [
+        "Wed, 28 Oct 2026 00:00:00 GMT",
+        "Sun, 30 Jun 2024 03:59:28 GMT",
+        null,
+        "Wed, 25 Nov 2026 00:00:00 GMT",
+        "Thu, 11 Dec 2025 12:02:07 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:qargo.com/news Qargo Series B 28 million December 2025 funding",
+      "status": "ok",
+      "urls": [
+        "https://qargo.com/news",
+        "https://www.qargo.com/news",
+        "https://www.qargo.com/news/page/2",
+        "https://www.qargo.com/news/page/5",
+        "https://www.qargo.com/news/page/6"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/eu-startups-menlo-media_belgian-tms-startup-qargo-secures-28-million-activity-7404854189467541504-B_uj",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS Series B \u20ac28 million official press release 2025",
+      "status": "ok",
+      "urls": [
+        "https://parsers.vc/startup/qargo.com",
+        "https://www.atpartners.co.jp/news/2025-12-12-qargo-a-belgium-based-tms-provider-that-reduces-operating-costs-for-european-carriers-raises-28m-in-series-b",
+        "https://europedigital.cloud/en/news/e8026bda-belgian-tms-startup-qargo-secures-28-million-to-scale-operations-and-product-development",
+        "https://tavily.com/knowledge/company/5LbI5KIVTAco"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 11 Dec 2025 12:02:07 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Qargo TMS careers jobs countries London Ghent Chicago customer implementation travel client site",
+      "status": "ok",
+      "urls": [
+        "https://careers.qargo.com/jobs/8354554-customer-onboarding-manager-nl",
+        "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+        "https://www.talent.com/view?id=631225702593071406",
+        "https://www.ziprecruiter.com/c/Qargo-TMS/Job/Customer-Onboarding-Manager-(Chicago)/-in-Chicago,IL?jid=4b2c87f54969292e",
+        "https://careers.qargo.com/jobs/8381562-business-analyst-chicago"
+      ],
+      "published_dates": [
+        "Wed, 09 Sep 2026 14:45:33 GMT",
+        "Mon, 03 Aug 2026 10:20:17 GMT",
+        null,
+        null,
+        "Tue, 15 Sep 2026 10:49:14 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8354554-customer-onboarding-manager-nl",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3710
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8161363-customer-onboarding-manager-chicago",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3560
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.qargo.com/jobs/8381562-business-analyst-chicago",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7252
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/qargo-tms \"employees\" Qargo TMS company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/qargo-tms",
+        "https://uk.linkedin.com/company/qargo-tms"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/qargo-tms",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2894
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://qargo.com/news",
+        "https://www.qargo.com/news/page/2",
+        "https://www.qargo.com/news/page/5",
+        "https://www.qargo.com/news/page/6"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://qargo.com/news",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1407
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/news/page/2",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/news/page/5",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.qargo.com/news/page/6",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

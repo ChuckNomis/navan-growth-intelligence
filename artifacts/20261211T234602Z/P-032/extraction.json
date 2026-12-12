@@ -1,0 +1,35 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E15: value 1626-1626 mm is not written in the excerpt; dropped",
+    "E16: value 1300-1300 mm is not written in the excerpt; dropped",
+    "E17: value 560-560 mm is not written in the excerpt; dropped",
+    "E18: value 762-762 mm is not written in the excerpt; dropped",
+    "E19: value 1270-1270 mm is not written in the excerpt; dropped",
+    "E20: value 350-350 mm is not written in the excerpt; dropped",
+    "E21: value 300-300 mm is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The job posting is for Brindley Engineering and describes a client-site role in Rosemount, MN, while the supplied official-site text describes Castlebroom Engineering Limited as a UK precision-machining business.",
+    "S7: The supplied document describes BBPOS, a payment-device business, while the official_site text describes Castlebroom Engineering as a precision machining business; the document appears to concern a different company."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office count, funding, travel, spend, or annual travel booking value is stated.",
+    "S2: The LinkedIn document is not on the supplied domain, and the official-site text does not establish that the LinkedIn page describes the same business; scope is therefore unknown.",
+    "S2: No travel, travel spend, annual travel booking value, funding, or hiring information is stated.",
+    "S3: Incorporation date, accounts dates, and confirmation statement dates are shown as [phone] in the supplied document.",
+    "S3: No employee headcount, hiring, staff travel, spend, or annual travel booking value is stated.",
+    "S6: The supplied document is a Brindley Engineering job posting, not a Castlebroom Engineering Limited page; no Castlebroom-specific facts are established.",
+    "S6: No additional open roles are shown in the supplied document.",
+    "S7: The supplied job-board document is for BBPOS Limited, not Castlebroom Engineering Limited; it does not establish facts about the company at castlebroom.co.uk.",
+    "S7: The Mechanical Engineer role's location is not stated in the supplied document.",
+    "S8: The document describes BRPH, a different company from Castlebroom Engineering Limited, so no observations are attributable to the supplied company.",
+    "S8: The job posting does not state a location for the Senior Mechanical Engineer role.",
+    "S8: No employee headcount, travel, spend, or annual travel booking value is stated.",
+    "S9: The document is for BRPH, a different company from Castlebroom Engineering Limited, so the observations have unknown scope relative to the supplied company.",
+    "S9: The job posting does not state a location for the role beyond the Colorado salary range."
+  ]
+}

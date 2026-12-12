@@ -1,0 +1,330 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Precision Engineers (Pontefract) Ltd\n\n- **Identity:** The official site identifies the business as Precision Engineers (Pontefract) Ltd. Companies House confirms the matching legal company, number **00682262**, active and incorporated in 1961. Its registered office is South Baileygate, Pontefract, West Yorkshire, WF8 2JL. This supports the match to **precisioneng.co.uk**.\n- **Business model:** The company describes bespoke engineering, small and batch production, component manufacture, machinery design and repair. It says most work is done in-house and that it serves individuals, local businesses and UK brands.\n- **Headcount:** LinkedIn\u2019s company page lists **2 employees now**; this is a member count, not an official headcount. No reliable company-reported headcount was found.\n- **Locations and travel:** Evidence points to a Pontefract base. The company serves customers across the UK, but the sources reviewed do not establish routine employee travel, field work or client-site requirements.\n- **Hiring and growth:** A third-party job listing describes a machining apprenticeship in Pontefract, suggesting at least some hiring activity, but it is not an official posting and does not establish current hiring. No credible company-specific expansion or funding news was found.\n- **Onboarding complexity:** The evidence reviewed indicates a UK-based operation; it does not establish multiple countries or legal entities.\n\n**Gaps and caveats:** LinkedIn extraction provided only limited company-page information. No official careers/job posting, verified growth announcement, or evidence of international operations was found. The apprenticeship listing is third-party and should be treated cautiously.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://precisioneng.co.uk",
+      "status": "ok",
+      "urls": 5
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1622
+    },
+    {
+      "tool": "search",
+      "query": "Precision Engineers (Pontefract) Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+        "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+        "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+        "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+        "https://jobs.lever.co/jobgether/7e2eb31f-1b5c-4059-a4f8-d2befdaa11c4"
+      ],
+      "published_dates": [
+        null,
+        "Sun, 05 Jul 2026 01:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company \"Precision Engineers (Pontefract) Ltd\" OR \"precisioneng.co.uk\"",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://www.linkedin.com/company/ke-precision-ltd---precision-engineers",
+        "https://www.linkedin.com/company/ptg-precision-engineers-ltd-",
+        "https://www.linkedin.com/company/precision-jewellery-ltd",
+        "https://www.linkedin.com/company/bd-precision-engineers-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 159
+    },
+    {
+      "tool": "search",
+      "query": "site:precisioneng.co.uk careers jobs \"Precision Engineers\" Pontefract",
+      "status": "ok",
+      "urls": [
+        "https://precisioneng.co.uk",
+        "https://precisioneng.co.uk/services",
+        "https://precisioneng.co.uk/equipment"
+      ],
+      "published_dates": [
+        "Mon, 06 Apr 2026 17:37:07 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk/services",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2922
+    },
+    {
+      "tool": "extract",
+      "url": "https://precisioneng.co.uk/equipment",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 629
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" Companies House",
+      "status": "ok",
+      "urls": [
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://find-and-update.company-information.service.gov.uk/company/00682262",
+        "https://www.sponsormonitor.com/sponsor/148560-precision-engineers-pontefract-ltd-pontefract",
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 12 Nov 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 580
+    },
+    {
+      "tool": "search",
+      "query": "site:precisioneng.co.uk \"Pontefract\" address Precision Engineering",
+      "status": "ok",
+      "urls": [
+        "https://precisioneng.co.uk",
+        "https://precisioneng.co.uk/services",
+        "https://precisioneng.co.uk/equipment"
+      ],
+      "published_dates": [
+        "Mon, 06 Apr 2026 17:37:07 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" jobs engineer hiring",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+        "https://samatalent.com/employers/uk/precision-engineers-pontefract-ltd",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+        "https://uk.indeed.com/q-engineering-l-pontefract-jobs.html"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/the-business-magazine-south-west_engineering-manufacturing-finance-activity-7507076081431076864-N8OF",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" expansion investment funding news",
+      "status": "ok",
+      "urls": [
+        "https://www.machinery-market.co.uk/news/34823/Precision-engineering-firm-expands-with-GBP600000-funding-boost",
+        "https://www.insidermedia.com/news/north-west/funding-boosts-growth-plans-of-precision-engineering-business",
+        "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+        "https://www.linkedin.com/company/precision-engineers-pontefract-limited"
+      ],
+      "published_dates": [
+        "Mon, 22 May 2023 12:00:00 GMT",
+        "Tue, 18 Nov 2025 16:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" manufacturing clients sectors",
+      "status": "ok",
+      "urls": [
+        "https://precisioneng.co.uk",
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://www.instagram.com/precisionengineerspontefract",
+        "https://www.linkedin.com/company/precisioneng",
+        "https://www.datanyze.com/companies/precision-engineers/397559532"
+      ],
+      "published_dates": [
+        "Mon, 06 Apr 2026 17:37:07 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:precisioneng.co.uk \"careers\" OR \"apprentice\" OR \"vacancy\"",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "\"Precision Engineers (Pontefract) Ltd\" apprentice machining job",
+      "status": "ok",
+      "urls": [
+        "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+        "https://tavily.com/knowledge/company/ytUQDlRsZ23g",
+        "https://manufacturingprocesses.co.uk/place/pontefract/precision-machining-job-shop",
+        "https://uk.indeed.com/q-mechanical-engineering-apprenticeship-l-pontefract-wf8-1jq-jobs.html",
+        "https://www.mecprecisionengineering.co.uk/jobs"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6116
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+        "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+        "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+        "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+        "https://jobs.lever.co/jobgether/7e2eb31f-1b5c-4059-a4f8-d2befdaa11c4",
+        "https://uk.indeed.com/q-engineering-l-pontefract-jobs.html",
+        "https://uk.indeed.com/q-mechanical-engineering-apprenticeship-l-pontefract-wf8-1jq-jobs.html",
+        "https://www.mecprecisionengineering.co.uk/jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4451
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9424
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.indeed.com/q-engineering-l-pontefract-jobs.html",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8652
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.mecprecisionengineering.co.uk/jobs",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2081
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5157
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/jobgether/7e2eb31f-1b5c-4059-a4f8-d2befdaa11c4",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.indeed.com/q-mechanical-engineering-apprenticeship-l-pontefract-wf8-1jq-jobs.html",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

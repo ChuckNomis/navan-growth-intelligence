@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E9: value 2050-2050 year is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E20: value 5000-5000 employees is not written in the excerpt; dropped",
+    "E22: value 1-1 offices is not written in the excerpt; dropped",
+    "E24: value 3-3 promotions is not written in the excerpt; dropped",
+    "E27: value 1-1 countries is not written in the excerpt; dropped",
+    "E41: value 600-600 GBP million is not written in the excerpt; dropped",
+    "E46: value 6-6 countries is not written in the excerpt; dropped",
+    "E49: value 4000-4000 employees is not written in the excerpt; dropped",
+    "E50: value 750-750 GBP is not written in the excerpt; dropped",
+    "E52: the count is not next to a headcount word in the excerpt; value dropped",
+    "E60: value 600-600 GBP million is not written in the excerpt; dropped",
+    "S1: the home page does not name Dalkia Facilities"
+  ],
+  "possible_conflicts": [
+    "S5: The profile states a +5,000-strong team, while its employee count field says 1,316; the figures may use different definitions or coverage.",
+    "S8: The page title says \u201cHVAC Engineer,\u201d while the body says \u201cSenior HVAC Craftsperson.\u201d"
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open job roles, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S2: The page's 'At Dalkia we have' metrics for employees across the group, revenues, and offices across the UK have no numeric values in the supplied document.",
+    "S4: No numeric employee headcount, hiring roles, travel activity, travel spend, or annual travel booking value is stated.",
+    "S5: The document does not establish whether the LinkedIn profile's figures and claims apply to the company at dalkia.co.uk or another entity.",
+    "S8: The page title identifies an HVAC Engineer role, but the body describes a Senior HVAC Craftsperson role; the exact open role title and location pairing is unclear.",
+    "S8: The document does not state a numeric employee count or turnover beyond the plus-sign thresholds.",
+    "S14: The document does not state the Service Administrator role's location or whether the vacancy is currently open."
+  ]
+}

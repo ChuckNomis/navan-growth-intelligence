@@ -1,0 +1,121 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261212T000835Z",
+  "evidence_bundle_sha256": "ba83e1a18370ba655173a8d9b662e4ef4a3dcb6bba3311b48a351af74b4c03b5",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is not corroborated or materially contradicted by direct, scoped, current travel-spend or booking-volume evidence; headcount and turnover are proxies."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E28",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Role-level client-site travel is evidenced, but frequency or overall company travel run rate is not established."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E26",
+        "E30",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two distinct current roles are below the rubric's growth-hiring threshold; the strategy to grow activities above £750m by 2026 is not dated clearly enough to establish trajectory for the next 6–12 months."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E3",
+        "E12",
+        "E56",
+        "E62"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide offices and operational field engineering imply distributed delivery, but legal-entity and travel-control requirements are not detailed."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E28",
+        "E32",
+        "E50",
+        "E51",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant current entity evidence exists, but direct GBV/spend evidence is absent and growth/overall travel needs are not sufficiently established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E28",
+        "E32",
+        "E50",
+        "E51",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Operational travel and a large distributed workforce could imply needs beyond the baseline, but evidence does not establish a different spend band or definitive tier/follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E25",
+        "E49",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount figures differ, but the rubric treats company-page counts and differing company headcounts as corrections/known minima rather than contradictions; no comparable GBV source conflicts with the entered value."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15281,
+    "output_tokens": 435,
+    "latency_ms": 3143,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

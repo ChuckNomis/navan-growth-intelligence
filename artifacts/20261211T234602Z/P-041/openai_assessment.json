@@ -1,0 +1,160 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-anthropic.com-20261212T002605Z",
+  "evidence_bundle_sha256": "d53fba5b964427c7c1fe8f792bd2af2b626c07290194ca3949735f96844a6281",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $850,000, but there is no direct, current, scoped evidence of annual travel spend or booking volume to validate or change the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E67",
+        "E115",
+        "E116",
+        "E117",
+        "E118"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel requirements support meaningful travel-dependent work, but do not quantify company-wide frequency or spend."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E61",
+        "E66",
+        "E71",
+        "E96",
+        "E97",
+        "E98",
+        "E99",
+        "E100",
+        "E101",
+        "E102",
+        "E103",
+        "E104",
+        "E105",
+        "E106",
+        "E107",
+        "E111",
+        "E112",
+        "E113",
+        "E114"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle reports 19 distinct current roles, but only four listed roles are explicitly marked travel-required; the hiring rubric's growth-hiring threshold is three or more distinct current roles, yet the provided current roles include numerous expression-of-interest listings and the question asks trajectory. Wait rubric says 3+ roles sets growing. So classify growing."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E18",
+        "E108",
+        "E109",
+        "E110",
+        "E119",
+        "E120"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Multiple country footprint evidence includes office Singapore and hiring roles across US, UK, Canada; evidence of several legal entities or regulated environment absent."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E42",
+        "E61",
+        "E67",
+        "E111",
+        "E112",
+        "E113",
+        "E114"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current booking/spend evidence; some footprint and operational material is dated or based on job postings."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E61",
+        "E66",
+        "E71",
+        "E96",
+        "E97",
+        "E98",
+        "E99",
+        "E100",
+        "E101",
+        "E102",
+        "E103",
+        "E104",
+        "E105",
+        "E106",
+        "E107",
+        "E111",
+        "E112",
+        "E113",
+        "E114",
+        "E67",
+        "E115",
+        "E116",
+        "E117",
+        "E118"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring and travel-required roles suggest possible divergence from baseline assumptions, but no direct booking spend establishes likely tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead's 1,200 employee estimate differs from LinkedIn's size range, which per rubric is a correction, not a contradiction; no comparable direct GBV evidence exists."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 23498,
+    "output_tokens": 564,
+    "latency_ms": 3806,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

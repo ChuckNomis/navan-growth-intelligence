@@ -1,0 +1,42 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E20: value 2-2 offices is not written in the excerpt; dropped",
+    "E21: value 4-4 countries is not written in the excerpt; dropped",
+    "E43: value 1-1 countries is not written in the excerpt; dropped",
+    "E44: value 1-1 countries is not written in the excerpt; dropped",
+    "E45: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 1-1 countries is not written in the excerpt; dropped",
+    "E59: value 1-1 countries is not written in the excerpt; dropped",
+    "E60: value 1-1 countries is not written in the excerpt; dropped",
+    "E61: value 1-1 countries is not written in the excerpt; dropped",
+    "E62: value 1-1 countries is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E66: value 1-1 offices is not written in the excerpt; dropped",
+    "E67: value 1-1 offices is not written in the excerpt; dropped",
+    "E73: value 2020-2020 year is not written in the excerpt; dropped",
+    "E84: value 1-1 offices is not written in the excerpt; dropped",
+    "E85: value 1-1 offices is not written in the excerpt; dropped",
+    "E96: value 3-3 employees is not written in the excerpt; dropped",
+    "S12: no valid ExtractionResult (limit_turns)",
+    "E114: value 1000000000-1000000000 USD is not written in the excerpt; dropped",
+    "E118: value 2020-2020 year is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The page lists 33 open positions; only the first 12 distinct roles are included, as required. Role locations are not provided for most listings, so country-specific hiring and footprint items cannot be established from the role entries.",
+    "S3: The document says multiple jobs are available on the careers webpage but does not provide role titles or locations.",
+    "S3: No numeric headcount, hiring count, office count, travel activity, spend, or annual travel booking value is stated.",
+    "S4: The page lists more than 12 open roles; only 12 distinct roles are included. Total listed roles: 24.",
+    "S5: The page lists 33 jobs, but only 12 distinct open roles are returned due to the 12-role limit. Additional roles are not included.",
+    "S6: The LinkedIn document is off the supplied domain, and the official-site text describes an AI cloud provider but does not establish that this LinkedIn page is the same business; scope is therefore unknown.",
+    "S6: Hiring posts are present, but no distinct open role titles or role locations are provided in the supplied document.",
+    "S6: The document does not state business-travel activity, travel spend, or annual travel booking value.",
+    "S7: The page says \u201cWe\u2019re Hiring!\u201d and refers to open positions, but provides no role titles or locations in the supplied document.",
+    "S7: No employee headcount is stated.",
+    "S7: No staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S9: No employee headcount, hiring, staff business travel, office footprint, funding, annual travel booking value, or company travel spend is stated in the supplied document.",
+    "S11: The job posting does not state a role location, so no country footprint can be extracted."
+  ]
+}
