@@ -13,7 +13,8 @@
 <tr><td><b>Contradictions</b></td><td>none_detected, minor, material, unknown</td></tr>
 </table>
 <p class="small"><b class="out">How it is enforced.</b> Strands sends the Pydantic schema to the model as a tool definition. Pydantic validates the answer after the model writes it. The provider’s native strict mode is not used.</p>
-<p class="small"><b class="out">When it fails.</b> The error goes back to the model for one more attempt. Then rule R01 keeps the tier and records the reason.</p>
+<p class="small"><b class="out">When it fails.</b> The error goes back to the model for one more attempt. Then rule R01 keeps the tier and records the reason. A valid structure does not prove correct reasoning.</p>
+<p class="small"><b class="out">One more check.</b> If job openings are the only evidence for growth, code needs 3 different current roles. If not, it sets growth to “unknown”.</p>
 </div>
 <div class="col grow" style="gap:14px"><p class="strong">The contract in Python, shortened</p>
 <p class="mono" style="background:#E6ECF2; border-radius:12px; padding:22px 24px; line-height:1.42">class Growth(StrEnum):<br>&#160;&#160;DECLINING = "declining"<br>&#160;&#160;STABLE = "stable"<br>&#160;&#160;GROWING = "growing"<br>&#160;&#160;RAPIDLY_GROWING = "rapidly_growing"<br>&#160;&#160;UNKNOWN = "unknown"<br><br>class DimensionAssessment(<br>&#160;&#160;&#160;&#160;ModelOutputModel, Generic[LabelT]):<br>&#160;&#160;label: LabelT<br>&#160;&#160;evidence_ids: list[str]<br>&#160;&#160;uncertainty: list[str]<br><br>class Assessments(ModelOutputModel):<br>&#160;&#160;growth: DimensionAssessment[Growth]<br>&#160;&#160;…&#160;&#160;# 7 required fields</p>

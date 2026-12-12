@@ -1,5 +1,25 @@
 # Deck changelog
 
+## 2026-12-12: a simpler AI section
+
+Source: the revision brief "Simplify the AI story". No new experiment, model call, rule change or deployment.
+
+**Structure.** 19 main slides (was 20) and 31 appendix slides, with the divider (was 30). The total stays at 50.
+
+- `flow` has three groups: Research, Evidence, and Assessment and routing. Extraction stays a separate LLM stage. The slides call the fill step "supplemental retrieval".
+- `agent` has one large diagram of the tool-calling loop, with the context, the exit and two short blocks: agent autonomy and application controls.
+- `assess` has one Quantum Motion example with two of the seven answers, the validation, the decision and the four key business rules.
+
+**Moved to the appendix.**
+
+| Content | Now on |
+|---|---|
+| The complete `evidence` slide: previews, extraction output, validation counts, reasons for separate calls | `evidence`, after `research-trace` |
+| The Attio searches, and the reasons for fixed steps, an agent and a fill step | `research-trace` |
+| The uncertainty text, and the reasons for the data that is not in the input | `prompt-full`, which already had all seven answers |
+| "A valid structure does not prove correct reasoning" | `contract` |
+| The reason for labels in place of a tier | `rules` |
+
 ## 2026-12-12: how the AI stages work, and why
 
 Source: the revision brief "Make the AI engineering visible". No new experiment, model call, rule change or deployment.

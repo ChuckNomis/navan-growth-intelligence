@@ -1,4 +1,4 @@
-<section id="research-trace" class="tint">
+<section id="research-trace" class="tint" style="padding:72px 128px 112px; gap:22px">
 <h2>Appendix: every search in the Attio run</h2>
 <table class="data">
 <tr><th style="width:5%"></th><th style="width:10%">Who</th><th style="width:38%">Search text</th><th style="width:23%">Pages read</th><th style="width:24%">What it gave</th></tr>
@@ -9,10 +9,14 @@
 <tr><td>5</td><td><b class="hot">Agent</b></td><td>“Attio funding Series B 2025 official press release office New York San Francisco”</td><td>PR Newswire release, 26 August 2025</td><td><b>E91</b> “$52 million in Series B funding”</td></tr>
 <tr><td>6</td><td><b class="hot">Agent</b></td><td>“Attio employees headcount LinkedIn 51-200 2025 company size”</td><td>Other copy of the LinkedIn page</td><td><b>E99</b> “51-200 employees”</td></tr>
 </table>
-<p class="small">With the home page, this is 14 pages: the full page budget. So the fill step added nothing.</p>
-<div class="row" style="gap:48px">
-<p class="small grow" style="width:100px"><b class="out">How to read it.</b> The trace stores each query, result URL and opened page. It does not store the search previews or the agent’s reasons. The last column comes from the extraction stage, not from the agent.</p>
-<p class="small grow" style="width:100px"><b class="out">Which count did the rule use?</b> Each count is a known minimum, and the largest one wins: E29, read as 200. E36 and E44 also pass the limit of 150. The range in E99 crosses the limit: alone, it gives a sales call, not a new tier.</p>
+<div class="row" style="gap:44px">
+<p class="small grow case" style="line-height:1.3"><b class="blue">Why fixed steps first?</b> Each company gets the same start, and known sources are not left to chance. Here: 2 searches, 7 pages.</p>
+<p class="small grow case" style="line-height:1.3"><b class="hot">Why an agent next?</b> Each company has different gaps. Here: 4 searches, 7 pages. Search 6 has the LinkedIn range 51-200. It is not in the prompt.</p>
+<p class="small grow case" style="line-height:1.3"><b class="out">Why supplemental retrieval (fill step)?</b> The agent can stop too early. Here it added nothing: the budget of 14 pages was used.</p>
 </div>
-<p class="foot">File: {{L:artifacts/20261212T113430Z/P-002/research_trace.json|research_trace.json}} in the Attio run. Limits, calls and tokens: <a href="{{S:execution}}">slide {{N:execution}}</a>. Prompt: <a href="{{S:prompt-research}}">slide {{N:prompt-research}}</a>.</p><div class="pageno"></div>
+<div class="row rule" style="gap:44px; padding-top:18px">
+<p class="small grow" style="width:100px; line-height:1.3"><b class="out">How to read it.</b> The trace does not store the search previews or the agent’s reasons. The last column comes from the extraction stage, not from the agent.</p>
+<p class="small grow" style="width:100px; line-height:1.3"><b class="out">Which count did the rule use?</b> Each count is a known minimum, and the largest one wins: E29, read as 200. E36 and E44 also pass the limit of 150. E99 alone would give only a sales call.</p>
+</div>
+<p class="foot" style="bottom:44px">File: {{L:artifacts/20261212T113430Z/P-002/research_trace.json|research_trace.json}} in the Attio run. Limits, calls and tokens: <a href="{{S:execution}}">slide {{N:execution}}</a>. From page to evidence: <a href="{{S:evidence}}">slide {{N:evidence}}</a>.</p><div class="pageno" style="bottom:44px"></div>
 </section>

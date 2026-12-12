@@ -2,9 +2,9 @@
 <h2>Appendix: calls, tokens and limits in the Attio run</h2>
 <table class="data" style="line-height:1.24">
 <tr><th style="width:17%">Stage</th><th style="width:27%">What ran</th><th style="width:12%">Tokens in</th><th style="width:11%">Tokens out</th><th style="width:33%">Limits for each company, in code</th></tr>
-<tr><td><b class="blue">Initial research</b></td><td>Code: site map, 2 searches, 7 pages</td><td>No LLM</td><td></td><td rowspan="3">10 searches and 14 pages, shared by these three stages. Agent: 24 turns, 120,000 tokens, 240 seconds.</td></tr>
+<tr><td><b class="blue">Fixed retrieval</b></td><td>Code: site map, 2 searches, 7 pages</td><td>No LLM</td><td></td><td rowspan="3">10 searches and 14 pages, shared by these three stages. Agent: 24 turns, 120,000 tokens, 240 seconds.</td></tr>
 <tr><td><b class="hot">AI 1. Agent</b></td><td>4 searches, 7 pages. Turns: not stored.</td><td>26,688</td><td>635</td></tr>
-<tr><td><b class="blue">Fill step</b></td><td>Code: 0 pages, the budget was used</td><td>No LLM</td><td></td></tr>
+<tr><td><b class="blue">Supplemental retrieval</b></td><td>Code: 0 pages, the budget was used</td><td>No LLM</td><td></td></tr>
 <tr><td><b class="hot">AI 2. Extraction</b></td><td>14 calls, one per page, before retries</td><td>31,916</td><td>6,873</td><td>Per page: 2 attempts, 3,000 output tokens, 60 seconds. All pages: 100,000 tokens in, 24,000 out.</td></tr>
 <tr><td><b class="blue">Validation</b></td><td>Code: 104 quotes, 15 values removed</td><td>No LLM</td><td></td><td>One hash for the complete bundle</td></tr>
 <tr><td><b class="hot">AI 3. Assessment</b></td><td>1 call before retries, 4.0 seconds</td><td>22,463</td><td>505</td><td>2 attempts, 100,000 tokens, 60 seconds</td></tr>

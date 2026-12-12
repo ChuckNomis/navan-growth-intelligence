@@ -16,9 +16,9 @@ DIST, PDF = HERE / "dist", HERE / "navan-growth-deck.pdf"
 URL = "https://claude.ai/artifact/JjjwuDpbPDfVdMjdEM5v14"
 BROWSERS = ["C:/Program Files/Google/Chrome/Application/chrome.exe",
             "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"]
-MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "evidence", "assess", "process", "improvements", "evaluation", "reassess",
+MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "assess", "process", "improvements", "evaluation", "reassess",
         "signup", "production", "reliability", "golden", "feedback", "next", "close"]
-APPENDIX = ["appendix", "attio-trace", "research-trace", "execution", "tavily", "prompt-research", "contract", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
+APPENDIX = ["appendix", "attio-trace", "research-trace", "evidence", "execution", "tavily", "prompt-research", "contract", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
             "workload", "method", "devlog", "models", "healf", "cases", "signup-rules", "signup-all", "accuracy", "eval-design", "component-evals",
             "state-machine", "controls", "aws-why", "pilot", "roadmap-more", "sources"]
 ORDER = MAIN + APPENDIX

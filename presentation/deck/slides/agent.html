@@ -1,36 +1,28 @@
-<section id="agent" class="tint" style="padding:64px 128px 112px; gap:20px">
-<h2>Adaptive research, bounded by application controls</h2>
-<p class="small" style="margin-top:-6px"><b class="out">Strands</b> is a framework that runs the LLM tool-calling loop. <b class="out">Tavily</b> is a web search and page extraction API for AI agents.</p>
-<div class="row" style="gap:36px">
-<div style="position:relative; width:1130px; height:420px; flex-shrink:0">
-<svg style="position:absolute; left:0; top:0" width="1130" height="420" viewBox="0 0 1130 420" aria-label="The agent loop: the conversation goes to the LLM, the LLM requests a tool, the application checks the request, Tavily runs it, and a short result goes back into the conversation. If the LLM writes final text in place of a tool request, the loop stops." fill="none" stroke="#B9431A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M352 92H394M384 82l10 10-10 10"/><path d="M724 92H766M756 82l10 10-10 10"/><path d="M950 194V230M940 220l10 10 10-10"/><path d="M768 326H728M738 316l-10 10 10 10"/><path d="M398 326H358M368 316l-10 10 10 10"/>
+<section id="agent" class="tint" style="padding:72px 128px 112px; gap:28px">
+<h2 style="font-size:53px">Strands research agent: adaptive research, controlled execution</h2>
+<p style="margin-top:-10px"><b class="out">Strands</b> orchestrates the LLM tool-calling loop. <b class="out">Tavily</b> provides web search and page extraction for AI agents.</p>
+<div style="position:relative; width:1664px; height:540px; flex-shrink:0">
+<svg style="position:absolute; left:0; top:0" width="1664" height="540" viewBox="0 0 1664 540" aria-label="The agent loop. The context has the system prompt, the company task and the tool history. It goes to the LLM, which selects an action. The application validates the tool request. Tavily runs the search or the extraction. The application adds the result to the tool history, and the next iteration starts. The exit is a final response or an execution limit. Then the stored pages go to evidence extraction." fill="none" stroke="#B9431A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M404 255H474M462 243l12 12-12 12"/><path d="M824 255H884M872 243l12 12-12 12"/><path d="M1274 255H1334M1322 243l12 12-12 12"/><path d="M1502 354V412M1490 400l12 12 12-12"/><path d="M886 478H406M418 466l-12 12 12 12"/>
+<path d="M650 154V100M638 112l12-12 12 12M1004 46H1074M1062 34l12 12-12 12" stroke="#37455A"/>
 </svg>
-<div class="bx bxdark" style="left:0px; top:0px; width:350px; height:420px; padding:18px 20px; gap:12px"><p class="tag-light">Context, sent in each turn</p><p class="boxtext on"><b>System prompt:</b> research goals and source rules</p><p class="boxtext on"><b>Task:</b> company, domain, pages that code already has</p><p class="boxtext on"><b>History:</b> each earlier tool request and its result</p></div>
-<div class="bx hotcard" style="left:400px; top:0px; width:324px; height:192px"><p class="tag-ai">1. LLM</p><h3>Selects the next step</h3><p class="boxtext">A tool request, or final text. Final text stops the loop.</p></div>
-<div class="bx bluecard" style="left:772px; top:0px; width:358px; height:192px"><p class="tag">2. Code</p><h3>Checks the request</h3><p class="boxtext">Is the URL permitted? Does budget remain?</p></div>
-<div class="bx" style="left:772px; top:234px; width:358px; height:186px"><p class="tag">3. Tavily API</p><h3>Search or Extract</h3><p class="boxtext">Up to 5 results, or the text of a page</p></div>
-<div class="bx bluecard" style="left:400px; top:234px; width:324px; height:186px"><p class="tag">4. Code</p><h3>Returns a preview</h3><p class="boxtext">Only 300 characters. The page text goes to storage.</p></div>
+<div class="bx bxdark" style="left:0px; top:0px; width:400px; height:540px"></div>
+<p class="tag-light" style="position:absolute; left:26px; top:24px">Context, sent on each turn</p>
+<div class="ctx" style="top:74px"><h3>System prompt</h3><p>Research goals and source rules</p></div>
+<div class="ctx" style="top:226px"><h3>Company task</h3><p>Company, domain, pages that code already read</p></div>
+<div class="ctx" style="top:408px; border:3px solid #F0906A"><h3>Tool history</h3><p>Requests and results</p></div>
+<div class="bx loopbox hotcard" style="left:480px; top:158px; width:340px; height:194px"><p class="tag-ai">1. LLM</p><h3>Selects an action</h3><p>Search, open pages, or finish</p></div>
+<div class="bx loopbox bluecard" style="left:890px; top:158px; width:380px; height:194px"><p class="tag">2. Application</p><h3>Validates the request</h3><p>Permitted URL? Budget left?</p></div>
+<div class="bx loopbox" style="left:1340px; top:158px; width:324px; height:194px"><p class="tag">3. Tavily</p><h3>Search or Extract</h3><p>Web results or page text</p></div>
+<div class="bx loopbox bluecard" style="left:890px; top:416px; width:774px; height:124px"><p class="tag">4. Application</p><h3>Adds the result to the history, stores the page</h3></div>
+<p class="strong hot" style="position:absolute; left:480px; top:424px; width:340px; text-align:center">Next iteration</p>
+<div class="bx" style="left:480px; top:0px; width:520px; height:96px; border-style:dashed; border-color:#37455A; justify-content:center; padding:10px 20px"><p class="tag" style="color:#37455A">Exit</p><p class="strong" style="font-size:28px; line-height:1.2">Final response or execution limit</p></div>
+<div class="bx bxdark" style="left:1080px; top:0px; width:584px; height:96px; justify-content:center; padding:10px 20px"><p class="strong on" style="font-size:28px; line-height:1.2">Stored pages go to evidence extraction</p><p class="tiny on">The agent’s summary is not evidence</p></div>
 </div>
-<div class="col" style="width:498px; gap:16px">
-<div class="card hotcard" style="padding:18px 22px; gap:6px; height:142px"><p class="tag-ai">The agent decides</p><p class="small" style="line-height:1.3">Search terms, pages to open, and when to finish</p></div>
-<div class="card" style="padding:18px 22px; gap:6px; border-color:#24558F; height:262px"><p class="tag">The application decides</p><p class="small" style="line-height:1.3">Public HTTPS pages only, no personal LinkedIn profiles, two read-only tools. Page text is untrusted data. Limits on searches, pages, turns, tokens and time.</p></div>
+<div class="row" style="gap:32px">
+<div class="card hotcard" style="width:640px; gap:6px; padding:18px 26px"><p class="tag-ai">Agent autonomy</p><p style="font-size:28px; line-height:1.3">Formulates searches, selects sources and decides when to stop</p></div>
+<div class="card grow" style="gap:6px; padding:18px 26px; border-color:#24558F"><p class="tag">Application controls</p><p style="font-size:28px; line-height:1.3">Read-only tools, permitted URLs, untrusted content handling, and budgets for searches, pages, turns, tokens and time</p></div>
 </div>
-</div>
-<div style="background:#14233B; border-radius:12px; padding:20px 28px 22px; display:flex; flex-direction:column; gap:12px">
-<p class="tag-light">Attio: two of the four searches that the agent wrote</p>
-<div class="row" style="gap:0px; align-items:center">
-<div class="col" style="gap:4px; width:490px"><p class="tiny" style="color:#8FB4DE">Agent search 1</p><p class="small" style="color:#F7F6F2; line-height:1.3">“Attio LinkedIn company page company size locations”</p></div>
-<div class="arrowbox" style="width:72px">{{AL}}</div>
-<div class="col" style="gap:4px; width:440px"><p class="tiny" style="color:#8FB4DE">Source result</p><p class="small" style="color:#F7F6F2; line-height:1.3">LinkedIn company pages. Size range on LinkedIn: <b class="hotlight">51-200</b></p></div>
-<div class="arrowbox" style="width:72px">{{AL}}</div>
-<div class="col" style="gap:4px; width:534px"><p class="tiny" style="color:#8FB4DE">Agent search 4</p><p class="small" style="color:#F7F6F2; line-height:1.3">“Attio employees headcount LinkedIn <b class="hotlight" style="white-space:nowrap">51-200</b> 2025 company size”</p></div>
-</div></div>
-<div class="row" style="gap:44px">
-<p class="small grow case" style="line-height:1.32"><b class="blue">Why fixed steps first?</b> Each company gets the same start, and known sources are not left to chance. Here: 2 searches, 7 pages.</p>
-<p class="small grow case" style="line-height:1.32"><b class="hot">Why an agent next?</b> Each company has different gaps. A fixed query list is not sufficient. Here: 4 searches, 7 pages.</p>
-<p class="small grow case" style="line-height:1.32"><b class="out">Why a fill step?</b> The agent can stop too early. Here it added nothing: the page budget was used.</p>
-</div>
-<p class="foot" style="bottom:36px">The trace does not store the agent’s reasons or the search previews. Searches: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a>. Limits: <a href="{{S:execution}}">slide {{N:execution}}</a>. Security: <a href="{{S:tavily}}">slide {{N:tavily}}</a>.</p><div class="pageno" style="bottom:36px"></div>
-<aside>This slide opens AI stage one. An agent is an LLM in a loop with tools. Strands is the framework that runs the loop, and Tavily is the search and extraction API. The LLM has no memory, so Strands sends the full conversation again in each turn: the system prompt with the research goals, the task for this company, and each earlier tool request with its result. The LLM answers with a tool request or with final text. If it is a tool request, my code checks it first: is the URL permitted, and does budget remain? Then Tavily runs it. The agent gets a short preview, and the page text, up to 20,000 characters, goes to storage for the next stage. When the LLM writes final text, the loop stops. Code also stops it at fixed limits. So the agent controls what to search, and the application controls what is permitted. The Attio example is real. The first agent search looks for the LinkedIn page. The LinkedIn size range is 51 to 200. The last agent search contains this range, and the prompt does not give it. This is adaptive query formulation that we can observe. I do not claim to know why the agent did it, because the run does not record its reasons. I combine fixed and adaptive research on purpose. Fixed steps give each company the same minimum coverage. The agent fills gaps that differ for each company. For security: page text is untrusted data, and the tools can only read. I did not run a live prompt injection test, and Bedrock Guardrails are proposed, not built.</aside>
+<p class="foot" style="bottom:44px">Real searches and the reason for each step: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a>. Limits: <a href="{{S:execution}}">slide {{N:execution}}</a>. Security: <a href="{{S:tavily}}">slide {{N:tavily}}</a>.</p><div class="pageno" style="bottom:44px"></div>
+<aside>This slide opens the research agent. An agent is an LLM in a loop with tools. Strands is the framework that runs the loop, and Tavily is the search and extraction API. The LLM has no memory, so Strands sends the full conversation again in each turn: the system prompt with the research goals, the task for this company, and each earlier tool request with its result. The LLM answers with a tool request or with final text. If it is a tool request, my code checks it first: is the URL permitted, and does budget remain? Then Tavily runs it. My code adds the result to the history and stores the page text for the next stage. The agent gets only a short preview of a page. When the LLM writes final text, the loop stops. Limits on turns, tokens and time also stop it. If the search or page budget is used, code refuses the request. After the loop, code can add useful results that the agent did not open, and then the stored pages go to extraction. So the agent controls what to search, and the application controls what is permitted. Page text is untrusted data, and the tools can only read. I did not run a live prompt injection test, I did not verify Tavily's own protection, and Bedrock Guardrails are proposed, not built. The real searches for Attio are in the appendix. They show that the agent adapts its queries.</aside>
 </section>
