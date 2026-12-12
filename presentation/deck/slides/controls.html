@@ -1,16 +1,16 @@
-<section id="controls" class="tint">
-<div class="row mid" style="justify-content:space-between"><h2>Appendix: how production stays safe</h2><p class="pill" style="align-self:center">Proposed design, not deployed</p></div>
+<section id="controls" class="tint" style="gap:28px">
+<h2>Appendix: AI and production controls</h2>
 <table class="data">
-<tr><th style="width:21%">Concern</th><th style="width:79%">Design on AWS</th></tr>
-<tr><td><b>Retries</b></td><td>Step Functions retries only short faults: research twice, each model once. After that, the baseline decision stays.</td></tr>
-<tr><td><b>Duplicate events</b></td><td>DynamoDB saves each event ID once. A repeat returns the stored decision and creates no second CRM task.</td></tr>
-<tr><td><b>Lost messages</b></td><td>Failed events go to a dead-letter queue, with an alarm.</td></tr>
-<tr><td><b>Guardrails</b></td><td>Bedrock Guardrails checks page text for attacks and personal data. Code checks every quote and evidence ID again.</td></tr>
-<tr><td><b>Access</b></td><td>One narrow IAM role for each Lambda. API keys in Secrets Manager. Encrypted S3 and DynamoDB.</td></tr>
-<tr><td><b>Monitoring</b></td><td>CloudWatch: failed steps, time, cost, share of provisional decisions, rejected proposals.</td></tr>
-<tr><td><b>Quality</b></td><td>AgentCore Evaluations on samples of research. A new prompt, model or rule must pass the labeled set first.</td></tr>
-<tr><td><b>Approval</b></td><td>The CRM shows the quotes. Every tier change needs a person. Each answer is saved as a label.</td></tr>
-<tr><td><b>Rollback</b></td><td>Prompts, rules and decisions have versions. An old version can be restored.</td></tr>
+<tr><th style="width:15%">Control</th><th style="width:37%"><span class="blue">Built today, in the PoC</span></th><th style="width:48%"><span class="hot">Proposed on AWS, not deployed</span></th></tr>
+<tr><td><b>Guardrails</b></td><td>Prompts say that page text is data. The tools only read and have limits. A tier in a model answer is refused. No live attack test.</td><td>Bedrock Guardrails screen page text before the LLM reads it, with a separate call: the built-in filter does not check tool results. Check model input and output where useful.</td></tr>
+<tr><td><b>Structured output</b></td><td>Pydantic contracts for evidence, answers and decisions. Two tries, then today’s tier.</td><td>The same contracts between all workflow steps</td></tr>
+<tr><td><b>Traceability</b></td><td>URL, quote, date and evidence ID for each fact. Evidence hash, run ID and all versions for each run.</td><td>The same records in DynamoDB and S3. One ID follows a lead from signup to decision.</td></tr>
+<tr><td><b>Observability</b></td><td>Status, time and tokens of each stage in manifest.json. Cost is not measured.</td><td>AgentCore Observability (OpenTelemetry) in CloudWatch: steps, tools, time, tokens, errors, cost. Logs hold no page text.</td></tr>
+<tr><td><b>Evaluation</b></td><td>Quote and ID checks, 553 tests, replay, two-model comparison</td><td>Golden set, Strands and AgentCore evaluations, regression tests before each release</td></tr>
+<tr><td><b>Access and data</b></td><td>Keys are outside the code. No personal profiles. Emails and phone numbers are hidden.</td><td>One narrow IAM role for each task, Secrets Manager, KMS. The agent has no CRM access. S3 files have an end date.</td></tr>
+<tr><td><b>Approval</b></td><td>A flag on each tier change. No approval screen.</td><td>The API checks who answers and which version they saw. It saves the person, the reason and the time.</td></tr>
+<tr><td><b>Events</b></td><td>Repeated events are flagged</td><td>Event status with an expiry time, version checks, fixed CRM keys, dead-letter queue, alarms, daily check</td></tr>
+<tr><td><b>Release</b></td><td>Versions for prompts, scoring guides and rules</td><td>CDK with three environments, approval by a person, a few leads first, then all. A flag brings back the last version.</td></tr>
 </table>
-<p class="foot">Built today: versions in every run, quote and ID checks, keys outside the code, baseline tier when the deciding model fails. Everything that names an AWS service is design only.</p><div class="pageno"></div>
+<p class="foot">Controls lower the risk. They do not prove that a fact is true, and they do not give exactly-once effects in an external system.</p><div class="pageno"></div>
 </section>

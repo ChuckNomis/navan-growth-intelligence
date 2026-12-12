@@ -118,3 +118,23 @@ def test_why_says_that_growth_is_not_known():
         results = {"openai": {"assessments": {"growth": {"label": label, "evidence_ids": [], "uncertainty": ["No dates."]}}}}
         labels = why(r10, results, {"evidence": []}, {})[0]["labels"]
         assert [(x["name"], x["note"]) for x in labels] == ([("Growth", ["No dates."])] if shown else [])
+
+
+def test_an_upgrade_is_a_proposal_to_review_and_unknown_travel_is_said():
+    """P-002: the report asked Sales to move the company up, and its growth sentence also named travel."""
+    decision = DECISION | {"baseline_tier": 3, "tier_action": "upgrade", "follow_up_action": "ae_review",
+                           "follow_up_priority": "high", "needs_human_approval": True,
+                           "reason_codes": ["HEADCOUNT_CROSSING", "QUALIFY_GROWTH"]}
+
+    def found(growth, travel):
+        labels = {"growth": {"label": growth}, "travel_intensity": {"label": travel}}
+        return brief(LEAD, decision, None, None, {"openai": {"assessments": labels}})["found"]
+    b = brief(LEAD, decision, None, None, {})
+    assert b["todo"] == ["Review the proposed Tier 2 upgrade.",
+                         "High priority. An account executive should look at this account now.",
+                         "The tier changes only after a person approves it."]
+    assert "Signs of growth suggest that the company could become a larger account." in found("growing", "unknown")
+    assert "Travel intensity is unknown: we found no clear evidence of how much the company travels." in found("growing", "unknown")
+    assert "Signs of much travel suggest that the company could become a larger account." in found("stable", "high")
+    assert not any("unknown" in f for f in found("growing", "low"))
+    assert "Signs of growth or of much travel suggest that the company could become a larger account." in b["found"]  # No labels.

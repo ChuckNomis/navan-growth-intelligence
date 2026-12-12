@@ -26,7 +26,7 @@ REASON = {
     "ENTITY_UNCERTAIN": "We are not sure that the research found the correct company.",
     "STALE_EVIDENCE": "Some of the evidence is old.",
     "CONFLICTING_EVIDENCE": "Some sources do not agree with each other.",
-    "QUALIFY_GROWTH": "Signs of growth or of much travel show that the company can become a larger account.",
+    "QUALIFY_GROWTH": "Signs of growth or of much travel suggest that the company could become a larger account.",
     "GROWTH_UNKNOWN": "We found no current public evidence that shows if the company is growing.",
     "QUALIFIED_GBV_CROSSING": "A verified travel spend puts the company in a different tier.",
     "QUALIFIED_DOWNWARD_CROSSING": "A verified number puts the company in a lower tier. A person must review it.",
@@ -43,8 +43,8 @@ REASON = {
     "HEADCOUNT_ESTIMATE_STALE": "More people traveled than the employee count on the form.",
 }
 
-TIER_ACTION = {"keep": "Keep the company in Tier {t}.", "upgrade": "Move the company up to Tier {t}.",
-               "downgrade": "Move the company down to Tier {t}.", "review": "A person must decide the tier."}
+TIER_ACTION = {"keep": "Keep the company in Tier {t}.", "upgrade": "Review the proposed Tier {t} upgrade.",
+               "downgrade": "Review the proposed Tier {t} downgrade.", "review": "A person must decide the tier."}
 
 REVISION = {
     "none": "There is no travel activity record after signup yet.",
@@ -117,6 +117,15 @@ def brief(lead: dict, decision: dict, revision: dict | None, bundle: dict | None
     codes = decision["reason_codes"] + (revision or {}).get("reason_codes", [])
     said = {"MISSING_GBV", "MISSING_HEADCOUNT"}  # The first sentence already says what the form left empty.
     found += [REASON.get(c, f"Reason code {c}.") for c in decision["reason_codes"] if c not in said]
+    main = results.get(decision.get("authoritative_provider") or "", {}).get("assessments") or {}
+    # R06 matches on growth or on high travel. Name only the sign that the labels have.
+    signs = [text for dim, labels, text in (("growth", ("growing", "rapidly_growing"), "growth"),
+                                            ("travel_intensity", ("high",), "much travel"))
+             if main.get(dim, {}).get("label") in labels]
+    if signs:
+        found = [f.replace("growth or of much travel", " and of ".join(signs)) for f in found]
+    if main.get("travel_intensity", {}).get("label") == "unknown":
+        found.append("Travel intensity is unknown: we found no clear evidence of how much the company travels.")
     if revision:
         found.append(REVISION.get(revision["action"], f"Revision: {revision['action']}."))
         found += [REASON.get(c, f"Reason code {c}.") for c in revision.get("reason_codes", [])]
@@ -129,7 +138,7 @@ def brief(lead: dict, decision: dict, revision: dict | None, bundle: dict | None
             f"{str(current['follow_up_priority']).capitalize()} priority. "
             + ACTION.get(current["follow_up_action"], f"Follow-up: {current['follow_up_action']}.")]
     if current.get("needs_human_approval"):
-        todo.append("A manager must approve the tier change first.")
+        todo.append("The tier changes only after a person approves it.")
     if "HEADCOUNT_ESTIMATE_STALE" in codes:
         todo.append("Ask the customer for an updated employee count.")
     return {"tier": tier, "found": [f for f in dict.fromkeys(found) if f], "todo": todo,
@@ -148,7 +157,7 @@ RULE = {
     "R04_QUALIFIED_GBV_CROSSING": "A verified yearly travel booking value puts the company in a different tier.",
     "R05_HEADCOUNT_CROSSING": "A verified employee count puts the company in a different tier "
                               "(150 or more employees is Tier 2).",
-    "R06_QUALIFY_GROWTH": "Signs of growth or of much travel show that the company can become a larger account.",
+    "R06_QUALIFY_GROWTH": "Signs of growth or of much travel suggest that the company could become a larger account.",
     "R07_HIGH_SUPPORT_NEED": "The company will probably need more support (several countries or a regulated business).",
     "R08_EMPLOYEE_CRITERION_ONLY": "The company is in Tier 2 only because of its employee count, not its travel spend.",
     "R09_MISSING_DATA": "Important facts are missing, so the result is provisional.",

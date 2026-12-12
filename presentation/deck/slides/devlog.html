@@ -1,0 +1,17 @@
+<section id="devlog" class="tint">
+<h2>Appendix: what changed during development</h2>
+<table class="data">
+<tr><th style="width:27%">Problem seen</th><th style="width:32%">Change</th><th style="width:30%">Result in stored runs</th><th style="width:11%">Record</th></tr>
+<tr><td>Dates from the search tool were lost</td><td>Read the date format that the tool sends</td><td>Sources with a date: 0 to 38 of 70</td><td>ADR-020</td></tr>
+<tr><td>Long job pages hit the output limit</td><td>Cap the roles per page, raise the limit</td><td>Failed pages, 28 prospects: 13 to 5</td><td>ADR-020</td></tr>
+<tr><td>The model miscounted open roles</td><td>Code counts them and gives the number</td><td>Basecamp Research: now growing</td><td>ADR-020</td></tr>
+<tr><td><b>Bionical:</b> a model label decided</td><td>Code compares both numbers (rules version 1.6)</td><td>Same evidence: upgrade to review</td><td>ADR-020</td></tr>
+<tr><td>CloudNC: roles only on the www site</td><td>Read both copies of the careers page</td><td>Roles found in 3 of 3 new runs</td><td>ADR-022</td></tr>
+<tr><td>Bionical: one run missed a statement</td><td>Add a search for the employee count</td><td>Found in 4 of 4 new runs</td><td>ADR-024</td></tr>
+<tr><td><b>Quantum Motion:</b> job board ignored</td><td>Recognize the company’s own board</td><td>Roles counted: 0 to 11</td><td>ADR-025</td></tr>
+<tr><td><b>IMU Biosciences:</b> jobs counted twice</td><td>Join matching titles across pages</td><td>Roles counted: 4 to 2</td><td>ADR-025</td></tr>
+<tr><td>One label blocked a checked count</td><td>The label no longer blocks it (rules version 1.8)</td><td>Retail Merchant Services: now upgrade</td><td>ADR-027</td></tr>
+</table>
+<p class="small">Progress was not a straight line. Prospects with a failed step in the five full rounds: 2, 7, 5, 6 and 4 of 28. In the evaluation run: 0 of 15.</p>
+<p class="foot">Quantum Motion and IMU: two live runs, 20261212T101219Z and T110854Z. Bionical: one evidence bundle, runs 20261211T224146Z and T230133Z. Records: docs/decisions.md.</p><div class="pageno"></div>
+</section>

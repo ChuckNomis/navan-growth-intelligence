@@ -2,15 +2,15 @@
 <h2>Appendix: the full Attio run, from input to decision</h2>
 <table class="data">
 <tr><th style="width:15%">Step</th><th style="width:27%">File in the run folder</th><th style="width:58%">What it holds</th></tr>
-<tr><td><b>Input</b></td><td>input.json</td><td>$47,000 yearly bookings, 24 employees (estimate), Tier 3. No activity data.</td></tr>
+<tr><td><b>Input</b></td><td>input.json</td><td>$47,000 annual GBV, 24 employees (estimate), Tier 3. No activity data.</td></tr>
 <tr><td><b>Baseline</b></td><td>baseline.json</td><td>Tier 3, computed by code</td></tr>
-<tr><td><b>Research</b></td><td>research_trace.json, sources.json</td><td>6 searches, 14 page reads</td></tr>
+<tr><td><b>Research</b></td><td>research_trace.json, sources.json</td><td>6 searches, 14 page reads: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a></td></tr>
 <tr><td><b>Evidence</b></td><td>evidence.json</td><td>104 items, each with a quote, URL and read date. Frozen with a SHA-256 hash.</td></tr>
 <tr><td><b>Assessment</b></td><td>openai_assessment.json, jev_assessment.json</td><td>OpenAI: growth is growing, travel is unknown, evidence is partial, no contradictions</td></tr>
 <tr><td><b>Rules</b></td><td>routing_decision.json</td><td>R05 on E29 (team size). R06 on 15 items about open roles.</td></tr>
 <tr><td><b>Decision</b></td><td>routing_decision.json</td><td>Propose Tier 2, high priority, AE review, approval by a person needed</td></tr>
 <tr><td><b>Report</b></td><td>report.html</td><td>The same facts on one page for a salesperson</td></tr>
-<tr><td><b>Versions</b></td><td>manifest.json</td><td>Policy 1.8, each prompt and rubric version, both model names, 72 seconds in total</td></tr>
+<tr><td><b>Versions</b></td><td>manifest.json</td><td>Rules version 1.8, each prompt and rubric version, both model names, 72 seconds in total</td></tr>
 </table>
 <p class="small">The code read “close to 200” as 200. The result is the same with 190: both are above 150.</p>
 <p class="foot">Folder: artifacts/20261212T113430Z/P-002. Raw web pages are not in the repository, because other companies own that text.</p><div class="pageno"></div>

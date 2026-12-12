@@ -1,0 +1,18 @@
+<section id="research-trace" class="tint">
+<h2>Appendix: every search in the Attio run</h2>
+<table class="data">
+<tr><th style="width:5%"></th><th style="width:10%">Who</th><th style="width:38%">Search text</th><th style="width:23%">Pages read</th><th style="width:24%">What it gave</th></tr>
+<tr><td>1</td><td>Code</td><td>“Attio jobs”, on job boards only</td><td>Job board and 4 job pages (Ashby)</td><td>Open roles with their places</td></tr>
+<tr><td>2</td><td>Code</td><td>“Attio number of employees”, on attio.com only</td><td>Company blog</td><td><b>E29</b> “close to 200 people in the team”</td></tr>
+<tr><td>3</td><td><b class="hot">Agent</b></td><td>“Attio LinkedIn company page company size locations”</td><td>LinkedIn company page</td><td><b>E36</b> “Employees Now: 197”</td></tr>
+<tr><td>4</td><td><b class="hot">Agent</b></td><td>“site:attio.com Attio team employees office London New York hiring 2025”</td><td>Careers page and 3 job pages</td><td><b>E44</b> “190+ team members.”</td></tr>
+<tr><td>5</td><td><b class="hot">Agent</b></td><td>“Attio funding Series B 2025 official press release office New York San Francisco”</td><td>PR Newswire release, 26 August 2025</td><td><b>E91</b> “$52 million in Series B funding”</td></tr>
+<tr><td>6</td><td><b class="hot">Agent</b></td><td>“Attio employees headcount LinkedIn 51-200 2025 company size”</td><td>Other copy of the LinkedIn page</td><td><b>E99</b> “51-200 employees”</td></tr>
+</table>
+<p class="small">With the home page, this is 14 pages: the full page budget. The run made 104 quotes, and all 104 are on their pages.</p>
+<div class="row" style="gap:48px">
+<p class="small grow" style="width:100px"><b class="out">How the AI steps share the work.</b> The agent sees 300 characters of each page and selects the next one. A second LLM step then reads the full page and copies facts in a fixed format.</p>
+<p class="small grow" style="width:100px"><b class="out">A real weak point.</b> The agent wrote “no reliable exact headcount” in its summary. The second step found the counts on the full pages. The decision uses the checked quotes, not the summary.</p>
+</div>
+<p class="foot">File: artifacts/20261212T113430Z/P-002/research_trace.json. Limits in code: 10 searches, 14 pages, 24 turns, 120,000 tokens, 4 minutes. Prompt: prompts/research.md, version 1.6.</p><div class="pageno"></div>
+</section>

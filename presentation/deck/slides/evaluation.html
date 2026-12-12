@@ -1,22 +1,20 @@
-<section id="evaluation">
-<h2>The workflow is tested. Routing accuracy is not known yet.</h2>
-<div class="row" style="gap:72px">
-<div class="col grow" style="gap:20px">
-<p class="tag">Measured</p>
-<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">15 of 15</p><p class="grow">test prospects finished without a failed step, in 77 seconds on average. For all prospects: 40 of 43.</p></div>
-<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">97%</p><p class="grow">of extracted quotes match the page text (3,177 of 3,267). That does not prove the page is right.</p></div>
-<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">0 of 5</p><p class="grow">tier decisions changed in 3 repeat runs on the same evidence, while 6 of 35 labels did</p></div>
-<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">552</p><p class="grow">automated tests pass, for rules, limits and bad input</p></div>
+<section id="evaluation" class="tint">
+<h2>What I measured, and what is still unknown</h2>
+<div class="row" style="gap:64px">
+<div class="col" style="width:610px; gap:22px">
+<div class="col" style="gap:4px"><p class="num hot">97%</p><h3>of quotes match the source page</h3><p class="small">3,177 of 3,267. The others were excluded. This shows where a fact comes from, not that it is true.</p></div>
+<div class="col rule" style="gap:8px"><h3>The system finished its work</h3><p class="small"><b>43 of 43</b> prospects got a recommendation, <b>40 of 43</b> with no failed step.</p><p class="small"><b>15 of 15</b> evaluation prospects had no failed step, in 77 seconds on average.</p></div>
+<div class="card hotcard" style="padding:20px 26px"><p class="small"><b class="hot">Next step: measure accuracy</b> on a golden dataset that sales experts review. Today, no result shows that the recommendations are correct.</p></div>
 </div>
-<div class="card hotcard" style="width:700px; gap:18px; padding:36px">
-<p class="tag-ai">Not measured: is the routing right?</p>
-<p>Nobody has labeled the correct tiers yet, and the account figures are fictional. With labels from Sales I would report:</p>
-<p><b>Routing accuracy,</b> with the share of cases it could decide</p>
-<p><b>Too little or too much support,</b> counted apart</p>
-<p><b>Good prospects missed,</b> and calls that were not worth it</p>
-<p><b>Business effect:</b> workload, conversion, real bookings</p>
+<div class="card grow" style="gap:20px; padding:32px 40px">
+<h3>Does the choice of AI model change the recommendation?</h3>
+<p class="small">Two models answered the same seven questions for 43 prospects: 301 answers each. For example: how much does the company travel, does it grow, is the evidence enough?</p>
+<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same AI assessment</p><p><b>41%</b> (122 of 301)</p></div><div class="track"><div class="bar" style="width:40.5%"></div></div></div>
+<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same sales follow-up</p><p><b>65%</b> (28 of 43)</p></div><div class="track"><div class="bar" style="width:65.1%"></div></div></div>
+<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same tier recommendation</p><p><b>98%</b> (42 of 43)</p></div><div class="track"><div class="bar" style="width:97.7%"></div></div></div>
+<p class="small">The models often read the same evidence differently. Under the same rules, the tier recommendations mostly agree.</p>
 </div>
 </div>
-<p class="foot">The 15 are only partly independent: Attio had earlier runs, and I saw all 43 rows before the split. A new web search can find other pages and change a decision. Plan: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>.</p><div class="pageno"></div>
-<aside>On the left is what I measured. On the right is what I cannot claim. These are small tests, so they show that the workflow holds together, not that it is ready for production. In 3 of the 43 runs, one extraction step failed in part. Those prospects still got a decision from the other evidence. The repeat runs used stored evidence and an earlier policy version, 1.5. Between live runs with new searches, some decisions did change, for example Retail Merchant Services and Bionical.</aside>
+<p class="foot">Models: OpenAI gpt-6-luna (its answers are used) and Jev (comparison only). Where they differ: <a href="{{S:models}}">slide {{N:models}}</a>. Golden dataset: <a href="{{S:golden}}">slide {{N:golden}}</a>.</p><div class="pageno"></div>
+<aside>There are three different questions here. Can I trace each fact? Yes: 97 percent of the quotes match the text of the source page, and the others are excluded. That is traceability. A page can still be wrong. Does the system finish its work? On this sample, yes. In 3 of the 43, a part of the page reading failed, and the rest of the evidence was used. Does the choice of the model matter? I let a second model, Jev, answer the same seven questions on the same evidence, and I ran the same rules on its answers offline. The two models give the same assessment only 41 percent of the time, mostly because one of them is unsure. The follow-up is the same for 28 of 43. The tier is the same for 42 of 43; only Healf differs. Is it correct? I do not know yet. That needs reference decisions from sales experts. I also do not know which model is more accurate. The 553 tests check the code, not the recommendations.</aside>
 </section>

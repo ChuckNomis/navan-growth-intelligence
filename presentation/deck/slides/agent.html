@@ -1,0 +1,34 @@
+<section id="agent" class="map tint">
+<h2>How the AI agent researches a company</h2>
+<p class="pill" style="position:absolute; left:1612px; top:40px; background:#24558F">Built, runs today</p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke="#37455A" stroke-width="3" stroke-linejoin="round" aria-label="The company name and domain and the research goals go to a Strands agent with an LLM. The agent uses the Tavily search and extract tools and gets short results. If a gap is left, it goes back to the agent for another search inside the budget. The output is structured evidence.">
+<defs><marker id="ag" orient="auto" markerWidth="5" markerHeight="5" refX="3" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" fill="#37455A" stroke="none"/></marker><marker id="ah" orient="auto" markerWidth="5" markerHeight="5" refX="3" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" fill="#B9431A" stroke="none"/></marker></defs>
+<path marker-end="url(#ag)" d="M316 236H364"/><path marker-end="url(#ag)" d="M624 236H672"/><path marker-end="url(#ag)" d="M932 236H980"/><path marker-end="url(#ag)" d="M1240 236H1288"/><path marker-end="url(#ag)" d="M1548 236H1596"/>
+<path marker-end="url(#ah)" stroke="#B9431A" stroke-width="4" d="M1422 344V388H806V352"/>
+</svg>
+<div class="bx" style="left:64px; top:126px; width:252px; height:218px"><p class="tag">Input</p><h3>Company name and domain</h3><p class="tiny">No GBV, no tier, no activity data</p></div>
+<div class="bx" style="left:372px; top:126px; width:252px; height:218px"><p class="tag">Prompt</p><h3>Research goals</h3><p class="tiny">Size, offices, hiring, growth, travel, support</p></div>
+<div class="bx hotcard" style="left:680px; top:126px; width:252px; height:218px"><p class="tag-ai">AI agent</p><h3>Strands agent with an LLM</h3><p class="tiny">Selects the next search or page</p></div>
+<div class="bx" style="left:988px; top:126px; width:252px; height:218px"><p class="tag">Read-only tools</p><h3>Tavily Search and Extract</h3><p class="tiny">Find public pages and get their text</p></div>
+<div class="bx" style="left:1296px; top:126px; width:252px; height:218px"><p class="tag">Findings</p><h3>Sources and short previews</h3><p class="tiny">Code keeps up to 20,000 characters</p></div>
+<div class="bx bxdark" style="left:1604px; top:126px; width:252px; height:218px"><p class="tag-light">Output</p><h3 class="on">Structured evidence</h3><p class="tiny on">An LLM copies quotes. Code checks each one.</p></div>
+<p class="lb mid-text" style="left:816px; top:396px; width:596px"><b class="hot">Is a gap left? Search again, inside the budget</b></p>
+<div style="position:absolute; left:64px; top:452px; width:1180px; display:flex; flex-direction:column; gap:12px">
+<h3>Two real searches from the Attio run</h3>
+<table class="trace" style="width:1180px">
+<tr><th style="width:15%"></th><th style="width:46%">Search that the agent wrote</th><th style="width:39%">Fixed search, always made by code</th></tr>
+<tr><td><b>Search</b></td><td>“site:attio.com Attio team employees office London New York hiring 2025”</td><td>“Attio number of employees”, on attio.com only</td></tr>
+<tr><td><b>Page read</b></td><td><a href="https://attio.com/careers">attio.com/careers</a></td><td><a href="https://attio.com/blog/the-system-that-runs-our-gtm">attio.com/blog/the-system-that-runs-our-gtm</a></td></tr>
+<tr><td><b>Quote</b></td><td><b class="out">“190+ team members.”</b></td><td><b class="out">“…with close to 200 people in the team.”</b></td></tr>
+<tr><td><b>Evidence ID</b></td><td>E44</td><td>E29</td></tr>
+<tr><td><b>Page date</b></td><td>Unknown. Read on 12 December 2026.</td><td>5 October 2026</td></tr>
+</table>
+</div>
+<div class="card" style="position:absolute; left:1296px; top:452px; width:560px; gap:8px; padding:18px 26px"><h3>When does it stop?</h3>
+<div class="row" style="gap:40px"><div class="col" style="gap:0px"><p class="num2">6 of 10</p><p class="tiny">searches in this run</p></div><div class="col" style="gap:0px"><p class="num2">14 of 14</p><p class="tiny">pages in this run</p></div></div>
+<p class="tiny">Then code refuses more requests. The run ends at 24 turns or 4 minutes.</p>
+<p class="tiny"><b class="hot">Proposed:</b> stop when new pages add nothing.</p></div>
+<div class="card" style="position:absolute; left:1296px; top:806px; width:560px; gap:6px; padding:18px 26px"><h3>Safe by design</h3><p class="tiny">Page text is data, never an instruction. Code refuses personal LinkedIn profiles and hides e-mail addresses and phone numbers.</p></div>
+<p class="foot">Typical sources, not guaranteed: official site, job board, LinkedIn company page, announcements. All searches: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a>.</p><div class="pageno"></div>
+<aside>This is the first AI box. Before the agent starts, code does three fixed steps: it reads the home page and key official pages, it looks for the company’s job board, and it makes one search for the employee count. Then the agent gets the company name, the domain and the list of pages that we already have. The prompt gives the goals and says: use your budget for the gaps. The agent has two tools, search and extract. Both only read. It sees a title, a link and 300 characters of each page, and it selects the next search. For Attio, two of the six searches were fixed and the agent wrote four. One of them found the careers page with “190+ team members”. After the agent, a second LLM step reads the stored text of each page, up to 20,000 characters, and copies quotes in a fixed format. Code then checks that each quote is really on the page. How does it stop? Code refuses more searches and pages after the limits, and it ends the run at 24 turns or 4 minutes. In this run, the page budget was used completely. The agent can also stop by itself, but no code checks if the evidence is sufficient. A stop when new pages add nothing is a proposed improvement.</aside>
+</section>

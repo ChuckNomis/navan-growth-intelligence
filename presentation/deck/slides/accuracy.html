@@ -1,19 +1,19 @@
 <section id="accuracy">
-<h2>Appendix: how I would measure routing accuracy</h2>
+<h2>Appendix: metrics for the golden set</h2>
 <table class="data">
-<tr><th style="width:26%">Metric</th><th style="width:42%">Definition</th><th style="width:32%">What it tells you</th></tr>
-<tr><td><b>Routing accuracy</b></td><td>Correct tier ÷ prospects with a clear answer</td><td>Is the tier right?</td></tr>
-<tr><td><b>Coverage</b></td><td>Prospects decided ÷ all prospects</td><td>How often does it decide at all?</td></tr>
-<tr><td><b>Under-routing</b></td><td>Tier gives less support than the reviewed tier</td><td>Good accounts left alone</td></tr>
-<tr><td><b>Over-routing</b></td><td>Tier gives more support than the reviewed tier</td><td>Sales time wasted</td></tr>
-<tr><td><b>Opportunity recall</b></td><td>Good prospects found ÷ all good prospects</td><td>What did it miss?</td></tr>
-<tr><td><b>Opportunity precision</b></td><td>Useful calls ÷ recommended calls</td><td>Were the calls worth it?</td></tr>
-<tr><td><b>Business effect</b></td><td>Workload, conversion and real bookings, against today’s rule</td><td>Does it pay off?</td></tr>
+<tr><th style="width:17%">Metric</th><th style="width:58%">Definition</th><th style="width:25%">What it tells you</th></tr>
+<tr><td><b>Tier accuracy</b></td><td>Correct tiers ÷ cases with a known label and a decision. Also: correct ÷ all cases, and a 3×3 confusion matrix.</td><td>Is the tier right?</td></tr>
+<tr><td><b>Under-routing</b></td><td>Tier number too high ÷ the same cases. One and two tiers apart.</td><td>Good accounts left alone</td></tr>
+<tr><td><b>Over-routing</b></td><td>Tier number too low ÷ the same cases. One and two tiers apart.</td><td>Sales time wasted</td></tr>
+<tr><td><b>Coverage</b></td><td>Cases with a decision ÷ all eligible cases, for each tier</td><td>How often does it decide?</td></tr>
+<tr><td><b>Unknown rates</b></td><td>Unknown label ÷ all. No decision ÷ all. Provisional ÷ all.</td><td>Where is evidence missing?</td></tr>
+<tr><td><b>Call precision</b></td><td>Useful recommended calls ÷ recommended calls with a known label</td><td>Were the calls worth it?</td></tr>
+<tr><td><b>Call recall</b></td><td>Useful recommended calls ÷ all cases labeled as worth a call</td><td>What did it miss?</td></tr>
+<tr><td><b>Precision at K</b></td><td>Useful cases in the first K ÷ K, or ÷ the number returned if it is less. K is what Sales can do.</td><td>Is the ranking good?</td></tr>
+<tr><td><b>Reviewer agreement</b></td><td>Share of equal labels, and weighted kappa for tiers</td><td>How sure is the reference?</td></tr>
+<tr><td><b>Operation</b></td><td>Failed steps, time (p50, p95), cost per lead, queue, rejected proposals</td><td>Can we run it?</td></tr>
+<tr><td><b>Business effect</b></td><td>Conversion, observed GBV, support load, against a control group</td><td>Does it pay off?</td></tr>
 </table>
-<div class="row rule" style="gap:56px">
-<div class="col grow" style="gap:6px"><h3>1. Labels</h3><p class="small">Two people from Sales give the right tier and action from the evidence, before they see the system’s answer.</p></div>
-<div class="col grow" style="gap:6px"><h3>2. Compare</h3><p class="small">Today’s rule, the rules with research, and the full system, on the same frozen set.</p></div>
-<div class="col grow" style="gap:6px"><h3>3. Shadow mode</h3><p class="small">Run silently on real prospects. Compare later with real bookings.</p></div>
-</div>
-<p class="foot">All of this is proposed. A “cannot decide” is reported apart. It is not a correct answer and not an error.</p><div class="pageno"></div>
+<p class="small">“Decision” means that the system chose a tier. Cases with no decision are counted apart. A provisional tier is a decision.</p>
+<p class="foot">All of this is proposed. No accuracy and no business effect was measured. Each figure comes with its sample size and its uncertainty.</p><div class="pageno"></div>
 </section>

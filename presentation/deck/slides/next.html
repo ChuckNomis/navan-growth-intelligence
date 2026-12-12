@@ -1,17 +1,18 @@
 <section id="next">
-<h2>Recommendation: validate in shadow mode</h2>
+<h2>Start without customer impact, then expand</h2>
 <div class="row lane">
-<div class="step" style="gap:8px; padding:28px"><p class="tag">Step 1</p><h3>Run silently</h3><p class="small">Use real prospects beside today’s rule. Change nothing for customers.</p></div>
+<div class="step stage hotcard" style="gap:8px; padding:26px 30px"><p class="tag-ai">1. Shadow mode</p><h3>Compare with today’s routing</h3><p class="small">The system runs beside today’s rule on real signups. No effect on customers.</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step" style="gap:8px; padding:28px"><p class="tag">Step 2</p><h3>Ask Sales, blind</h3><p class="small">Sales gives the right tier and action before it sees the system’s answer.</p></div>
+<div class="step stage" style="gap:8px; padding:26px 30px"><p class="tag">2. Sales pilot</p><h3>A small group of AEs tries it</h3><p class="small">They receive account recommendations and evidence, review the usefulness and record feedback. Compare with a control group where feasible.</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step" style="gap:8px; padding:28px"><p class="tag">Step 3</p><h3>Start with calls</h3><p class="small">Turn on sales recommendations first. Tier changes come later, with approval.</p></div>
+<div class="step stage" style="gap:8px; padding:26px 30px"><p class="tag">3. Controlled rollout</p><h3>Enable tier changes</h3><p class="small">Only with approval by a person, and when the evaluation criteria are met.</p></div>
 </div>
-<div class="row rule" style="gap:64px">
-<div class="col grow" style="gap:10px"><h3>What I would fix first</h3><p class="small">The conflict check that Healf exposed. Then accounts that share one domain, and an approval screen.</p><p class="small"><b>Limits:</b> fictional accounts, public pages only, no accuracy figure.</p></div>
-<div class="col grow" style="gap:10px"><h3>AI tools I used</h3><p class="small"><b>To build:</b> Claude Code for code, tests and slides. Codex for second reviews.</p><p class="small"><b>In the product:</b> OpenAI gpt-6-luna, Jev, Strands, Tavily. Early tests used Claude on Bedrock.</p></div>
-<div class="col grow" style="gap:10px"><h3>Check my work</h3><p class="small"><a href="{{S:attio-trace}}">One full run</a>, <a href="{{S:all-leads-1}}">all 43 results</a>, <a href="{{S:rules}}">the rules</a>, <a href="{{S:sources}}">sources and commands</a></p><p class="small">Code and run files: {{REPO}}</p></div>
+<h3 class="rule">What I would improve next</h3>
+<div class="row" style="gap:48px; margin-top:-14px">
+<div class="col grow" style="gap:8px; width:100px"><p class="tag">1. Company size</p><p class="strong">Catch each conflict between sources</p><p class="small">Compare every confirmed and dated source, so that a case like Healf goes to a person.</p></div>
+<div class="col grow" style="gap:8px; width:100px"><p class="tag">2. Travel and support</p><p class="strong">Use Navan’s own data</p><p class="small">Travel intensity is unknown for <b class="hot">38 of 43</b> prospects, because public pages rarely show it. Bookings and support history can.</p></div>
+<div class="col grow" style="gap:8px; width:100px"><p class="tag">3. Sales capacity</p><p class="strong">Prioritize accounts</p><p class="small">Order them by expected value and evidence quality, within the sales team’s capacity. Avoid multiple follow-up tasks for the same account.</p></div>
 </div>
-<p class="foot">Nadav Simon. Findings about named companies are hypotheses from public pages, not verified account facts or Navan recommendations.</p><div class="pageno"></div>
-<aside>My one recommendation is to run this in silent mode and measure how often Sales agrees with it. The next useful step is not a bigger model. It is feedback from the people who handle these accounts. I would start with the calls, because a wrong call costs little and a wrong tier costs more.</aside>
+<p class="foot">All of this is proposed. Success measures: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>. Pilot plan: <a href="{{S:pilot}}">slide {{N:pilot}}</a>. Roadmap details: <a href="{{S:roadmap-more}}">slide {{N:roadmap-more}}</a>.</p><div class="pageno"></div>
+<aside>My recommendation is to start with shadow mode: the system runs beside today’s routing, and nobody outside the team sees a difference. At the same time, we build the golden set. Then a small group of account executives gets the recommendations with the evidence. I would start with calls, because a wrong call costs little and a wrong tier costs more. Tier changes come last, and a person approves each one. What do I improve first? The conflict check on company size, with a failing test before the fix. Then the biggest gap: for 38 of 43 prospects, the model could not judge the travel intensity. Public pages do not show travel spend, but Navan’s own data can. Then the output must fit into a sales day. I do not promise an increase in GBV, because there is no data for that yet.</aside>
 </section>

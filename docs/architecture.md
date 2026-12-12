@@ -19,47 +19,60 @@ Status: Phase 2 design (2026-12-10). Nothing in this file is deployed. Each part
 
 ```mermaid
 flowchart TD
-    A[lead_submit] --> B[Sync path: validate, baseline, cache lookup]
-    B --> C[Immediate RoutingDecision v1: baseline, provisional flags, follow-up]
-    B --> D[EventBridge: LeadSubmitted, outbox]
-    D --> E[Step Functions Standard: enrichment]
-    E --> F[Normalize, entity resolution, idempotency check]
+    A[lead_submit] --> G1[API Gateway]
+    G1 --> B[Intake Lambda: validate, baseline, cache lookup]
+    B -->|response, before research starts| A
+    B -->|one transaction: decision v1 and outbox| D[(DynamoDB)]
+    D -->|stream| P[EventBridge Pipe: outbox records only]
+    P -.->|not delivered| Q1[SQS dead-letter queue]
+    P --> E[EventBridge bus]
+    E --> F[Step Functions Standard: check event status and load]
     F --> G{Fresh evidence in cache?}
-    G -->|no| H[Strands research: Tavily Search / Extract]
-    G -->|yes| I[EvidenceBundle]
-    H --> J[Guardrail, Bedrock extraction, excerpt and ID checks]
-    J --> I
-    I --> K[Bedrock classifier]
-    I --> L[Jev classifier, shadow only]
+    G -->|no| H[Strands research on AgentCore Runtime, Tavily]
+    H --> J[Guardrail, excerpt, ID and entity checks]
+    J --> I[(S3: frozen EvidenceBundle)]
+    G -->|yes| K[Bedrock classifier]
+    I --> K
+    I -.-> L[Jev classifier, shadow only]
+    L -.record only.-> N[Evaluation]
     K --> M[Deterministic policy engine]
-    L -.record only.-> N[Evaluation traces]
-    M --> O[DynamoDB decision versions, S3 artifacts]
-    O --> P[RoutingDecided event to CRM review, mocked]
-    Q[Post-signup product events] --> R[Step Functions: reassessment]
-    R --> M
-    O --> N
+    M -->|conditional write: v2, v3+ and outbox| D
+    E --> C[CRM Lambda: one open task]
+    C --> R[AE review in the CRM]
+    R -->|authenticated answer and reason| G1
+    S[Product use and sales outcomes] --> T[Feedback Lambda: join by company]
+    T <--> E
+    T --> I
+    I -.-> N
 ```
 
 - The sync path makes no network call to Tavily or a model. It reads only the form, the cache and the deterministic rules.
 - The enrichment path is asynchronous. It never blocks the signup.
 - The policy engine is the only part that sets the tier, the tier action and the follow-up.
+- The intake does not publish an event itself. The stream of the saved outbox record is the only trigger (ADR-028).
+- The recommended tier and the effective tier are separate fields. Only an approved review answer changes the effective tier.
+- The same design, as slides: `presentation/deck/slides/production.html` and `workflow.html`.
 
 ## 3. Synchronous and asynchronous paths
 
 ```mermaid
 sequenceDiagram
     participant Form as lead_submit
-    participant Sync as Sync API
-    participant Bus as EventBridge
+    participant Sync as Intake (API Gateway, Lambda)
+    participant DB as DynamoDB
+    participant Bus as EventBridge (stream and pipe)
     participant SF as Step Functions
     participant CRM as CRM (mocked)
     Form->>Sync: LeadSubmitEvent
     Sync->>Sync: validate, baseline, cache lookup
+    Sync->>DB: one transaction: RoutingDecision v1 and outbox record
     Sync-->>Form: RoutingDecision v1 (provisional if inputs are missing)
-    Sync->>Bus: LeadSubmitted (idempotency key)
+    DB->>Bus: outbox record: new lead
     Bus->>SF: start enrichment
     SF->>SF: research, extract, classify, route
-    SF->>CRM: RoutingDecided v2 (only if tier action or follow-up changed)
+    SF->>DB: conditional write: RoutingDecision v2 and outbox record
+    DB->>Bus: outbox record: decision v2
+    Bus->>CRM: one open task (only if tier action or follow-up changed)
 ```
 
 Decisions:

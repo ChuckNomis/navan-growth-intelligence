@@ -16,11 +16,16 @@ DIST, PDF = HERE / "dist", HERE / "navan-growth-deck.pdf"
 URL = "https://claude.ai/artifact/JjjwuDpbPDfVdMjdEM5v14"
 BROWSERS = ["C:/Program Files/Google/Chrome/Application/chrome.exe",
             "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"]
-MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "prompt", "healf", "signup", "evaluation", "production", "next"]
-APPENDIX = ["attio-trace", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3", "workload", "models",
-            "healf-fix", "cases", "signup-all", "accuracy", "controls", "sources"]
+MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "assess", "process", "improvements", "evaluation", "signup",
+        "production", "workflow", "golden", "feedback", "next", "close"]
+APPENDIX = ["appendix", "attio-trace", "research-trace", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
+            "workload", "method", "devlog", "models", "healf", "cases", "signup-all", "accuracy", "eval-design", "component-evals",
+            "pilot", "roadmap-more", "controls", "aws-why", "sources"]
 ORDER = MAIN + APPENDIX
-REPO = "in the repository that comes with this deck"
+# Set REPO_URL (for example https://github.com/<owner>/<name>) when the repository is public, and REPO_REF to the pushed branch or
+# commit. Each {{L:path|text}} in a slide then becomes a link. Without REPO_URL, a slide shows the text only: do not guess an address.
+REPO_URL, REPO_REF = "", ""
+REPO_NOTE = "" if REPO_URL else "The files are in the repository that comes with this deck. "
 ACTION = {"research_review": "Research", "ae_review": "AE review", "sales_qualification": "Sales call",
           "onboarding_assist": "Onboarding", "self_service": "Self-service"}
 ARROW = ('<svg width="40" height="24" viewBox="0 0 40 24" aria-label="leads to" fill="none" stroke="#37455A" stroke-width="3" '
@@ -39,6 +44,33 @@ def dots():
         out.append(f'<circle cx="{i % 15 * 46 + 20}" cy="{i // 15 * 46 + 20}" r="{17 if i < 20 else 15.5}" {style}/>')
     label = "43 dots, one for each prospect: 16 have no estimate and are in Tier 3, 4 have no estimate and are in Tier 2, 23 have an estimate"
     return f'<svg width="690" height="132" viewBox="0 0 690 132" aria-label="{label}">{"".join(out)}</svg>'
+
+
+def circles(colors, columns, pitch, gaps=()):
+    """Dots from left to right; a color that starts with "o" is an outline. gaps: indexes with extra space before the dot (one row only)."""
+    out = []
+    for i, color in enumerate(colors):
+        x, y = i % columns * pitch + pitch // 2 + 60 * sum(i >= g for g in gaps), i // columns * pitch + pitch // 2
+        style = f'fill="none" stroke="{color[1:]}" stroke-width="3"' if color[0] == "o" else f'fill="{color}"'
+        out.append(f'<circle cx="{x}" cy="{y}" r="{pitch * .38:.1f}" {style}/>')
+    width, height = columns * pitch + 60 * len(gaps), -(-len(colors) // columns) * pitch
+    label = "43 dots, one for each prospect: 5 tier reviews (3 of them proposed upgrades), 7 sales calls in Tier 3 and 31 others"
+    return f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" aria-label="{label}">{"".join(out)}</svg>'
+
+
+def icon(name, x, y, size):
+    """One official AWS architecture icon (deck/icons/) as a group inside a slide drawing, without ids, titles and clip paths."""
+    text = (HERE / f"deck/icons/{name}.svg").read_text(encoding="utf-8")
+    box = float(re.search(r'viewBox="0 0 (\d+)', text)[1])
+    body = re.sub(r"<(title|defs)>.*?</\1>|\s(id|clip-path)=\"[^\"]*\"", "", re.search(r"<svg[^>]*>(.*)</svg>", text, re.S)[1], flags=re.S)
+    return f'<g transform="translate({x} {y}) scale({int(size) / box:.4f})" stroke="none">{re.sub(r">\s+<", "><", body.strip())}</g>'
+
+
+def repo_link(path, text):
+    """A link to a file or a folder (path ends with "/") of the repository. The path must exist, so a moved file stops the build."""
+    assert (HERE.parent / path.partition("#")[0]).exists(), path
+    assert not REPO_URL or REPO_REF, "REPO_URL needs REPO_REF"
+    return f'<a href="{REPO_URL}/{"tree" if path.endswith("/") else "blob"}/{REPO_REF}/{path}">{text}</a>' if REPO_URL else text
 
 
 def slide(sid, title, table, foot, tint=False):
@@ -65,12 +97,12 @@ def all_leads(leads):
         if r["tier_action"] == "upgrade":
             return f"<b>{r['baseline_tier']}, propose {r['recommended_tier']}</b>"
         return str(r["recommended_tier"]) + (", review" if r["tier_action"] == "review" else "")
-    head = ["ID", "Company", "Bookings", "Staff given", "Staff used", "Tier", "Next action", "Rule", "Provisional"]
+    head = ["ID", "Company", "Annual GBV", "Staff given", "Staff used", "Tier", "Next action", "Rule", "Data gap"]
     rows = [[r["scenario_id"], escape(short.get(r["company"], r["company"])), f"${int(float(r['entered_gbv_usd'])):,}",
              count(r["estimated_employees"]), count(r["employees_used"]), tier(r), ACTION[r["follow_up"]],
              r["rules"][0].split("_")[0], "yes" if r["provisional"] else "no"] for r in leads]
-    foot = ("Bookings and “staff given” are supplied, fictional data. “Staff used” is the count that the rules used. "
-            "It can come from the research. Web findings are hypotheses.")
+    foot = ("Annual GBV and “staff given” are supplied, fictional data. “Staff used” is the count that the rules used. "
+            "It can come from the research. Data gap: the decision is provisional. Web findings are hypotheses.")
     return {f"all-leads-{n}": slide(f"all-leads-{n}", f"Appendix: all 43 decisions, part {n} of 3",
                                     table([6, 20, 11, 11, 10, 13, 12, 6, 11], [head, *rows[a:b]]), foot, n == 2)
             for n, (a, b) in enumerate([(0, 15), (15, 29), (29, 43)], 1)}
@@ -89,25 +121,49 @@ def signup_all(leads):
                      f"<b>{after}</b>" if changed else "No change"])
     foot = ("Fictional activity data, first 30 days. The replay assumes that a person approved the proposed tier, so Attio shows Tier 2. "
             "It converts no booking count into dollars.")
+    down = ('<p class="small"><b>Synthetic downgrade, from the automated tests:</b> a Tier 2 company with 42 employees books about $36,500 a year. '
+            'The system asks a person to review the tier. With 150 employees, it stays in Tier 2.</p>')
     return {"signup-all": slide("signup-all", "Appendix: ten prospects, 30 days after signup",
-                                table([19, 6, 20, 11, 10, 9, 11, 14], rows), foot, True)}
+                                table([19, 6, 20, 11, 10, 9, 11, 14], rows) + down, foot, True)}
+
+
+def check_figures(final, analysis):
+    """The figures that the slides state as text. A change in the stored results stops the build."""
+    leads, labels, jev = final["decisions"], analysis["labels_total"], analysis["routing_if_jev_decides"]["same"]
+    calls = [r for r in leads if r["follow_up"] == "sales_qualification"]
+    moved = [r for r in leads if r["tier_action"] != "keep"]
+    assert len(leads) == 43 and final["policy_version"] == "1.8"
+    assert [r["company"] for r in leads if r["tier_action"] == "upgrade"] == ["Attio", "Healf", "Retail Merchant Services"]
+    assert (len(moved), len(calls), sum(r["baseline_tier"] == 3 for r in calls)) == (5, 13, 7)
+    assert (sum(r["provisional"] for r in leads), sum(r["estimated_employees"] is None for r in leads)) == (30, 20)
+    assert (final["totals"]["evidence_verified"], final["totals"]["evidence_items"]) == (3177, 3267)
+    assert (labels["agree"], labels["one_uncertain"], sum(labels.values()), jev["tier"], jev["follow_up"]) == (122, 161, 301, 42, 28)
+    assert analysis["unknown"]["openai"]["travel_intensity"] == 38
 
 
 def main():
-    leads = json.loads((HERE.parent / "evaluations/results/final_v1.8.json").read_text(encoding="utf-8"))["decisions"]
-    assert len(leads) == 43
+    final, analysis = (json.loads((HERE.parent / f"evaluations/results/{name}_v1.8.json").read_text(encoding="utf-8"))
+                       for name in ("final", "analysis"))
+    check_figures(final, analysis)
+    leads = final["decisions"]
     slides = {p.stem: p.read_text(encoding="utf-8") for p in (HERE / "deck/slides").glob("*.html")} | all_leads(leads) | signup_all(leads)
     assert set(slides) == set(ORDER), set(slides) ^ set(ORDER)
     css = (HERE / "deck/deck.css").read_text(encoding="utf-8")
 
     def fill(text, link):
-        text = text.replace("{{A}}", ARROW).replace("{{DOTS}}", dots()).replace("{{REPO}}", REPO)
+        text = re.sub(r"\{\{I:(\w+) (\d+) (\d+) (\d+)\}\}", lambda m: icon(*m.groups()), text)
+        text = re.sub(r"\{\{L:([^|}]+)\|([^}]+)\}\}", lambda m: repo_link(m[1], m[2]), text)
+        text = text.replace("{{A}}", ARROW).replace("{{DOTS}}", dots()).replace("{{REPO_NOTE}}", REPO_NOTE)
+        text = text.replace("{{STRIP}}", circles(["#B9431A"] * 3 + ["o#B9431A"] * 2 + ["#24558F"] * 7 + ["o#6F7C8F"] * 31, 43, 35, (5, 12)))
+        text = text.replace("{{COVERDOTS}}", circles(["#F0906A"] * 5 + ["#8FB4DE"] * 7 + ["o#5A6779"] * 31, 8, 64))
         text = re.sub(r"\{\{S:([\w-]+)\}\}", lambda m: link(m[1]), text)
         text = re.sub(r"\{\{N:([\w-]+)\}\}", lambda m: str(ORDER.index(m[1]) + 1), text)
         assert "{{" not in text, text[:200]
         return text
     index = json.loads((HERE / "deck/deck.json").read_text(encoding="utf-8")) | {"order": ORDER}
     (DIST / "project/slides").mkdir(parents=True, exist_ok=True)
+    for old in (DIST / "project/slides").glob("*.html"):
+        old.unlink()
     (DIST / "project/deck.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8", newline="\n")
     (DIST / "project/deck.css").write_text(css, encoding="utf-8", newline="\n")
     for sid in ORDER:

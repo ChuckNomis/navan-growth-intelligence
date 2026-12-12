@@ -27,6 +27,27 @@ from navan_growth.routing.decision_engine import decide, resolve
 RUNS = ["20261212T101219Z", "20261212T110854Z", "20261212T112322Z", "20261212T113430Z"]
 
 
+def write_table(rows: list[dict], path: Path) -> None:
+    """The same decisions for a reader: one line for each prospect, with a link to its run folder."""
+    def count(n):
+        return "unknown" if n is None else f"{n:,}"
+    lines = [f"# All {len(rows)} recommendations (rules version {POLICY_VERSION})", "",
+             "Written by `python scripts/final_results.py` from the stored evidence. No model call.", "",
+             "- The company names are real. The annual GBV and the supplied employee estimates are fictional.",
+             "- Each recommendation is a proposal. It is not checked against a verified result.",
+             "- \"Provisional\" means that data is missing, old or in conflict.",
+             "- The link opens the run folder. Download its `report.html` and open it in a browser.",
+             *[f"- {r['scenario_id']} {r['company']}: the rules changed after its run, so its stored report shows the earlier "
+               "recommendation." for r in rows if r["changed_from_stored"]], "",
+             "| ID | Company | Annual GBV | Employees supplied | Employees used | Tier today | Tier proposed | Tier action | "
+             "Next action | Priority | Provisional | Run |", "|" + "---|" * 12]
+    lines += [f"| {r['scenario_id']} | {r['company']} | ${r['entered_gbv_usd']:,.0f} | {count(r['estimated_employees'])} | "
+              f"{count(r['employees_used'])} | {r['baseline_tier']} | {r['recommended_tier']} | {r['tier_action']} | "
+              f"{r['follow_up'].replace('_', ' ')} | {r['priority']} | {'yes' if r['provisional'] else 'no'} | "
+              f"[files](../../artifacts/{r['run_id']}/{r['scenario_id']}/) |" for r in rows]
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+
 def main():
     folders = {d.name: d for run in RUNS for d in sorted((ROOT / "artifacts" / run).glob("P-*"))}
     rubrics = load_rubrics(ROOT / "rubrics")
@@ -78,6 +99,7 @@ def main():
                                "totals": dict(totals), "decisions": rows}, indent=2, default=str) + "\n",
                    encoding="utf-8")
     assert len(rows) == 43, len(rows)
+    write_table(rows, out.with_suffix(".md"))
     print(json.dumps({"counts": counts, "totals": dict(totals)}, indent=1))
 
 

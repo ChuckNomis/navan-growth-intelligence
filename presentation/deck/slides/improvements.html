@@ -1,0 +1,20 @@
+<section id="improvements">
+<h2>Three problems found, fixed and tested</h2>
+<div class="row" style="gap:32px">
+<div class="card grow case"><p class="tag">Missed hiring evidence</p><h3>Quantum Motion</h3>
+<div class="row mid" style="gap:24px"><p class="num dim">0</p>{{A}}<p class="num hot">11</p></div><p class="tiny">open positions identified</p>
+<p class="small"><b>Problem:</b> the system did not recognize the company’s external careers platform.</p>
+<p class="small"><b>Fix:</b> better recognition of job boards that belong to the company.</p></div>
+<div class="card grow case"><p class="tag">Duplicated job openings</p><h3>IMU Biosciences</h3>
+<div class="row mid" style="gap:24px"><p class="num dim">4</p>{{A}}<p class="num hot">2</p></div><p class="tiny">distinct roles counted</p>
+<p class="small"><b>Problem:</b> two websites listed the same jobs under slightly different titles.</p>
+<p class="small"><b>Fix:</b> code now joins the duplicates. The false growth signal is gone.</p></div>
+<div class="card grow case"><p class="tag">Conflicting employee estimates</p><h3>Bionical</h3>
+<div class="row mid" style="gap:20px"><p class="num2 dim" style="font-size:50px; line-height:120px">Upgrade</p>{{A}}<p class="num2 hot" style="font-size:50px; line-height:120px">Review</p></div><p class="tiny">recommended tier action</p>
+<p class="small"><b>Problem:</b> one source gave 172 employees, another fewer than 100. The limit is 150, but the AI called the conflict minor.</p>
+<p class="small"><b>Fix:</b> code compares the numbers and sends the case to a person.</p></div>
+</div>
+<p class="lead">Each fix has regression tests. The full suite has <b>553 passing tests</b>.</p>
+<p class="foot">Quantum Motion and IMU: two live runs, so the web results can also differ. Bionical: a replay of the same evidence. Runs: <a href="{{S:devlog}}">slide {{N:devlog}}</a>. One conflict gap is still open: <a href="{{S:healf}}">slide {{N:healf}}</a>.</p><div class="pageno"></div>
+<aside>These are real before and after results from stored runs. One: Quantum Motion lists its jobs on an external careers platform. The system did not know that the platform page belongs to the company, so it counted zero positions. After the fix it counts eleven, and that is the sales call that you saw before. Two: IMU Biosciences has two open jobs on two websites with different wording. The system counted four and called it growth. Now it counts two. Three: for Bionical, one source gives 172 employees and another says fewer than 100. The tier limit is 150, so this conflict decides the tier. The model called it minor, and the system proposed an upgrade. Now code compares the two numbers, and the case goes to a person. The first two are comparisons of two live runs, so the web results can also differ between the runs. The third is a replay on the same evidence. The pattern is the same each time: move what can be counted or compared from the model to code, then add a test.</aside>
+</section>

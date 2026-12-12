@@ -1,0 +1,33 @@
+<section id="eval-design" class="tint">
+<h2>Appendix: how the golden set stays fair</h2>
+<div class="row" style="gap:56px">
+<div class="col" style="width:800px; gap:14px">
+<p class="strong">Rules for the labels</p>
+<table class="data" style="width:800px">
+<tr><th style="width:28%">Risk</th><th style="width:72%">Rule</th></tr>
+<tr><td><b>Easy cases only</b></td><td>Sample by tier, sector, country and size. Include leads that were not flagged.</td></tr>
+<tr><td><b>Future facts</b></td><td>Freeze the signup view. Keep later outcomes in another record with its own date.</td></tr>
+<tr><td><b>Copied answers</b></td><td>Reviewers work alone and do not see the recommendation.</td></tr>
+<tr><td><b>Forced labels</b></td><td>Keep “unknown”. With no verified annual GBV, do not invent a tier.</td></tr>
+<tr><td><b>Same company twice</b></td><td>Split by company group and by time. Add new leads later.</td></tr>
+<tr><td><b>Moving target</b></td><td>Keep development cases apart from the test. Lock labels, evidence, rubric, models and rules. Set pass limits first.</td></tr>
+</table>
+</div>
+<div class="col grow" style="gap:14px">
+<p class="strong">Versions to compare, on the same input</p>
+<table class="data" style="width:808px">
+<tr><th style="width:10%"></th><th style="width:52%">Version</th><th style="width:38%">Question</th></tr>
+<tr><td><b>A</b></td><td>Today’s Navan rule</td><td>Where do we start?</td></tr>
+<tr><td><b>B</b></td><td>Fixed rules with verified research</td><td>Is better data enough?</td></tr>
+<tr><td><b>C</b></td><td>The full AI workflow</td><td>Does the model add value?</td></tr>
+<tr><td><b>D</b></td><td>The same workflow with Jev</td><td>Which model is better?</td></tr>
+</table>
+<p class="small"><b>Two separate tests:</b> the models on frozen evidence, and the full system with new searches.</p>
+<p class="strong">Tools</p>
+<p class="small"><b>pytest and plain code:</b> rules, labels and all metrics.</p>
+<p class="small"><b>Strands Evals, AgentCore on demand:</b> research steps, against reference answers.</p>
+<p class="small"><b>AgentCore online:</b> tool use and grounding on live traffic. It has no reference labels, so it cannot replace the experts.</p>
+</div>
+</div>
+<p class="foot">Proposed. The record also has company_id, evidence_bundle_id, priority, label_status, adjudication and rubric_version. Access to reviewer names is limited.</p><div class="pageno"></div>
+</section>

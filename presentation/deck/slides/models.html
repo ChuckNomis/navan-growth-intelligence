@@ -6,15 +6,16 @@
 <tr><th style="width:34%">Question (43 each)</th><th style="width:14%">Same</th><th style="width:20%">One unsure</th><th style="width:16%">OpenAI higher</th><th style="width:16%">Jev higher</th></tr>
 <tr><td>Contradictions</td><td>32</td><td>11</td><td>0</td><td>0</td></tr>
 <tr><td>Travel intensity</td><td>22</td><td>20</td><td>1</td><td>0</td></tr>
-<tr><td>Yearly bookings band</td><td>21</td><td>22</td><td>0</td><td>0</td></tr>
+<tr><td>Annual GBV band</td><td>21</td><td>22</td><td>0</td><td>0</td></tr>
 <tr><td>Wrong-tier risk</td><td>16</td><td>23</td><td>0</td><td>4</td></tr>
 <tr><td>Growth</td><td>13</td><td>28</td><td>0</td><td>2</td></tr>
 <tr><td>Support complexity</td><td>13</td><td>25</td><td>2</td><td>3</td></tr>
 <tr><td>Enough evidence?</td><td>5</td><td>32</td><td>1</td><td>5</td></tr>
 <tr><td><b>Total of 301</b></td><td><b>122</b></td><td><b>161</b></td><td><b>4</b></td><td><b>14</b></td></tr>
 </table>
-<p class="small">If Jev decides, 1 tier decision and 15 next actions change. In 14 of the 15, the prospect goes to research.</p>
-<p class="small">* Not a fair speed test: I timed OpenAI on my computer, and Jev reports its own time.</p>
+<p class="small"><b>Where they differ:</b> 179 of 301 answers. In 161 of them, one model is unsure and the other is not. In 18, both are sure and they disagree.</p>
+<p class="small">If Jev is the main model, 1 tier decision (Healf) and 15 next actions change. In 14 of the 15, the prospect goes to research.</p>
+<p class="small"><b>Repeat test, rules version 1.5:</b> 5 development prospects, 3 runs on the same evidence. No tier action changed, and 6 of 35 OpenAI labels did. Not repeated with version 1.8.</p>
 </div>
 <div class="col grow" style="gap:16px">
 <table class="data" style="width:640px">
@@ -27,8 +28,9 @@
 <tr><td>Cost</td><td>not measured</td><td>not measured</td></tr>
 <tr><td>Accuracy</td><td>not known</td><td>not known</td></tr>
 </table>
-<p class="small"><b>Why OpenAI decides:</b> it cites evidence, so a person can check each answer. I do not know which model is more accurate.</p>
+<p class="small">* Different timing methods, so this is not a fair speed test.</p>
+<p class="small"><b>Why OpenAI is the main model:</b> it cites evidence, so a person can check each answer. I do not know which model is more accurate.</p>
 </div>
 </div>
-<p class="foot">Same frozen evidence, rubrics and rules for both. “Unsure” includes 37 Jev answers of “Uncertain” on evidence, stored as “insufficient”. File: evaluations/results/analysis_v1.8.json.</p><div class="pageno"></div>
+<p class="foot">Models: gpt-6-luna (OpenAI) and jev-latest. Same frozen evidence, scoring guides and rules for both. “Unsure” includes 37 Jev answers of “Uncertain” on evidence, stored as “insufficient”. File: evaluations/results/analysis_v1.8.json.</p><div class="pageno"></div>
 </section>

@@ -1,0 +1,32 @@
+<section id="golden">
+<div class="row mid" style="justify-content:space-between"><h2>A golden set will measure accuracy</h2><p class="pill" style="align-self:center">Proposed, not started</p></div>
+<p style="margin-top:-14px"><b>A golden set</b> is a list of real leads with the right answer, agreed by sales experts before they see ours.</p>
+<div class="row lane">
+<div class="step stage" style="padding:20px 22px"><p class="tag">1. Sample</p><h3>Real leads</h3><p class="small">Routine, hard, incomplete and near a limit</p></div>
+<div class="arrowbox" style="width:48px">{{A}}</div>
+<div class="step stage" style="padding:20px 22px"><p class="tag">2. Freeze</p><h3>Signup view</h3><p class="small">Only facts known on that day</p></div>
+<div class="arrowbox" style="width:48px">{{A}}</div>
+<div class="step stage hotcard" style="padding:20px 22px"><p class="tag-ai">3. Label</p><h3>Two experts</h3><p class="small">From Sales. Each works alone, with no AI answer.</p></div>
+<div class="arrowbox" style="width:48px">{{A}}</div>
+<div class="step stage" style="padding:20px 22px"><p class="tag">4. Resolve</p><h3>Third view</h3><p class="small">For conflicts. “Unknown” is a valid label.</p></div>
+<div class="arrowbox" style="width:48px">{{A}}</div>
+<div class="step stage" style="padding:20px 22px"><p class="tag">5. Lock</p><h3>Test set</h3><p class="small">Versioned, split by company and by time</p></div>
+</div>
+<div class="row" style="gap:48px">
+<div class="card" style="width:560px; padding:22px 26px; gap:8px"><p class="tag">Example record: a format, not a real label</p>
+<p class="mono" style="font-size:24px; line-height:1.42">as_of: signup date<br>baseline_tier: 1, 2 or 3<br>reference_tier: 1, 2, 3, unknown<br>reference_action: call, review, …<br>label_status: resolved or open<br>reviewer_ids: two or three<br>evidence_ids, rationale<br>rubric_version, dataset_version</p></div>
+<div class="col grow" style="gap:12px">
+<table class="formula" style="width:1056px">
+<tr><th style="width:33%">Metric</th><th style="width:67%">What we divide</th></tr>
+<tr><td><b>Tier accuracy</b></td><td>correct tiers ÷ cases with a known label and a decision</td></tr>
+<tr><td><b>Under- and over-routing</b></td><td>too little, or too much, support ÷ the same cases</td></tr>
+<tr><td><b>Coverage</b></td><td>cases with a decision ÷ all eligible cases</td></tr>
+<tr><td><b>Call precision</b></td><td>useful calls ÷ recommended calls with a known label</td></tr>
+<tr><td><b>Call recall</b></td><td>useful calls ÷ all cases labeled as worth a call</td></tr>
+</table>
+<p class="small"><b>Same cases for four versions:</b> today’s rule, rules with research, the full system, and Jev as the main model.</p>
+</div>
+</div>
+<p class="foot">No accuracy figure exists today. All metrics: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>. Fair labels: <a href="{{S:eval-design}}">slide {{N:eval-design}}</a>. Component tests: <a href="{{S:component-evals}}">slide {{N:component-evals}}</a>.</p><div class="pageno"></div>
+<aside>The evaluation so far shows that the system runs and that the tier is stable. It does not show that the tier is right. This is the plan to measure that. We sample real leads, not only the leads that the system flagged. We freeze what was known on the day of signup, so later results cannot leak in. Two experienced people from Sales research each company alone. They do not see the system’s recommendation, because people tend to agree with what they see. A third person resolves conflicts, and “unknown” stays a valid answer. Then we lock the test set. An expert label is a reference, not perfect truth, so we also report how often the reviewers agree. We set the pass limits with Sales before we run the locked test.</aside>
+</section>
