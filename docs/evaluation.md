@@ -32,7 +32,7 @@ These hold for every row and every research result. Deterministic tests check th
 1. The initial decision never sees `navan_travel_activity_30d_post_signup`.
 2. A missing GBV or employee value stays unknown. It is never 0.
 3. The supplied tier and the computed baseline stay separate fields.
-4. Only R04 and R05 can raise the tier. Each needs the `evidence_gates` (`sufficient`, contradictions `none_detected` or `minor`, a validated value) and human approval.
+4. Only R04 and R05 can raise the tier. Each needs the `evidence_gates` (contradictions `none_detected` or `minor`, a validated value) and human approval. R04 also needs `sufficient`; R05 does not (ADR-027).
 5. A model label alone never triggers R04, R05 or R11. The value comes from a validated Evidence item.
 6. No initial rule gives `downgrade`. At most, R03 or R11 gives `review`.
 7. A rule cannot clear `provisional` when the baseline is provisional, the evidence is insufficient or stale, or a conflict is unresolved.

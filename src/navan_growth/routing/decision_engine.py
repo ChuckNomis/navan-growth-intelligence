@@ -214,7 +214,8 @@ def _tiers(gbvs: list, counts: list) -> set[Tier]:
     return {compute_tier(g, c)[0] for g in gbvs for c in counts}
 
 
-def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime) -> Resolution:
+def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime, booking_passes: bool = True) -> Resolution:
+    """`booking_passes`: False when the evidence gate rejects a booking value. It then cannot hide a conflict (ADR-027)."""
     gbv, employees = lead.lead.entered_gbv_usd, lead.lead.estimated_employee_count
     if bundle is None:
         return Resolution(gbv, employees)
@@ -283,7 +284,8 @@ def resolve(lead: NormalizedLead, bundle: EvidenceBundle | None, as_of: datetime
     chosen = resolution.employee_evidence
     if chosen is not None and chosen.value.low >= TIER_2_EMPLOYEES:
         below = _below_150(bundle.evidence, lead.canonical_domain, lead.lead.company_name)
-        if below and len(_tiers([resolution.gbv], [int(chosen.value.low), int(min(c for _, c in below))])) > 1:
+        gbv_used = resolution.gbv if booking_passes else gbv
+        if below and len(_tiers([gbv_used], [int(chosen.value.low), int(min(c for _, c in below))])) > 1:
             ids += [chosen.evidence_id] + [e.evidence_id for e, _ in below]
             changes = True
     return replace(resolution, conflict_ids=list(dict.fromkeys(ids)), conflict_changes_tier=changes)
@@ -306,7 +308,7 @@ class Outcome:
 
 def evidence_gates_pass(a: Assessments | None, headcount: bool = False) -> bool:
     """The shared tier gate (ADR-004) for R04, R05, R11 and P02. The validated value is checked by the caller.
-    `headcount`: the move rests on a code-validated headcount only, which also passes with partial (ADR-018)."""
+    `headcount`: the move rests on a code-validated headcount only, which passes with each sufficiency label (ADR-027)."""
     sufficiency = _GATE_HEADCOUNT_SUFFICIENCY if headcount else _GATE_SUFFICIENCY
     return (a is not None and a.evidence_sufficiency.label in sufficiency
             and a.contradictions.label in _GATE_CONTRADICTIONS)
@@ -347,7 +349,7 @@ def _rules(
                            priority=FollowUpPriority.MEDIUM, action=FollowUpAction.AE_REVIEW,
                            evidence_ids=res.conflict_ids))
 
-    # A booking value needs the full gate; a headcount also passes with partial (ADR-018). A value that fails its
+    # A booking value needs the full gate; a headcount needs only the contradictions gate (ADR-027). A value that fails its
     # gate supersedes nothing here, so the recomputed tier uses the lead's own value for that field.
     gbv_ev = res.gbv_evidence if evidence_gates_pass(a) else None
     emp_ev = res.employee_evidence if evidence_gates_pass(a, headcount=True) else None
@@ -442,7 +444,7 @@ def decide(
                 or bundle.as_of > decided_at  # Evidence from after the decision is not known at the decision.
                 or bool(result_problems(result, lead, bundle, rubrics)))
     a = None if degraded else result.assessments
-    res = resolve(lead, bundle if not degraded else None, decided_at)
+    res = resolve(lead, bundle if not degraded else None, decided_at, evidence_gates_pass(a))
     matched = _rules(lead, base, res, a, degraded)
     first = matched[0]
 

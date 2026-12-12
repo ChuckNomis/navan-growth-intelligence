@@ -1,5 +1,8 @@
 id: routing_policy
-version: '1.7'
+version: '1.8'
+# 1.8 (2026-12-12, ADR-027, candidate decision after live run 20261212T112322Z): the evidence_sufficiency label no longer
+#   blocks a tier move that rests on a code-validated headcount (R05, and R11 from headcount). The confirmed entity,
+#   the contradictions gate and human approval stay. With insufficient, R09 and provisional stay. Booking GBV keeps sufficient.
 # 1.7 (2026-12-12, ADR-023, candidate decision after the live batch 20261211T234602Z): R10 on a Tier 2 or Tier 3
 #   baseline with unknown growth adds GROWTH_UNKNOWN, and the misalignment risk is unknown, not unlikely. The tier,
 #   the follow-up and provisional do not change.
@@ -47,9 +50,9 @@ parameters:  # Proposed. Calibrate on the development split.
     pct_above: 10            # M05: $500,000-$550,000, $100,000-$110,000, 150-165 employees.
   evidence_gates:  # Shared by R04, R05, R11 and P02.
     evidence_sufficiency: [sufficient]
-    # ADR-018 (candidate decision): a headcount that the code validated (R05, and R11 from headcount) also passes
-    # with partial. One LinkedIn count is one source, so the rubric gives partial. Contradictions and approval stay.
-    headcount_evidence_sufficiency: [sufficient, partial]
+    # ADR-018 and ADR-027 (candidate decisions): a headcount that the code validated (R05, and R11 from headcount)
+    # passes with each label. The label judges all the evidence, not the headcount. Contradictions and approval stay.
+    headcount_evidence_sufficiency: [sufficient, partial, insufficient]
     contradictions: [none_detected, minor]  # unknown fails the gate.
     validated_value: true  # The value comes from a validated Evidence item (ID, excerpt, scope, unit, period, freshness), not from a model label.
   tier_change_needs_human_approval: true

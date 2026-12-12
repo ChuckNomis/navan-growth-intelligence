@@ -132,21 +132,47 @@ def test_r05_needs_a_validated_scoped_value(item):
     assert d.tier_action == TierAction.KEEP and d.recommended_tier == Tier.GROWTH
 
 
-@pytest.mark.parametrize("labels", [{"evidence_sufficiency": "insufficient"}, {"contradictions": "unknown"},
-                                    {"contradictions": "material"}])
+@pytest.mark.parametrize("labels", [{"contradictions": "unknown"}, {"contradictions": "material"}])
 def test_tier_gate_blocks_the_upgrade(labels):
     assert run(gbv="47000.00", emp=24, evidence=[HEADCOUNT_200], labels=labels).tier_action == TierAction.KEEP
 
 
-def test_a_validated_headcount_passes_the_gate_with_partial():  # ADR-018 (candidate decision)
-    d = run(gbv="47000.00", emp=24, evidence=[HEADCOUNT_200], labels={"evidence_sufficiency": "partial"})
+@pytest.mark.parametrize("label", ["partial", "insufficient"])
+def test_a_validated_headcount_passes_the_gate_with_each_sufficiency_label(label):  # ADR-018, ADR-027
+    d = run(gbv="47000.00", emp=24, evidence=[HEADCOUNT_200], labels={"evidence_sufficiency": label})
     assert d.rule_ids[0] == "R05_HEADCOUNT_CROSSING" and d.needs_human_approval
+    assert (d.recommended_tier, d.tier_action) == (Tier.PLG_CORE, TierAction.UPGRADE)
+    assert d.provisional == (label == "insufficient") == ("R09_MISSING_DATA" in d.rule_ids)
 
 
-def test_a_booking_value_still_needs_sufficient():
+def test_insufficient_evidence_still_reviews_a_lower_headcount():  # R11 uses the same headcount gate.
+    d = run(gbv="47000.00", emp=200, supplied=2, evidence=[ev("E9", "headcount", 80)],
+            labels={"evidence_sufficiency": "insufficient"})
+    assert d.rule_ids[0] == "R11_QUALIFIED_DOWNWARD_CROSSING" and d.tier_action == TierAction.REVIEW
+
+
+@pytest.mark.parametrize("label", ["sufficient", "partial", "insufficient"])
+def test_a_rejected_booking_value_does_not_hide_a_headcount_conflict(label):  # ADR-027, Codex review.
     booking = ev("E7", "booking_gbv", 600000, unit="USD", period="annual",
                  excerpt="We booked $600,000 of travel in the last year.")
-    d = run(gbv="47000.00", emp=24, evidence=[booking], labels={"evidence_sufficiency": "partial"})
+    cap = ev("E8", "headcount", excerpt="The company employs fewer than 100 employees.", value=None)
+    d = run(gbv="47000.00", emp=24, evidence=[booking, cap, HEADCOUNT_200], labels={"evidence_sufficiency": label})
+    if label == "sufficient":  # The booking value sets Tier 1, so the headcount does not matter.
+        assert d.rule_ids[0] == "R04_QUALIFIED_GBV_CROSSING" and d.recommended_tier == Tier.SLG
+    else:
+        assert d.rule_ids[0] == "R03_MATERIAL_CONFLICT" and d.tier_action == TierAction.REVIEW
+
+
+def test_an_uncertain_entity_still_blocks_a_headcount_upgrade():  # ADR-027: the entity check does not use the label.
+    d = run(gbv="47000.00", emp=24, confirmed=False, evidence=[HEADCOUNT_200], labels={"evidence_sufficiency": "insufficient"})
+    assert d.rule_ids[0] == "R02_ENTITY_UNCERTAIN" and d.tier_action == TierAction.KEEP
+
+
+@pytest.mark.parametrize("label", ["partial", "insufficient"])
+def test_a_booking_value_still_needs_sufficient(label):
+    booking = ev("E7", "booking_gbv", 600000, unit="USD", period="annual",
+                 excerpt="We booked $600,000 of travel in the last year.")
+    d = run(gbv="47000.00", emp=24, evidence=[booking], labels={"evidence_sufficiency": label})
     assert "R04_QUALIFIED_GBV_CROSSING" not in d.rule_ids and d.tier_action == TierAction.KEEP
     assert run(gbv="47000.00", emp=24, evidence=[booking]).rule_ids[0] == "R04_QUALIFIED_GBV_CROSSING"
 
