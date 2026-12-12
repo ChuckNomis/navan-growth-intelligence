@@ -1,0 +1,312 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## Recraft (recraft.ai) \u2014 research summary\n\n- **Identity and business:** Recraft is an AI design product and research lab for professional designers, illustrators, and marketers. Its tools generate and edit images and vector graphics, with an emphasis on style and brand consistency. The official site and company job postings identify the business as Recraft.\n- **Headcount:** LinkedIn\u2019s company page lists **11\u201350 employees**\u2014a range, not an exact headcount. The page extract did not provide a verifiable exact employee total.\n- **Locations and entities:** Recraft\u2019s official materials describe it as founded in the US in 2022 and headquartered in London. Its official privacy policy identifies Recraft, Inc. in San Francisco and Recraft AI Limited as its UK subsidiary. Current job postings include an **on-site London** engineering role and a **remote** marketing role; the remote posting does not specify a country. This indicates at least US and UK legal entities, but the available evidence does not establish a complete office or country footprint.\n- **Travel requirements:** The reviewed postings did not mention field work, client-site visits, or business travel. The on-site London role indicates a workplace requirement, not a travel requirement.\n- **Growth and hiring:** Recraft announced a **$12 million Series A** in January 2024 and a **$30 million Series B** in May 2025; a later official announcement welcomed NVIDIA and another investor as part of a Series B extension. The Series B announcement reported more than 4 million users and rapid adoption growth. The Ashby board showed open roles in London and remote, though the postings reviewed do not establish a broad multi-country hiring footprint.\n\n**Gaps and caveats:** LinkedIn extraction returned only limited company-page information, so its industry and locations could not be confirmed from the extracted page. The available job evidence does not establish travel frequency or the countries eligible for remote work. No contradiction about company identity surfaced; location descriptions distinguish the London headquarters from the US and UK legal entities.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://recraft.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://recraft.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1135
+    },
+    {
+      "tool": "extract",
+      "url": "https://recraft.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3858
+    },
+    {
+      "tool": "extract",
+      "url": "https://recraft.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 467
+    },
+    {
+      "tool": "extract",
+      "url": "https://recraft.ai/news",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2294
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/careers",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Recraft jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/recraft/50837f89-9410-4da0-8025-8bfae97a9ff4",
+        "https://jobs.ashbyhq.com/recraft/f13e8d01-853d-4552-b8d8-5fdcee87e7ab",
+        "https://jobs.ashbyhq.com/recraft",
+        "https://jobs.ashbyhq.com/recraft/d413435e-c333-48bf-9ebb-65abbcd71760",
+        "https://jobs.ashbyhq.com/recraft/65556354-b802-437c-960d-0de8cbd43e07"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/recraft"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/recraft",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 483
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.recraft.ai/about",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Recraft number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.recraft.ai/press-releases/recraft-v4-1-utility-pro-becomes-the-highest-ranked-text-to-image-model-outside-google-and-openai",
+        "https://recraft.ai/enterprise",
+        "https://www.recraft.ai/press-releases/series-a-announcement",
+        "https://www.recraft.ai/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 18 Jan 2024 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.recraft.ai/press-releases/recraft-v4-1-utility-pro-becomes-the-highest-ranked-text-to-image-model-outside-google-and-openai"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/press-releases/recraft-v4-1-utility-pro-becomes-the-highest-ranked-text-to-image-model-outside-google-and-openai",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1636
+    },
+    {
+      "tool": "search",
+      "query": "Recraft AI LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/recraftai",
+        "https://www.linkedin.com/company/89730348",
+        "https://graphiq.ai/dossier/recraft",
+        "https://www.trueup.io/co/recraft",
+        "https://akta.pro/company-profiles/00004if/recraft"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Fri, 04 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/recraftai",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1773
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/recraft Recraft jobs location remote travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/recraft/cb167c40-2cf6-4ba5-bced-1eaa2c2b7645",
+        "https://jobs.ashbyhq.com/recraft",
+        "https://jobs.ashbyhq.com/recraft/676f578f-66f5-4d40-9164-0a3b9cca77cc",
+        "https://jobs.ashbyhq.com/recraft/50837f89-9410-4da0-8025-8bfae97a9ff4",
+        "https://jobs.ashbyhq.com/recraft?locationId=ec348909-0c4d-4456-9c13-abd9c86bdab1"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 02 Sep 2025 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/recraft/cb167c40-2cf6-4ba5-bced-1eaa2c2b7645",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4482
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/recraft/676f578f-66f5-4d40-9164-0a3b9cca77cc",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2843
+    },
+    {
+      "tool": "search",
+      "query": "Recraft AI funding Series B office London expansion hiring 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://fundup.ai/recently-funded-startups/company/3a1e2380403aa456a03078a9609974a43d3e813e3c575e4eb21342c38fda14be/recraft",
+        "https://www.everydev.ai/developers/recraft",
+        "https://www.recraft.ai/press-releases/series-b-announcement",
+        "https://startupfundraising.com/companies/recraft",
+        "https://www.thesaasnews.com/news/recraft-raises-30-million-in-series-b"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Mon, 05 May 2025 00:00:00 GMT",
+        "Fri, 31 Jul 2026 00:00:00 GMT",
+        "Tue, 06 May 2025 09:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/press-releases/series-b-announcement",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7310
+    },
+    {
+      "tool": "search",
+      "query": "site:recraft.ai Recraft office London San Francisco company location",
+      "status": "ok",
+      "urls": [
+        "https://www.recraft.ai/legal/privacy",
+        "https://www.recraft.ai/legal/outreach-privacy",
+        "https://webflow.recraft.ai/about",
+        "https://www.recraft.ai/competitive-programming-club",
+        "https://www.recraft.ai/press-releases/series-b-announcement"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/legal/privacy",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19992
+    },
+    {
+      "tool": "search",
+      "query": "Recraft AI employees headcount 2025 LinkedIn 11-50 hiring growth",
+      "status": "ok",
+      "urls": [
+        "https://getlatka.com/companies/go.recraft.ai",
+        "https://getlatka.com/companies/recraft.ai/customers",
+        "https://fundup.ai/recently-funded-startups/company/3a1e2380403aa456a03078a9609974a43d3e813e3c575e4eb21342c38fda14be/recraft",
+        "https://www.linkedin.com/company/joinimplement-ai",
+        "https://crustdata.com/profiles/company/recrutai"
+      ],
+      "published_dates": [
+        "Wed, 02 Sep 2026 00:00:00 GMT",
+        null,
+        null,
+        "Thu, 15 Jan 2026 12:33:45 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:recraft.ai/press-releases Recraft Series A $12 million 2024",
+      "status": "ok",
+      "urls": [
+        "https://www.recraft.ai/press-releases/series-a-announcement",
+        "https://www.recraft.ai/press-releases",
+        "https://www.recraft.ai/press-releases/series-b-announcement",
+        "https://www.recraft.ai/press-releases/welcoming-new-investors-series-b",
+        "https://www.recraft.ai/press-releases/recraft-v4-1-utility-pro-becomes-the-highest-ranked-text-to-image-model-outside-google-and-openai"
+      ],
+      "published_dates": [
+        "Thu, 18 Jan 2024 00:00:00 GMT",
+        "Sat, 30 May 2026 00:00:00 GMT",
+        "Mon, 05 May 2025 00:00:00 GMT",
+        "Mon, 28 Jul 2025 00:00:00 GMT",
+        "Sat, 30 May 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/press-releases/series-a-announcement",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4116
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.recraft.ai/press-releases/welcoming-new-investors-series-b",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 946
+    }
+  ]
+}

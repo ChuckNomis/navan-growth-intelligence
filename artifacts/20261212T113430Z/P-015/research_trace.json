@@ -1,0 +1,324 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## Metaview (metaview.ai)\n\n- **Identity and business:** The official site identifies Metaview as an AI recruiting platform. Its LinkedIn company page describes agents for sourcing, application review, interview notes, reporting, and recruiting administration. The company\u2019s official Series C announcement says more than 7,000 companies use Metaview.\n- **Headcount:** I could not verify an exact employee count from an extracted primary source. LinkedIn extraction succeeded, but the retrieved text did not provide a company-size range or headcount. Third-party search results give inconsistent size estimates, so I have not treated them as established.\n- **Offices and locations:** Official careers information lists roles in London and San Francisco, including hybrid London and in-office San Francisco positions. The official Series B announcement also describes growing the London team and a new San Francisco office.\n- **Business model and travel signals:** Metaview sells recruiting software and AI agents to hiring teams. The reviewed role and company material did not establish routine field work, client-site visits, or travel requirements; the available signals point more toward office-based or hybrid work.\n- **Growth:** The official Series B post reports $35 million raised. The official Series C post reports a further $60 million and $110 million total funding, alongside more than 7,000 customer companies. This indicates substantial funding and customer growth.\n- **Onboarding/support complexity:** The evidence confirms at least two hiring locations, London and San Francisco, but does not establish the number of countries served by the company\u2019s own workforce, legal entities, or support operations.\n\n**Gaps and caveats:** Headcount and LinkedIn company-size range remain unverified from extracted evidence. The job-board listing could not be extracted, so I could not independently confirm the full set of open roles or their locations. No identity doubt surfaced: the official site, LinkedIn page, and company announcements consistently refer to Metaview.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://metaview.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://metaview.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8329
+    },
+    {
+      "tool": "extract",
+      "url": "https://metaview.ai/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 272
+    },
+    {
+      "tool": "extract",
+      "url": "https://metaview.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3067
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metaview.ai/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13255
+    },
+    {
+      "tool": "search",
+      "query": "Metaview jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/metaview?ref=Simplify",
+        "https://jobs.ashbyhq.com/metaview?departmentId=402fbbc3-653b-47d8-997d-5b8998a21325",
+        "https://jobs.ashbyhq.com/metaview/f69ac278-53ba-4644-9181-93bade4678b3",
+        "https://jobs.ashbyhq.com/metaview/d0ba41f7-2597-4714-a2df-08bf0a01858a",
+        "https://jobs.ashbyhq.com/metaview/3efdf40c-9971-4a93-a00a-5c0f4f30ab5a"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/metaview"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/metaview",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "board_jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/metaview/f69ac278-53ba-4644-9181-93bade4678b3",
+        "https://jobs.ashbyhq.com/metaview/d0ba41f7-2597-4714-a2df-08bf0a01858a",
+        "https://jobs.ashbyhq.com/metaview/3efdf40c-9971-4a93-a00a-5c0f4f30ab5a"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/metaview/f69ac278-53ba-4644-9181-93bade4678b3",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3853
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/metaview/d0ba41f7-2597-4714-a2df-08bf0a01858a",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3884
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/metaview/3efdf40c-9971-4a93-a00a-5c0f4f30ab5a",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "Metaview number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.metaview.ai/resources/case-study/lemonade-sourcing-costs-recruiter-efficiency",
+        "https://www.metaview.ai/resources/case-study/cockroach-labs-recruiter-time",
+        "https://www.metaview.ai/resources/case-study/qargo-metaview-sourcing-hidden-talent",
+        "https://www.metaview.ai/careers",
+        "https://www.metaview.ai/resources/blog/recruiting-statistics"
+      ],
+      "published_dates": [
+        "Wed, 15 Jul 2026 15:36:12 GMT",
+        "Tue, 09 Sep 2025 00:00:00 GMT",
+        "Mon, 08 Jun 2026 15:25:34 GMT",
+        "Thu, 24 Sep 2026 14:00:00 GMT",
+        "Sat, 28 Nov 2026 12:32:21 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.metaview.ai/resources/case-study/lemonade-sourcing-costs-recruiter-efficiency"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metaview.ai/resources/case-study/lemonade-sourcing-costs-recruiter-efficiency",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6442
+    },
+    {
+      "tool": "search",
+      "query": "Metaview metaview.ai LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/Gw5P7OVcTwkg",
+        "https://www.metaview.ai/about",
+        "https://slateindex.ai/brand/metaview",
+        "https://www.linkedin.com/company/metaview-technologies",
+        "https://uk.linkedin.com/company/metaview-technologies"
+      ],
+      "published_dates": [
+        null,
+        "Sat, 04 Apr 2026 21:03:03 GMT",
+        "Mon, 07 Dec 2026 05:38:23 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/metaview-technologies",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2822
+    },
+    {
+      "tool": "search",
+      "query": "site:metaview.ai/careers Metaview jobs remote location travel hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.metaview.ai/careers?ref=content.metaview.ai",
+        "https://metaview.ai/careers",
+        "https://www.metaview.ai/careers?open=job_listings",
+        "https://www.metaview.ai/careers",
+        "https://metaview.ai/careers?keyword=Software+Developer&location=Germany"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 24 Sep 2026 14:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metaview Ashby jobs open roles location 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/metaview",
+        "https://www.employbl.com/jobs/strategic-finance-Metaview-1800259",
+        "https://www.employbl.com/jobs/member-of-product-staff-talent-brand-com-metaview-1610439",
+        "https://jobs.ashbyhq.com/metaview?src=Linkedin",
+        "https://www.theantijobboard.com/startups/companies/metaview"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Sat, 10 Oct 2026 00:00:00 GMT",
+        "Fri, 17 Jul 2026 15:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/metaview?src=Linkedin",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Metaview funding $110 million Series B official press release 2025 offices London San Francisco",
+      "status": "ok",
+      "urls": [
+        "https://captables.com/articles/metaview-60m-series-c-recruiting-agents",
+        "https://multiples.vc/private-comps/metaview",
+        "https://tavily.com/knowledge/company/Gw5P7OVcTwkg",
+        "https://www.metaview.ai/resources/blog/series-b?_bhlid=4454d110826a9a96ea8cdeae5c78b328eb8622df",
+        "https://www.occludo.ai/articles/metaview-raises-35m-to-turn-recorded-interviews-into-structured-hiring-data"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 25 Jun 2025 10:30:57 GMT",
+        "Wed, 25 Jun 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metaview.ai/resources/blog/series-b?_bhlid=4454d110826a9a96ea8cdeae5c78b328eb8622df",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4946
+    },
+    {
+      "tool": "search",
+      "query": "site:metaview.ai \"office\" London San Francisco Metaview hiring 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.metaview.ai/resources/blog/metaview-raised-an-additional-60m-to-lead-the-shift-to-agentic-recruiting",
+        "https://www.metaview.ai/careers",
+        "https://www.metaview.ai/resources/blog/series-b",
+        "https://www.metaview.ai/about",
+        "https://www.metaview.ai/resources/case-study/lindy-ai-native-recruiting-engine"
+      ],
+      "published_dates": [
+        "Wed, 30 Sep 2026 11:34:05 GMT",
+        "Thu, 24 Sep 2026 14:00:00 GMT",
+        "Wed, 25 Jun 2025 10:30:57 GMT",
+        "Sat, 04 Apr 2026 21:03:03 GMT",
+        "Tue, 25 Aug 2026 14:22:02 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metaview.ai/resources/blog/metaview-raised-an-additional-60m-to-lead-the-shift-to-agentic-recruiting",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4873
+    },
+    {
+      "tool": "search",
+      "query": "Metaview company employees LinkedIn 11-50 employees",
+      "status": "ok",
+      "urls": [
+        "https://wiza.co/d/metaview-analytics/e79e",
+        "https://www.getcyberleads.com/companies/metaview",
+        "https://wfh.team/companies/metaview",
+        "https://himalayas.app/companies/metaview",
+        "https://www.himalayas.app/companies/metaview/jobs/product-designer?pos=4&src=search"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 21 Aug 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.metaview.ai/resources/case-study/cockroach-labs-recruiter-time"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metaview.ai/resources/case-study/cockroach-labs-recruiter-time",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5875
+    }
+  ]
+}

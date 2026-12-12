@@ -1,0 +1,140 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-valarian.com-20261212T114046Z",
+  "evidence_bundle_sha256": "3f7e65ee5298678f8ded42e6a29625040f0852627dc1493e937c516a74399a64",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $510,000, but no direct, current, scoped evidence of annual travel spend or booking volume confirms or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E44"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A single founder panel appearance indicates only an isolated event, not a travel run rate; there is no direct evidence of travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E9",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E2",
+        "E6",
+        "E12"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Four-continent deployments and defence/enterprise deployment tracks suggest substantial operational complexity, but do not establish multiple legal entities or employee locations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E6",
+        "E12",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and deployment footprint evidence is relevant, but there is no direct travel-spend or booking-volume evidence and limited evidence about operational support requirements."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E2",
+        "E6",
+        "E12",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion and complex deployment context could affect tier or follow-up needs, but travel spend is unsubstantiated."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E41 gives a company page employee count of 41, which is a correction to the supplied estimate under the rubric, not a contradiction; no travel-spend evidence conflicts with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15305,
+    "output_tokens": 458,
+    "latency_ms": 3152,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

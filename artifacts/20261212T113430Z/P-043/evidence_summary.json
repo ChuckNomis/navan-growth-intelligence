@@ -1,0 +1,831 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Port describes itself as a platform for building, governing, and operating an Agentic SDLC.",
+    "value": null,
+    "source_url": "https://port.io",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Port's platform connects agents to existing tools through more than 200 integrations.",
+    "value": "200 integrations",
+    "source_url": "https://port.io",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "other",
+    "found": "Port's context lake page cites an 80% cut in AI token costs.",
+    "value": "80 percent",
+    "source_url": "https://port.io",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "The company states employee growth of 820% within two years.",
+    "value": "820 %",
+    "source_url": "https://port.io/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "funding",
+    "found": "The company states total investment of $158M.",
+    "value": null,
+    "source_url": "https://port.io/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "footprint",
+    "found": "The company states it has 7 offices.",
+    "value": "7 offices",
+    "source_url": "https://port.io/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The company lists offices in New York, Boston, San Francisco, Austin, London, Tel Aviv, and Sydney.",
+    "value": "7 offices",
+    "source_url": "https://port.io/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company states it has 1000+ community members.",
+    "value": "1000 community members",
+    "source_url": "https://port.io/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Port describes its mission as helping engineering teams deliver quickly while maintaining control.",
+    "value": null,
+    "source_url": "https://port.io/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "Port provides a platform for engineering teams to build, govern, and operate their SDLC.",
+    "value": null,
+    "source_url": "https://port.io/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "funding",
+    "found": "Investors listed include General Atlantic, Accel, Bessemer Venture Partners, Team8, TLV Partners, and Shlomo Kramer.",
+    "value": null,
+    "source_url": "https://port.io/company",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as Port.io.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/getport",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "headcount",
+    "found": "The profile reports 561 employees.",
+    "value": "561 employees",
+    "source_url": "https://www.linkedin.com/company/getport",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "footprint",
+    "found": "The profile lists headquarters in Middletown, Delaware, United States.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/getport",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "business_model",
+    "found": "Port describes offerings including a Context Lake, Workflow Orchestration, Agent Management, and Governance for building an AI-SDLC.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/getport",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "funding",
+    "found": "Port raised $100M in a Series C funding round.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/port-100m-series-c",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "funding",
+    "found": "The Series C round valued Port at $800M.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/port-100m-series-c",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "funding",
+    "found": "Port had raised $158M to date.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/port-100m-series-c",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "growth",
+    "found": "Port serves hundreds of customers globally.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/port-100m-series-c",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "Port describes its offering as an agentic SDLC platform that brings AI to the entire SDLC.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/port-100m-series-c",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "funding",
+    "found": "Port announced a $100M funding round.",
+    "value": null,
+    "source_url": "https://www.port.io/company/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "funding",
+    "found": "Port was described as having an $800M valuation.",
+    "value": null,
+    "source_url": "https://www.port.io/company/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "funding",
+    "found": "Port raised $100M in a C-round.",
+    "value": null,
+    "source_url": "https://www.port.io/company/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "funding",
+    "found": "Port raised $18M.",
+    "value": null,
+    "source_url": "https://www.port.io/company/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "funding",
+    "found": "Port raised $18 million.",
+    "value": null,
+    "source_url": "https://www.port.io/company/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "growth",
+    "found": "The document states employee growth within two years as 820%.",
+    "value": "820 %",
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "funding",
+    "found": "The document states total investment from world-leading VCs as $158M.",
+    "value": null,
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "The document states there are 6 offices.",
+    "value": "6 offices",
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "other",
+    "found": "The document states a ranking of Top 15 startups 2024 on LinkedIn.",
+    "value": "15 startups",
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "The document states a 4.4 out of 5 rating.",
+    "value": "4.4 out of 5",
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The document states 1000+ community members.",
+    "value": "1000 community members",
+    "source_url": "https://port-web-dev.webflow.io/careers",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "growth",
+    "found": "Port reports employee growth within two years.",
+    "value": "820 %",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "funding",
+    "found": "Port reports total investment from VCs.",
+    "value": null,
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "footprint",
+    "found": "Port reports seven offices.",
+    "value": "7 offices",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "footprint",
+    "found": "Port reports offices in New York, Boston, San Francisco, Austin, London, Tel Aviv, and Sydney.",
+    "value": "7 offices",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "other",
+    "found": "Port is listed among Top 15 startups 2026 on LinkedIn.",
+    "value": "15 startups",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "other",
+    "found": "Port reports a 4.4 out of 5 rating.",
+    "value": "4.4 out of 5",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "other",
+    "found": "Port reports recognition as a 2025 InfraRed 100 by Redpoint.",
+    "value": "100 ranking",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "other",
+    "found": "Port reports more than 1,000 community members.",
+    "value": "1000 members",
+    "source_url": "https://www.port.io/careers#open-positions",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "headcount",
+    "found": "Great American Insurance Group (GAIG) is described as having over 7000 employees.",
+    "value": "7000 employees",
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "headcount",
+    "found": "AMCS Group is described as growing from 200 to 1200 employees.",
+    "value": "200-1200 employees",
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "headcount",
+    "found": "PGS is described as having nearly 1000 employees.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "AMCS Group is described as providing software for industries in more than 80 countries.",
+    "value": "80 countries",
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "GAIG's initial control group observed a reduction in time spent identifying who supports a service from 30 minutes to two minutes for a few developers.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "GAIG's soft launch involved about 50 app developers, followed by a broader group of around 300 developers.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "other",
+    "found": "AMCS Group describes a task reduced from 85 minutes involving multiple people to five minutes self-service.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "other",
+    "found": "GAIG conducted sessions with around 20 team members.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "identity",
+    "found": "The terms identify Port as Port Io Ltd.",
+    "value": null,
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "business_model",
+    "found": "Port provides development operations management tools through hosted services for customers' internal business use.",
+    "value": null,
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "support",
+    "found": "Port provides support services for the Platform.",
+    "value": null,
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "other",
+    "found": "Paid Services are billed according to the pricing webpage or an Order Form, with payment due within 30 days of invoice.",
+    "value": "30 days",
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "other",
+    "found": "Fees may be payable monthly, annually, or at another offered billing frequency selected by the customer.",
+    "value": null,
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "Port may terminate an inactive account after two months of inactivity.",
+    "value": "2 months",
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "Port's aggregate indemnification under the Terms for Free Tier Services is capped at US$1,000.",
+    "value": "1000 USD",
+    "source_url": "https://www.port.io/legal/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "identity",
+    "found": "Port is identified as a developer portal product.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "business_model",
+    "found": "Port is described as a platform that lets organizations design a developer experience suited to their organization.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "business_model",
+    "found": "Port is described as a central platform for software development lifecycle needs.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "identity",
+    "found": "The page identifies Port as a platform offering a central platform for organizational needs.",
+    "value": null,
+    "source_url": "https://www.port.io/blog/platform-engineer",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "identity",
+    "found": "https://port.io names Port (code check, no model).",
+    "value": null,
+    "source_url": "https://port.io",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

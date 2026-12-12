@@ -1,0 +1,337 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 11,
+  "summary": "## Instinct (instinct.com)\n\n- **Identity and business:** The official site describes Instinct as a personal AI assistant that users can text or call to delegate tasks; it can use a phone and computer and handle errands such as booking travel. Its Terms identify the operator as **Spear Street Technology, Inc.** (S1, S3).\n- **Headcount and locations:** I found no reliable extracted source establishing company headcount or a full office footprint. TechCrunch describes the company as San Francisco-based and as having a small team (S6). The Ashby job board search result showed **0 open positions**; the board itself could not be extracted (S2).\n- **Travel relevance:** The product\u2019s ability to arrange flights and other travel is a customer-facing capability, not evidence that employees travel for work. I found no extracted job postings or other evidence of field work, client-site visits, or employee travel requirements.\n- **Growth:** TechCrunch reported a $350 million raise at a $2.5 billion valuation in August 2026 (S5), followed by a $1 billion Series C at a $10 billion valuation in September 2026 (S7). These reports indicate rapid funding growth, but do not establish hiring growth or office expansion.\n- **Onboarding and support complexity:** The available evidence points to a U.S.-based company and does not establish multiple countries, offices, or legal entities. International operating complexity remains unclear.\n\n**Gaps and identity note:** The LinkedIn result I could extract was for **Instinct (YC W26)**, with two members listed, but I could not verify that it is the company behind instinct.com; I have not treated it as Instinct\u2019s headcount. Other LinkedIn results appeared to refer to unrelated companies. No verified LinkedIn company-size range, open-role locations, or official hiring/office information was established.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://instinct.com",
+      "status": "ok",
+      "urls": 3
+    },
+    {
+      "tool": "extract",
+      "url": "https://instinct.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 308
+    },
+    {
+      "tool": "search",
+      "query": "Instinct jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/instinct",
+        "https://jobs.ashbyhq.com/Headstart",
+        "https://boards.greenhouse.io/sevenrooms/jobs/7224384002",
+        "https://boards.greenhouse.io/sevenrooms/jobs/7830867002",
+        "https://cocunat.jobs.personio.de/job/2650517"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 23 Oct 2025 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/instinct"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/instinct",
+      "source_id": "S2",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Instinct number of employees",
+      "status": "ok",
+      "urls": [
+        "https://instinct.com/terms",
+        "https://instinct.com/legal/sms-terms.html",
+        "https://files.instinct.com/lp3iqaur3w09-every-latent-space-podcast-guest",
+        "https://files.instinct.com/loyfd359yjq2",
+        "https://files.instinct.com/gzodox5edsd9-google-workspace"
+      ],
+      "published_dates": [
+        "Tue, 17 Nov 2026 00:00:00 GMT",
+        "Mon, 17 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://instinct.com/terms"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://instinct.com/terms",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19957
+    },
+    {
+      "tool": "search",
+      "query": "site:instinct.com Instinct company about team locations careers",
+      "status": "ok",
+      "urls": [
+        "https://instinct.com/terms",
+        "https://instinct.com/terms?ref=runtimewire",
+        "https://instinct.com",
+        "https://instinct.com?preview=whatsapp",
+        "https://instinct.com?aim=sticky"
+      ],
+      "published_dates": [
+        "Tue, 17 Nov 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/pulse/instinct-10b-ai-company-14-employees-half-its-travel-joyce-voss-stslc",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/cliffworley_my-favorite-ai-tool-of-the-week-instinct-activity-7509265494252670976-XDBi",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/racheliscool_instinct-the-personal-ai-assistant-startup-activity-7510677309591465985-GfMY",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/kapeel-kokane_seeing-the-instinct-ai-personal-assistant-activity-7513618212723437570-5xAn",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Instinct AI personal assistant LinkedIn company page instinct.com",
+      "status": "ok",
+      "urls": [
+        "https://www.eigent.ai/zh-TW/blog/what-is-instinct-ai-personal-assistant"
+      ],
+      "published_dates": [
+        "Wed, 21 Oct 2026 17:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"Instinct\" \"Spear Street Technology\"",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/spear-tech-software",
+        "https://uk.linkedin.com/company/instinct-digital",
+        "https://www.linkedin.com/company/instinctxyz",
+        "https://www.linkedin.com/company/instinct-team",
+        "https://www.linkedin.com/company/viral-instinct"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/instinctxyz",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 178
+    },
+    {
+      "tool": "search",
+      "query": "\"Spear Street Technology\" Instinct AI funding hiring office",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/instinct",
+        "https://www.usecarly.com/blog/instinct-ai-funding",
+        "https://www.llms.blog/posts/consumer-ai-agent-startup-instinct-raises-50-million-series-b-at-5-billion-valuation",
+        "https://techstartups.com/2026/08/27/startup-funding-news-today-august-27-2026-instinct-breedr-agentrys-more",
+        "https://www.spinnable.ai/blog/what-is-instinct-ai-guide"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 26 Aug 2026 00:00:00 GMT",
+        "Thu, 27 Aug 2026 00:50:54 GMT",
+        "Thu, 27 Aug 2026 12:19:57 GMT",
+        "Tue, 08 Sep 2026 09:37:25 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Spear Street Technology\" jobs careers Instinct hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/instinct",
+        "https://tsenta.com/blog/instinct-ai-connectors-job-search-2026",
+        "https://jobs.ashbyhq.com/instinct",
+        "https://www.facebook.com/attallah.ru/posts/%D9%85%D8%A7-%D9%87%D9%88-instinct-%D9%87%D9%88-%D9%88%D9%83%D9%8A%D9%84-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B4%D8%AE%D8%B5%D9%8A-ai-agent-%D8%AA%D8%B7%D9%88%D8%B1%D9%87-%D8%B4%D8%B1%D9%83%D8%A9-spear-street-techno/3840702752762218",
+        "https://pr.ai/threads/spear-street-technology-inc-d-b-a-instinct-san-francisco-california-usa.28255/post-116122"
+      ],
+      "published_dates": [
+        "Mon, 26 Oct 2026 00:00:00 GMT",
+        "Fri, 20 Nov 2026 00:00:00 GMT",
+        "Tue, 13 Oct 2026 00:00:00 GMT",
+        "Mon, 23 Nov 2026 16:11:59 GMT",
+        "Wed, 09 Sep 2026 16:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/instinct \"San Francisco\" jobs Spear Street Technology",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/instinct"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Spear Street Technology Instinct official funding press release office San Francisco",
+      "status": "ok",
+      "urls": [
+        "https://www.progressiverobot.com/2026/09/28/instinct-series-c-1b-10b-valuation-viral-ai-agent",
+        "https://venturecapitaltracker.com/2026-instinct-250m-series-b-2-5b-index-benchmark",
+        "https://seedtable.com/companies/instinct-ai/funding-rounds/series-a-2026-08",
+        "https://www.caplight.com/company/instinct-ai",
+        "https://www.caplight.com/company/spear-street"
+      ],
+      "published_dates": [
+        "Mon, 28 Sep 2026 17:49:10 GMT",
+        "Wed, 26 Aug 2026 00:00:00 GMT",
+        null,
+        "Wed, 01 Apr 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:techcrunch.com Instinct Spear Street Technology funding 2026",
+      "status": "ok",
+      "urls": [
+        "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation",
+        "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation",
+        "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation#38;utm_medium=email",
+        "https://www.techcrunch.com/2026/08/24/instincts-powerful-ai-assistant-is-raising-privacy-and-security-concerns",
+        "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2.5-billion-valuation"
+      ],
+      "published_dates": [
+        "Thu, 27 Aug 2026 00:24:57 GMT",
+        "Mon, 28 Sep 2026 13:38:48 GMT",
+        "Mon, 28 Sep 2026 13:38:48 GMT",
+        "Mon, 24 Aug 2026 18:03:55 GMT",
+        "Thu, 27 Aug 2026 00:24:57 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1512
+    },
+    {
+      "tool": "extract",
+      "url": "https://techcrunch.com/2026/08/24/instincts-powerful-ai-assistant-is-raising-privacy-and-security-concerns",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5072
+    },
+    {
+      "tool": "extract",
+      "url": "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2806
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://instinct.com/legal/sms-terms.html",
+        "https://files.instinct.com/lp3iqaur3w09-every-latent-space-podcast-guest",
+        "https://files.instinct.com/loyfd359yjq2",
+        "https://files.instinct.com/gzodox5edsd9-google-workspace"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://instinct.com/legal/sms-terms.html",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1701
+    },
+    {
+      "tool": "extract",
+      "url": "https://files.instinct.com/lp3iqaur3w09-every-latent-space-podcast-guest",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 314
+    },
+    {
+      "tool": "extract",
+      "url": "https://files.instinct.com/loyfd359yjq2",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 314
+    },
+    {
+      "tool": "extract",
+      "url": "https://files.instinct.com/gzodox5edsd9-google-workspace",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 314
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-modoenergy.com-20261212T113827Z",
+  "evidence_bundle_sha256": "23a3e53b6f947076906e5d05807b9e8088d17e43c8f15dbfbbabc7e0e6d407d6",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but there is no direct, current, scoped evidence of annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes a recurring frequency or scale of business travel; a single event is only occasional evidence."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E11",
+        "E34",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Six distinct current roles are reported; role postings alone are a short-term expansion signal."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Locations include London, Madrid and New York, but the location evidence is stale or role-based and does not establish current legal-entity structure."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E11",
+        "E34",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring supports a growth signal, but direct current evidence for GBV, travel intensity, and overall support needs is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E11",
+        "E34",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E12",
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring and multi-country locations may imply different follow-up needs, but travel spend and intensity are not established."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E27"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E1 and E27 differ in reported headcount, but both are company headcount evidence and the rubric treats such differences as corrections/known minimums, not contradictions. No direct travel-spend evidence disagrees with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13533,
+    "output_tokens": 427,
+    "latency_ms": 2556,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

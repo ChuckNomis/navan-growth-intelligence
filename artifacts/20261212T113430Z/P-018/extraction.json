@@ -1,0 +1,41 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E8: value 2.2-2.2 USD million is not written in the excerpt; dropped",
+    "E9: value 11-11 USD million is not written in the excerpt; dropped",
+    "E10: value 12.8-12.8 USD million is not written in the excerpt; dropped",
+    "E11: value 27-27 USD million is not written in the excerpt; dropped",
+    "E15: value 477-477 billion detections is not written in the excerpt; dropped",
+    "E16: value 52-52 billion waste objects is not written in the excerpt; dropped",
+    "E24: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 7-7 layers is not written in the excerpt; dropped",
+    "E66: value 60-60 USD is not written in the excerpt; dropped",
+    "E70: value 27-27 USD is not written in the excerpt; dropped",
+    "E71: value 11-11 USD is not written in the excerpt; dropped",
+    "E73: value 12.8-12.8 USD is not written in the excerpt; dropped",
+    "E74: value 1-1 offices is not written in the excerpt; dropped",
+    "E83: value 17-18 days is not written in the excerpt; dropped",
+    "E88: value 61000000000-61000000000 aluminum cans is not written in the excerpt; dropped",
+    "E103: value 1-1 trillion waste detections is not written in the excerpt; dropped",
+    "E106: value 2-2 USD is not written in the excerpt; dropped",
+    "E110: value 1.1-1.1 USD is not written in the excerpt; dropped",
+    "E111: value 3.5-3.5 USD is not written in the excerpt; dropped",
+    "E112: value 2.75-2.75 GBP is not written in the excerpt; dropped",
+    "E119: value 51-200 employees is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S2: The page says the company closed $27M in Series B funding in July 2026, while the document's current-date context is 2026-12-12; this is not a contradiction, but the page also refers to the Series B in the opening text without a date.",
+    "S8: The page reports $60m raised overall and separately lists $27M Series B and $11M Series A announcements; their relationship is not specified.",
+    "S12: The article announces $27 million in Series B funding, while the listed BusinessGreen press coverage headline says \"$20m funding boost\" and Packaging Europe says \"\u20ac23M Series B funding.\""
+  ],
+  "missing_information": [
+    "S1: The document contains labels for Analyzer units in active deployment, materials recovery facilities, material categories in the recognition library, and waste objects analysed in 2025, but does not provide numeric values for them.",
+    "S4: No specific news articles, dates, headcount, hiring, footprint, funding, travel, spend, or annual travel booking value are provided.",
+    "S7: No distinct open roles are listed in the supplied careers-page text; the page says to check back soon for suitable roles.",
+    "S8: The document does not state business travel by Greyparrot staff, travel spend, or annual travel booking value.",
+    "S8: The document does not state whether the $60m raised includes or is separate from the $27M Series B and $11M Series A announcements.",
+    "S14: The document is not on the supplied domain; the official-site text does not establish that the third-party profile's locations, size, funding stage, founding year, or business description refer to the same Greyparrot entity. No open job titles or role locations are listed, so no hiring items can be extracted."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E5: value 158-158 USD million is not written in the excerpt; dropped",
+    "S3: the same text as another copy of this page; not extracted again",
+    "E16: value 100-100 USD is not written in the excerpt; dropped",
+    "E17: value 800-800 USD is not written in the excerpt; dropped",
+    "E18: value 158-158 USD is not written in the excerpt; dropped",
+    "E21: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E22: value 800000000-800000000 USD is not written in the excerpt; dropped",
+    "E23: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E24: value 18000000-18000000 USD is not written in the excerpt; dropped",
+    "E27: value 158-158 USD is not written in the excerpt; dropped",
+    "E33: value 158-158 USD is not written in the excerpt; dropped",
+    "E44: value 2-30 minutes is not written in the excerpt; dropped",
+    "E46: value 5-85 minutes is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The page shows \u201cShowing X out of X positions\u201d but provides no role titles or locations, so open roles and country-specific footprint items cannot be extracted.",
+    "S4: No numeric headcount, hiring roles, office or country footprint, travel, spend, or annual travel booking value is stated.",
+    "S5: The supplied document is a LinkedIn profile, not on port.io; the supplied official-site text describes Port's AI Software Factory and Agentic SDLC, but does not establish that the LinkedIn profile is the same entity. Scope is therefore unknown.",
+    "S5: No staff business-travel activity, hiring roles, funding, spend, or annual travel booking value is stated.",
+    "S6: The document does not state a numeric customer count; it says \u201chundreds.\u201d",
+    "S7: The document indicates there is another page of company news (1 / 2), but its contents are not provided.",
+    "S8: The page shows \u201cShowing X out of X positions\u201d but does not provide role titles or locations, so open roles cannot be enumerated.",
+    "S10: No open job roles are listed in the supplied document, so hiring roles and role-based country footprint cannot be extracted.",
+    "S10: The document does not state employee headcount or annual travel booking value.",
+    "S12: The document does not state company headcount, hiring, office or country footprint, staff business travel, annual travel booking value, or a travel and expense budget.",
+    "S13: No company headcount, hiring, office or country footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S14: The document contains a salary heading but no salary amount or range.",
+    "S14: No company headcount, hiring roles, office/country footprint, funding, staff business travel, travel spend, or annual travel booking value is stated."
+  ]
+}

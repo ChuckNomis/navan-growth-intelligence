@@ -1,0 +1,41 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E11: value 110000000-110000000 USD is not written in the excerpt; dropped",
+    "E17: value 412-412 changes is not written in the excerpt; dropped",
+    "E18: value 24-24 changes per person is not written in the excerpt; dropped",
+    "E20: value 90-90 seconds is not written in the excerpt; dropped",
+    "E22: value 110000000-110000000 USD is not written in the excerpt; dropped",
+    "E34: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 1-1 countries is not written in the excerpt; dropped",
+    "E37: value 1-1 countries is not written in the excerpt; dropped",
+    "E38: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E40: value 110-110 USD is not written in the excerpt; dropped",
+    "E44: value 150000-225000 USD is not written in the excerpt; dropped",
+    "E45: value 110-110 USD is not written in the excerpt; dropped",
+    "E46: value 3-3 days per week is not written in the excerpt; dropped",
+    "E54: value 2-2 times is not written in the excerpt; dropped",
+    "E63: value 35-35 USD is not written in the excerpt; dropped",
+    "E66: value 3000000-3000000 conversations is not written in the excerpt; dropped",
+    "E67: value 3000000-3000000 interviews is not written in the excerpt; dropped",
+    "E75: value 60-60 USD is not written in the excerpt; dropped",
+    "E76: value 110-110 USD is not written in the excerpt; dropped",
+    "E79: value 1-1 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S12: The document reports both over 3 million conversations captured and over 3 million interviews captured and analyzed; these are differently described metrics and should not be assumed to be identical."
+  ],
+  "missing_information": [
+    "S2: No employee headcount, hiring roles, company footprint, funding, business travel, travel spend, or annual travel booking value is stated.",
+    "S3: No individual open role titles or role-specific locations are listed, so distinct hiring items cannot be extracted.",
+    "S4: The page states 38 open roles, but only 12 distinct roles are returned due to the 12-role limit.",
+    "S6: The page lists one distinct open role; no additional roles are shown.",
+    "S8: The retrieved document contains no job listings or factual company information; JavaScript must be enabled to run the app.",
+    "S9: The document is a case study about Lemonade, not Metaview's own company facts; no Metaview headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S10: The supplied LinkedIn page is not on metaview.ai, and the supplied official-site text does not establish that this LinkedIn page is the same entity; therefore the observations are scoped as unknown.",
+    "S12: The document says Metaview is hiring across the board but does not list distinct open role titles or locations, so role-level hiring items cannot be extracted.",
+    "S14: The document describes Cockroach Labs, a customer, rather than Metaview's own headcount, hiring, footprint, funding, travel, spend, or annual travel booking value."
+  ]
+}

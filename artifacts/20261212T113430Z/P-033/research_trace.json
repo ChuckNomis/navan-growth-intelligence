@@ -1,0 +1,312 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 8,
+  "summary": "### Research summary \u2014 Moorside Manufacturing Ltd\n\n- **Identity:** The UK Companies House record confirms **MOORSIDE MANUFACTURING LTD**, company number **04936087**, is active and registered at **72 Two Trees Lane, Denton, Manchester, M34 7SZ**. The supplied domain, **moorsideengineering.com**, could not be retrieved, so its connection to the company is supported by the company-level listing found during research, not by the official site itself.\n- **Business:** A company listing describes it as a Manchester-based precision-engineering business, with machining, welding, assembly and fabrication capabilities. This description came from a third-party directory and could not be independently verified on the company\u2019s site.\n- **Headcount:** LinkedIn\u2019s extracted company page reports **3 \u201cEmployees Now\u201d**\u2014a count of LinkedIn members, not an official headcount. A separate directory search result reported 6 employees, but that page could not be extracted; the figures therefore remain unverified and potentially inconsistent. No LinkedIn company-size range was available in the extracted page.\n- **Locations and travel:** The evidence points to a Manchester/Denton base. I found no extracted job postings or reliable evidence of multiple offices, field work, client-site travel, or international operations.\n- **Growth and complexity:** No verifiable evidence of recent expansion, hiring, funding, multiple countries, or multiple legal entities surfaced. Companies House filing history was extracted, but the available page text did not establish a growth trend.\n\n**Gaps and caveats:** The official website failed to load, and no company job postings or news about hiring, offices, or funding were found. The business description and headcount figures are not confirmed by primary sources. The Companies House identity is clear; the domain-to-entity link is plausible but not fully verified.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://moorsideengineering.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.moorsideengineering.com",
+      "status": "blocked",
+      "reason": "host does not resolve"
+    },
+    {
+      "tool": "search",
+      "query": "moorsideengineering.com about careers locations",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "extract",
+      "url": "https://moorsideengineering.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Moorside Manufacturing Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/moo/e979ef0c-ed89-46fd-aed8-1721eeed9a05?lever-source=Indeed",
+        "https://jobs.lever.co/moo/b58e248b-298f-4a1f-8534-b18b4421768b",
+        "https://jobs.lever.co/moo/e9fc2378-80f4-4efc-bd5c-12d9a991194e",
+        "https://jobs.lever.co/thinkahead/0d4176a9-1657-4fed-9dde-ca4ea5c1b4b4",
+        "https://jobs.ashbyhq.com/rennscotmfg/0c703ecd-04ee-48f1-b511-7f19bc1c1550"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Fri, 25 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/precision_engineering",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/contact-us",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Moorside Manufacturing Ltd number of employees",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/precision_engineering",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/contact-us",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:moorsideengineering.com Moorside Manufacturing Ltd company about locations careers",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "\"Moorside Manufacturing Ltd\"",
+      "status": "ok",
+      "urls": [
+        "https://www.intelio.co.uk/company-insights/04936087-moorside-manufacturing-ltd",
+        "https://tavily.com/knowledge/company/ryaiXAvrdnM4",
+        "https://www.zoominfo.com/c/moorside-manufacturing/431588160",
+        "https://www.datanyze.com/companies/moorside-manufacturing/431588160"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://tavily.com/knowledge/company/ryaiXAvrdnM4",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1275
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.intelio.co.uk/company-insights/04936087-moorside-manufacturing-ltd",
+      "source_id": "S3",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/contact-us",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Moorside Manufacturing Limited LinkedIn company page moorsideengineering.com",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ryaiXAvrdnM4",
+        "https://www.linkedin.com/company/moorside-manufacturing-limited",
+        "https://www.linkedin.com/company/moorside-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/moorside-manufacturing-limited",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 276
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Moorside Manufacturing\" 04936087",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/04936087",
+        "https://find-and-update.company-information.service.gov.uk/company/04936087/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/03210398",
+        "https://find-and-update.company-information.service.gov.uk/company/17169164",
+        "https://find-and-update.company-information.service.gov.uk/company/14376903"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04936087",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 793
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04936087/filing-history",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2397
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/precision_engineering",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/contact-us",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "\"moorsideengineering.com\" jobs OR careers OR hiring",
+      "status": "ok",
+      "urls": [
+        "https://www.mooreengineeringinc.com/careers",
+        "https://tavily.com/knowledge/company/ryaiXAvrdnM4",
+        "https://www.mooreusa.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://moorsideengineering.com/precision_engineering",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Moorside Manufacturing Manchester precision engineering machining fabrication customers site",
+      "status": "ok",
+      "urls": [
+        "https://www.zoominfo.com/c/moorside-manufacturing/431588160",
+        "https://www.datanyze.com/companies/moorside-manufacturing/431588160",
+        "https://tavily.com/knowledge/company/ryaiXAvrdnM4"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Moorside Manufacturing Ltd Manchester expansion investment funding hiring news",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ryaiXAvrdnM4",
+        "https://www.datanyze.com/companies/moorside-manufacturing/431588160",
+        "https://www.linkedin.com/company/moorside-manufacturing-limited",
+        "https://www.intelio.co.uk/company-insights/04936087-moorside-manufacturing-ltd",
+        "https://www.zoominfo.com/c/moorside-manufacturing/431588160"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.zoominfo.com/c/moorside-manufacturing/431588160",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.datanyze.com/companies/moorside-manufacturing/431588160",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

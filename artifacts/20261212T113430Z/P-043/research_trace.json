@@ -1,0 +1,366 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Port.io research summary\n\n- **Identity and business:** The supplied domain, **port.io**, belongs to Port.io, a software company whose site describes a platform for engineering organizations. Its LinkedIn company page identifies the same product and links to the company\u2019s software-development focus. The company\u2019s model appears to be business software for engineering teams, rather than a travel- or field-service business.\n- **Headcount:** The LinkedIn page was extracted, but the retrieved content did not expose a company-size range or a reliable employee count. Port\u2019s careers page claims **820% employee growth within two years**, but that is a company-reported growth figure, not a headcount. A third-party search result gave an estimate, but it was not extracted and is not treated as evidence.\n- **Locations and travel needs:** A careers page found during research lists offices in **New York, Boston, Austin, London, Tel Aviv and Sydney**. A third-party job listing surfaced a Technical Customer Success Engineer role in Tel Aviv, but its page could not be verified through extraction. I found no extracted job posting establishing travel, customer-site visits or other direct travel requirements.\n- **Growth and funding:** Port\u2019s official announcement reports a **$100 million Series C** announced December 11, 2025, and an **$800 million valuation**. Its careers page also reports $158 million in total investment and substantial employee growth.\n- **Onboarding and support complexity:** The six listed offices indicate a geographically distributed operation. The available evidence does not establish the countries where the company has legal entities, or the countries covered by current open roles.\n\n**Gaps and caveats:** Exact headcount, verified open-role locations, job-related travel expectations, and legal-entity/country footprint remain unconfirmed. The LinkedIn page extraction did not provide the company-size range. The office list came from a careers page on a Webflow subdomain, so it should be treated as less definitive than a current page on the main official site. No material identity conflict surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://port.io",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://port.io",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1460
+    },
+    {
+      "tool": "extract",
+      "url": "https://port.io/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 614
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 614
+    },
+    {
+      "tool": "extract",
+      "url": "https://port.io/company",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2385
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/yqn",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/harborglobal",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Port jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/significanceinc",
+        "https://jobs.lever.co/portpro",
+        "https://jobs.workable.com/company/fhDcqUWsAoXPn1eRFZ8McY/jobs-at-green-port-environmental-managers-ltd."
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Port number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/careers",
+        "https://www.port.io/blog/internal-developer-portals-in-real-life",
+        "https://www.port.io/company",
+        "https://www.port.io/legal/terms-of-service",
+        "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 05 Jun 2025 12:46:45 GMT",
+        null,
+        "Wed, 02 Apr 2025 00:00:00 GMT",
+        "Thu, 19 Jun 2025 12:19:56 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/company/getport/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://il.linkedin.com/company/getport/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ Port port.io company LinkedIn",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/getport",
+        "https://il.linkedin.com/company/getport",
+        "https://uk.linkedin.com/company/port-global"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/getport",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2472
+    },
+    {
+      "tool": "search",
+      "query": "site:port.io/careers Port.io jobs remote location travel customer onsite",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/careers"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Port.io jobs careers open roles locations customer success engineer 2026",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/il/jobs/technical-customer-success-engineer-portio-tel-aviv-district--theirstack-675386745",
+        "https://bebee.com/us/jobs/technical-success-engineer-portio-austin--techmap_us_4425028142",
+        "https://pitchmeai.com/jobs/portio/technical-customer-success-engineer-ktgny7rwyn",
+        "https://huntukvisasponsors.com/job/technical-success-engineer-at-port-io-vbvljcabqcmk",
+        "https://jobs.digitalhire.com/job-listing/opening/23IIqBuMT4UVkA79AuUqmP"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Port.io official jobs Greenhouse job board Port careers jobs",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/company/portio/jobs",
+        "https://www.landed.jobs/companies/getport",
+        "https://www.port.io/careers",
+        "https://www.growthtalent.org/companies/port-io",
+        "https://salaryguide.com/companies/portio"
+      ],
+      "published_dates": [
+        "Thu, 20 Nov 2025 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/amitkarp_port-raises-100-million-series-c-at-800-activity-7404863206902472704-NeB-",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Port.io $100 million Series C official press release 2025 Port.io",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/blog/port-100m-series-c",
+        "https://www.instagram.com/p/DSIB6zxDsMa",
+        "https://www.port.io/company/news",
+        "https://tavily.com/knowledge/company/7wTBNdfzYMAy"
+      ],
+      "published_dates": [
+        "Thu, 11 Dec 2025 00:00:00 GMT",
+        "Thu, 11 Dec 2025 13:50:29 GMT",
+        "Mon, 13 Jul 2026 15:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/blog/port-100m-series-c",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9544
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/company/news",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1006
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/portio/faq/workplace-perception",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Port.io office expansion London New York Tel Aviv hiring 2025 2026 official",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/careers#open-positions",
+        "https://job-scouter.com/en/companies/port-io",
+        "https://port-web-dev.webflow.io/careers",
+        "https://www.comeet.com/jobs/port/59.004/product-growth-specialist/B0.66A"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 08 Dec 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://port-web-dev.webflow.io/careers",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1620
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.comeet.com/jobs/port/59.004/product-growth-specialist/B0.66A",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:port.io \"Technical Success Engineer\" travel Port job",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/blog/platform-engineer",
+        "https://docs.port.io/workflows/actions-and-automations/setup-backend/webhook/port-execution-agent/examples/trigger-windmill-job",
+        "https://docs.port.io/actions-and-automations/setup-backend/webhook/port-execution-agent/examples/trigger-windmill-job",
+        "https://www.port.io/blog/devin-vs-port-agentic-sdlc-platform",
+        "https://www.port.io/blog/cyberark-building-an-internal-developer-platform"
+      ],
+      "published_dates": [
+        "Tue, 03 Jun 2025 21:16:15 GMT",
+        null,
+        null,
+        "Wed, 18 Nov 2026 06:34:12 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/portio/faq/workplace-perception",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://builtin.com/company/portio/faq/stability-growth",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Port.io company employees headcount LinkedIn company size 51-200 2026",
+      "status": "ok",
+      "urls": [
+        "https://pitchbook.com/profiles/company/489602-98",
+        "https://leadiq.com/c/port-io/637b270fd4454f2aa3576d6c/employee-directory",
+        "https://leadiq.com/c/portio/637b270fd4454f2aa3576d6c"
+      ],
+      "published_dates": [
+        "Fri, 04 Nov 2022 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/careers#open-positions",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 560
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.port.io/blog/internal-developer-portals-in-real-life",
+        "https://www.port.io/legal/terms-of-service",
+        "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it",
+        "https://www.port.io/blog/platform-engineer"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/blog/internal-developer-portals-in-real-life",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14827
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/legal/terms-of-service",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/blog/advantages-of-builder-based-product-design-and-how-to-do-it",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11929
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.port.io/blog/platform-engineer",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13200
+    }
+  ]
+}

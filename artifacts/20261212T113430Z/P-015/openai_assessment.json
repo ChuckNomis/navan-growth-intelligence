@@ -1,0 +1,143 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-metaview.ai-20261212T114212Z",
+  "evidence_bundle_sha256": "70fa90e258fd269551182d8f94e15f8ac1b21b6d9c3d57b73d39eadf72885a9a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $45,000; no direct, current travel spend or booking-volume evidence supports changing the entered band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes Metaview's frequency or volume of business travel; office locations and a hybrid-work requirement do not establish travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E36",
+        "E42",
+        "E34",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E80",
+        "E79"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence establishes teams in two countries and a planned New York office, but does not describe legal-entity or operational complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E36",
+        "E42",
+        "E75",
+        "E76",
+        "E78",
+        "E79",
+        "E80"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current evidence supports expansion and a multi-country footprint, but lacks direct travel spend/booking-volume evidence and direct travel-intensity evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E36",
+        "E42",
+        "E79",
+        "E80"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth hiring and an international footprint could affect likely spend or follow-up needs, but available evidence does not establish travel intensity or a different GBV band."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity is confirmed. No supplied evidence disagrees with the entered GBV; absence of travel-spend evidence is not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16928,
+    "output_tokens": 464,
+    "latency_ms": 2732,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

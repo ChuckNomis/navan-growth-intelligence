@@ -1,0 +1,336 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Greyparrot (greyparrot.ai)\n\n- **Identity and business:** Greyparrot is a London-based AI waste-analytics company founded in 2019. Its platform analyzes waste on conveyor belts at recycling facilities and provides data to recovery facilities and packaging companies. The official site describes deployments across multiple countries and facilities (S1, S2, S8).\n- **Headcount:** Greyparrot\u2019s careers page says it has **50+ people from 20+ countries** (S7). A company profile on Speedinvest\u2019s job board lists **51\u2013200 employees** and locations in London and South West England (S14). These are different kinds of figures: the company\u2019s own \u201c50+\u201d statement is not an exact headcount, and the profile\u2019s range is not a precise count.\n- **Locations and travel relevance:** Public evidence points to London and South West England, with the careers page describing a team spread across the UK and Europe (S7, S14). The product is installed at customer recycling facilities, and Greyparrot has a strategic partnership with recycling-plant builder Bollegraaf (S9). This suggests potential customer-site or operational travel, but the sources reviewed do not establish how often employees travel or specify travel requirements in a job posting. Greyparrot also promoted team attendance at the RWM 2025 event in Birmingham (S10).\n- **Growth and funding:** Official company posts document an **$11 million Series A in 2022** and a **$27 million Series B** (S11, S12). The official press page reports 300+ Analyzer units installed in 86+ facilities across 20+ countries (S8), indicating a geographically distributed customer footprint.\n- **Onboarding and support complexity:** The company\u2019s team spans 20+ countries, while its installations span 20+ countries (S7, S8). That points to international operating and customer-support complexity. The sources reviewed do not establish the number of legal entities or offices outside the UK.\n\n**Gaps and caveats:** The LinkedIn company page was found, but its extracted content did not provide a verifiable employee-size range or office list; I have not treated search snippets as evidence. I did not find an extracted current job posting with explicit travel requirements or role-country details. No identity doubt surfaced: the official site and extracted LinkedIn page both identify Greyparrot as an AI waste-analytics business.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://greyparrot.ai",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://greyparrot.ai",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5186
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9342
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7892
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/news",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 283
+    },
+    {
+      "tool": "extract",
+      "url": "https://greyparrot.ai/careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7892
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/emburse",
+        "https://jobs.ashbyhq.com/ashby",
+        "https://jobs.lever.co/spotify",
+        "https://jobs.lever.co/gridware",
+        "https://jobs.lever.co/floqast"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Mon, 28 Sep 2026 00:00:00 GMT",
+        null,
+        "Thu, 13 Apr 2017 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.greyparrot.ai/careers",
+        "https://greyparrot.ai/careers",
+        "https://greyparrot.ai/careers#jobs",
+        "https://www.greyparrot.ai/careers?q=HR&location=",
+        "https://www.greyparrot.ai/press"
+      ],
+      "published_dates": [
+        "Thu, 02 Apr 2026 21:23:57 GMT",
+        "Sun, 05 Apr 2026 20:47:04 GMT",
+        "Sun, 05 Apr 2026 20:47:04 GMT",
+        null,
+        "Wed, 23 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.gritt.io/company/greyparrotai",
+        "https://www.linkedin.com/company/gparrot",
+        "https://tavily.com/knowledge/company/4sggTCWDaVTn",
+        "https://jobs.closedlooppartners.com/companies/greyparrot",
+        "https://uk.linkedin.com/company/greyparrotai"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/greyparrotai",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3586
+    },
+    {
+      "tool": "search",
+      "query": "site:greyparrot.ai/careers Greyparrot jobs travel location 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.greyparrot.ai/careers",
+        "https://greyparrot.ai/careers#jobs",
+        "https://greyparrot.ai/careers",
+        "https://www.greyparrot.ai/careers?q=HR&location=",
+        "https://www.greyparrot.ai/careers?q=head+of+engineering&location=United+Kingdom"
+      ],
+      "published_dates": [
+        "Thu, 02 Apr 2026 21:23:57 GMT",
+        "Sun, 05 Apr 2026 20:47:04 GMT",
+        "Sun, 05 Apr 2026 20:47:04 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/careers?q=HR&location=",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1996
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot jobs open roles location implementation consultant travel site:jobs.lever.co OR site:boards.greenhouse.io OR site:greyparrot.ai",
+      "status": "ok",
+      "urls": [
+        "https://greyparrot.ai/careers#jobs",
+        "https://www.greyparrot.ai/careers?q=head+of+engineering&location=United+Kingdom",
+        "https://www.greyparrot.ai/careers?q=data&location=united+kingdom",
+        "https://www.greyparrot.ai/careers?q=HR&location=",
+        "https://www.greyparrot.ai/join-greyparrot-at-rwm-2025"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot funding expansion office hiring 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.saasrise.com/deals/greyparrot-raises-27m-to-bring-physical-ai-to-recycling-as-packaging-grows-more-complex-79e56f56-67ac-4006-8fd2-3d1549c46295",
+        "https://toflow.ai/spotlight/greyparrot",
+        "https://dealroom.co/companies/greyparrot",
+        "https://www.greyparrot.ai/resources/blog/series-a-funding",
+        "https://www.preqin.com/data/profile/asset/greyparrot-ai-ltd/377139"
+      ],
+      "published_dates": [
+        "Tue, 28 Jul 2026 00:00:00 GMT",
+        "Fri, 23 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:greyparrot.ai Greyparrot office location London team countries recycling facilities customers",
+      "status": "ok",
+      "urls": [
+        "https://www.greyparrot.ai/press",
+        "https://www.greyparrot.ai",
+        "https://www.greyparrot.ai/careers",
+        "https://www.greyparrot.ai/resources/case-studies",
+        "https://www.greyparrot.ai/bollegraaf-and-greyparrot-partnership"
+      ],
+      "published_dates": [
+        "Wed, 23 Sep 2026 00:00:00 GMT",
+        "Tue, 17 Nov 2026 16:22:44 GMT",
+        "Thu, 02 Apr 2026 21:23:57 GMT",
+        "Tue, 05 May 2026 00:00:00 GMT",
+        "Wed, 07 Feb 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/press",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9297
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/bollegraaf-and-greyparrot-partnership",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11510
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/join-greyparrot-at-rwm-2025",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5238
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/tiziana-giordano_greyparrot-raises-11m-series-a-to-accelerate-activity-6934822172150411264-icIT",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot raises $11m Series A 2022 official funding investors",
+      "status": "ok",
+      "urls": [
+        "https://startupintros.com/orgs/greyparrot",
+        "https://www.thesaasnews.com/news/greyparrot-closes-11-million-in-series-a",
+        "https://www.privateequitywire.co.uk/greyparrot-raises-11m-series-led-una-terra",
+        "https://tech.eu/2022/05/24/greyparrot-flies-away-with-11-million"
+      ],
+      "published_dates": [
+        "Mon, 13 Jul 2026 08:16:48 GMT",
+        "Wed, 25 May 2022 00:00:00 GMT",
+        null,
+        "Tue, 24 May 2022 11:24:34 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:greyparrot.ai/resources/blog \"Series A\" Greyparrot $11M",
+      "status": "ok",
+      "urls": [
+        "https://www.greyparrot.ai/resources/blog/series-a-funding",
+        "https://www.greyparrot.ai/resources/blog/regeneration.vc-invests-in-greyparrot",
+        "https://www.greyparrot.ai/resources/blog/greyparrot-has-secured-an-additional-1-1m-900k-with-strategic-investor-360-capital",
+        "https://www.greyparrot.ai/resources/blog/series-b-funding",
+        "https://www.greyparrot.ai/resources/blog/series-b-funding?hs_amp=true"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Tue, 28 Jul 2026 15:46:07 GMT",
+        "Tue, 28 Jul 2026 15:46:07 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/resources/blog/series-a-funding",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6086
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/resources/blog/series-b-funding",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4930
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.greyparrot.ai/resources/blog/greyparrot-has-secured-an-additional-1-1m-900k-with-strategic-investor-360-capital",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4974
+    },
+    {
+      "tool": "search",
+      "query": "Greyparrot LinkedIn company size 51-200 employees London",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/greyparrot/5dc24f3ffdf36bee53c68dd8",
+        "https://careers.speedinvest.com/companies/greyparrot",
+        "https://jobs.closedlooppartners.com/companies/greyparrot",
+        "https://www.tamtam.ai/c/greyparrot",
+        "https://www.gritt.io/company/greyparrotai"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.speedinvest.com/companies/greyparrot",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1161
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E22: value 1-1 offices is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E33: value 8-8 brands is not written in the excerpt; dropped",
+    "E34: value 5-5 brands is not written in the excerpt; dropped",
+    "S8: the job board is the company's; scope unknown of its roles set to entity",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E41: value 7-7 countries is not written in the excerpt; dropped",
+    "E43: value 13-13 brands is not written in the excerpt; dropped",
+    "E54: value 7-7 countries is not written in the excerpt; dropped",
+    "E55: value 158.5-158.5 GBP is not written in the excerpt; dropped",
+    "S13: the LinkedIn slug matches the lead; scope unknown set to entity"
+  ],
+  "possible_conflicts": [
+    "S7: The supplied document is a LinkedIn profile, not on focusriteplc.com; its employee count and headquarters are not clearly scoped to the company at the supplied domain."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring, office/country footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S2: The document does not state employee headcount, open roles, staff business travel, offices, funding, spending, or annual travel booking value.",
+    "S3: No open roles or role locations are listed in the supplied document.",
+    "S4: No open roles are listed in the supplied careers-page text; the page says \u201cCurrent openings\u201d but provides no role titles or locations.",
+    "S4: No employee headcount or business-travel figures are stated.",
+    "S6: The document does not state business travel by Focusrite staff, travel spend, or annual travel booking value.",
+    "S9: The supplied document contains no factual company observations, open role title/location, or other extractable company information.",
+    "S12: The document states that employees are located in Japan, but provides no Japan employee count.",
+    "S13: The supplied LinkedIn page is not on the supplied company domain, and the official-site text does not establish that this LinkedIn profile is the same entity; scope is therefore unknown.",
+    "S13: The document does not state a numeric employee range, annual travel booking value, or travel by the company's own staff.",
+    "S14: The document does not state employee headcount, hiring, business travel, travel spend, annual travel booking value, funding, or office/country footprint."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "decision_id": "decision-lead-P-008-v1",
+  "version": 1,
+  "event_id": "lead-P-008",
+  "company_id": "modoenergy.com",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": 2,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E11",
+    "E34",
+    "E40",
+    "E41",
+    "E42",
+    "E43",
+    "E12",
+    "E13",
+    "E27"
+  ],
+  "uncertainties": [
+    "The employee count is unknown.",
+    "Cited evidence is older than its freshness window."
+  ],
+  "reason_codes": [
+    "MISSING_HEADCOUNT",
+    "QUALIFY_GROWTH",
+    "STALE_EVIDENCE"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "R09_MISSING_DATA",
+    "M02_STALE_EVIDENCE"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.8",
+  "decided_at": "2026-12-12T11:38:30Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "R06_QUALIFY_GROWTH": [
+      "E11",
+      "E34",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E12",
+      "E13"
+    ],
+    "M02_STALE_EVIDENCE": [
+      "E2",
+      "E3"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E24: value 20-20 locations is not written in the excerpt; dropped",
+    "E25: value 4-4 locations is not written in the excerpt; dropped",
+    "E43: value 23-23 venues is not written in the excerpt; dropped",
+    "E44: value 19-19 venues is not written in the excerpt; dropped",
+    "E45: value 2018-2018 year is not written in the excerpt; dropped",
+    "E48: value 2-2 offices is not written in the excerpt; dropped",
+    "E49: value 4-4 offices is not written in the excerpt; dropped",
+    "E56: value 2-2 locations is not written in the excerpt; dropped",
+    "E57: value 9-9 locations is not written in the excerpt; dropped",
+    "E58: value 4-4 locations is not written in the excerpt; dropped",
+    "E60: value 150000000-150000000 USD is not written in the excerpt; dropped",
+    "E61: value 60000000-60000000 USD is not written in the excerpt; dropped",
+    "E68: value 5-5 locations is not written in the excerpt; dropped",
+    "E70: value 150000000-150000000 USD is not written in the excerpt; dropped",
+    "E71: value 60000000-60000000 USD is not written in the excerpt; dropped",
+    "E77: value 4-4 courses is not written in the excerpt; dropped",
+    "E78: value 2-2 locations is not written in the excerpt; dropped",
+    "E79: value 3-3 locations is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The United States location list includes both \u201cChicago - Oak Brook\u201d and \u201cChicago - Oakbrook\u201d in separate repeated lists; the document does not clarify whether these refer to the same location."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, staff business travel, office footprint, funding, spend, or annual travel booking value is stated.",
+    "S2: The page links to open roles but does not include role titles or locations; no distinct hiring items can be extracted.",
+    "S3: No specific open job titles or locations are included in the supplied page text, so distinct open roles and role-based country footprints cannot be extracted.",
+    "S5: The U.S. venue count is described as \u201cnearly 20,\u201d so no exact numeric value is stated.",
+    "S5: No employee headcount, hiring, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S6: No distinct open job titles or role locations are provided in the supplied document, so hiring roles and country-level hiring footprints cannot be extracted.",
+    "S9: The document mentions job opportunities but does not list open roles."
+  ]
+}

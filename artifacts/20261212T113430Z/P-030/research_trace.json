@@ -1,0 +1,322 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Focusrite \u2014 focusriteplc.com\n\n- **Identity:** The supplied domain is Focusrite plc\u2019s official site. The company presents itself as an audio-technology group serving music makers and audio professionals, with brands including Focusrite and Novation. The extracted LinkedIn page for **Focusrite Group** describes the same creative-audio business.\n- **Headcount:** The 2024 annual report search result identifies the official report, but the extracted text available here did not establish an employee total. LinkedIn extraction also did not provide a verifiable company-size range or member count, so neither is reported.\n- **Locations and reach:** The official 2024 annual report says the group operates across more than 240 territories and reports revenue by North America, EMEA and the rest of the world. An extracted current Workable posting places a multi-site Health and Safety Manager role in High Wycombe, Buckinghamshire, UK. The evidence gathered does not establish a complete office list.\n- **Business model and travel signals:** The group sells audio technology products. The Health and Safety Manager posting explicitly concerns multi-site manufacturing, suggesting work across company sites; the extracted material did not establish routine client-site travel or travel requirements in other roles.\n- **Growth and hiring:** The official site describes the group as rapidly growing, and the Workable board surfaced current openings. The official annual report is a useful source for company scale and geographic reach, but the extracted text did not establish a specific recent expansion, funding event or hiring trend.\n- **Onboarding/support complexity:** Operations across 240+ territories indicate broad geographic reach, but the research did not verify the number of countries with employees, legal entities or employing locations.\n\n**Gaps and caveats:** LinkedIn pages yielded limited extractable detail; several job-page extractions failed or returned little usable text. The evidence supports the Focusrite Group identity, but does not resolve exact headcount, office footprint, legal-entity structure or the extent of employee travel. No material identity contradiction was found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://focusriteplc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1515
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 777
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1466
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.focusriteplc.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4343
+    },
+    {
+      "tool": "search",
+      "query": "Focusrite jobs",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/focusrite",
+        "https://jobs.workable.com/view/8RhXgK5umPXRTdgki4CWSv/hybrid-project-manager-(m%2Ff%2Fd)---adam-audio-gmbh-in-berlin-at-the-focusrite-group",
+        "https://jobs.workable.com/view/24yp2C1fuSXdPwJdBuKKsU/software-product-designer-(audio)---sonnox-in-finstock-at-the-focusrite-group",
+        "https://jobs.ashbyhq.com/focus",
+        "https://jobs.ashbyhq.com/Graphitehq"
+      ],
+      "published_dates": [
+        null,
+        "Mon, 05 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/focusrite"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/focusrite",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Focusrite number of employees",
+      "status": "ok",
+      "urls": [
+        "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite_annual_report_2016_analyst_presentation_.pdf",
+        "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite_annual_report_presentation_2020-1.pdf",
+        "https://focusriteplc.com/wp-content/uploads/2024/05/Anti-Modern-Slavery-and-Human-Trafficking-Statement-2026.pdf",
+        "https://focusriteplc.com/wp-content/uploads/2023/10/InterimResultsPresentationforthePeriodEnded28February2019.pdf",
+        "https://focusriteplc.com/wp-content/uploads/2023/10/AnnualResultsPresentationfortheYearEnded31August2018.pdf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite_annual_report_2016_analyst_presentation_.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite_annual_report_2016_analyst_presentation_.pdf",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14406
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Focusrite plc company LinkedIn employees locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/focusrite-plc",
+        "https://www.linkedin.com/company/focusrite",
+        "https://in.linkedin.com/company/r&s-india-electronics-pvt.-ltd",
+        "https://www.linkedin.com/company/focus-lighting",
+        "https://www.linkedin.com/company/avid-technology"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/focusrite-plc",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2452
+    },
+    {
+      "tool": "search",
+      "query": "site:focusriteplc.com careers jobs Focusrite travel customer site field role",
+      "status": "ok",
+      "urls": [
+        "https://focusriteplc.com/careers",
+        "https://focusriteplc.com/contact",
+        "https://focusriteplc.com",
+        "https://focusriteplc.com/about-us/the-focusrite-story",
+        "https://focusriteplc.com/about-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Focusrite Group jobs 2026 careers vacancies country role",
+      "status": "ok",
+      "urls": [
+        "https://scoutify.com/companies/focusrite-group",
+        "https://www.theantijobboard.com/startups/companies/focusrite",
+        "https://www.landed.jobs/companies/the-focusrite-group",
+        "https://simplify.jobs/p/6f8c2b7c-df4c-4e9b-bfd7-cd9ce186e982/Associate-Electronics-Engineer",
+        "https://simplify.jobs/p/a8c64c79-4131-426a-97b8-b3f13e096994/Product-Support-Placement"
+      ],
+      "published_dates": [
+        "Mon, 19 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Thu, 01 Oct 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:apply.workable.com/focusrite Focusrite jobs travel customer site",
+      "status": "ok",
+      "urls": [
+        "https://apply.workable.com/focusrite/j/F026C14774",
+        "https://apply.workable.com/focusrite",
+        "https://apply.workable.com/focusrite/j/1C12551F9F",
+        "https://apply.workable.com/focusrite/j/A7CA38D111",
+        "https://apply.workable.com/focusrite/j/E34BD57579"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Mon, 28 Sep 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/focusrite/j/F026C14774",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 10156
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/focusrite/j/A7CA38D111",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 263
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/focusrite/j/1C12551F9F",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://apply.workable.com/focusrite/j/E34BD57579",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:focusriteplc.com/news Focusrite office expansion acquisition hiring 2024 2025",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Focusrite Group annual report 2025 employees offices countries employees official",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/focusrite/5a1d8e585400005100749e0d/employee-directory?page=5",
+        "https://leadiq.com/c/focusrite-group/5e0a3511e9af50bb74e6c1ec/employee-directory?page=4",
+        "https://tavily.com/knowledge/company/H7mTS1TQTvTv",
+        "https://leadiq.com/c/focusrite-plc/5e0a3511e9af50bb74e6c1ec/employee-directory",
+        "https://stockanalysis.com/quote/aim/TUNE/employees"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Focusrite plc 2025 annual report employees 565 office locations expansion official press release",
+      "status": "ok",
+      "urls": [
+        "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite-AR24.pdf",
+        "https://quarterlytics.com/company/focusrite-plc_tune.l/annual-reports",
+        "https://www.annualreports.com/HostedData/AnnualReportArchive/f/OTC_FOCIF_2015.pdf",
+        "https://craft.co/focusrite/executives",
+        "https://www.sustainabilityreports.com/focusrite/2026/annual-report-and-accounts"
+      ],
+      "published_dates": [
+        "Wed, 15 Jan 2025 02:22:38 GMT",
+        null,
+        null,
+        null,
+        "Thu, 10 Dec 2026 15:20:46 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com/wp-content/uploads/2024/11/Focusrite-AR24.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19976
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/focusrite",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3464
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://focusriteplc.com/about-us/the-focusrite-story"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://focusriteplc.com/about-us/the-focusrite-story",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5513
+    }
+  ]
+}

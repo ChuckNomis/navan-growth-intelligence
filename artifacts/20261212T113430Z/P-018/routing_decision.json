@@ -1,0 +1,38 @@
+{
+  "decision_id": "decision-lead-P-018-v1",
+  "version": 1,
+  "event_id": "lead-P-018",
+  "company_id": "greyparrot.ai",
+  "baseline_tier": 2,
+  "prior_approved_tier": null,
+  "recommended_tier": 2,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "onboarding_assist",
+  "misalignment_risk": "unknown",
+  "supporting_evidence_ids": [
+    "E41"
+  ],
+  "uncertainties": [
+    "No current public evidence shows if the company is growing."
+  ],
+  "reason_codes": [
+    "GROWTH_UNKNOWN"
+  ],
+  "rule_ids": [
+    "R10_BASELINE_SUPPORTED"
+  ],
+  "provisional": false,
+  "review_triggers": [
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.8",
+  "decided_at": "2026-12-12T11:44:53Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {}
+}

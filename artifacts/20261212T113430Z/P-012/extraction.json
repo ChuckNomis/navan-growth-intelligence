@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E6: value 3000000-3000000 users is not written in the excerpt; dropped",
+    "E7: value 350000000-350000000 images is not written in the excerpt; dropped",
+    "E11: value 30-30 USD is not written in the excerpt; dropped",
+    "S6: the job board is the company's; scope unknown of its roles set to entity",
+    "E20: value 3-3 rank is not written in the excerpt; dropped",
+    "S8: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S9: the job board is the company's; scope unknown of its roles set to entity",
+    "S10: the job board is the company's; scope unknown of its roles set to entity",
+    "E41: value 30-30 USD is not written in the excerpt; dropped",
+    "E43: value 10-10 X is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The job-board document is not on the supplied domain; the official-site text describes AI image models, while the job-board document describes Recraft hiring. The relationship between the job-board entity and the supplied-domain company is not established, so scope is unknown."
+  ],
+  "missing_information": [
+    "S1: No headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S7: The research team headcount is stated as fewer than 20, but no exact count is provided.",
+    "S7: The release mentions that the V4.1 family covers three modes, but does not specify the modes.",
+    "S9: The remote role's country is not specified, so no country-specific footprint can be established.",
+    "S14: The document gives no investment amount or valuation."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "S3: the same text as another copy of this page; not extracted again",
+    "E29: value 1-1 offices is not written in the excerpt; dropped",
+    "E30: value 1-1 offices is not written in the excerpt; dropped",
+    "E31: value 1-1 offices is not written in the excerpt; dropped",
+    "E32: value 1-1 offices is not written in the excerpt; dropped",
+    "E33: value 1-1 offices is not written in the excerpt; dropped",
+    "E34: value 1-1 offices is not written in the excerpt; dropped",
+    "E36: value 1-1 locations is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The LinkedIn document names Berkeley Scott, Quantica and RK as the group's three brands, while the supplied official-site text names Berkeley Scott and RK Accountancy; the materials do not establish whether these refer to the same entity or reflect a change."
+  ],
+  "missing_information": [
+    "S1: The Administrator (Recruitment) listing has no location stated.",
+    "S1: The document lists 7 distinct vacancies; no additional roles beyond the 12-role limit.",
+    "S2: No distinct open roles or role locations are listed on the careers page.",
+    "S2: No headcount, travel, spend, or booking value is stated.",
+    "S4: No headcount, hiring, travel, spend, funding, office or country footprint, or annual travel booking value is stated.",
+    "S4: The industry sectors referenced after \u201cacross the following industry sectors:\u201d are not included in the supplied document.",
+    "S5: No staff business travel, headcount, hiring, funding, spend, or annual travel booking value is stated.",
+    "S6: The LinkedIn document is not on the supplied domain, and the supplied official-site text does not establish that this LinkedIn profile describes the same business; therefore the observations have unknown scope.",
+    "S6: No open roles are listed in the supplied LinkedIn document.",
+    "S8: The document does not explicitly state whether the role is currently open.",
+    "S8: No numeric headcount, travel, spend, or annual travel booking value is stated.",
+    "S11: The supplied document is on kellangroup.co.uk, not the supplied domain kellangroup.com; the official-site text does not establish that this document describes the same business, so observations have unknown scope.",
+    "S11: No employee headcount, hiring roles, staff travel, spend, or annual travel booking value is stated.",
+    "S12: No headcount, hiring, footprint, funding, travel, growth, spend, or annual travel booking value is stated.",
+    "S13: The document does not state headcount, hiring openings, business travel, footprint, funding, spend, or annual travel booking value."
+  ]
+}

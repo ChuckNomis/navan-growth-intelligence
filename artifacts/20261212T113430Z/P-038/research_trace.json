@@ -1,0 +1,280 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 8,
+  "summary": "### RevoNA Bio \u2014 research summary\n\n- **Identity:** The supplied domain, `revona.bio`, is RevoNA Bio\u2019s official site. The UK Companies House record identifies the company as **REVONA BIO LTD**, an active private limited company (company no. 14236436), registered in Aldridge, Walsall. The official site describes its work as RNA-targeted drug discovery; an extracted company profile characterizes it as a pre-seed UK company developing tools and datasets for that field.\n- **Headcount:** RevoNA Bio\u2019s extracted LinkedIn company page lists the size range as **2\u201310 employees** and \u201cEmployees Now\u201d as **8**. The latter is a LinkedIn member count, not an official headcount.\n- **Locations:** LinkedIn lists headquarters in Aldridge, Walsall, United Kingdom; Companies House gives a registered office in Aldridge, Walsall. I found no evidence of additional offices or operating locations.\n- **Business model and travel signals:** The company appears to develop RNA drug-discovery tools/platforms, with a business-to-business orientation reported in a company-data result. I found no extracted job postings or evidence of field work, client-site visits, or travel requirements.\n- **Growth and funding:** An extracted UKI2S portfolio page confirms RevoNA Bio is in its portfolio, but the retrieved text did not establish funding amount or hiring growth. Search results suggested a grant, but I could not verify its details from an extracted primary source.\n- **Onboarding/support complexity:** Evidence points to a UK-based company with one identified legal entity and no confirmed international offices or open roles in other countries. The available evidence does not establish a broader multi-country footprint.\n\n**Gaps and caveats:** No company job postings were found in the targeted search, so hiring, role locations, and travel expectations remain unverified. Funding and expansion details are also unresolved. I found no material identity contradiction: the domain, LinkedIn page, and UK company record align with RevoNA Bio, though the registered office is not necessarily its full operating footprint.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://revona.bio",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.revona.bio",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "search",
+      "query": "revona.bio about careers locations",
+      "status": "ok",
+      "urls": [
+        "https://www.revona.bio",
+        "https://www.revona.bio/privacy-policy",
+        "https://www.revona.bio/leadership-team/charlotte-henderson",
+        "https://revona.bio"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://revona.bio",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 405
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/revero",
+        "https://jobs.ashbyhq.com/differential.bio",
+        "https://jobs.ashbyhq.com/parallel-bio?embed=js",
+        "https://jobs.ashbyhq.com/parallel-bio",
+        "https://jobs.ashbyhq.com/inductive-bio"
+      ],
+      "published_dates": [
+        "Wed, 22 Jan 2025 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.revona.bio",
+        "https://www.revona.bio/leadership-team/charlotte-henderson",
+        "https://revona.bio",
+        "https://www.revona.bio/privacy-policy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:revona.bio RevoNA Bio about team careers locations",
+      "status": "ok",
+      "urls": [
+        "https://www.revona.bio",
+        "https://www.revona.bio/privacy-policy",
+        "https://www.revona.bio/leadership-team/charlotte-henderson",
+        "https://revona.bio"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/elrig_rna-drugdiscovery-biotechinnovation-activity-7364344713690112000-YlZj",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio LinkedIn company page revona.bio",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/AkNa3t9cJa1b",
+        "https://www.linkedin.com/company/revona-bio",
+        "https://tracxn.com/d/companies/revona-bio/__hLlKZ5B9dW_HwnZWkgWBjW8YyKEdB5-ZBmdgUDV09LI"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/revona-bio",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2282
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio jobs careers hiring job posting",
+      "status": "ok",
+      "urls": [
+        "https://jobs.com.gh/employer/revna-biosciences",
+        "https://www.instagram.com/p/DfFAvsMIBA5",
+        "https://revbio.com/careers",
+        "https://www.linkedin.com/company/revona-bio",
+        "https://revolobio.com/careers"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 29 Oct 2026 12:32:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio funding investment grant office expansion UK 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://app.dealroom.co/companies/revona_bio",
+        "https://www.sondedata.com/company/14236436",
+        "https://www.caplight.com/company/revona",
+        "https://ukinnovationscienceseedfund.co.uk/portfolio-company/revona-bio",
+        "https://fundraisingfox.com/companies/revona-bio"
+      ],
+      "published_dates": [
+        "Fri, 01 Oct 2021 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ukinnovationscienceseedfund.co.uk/portfolio-company/revona-bio",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1262
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.sondedata.com/company/14236436",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2058
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk/company/14236436 REVONA BIO",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/14236436",
+        "https://find-and-update.company-information.service.gov.uk/company/14236436/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/14236436/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/14236436/more"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/14236436",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 652
+    },
+    {
+      "tool": "search",
+      "query": "RevoNA Bio RNA drug discovery University of Portsmouth spinout grant \u00a3500,000",
+      "status": "ok",
+      "urls": [
+        "https://app.dealroom.co/companies/revona_bio",
+        "https://www.revona.bio",
+        "https://biobase.whitefordresearch.com/companies/revona",
+        "https://www.youtube.com/watch?v=HvQbTtM0358",
+        "https://www.ventureradar.com/organisation/REVONA/e2763ae4-f137-4563-afb3-bd7c153594d4"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Fri, 12 Dec 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://biobase.whitefordresearch.com/companies/revona",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3948
+    },
+    {
+      "tool": "search",
+      "query": "site:revona.bio/jobs OR site:revona.bio/careers RevoNA Bio job",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.revona.bio/privacy-policy",
+        "https://www.revona.bio/leadership-team/charlotte-henderson"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.revona.bio/privacy-policy",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 901
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.revona.bio/leadership-team/charlotte-henderson",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

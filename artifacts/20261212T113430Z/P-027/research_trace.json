@@ -1,0 +1,323 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 13,
+  "summary": "### Kellan Group \u2014 kellangroup.com\n\n- **Identity and business:** The official site identifies Kellan Group Plc as an AIM-listed recruitment business. Its brands include Berkeley Scott, Quantica and RK, serving multiple recruitment sectors. The company describes growth through acquisitions and organic growth. (Official pages S1, S4, S10)\n- **Locations:** The official contact page lists offices in London, Birmingham and Bristol. A recruitment administrator posting names Leeds/Preston, and the careers material includes roles in several UK cities. (S7, S9; careers pages S2\u2013S3)\n- **Headcount:** I found no reliable extracted source establishing current company headcount. The LinkedIn company page for the matching UK recruitment business was extractable, but its returned text did not provide a size range. Search results also surfaced similarly named Canadian companies; those are not evidence about this domain.\n- **Business model and travel:** Recruitment is the core business, with roles involving service to clients and candidates and business development. The postings reviewed do not establish routine travel, field work or client-site visits; travel requirements remain unclear.\n- **Growth and hiring:** The company states an ambition to grow through acquisition and organic growth. Its careers pages and postings show recruitment and administrative openings across UK locations, but I found no verified recent funding or office-expansion announcement.\n- **Onboarding/support complexity:** The evidence points to a UK-focused operation with multiple offices and recruitment brands. I found no evidence here of international operations or multiple-country legal-entity complexity.\n\n**Gaps and caveats:** Current headcount, travel frequency, recent growth activity and legal-entity structure remain unverified. The official site\u2019s brand listings are not fully consistent across pages (some list two brands, while another describes three); this may reflect page currency rather than a different company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://kellangroup.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 890
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 781
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.kellangroup.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 781
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/about-us",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1824
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/kallesgroup/jobs/8026975002",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/kallesgroup/jobs/8517277002",
+        "https://job-boards.greenhouse.io/kallesgroup/jobs/8686686002?gh_src=53857d472us",
+        "https://job-boards.greenhouse.io/kallesgroup/jobs/8089195002",
+        "https://job-boards.greenhouse.io/kallesgroup?error=true"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group number of employees",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com/about-us/our-brands/berkeley-scott",
+        "https://kellangroup.com/contact-us",
+        "https://kellangroup.com/diversity-policy",
+        "https://kellangroup.com/kellan-vacancies/bsl-permanent-consultant-london",
+        "https://kellangroup.com/contact-us/feedback-complaints"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com/about-us/our-brands/berkeley-scott"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/about-us/our-brands/berkeley-scott",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 562
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group kellangroup.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/the-kellan-group",
+        "https://tavily.com/knowledge/company/x4HpWTfKdyU7",
+        "https://www.linkedin.com/company/the-kellan-group_2",
+        "https://www.linkedin.com/company/kellan-group-inc",
+        "https://www.linkedin.com/company/the-kellan-group-plc"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/the-kellan-group_2",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 948
+    },
+    {
+      "tool": "search",
+      "query": "site:kellangroup.com Kellan Group offices locations recruitment brands London",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com/contact-us",
+        "https://kellangroup.com",
+        "https://kellangroup.com/about-us",
+        "https://kellangroup.com/kellan-vacancies/bsl-permanent-consultant-london",
+        "https://kellangroup.com/about-us/our-brands/berkeley-scott"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/contact-us",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 611
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/kellan-vacancies/bsl-permanent-consultant-london",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 767
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group Plc annual report employees staff 2024 AIM recruitment",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/x4HpWTfKdyU7",
+        "https://www.kellangroup.co.uk",
+        "https://www.tamtam.ai/c/the-kellan-group",
+        "https://kellangroup.com/about-us",
+        "https://kellangroup.com/contact-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group Plc annual report 2023 2024 recruitment acquisition office expansion hiring",
+      "status": "ok",
+      "urls": [
+        "https://investors.keller.com/~/media/Files/K/Keller-IR/reports/2025rep/keller-group-plc-annual-report-2024.pdf",
+        "https://tavily.com/knowledge/company/x4HpWTfKdyU7",
+        "https://kellangroup.com/contact-us/feedback-complaints",
+        "https://rocketreach.co/the-kellan-group-profile_b5d4bc75f42e3875",
+        "https://de.advfn.com/borse/LSE/KLN/nachrichten/77017422/kellan-group-the-plc-final-results"
+      ],
+      "published_dates": [
+        "Thu, 02 Apr 2026 16:25:53 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:kellangroup.com \"travel\" recruitment consultant Kellan Group vacancy",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com",
+        "https://kellangroup.com/about-us/our-brands/berkeley-scott",
+        "https://kellangroup.com/about-us",
+        "https://kellangroup.com/contact-us",
+        "https://kellangroup.com/kellan-vacancies/rka-administrator"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/kellan-vacancies/rka-administrator",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1814
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group Plc 2025 news recruitment acquisition funding expansion offices",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com/about-us/our-brands",
+        "https://www.kellangroup.co.uk/about-us",
+        "https://www.kellangroup.co.uk",
+        "https://uk.linkedin.com/company/the-kellan-group_2",
+        "https://tavily.com/knowledge/company/x4HpWTfKdyU7"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/about-us/our-brands",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 545
+    },
+    {
+      "tool": "search",
+      "query": "Kellan Group Plc 2024 2025 recruitment company UK offices hiring news",
+      "status": "ok",
+      "urls": [
+        "https://www.kellangroup.co.uk",
+        "https://diversejobsmatter.co.uk/company/308735/kellan-group",
+        "https://kellangroup.com/about-us/our-brands",
+        "https://kellangroup.com/contact-us/feedback-complaints",
+        "https://www.kellangroup.co.uk/about-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.kellangroup.co.uk/about-us",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1824
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://kellangroup.com/diversity-policy",
+        "https://kellangroup.com/contact-us/feedback-complaints"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/contact-us/feedback-complaints",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 823
+    },
+    {
+      "tool": "extract",
+      "url": "https://kellangroup.com/diversity-policy",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 465
+    }
+  ]
+}

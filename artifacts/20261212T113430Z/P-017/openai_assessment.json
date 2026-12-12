@@ -1,0 +1,118 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gaussion.com-20261212T114314Z",
+  "evidence_bundle_sha256": "cdc4ea0c56b1422caef962370713ce399a5d11151ff4a7da1c4bc3e1250e6eb8",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $48,000, but no direct current evidence of annual travel spend or booking volume is provided."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E8"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E8 describes speaking at events but has no date or evidence of recurring travel; it does not establish a run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E11",
+        "E16"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Funding and relocation are dated, but do not establish a growth trajectory for the next 6–12 months; growth is listed as missing."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E7",
+        "E22",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Sources identify London, but do not establish the full operating footprint or onboarding/support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E7",
+        "E8",
+        "E11",
+        "E16",
+        "E22",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity is confirmed and relevant evidence exists, but direct current evidence for travel spend, intensity, growth, and support needs is lacking."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E6",
+        "E11",
+        "E15",
+        "E16"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Funding, employee count, broad customer sectors and a large facility are proxies; they may suggest differing needs but do not establish travel spend or support complexity."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E25",
+        "E26",
+        "E27",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 8799,
+    "output_tokens": 369,
+    "latency_ms": 2183,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

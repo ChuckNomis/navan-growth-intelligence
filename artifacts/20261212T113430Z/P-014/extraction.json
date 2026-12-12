@@ -1,0 +1,42 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E23: value 70-70 USD is not written in the excerpt; dropped",
+    "E37: value 1-1 countries is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S8: the job board is the company's; scope unknown of its roles set to entity",
+    "E47: value 50-50 USD is not written in the excerpt; dropped",
+    "S9: the job board is the company's; scope unknown of its roles set to entity",
+    "S10: the job board is the company's; scope unknown of its roles set to entity",
+    "E63: value 50-50 USD is not written in the excerpt; dropped",
+    "S11: the job board is the company's; scope unknown of its roles set to entity",
+    "E68: value 50-50 USD is not written in the excerpt; dropped",
+    "E78: value 70-70 USD is not written in the excerpt; dropped",
+    "S14: the job board is the company's; scope unknown of its roles set to entity",
+    "E84: value 50-50 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied job-board URL is not on valarian.com. The official_site text describes Valarian as an AI company, but the supplied text does not independently establish that the Lever listings belong to the same entity.",
+    "S11: The supplied job-board document is not on valarian.com, and the supplied official_site text describes a different business/product (sovereign AI inference platform); per scope rules, observations from this document have unknown scope."
+  ],
+  "missing_information": [
+    "S1: No explicit employee headcount, open job roles, business-travel activity, travel spend, funding, or annual travel booking value is stated.",
+    "S2: The open-positions section displays \u201cLoading open roles\u2026\u201d and provides no role listings there; the Head of DevOps mention does not explicitly establish an open role.",
+    "S3: The document does not state employee headcount, hiring, business travel, office count, annual travel booking value, or a travel and expense budget.",
+    "S4: The page shows an \u201cOpen positions\u201d heading but lists no distinct open roles.",
+    "S5: The document does not state an employee headcount, annual travel booking value, travel spend, or specific open job titles and locations.",
+    "S6: The page lists 11 distinct roles; no additional roles are shown in the supplied document.",
+    "S7: The supplied document does not state a numeric funding amount, annual travel booking value, travel spend, or open roles.",
+    "S8: The supplied document is from jobs.lever.co, not valarian.com, and the official_site text describes a different product/business context; scope is therefore unknown for all observations.",
+    "S8: The role's explicit location is not stated in the supplied document, so no country-specific footprint item can be established from the role listing.",
+    "S9: The supplied document is a job posting for Valarian Technologies, while the supplied official-site text describes a sovereign-intelligence AI product and does not establish that the posting concerns the company at valarian.com; observations therefore have unknown scope.",
+    "S9: No other distinct open roles are stated in the supplied document.",
+    "S10: The supplied document contains one distinct role listing; no additional open roles are shown.",
+    "S13: The document does not state employee headcount.",
+    "S13: The document does not state annual travel booking value or travel spend.",
+    "S13: The document does not list distinct open roles or their locations.",
+    "S14: The supplied document is an external Lever job listing, not on valarian.com; the official_site text does not establish that this listing describes the same business, so all scopes are unknown.",
+    "S14: No other distinct open roles are included in the supplied document."
+  ]
+}

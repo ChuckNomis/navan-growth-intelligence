@@ -1,0 +1,361 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Modo Energy \u2014 modoenergy.com\n\n- **Identity and business:** The supplied domain is Modo Energy\u2019s official site. The company provides energy-market intelligence, benchmarks, forecasts and research for teams working with battery storage, solar and wind assets. Its customers include asset owners, investors, lenders and developers. The LinkedIn company page describes it as privately held and headquartered in London. \ue200cite\ue202S1\ue202S6\ue201\n- **Headcount and locations:** A current Greenhouse posting says the company has about 100 people across London, New York, Sydney and Madrid. Treat this as an approximate company-reported figure, not an exact count. LinkedIn extraction succeeded, but the retrieved text did not provide a company-size range. \ue200cite\ue202S8\ue202S6\ue201\n- **Hiring and growth:** The extracted job board lists roles in New York and London, including Director, Americas, Market Advisor, Compliance Manager \u2013 Benchmarks and Customer Success Manager. Modo\u2019s official Spanish-language research page announces a $30 million Series B led by Molten Ventures, with participation from ETF Partners and continued support from existing investors. The announcement says the funding supports the next phase of its strategy. \ue200cite\ue202S7\ue202S8\ue202S9\ue201\n- **Travel and operating complexity:** The business is primarily a data, research and software provider, so the evidence reviewed does not establish routine field work or travel to client sites. Its customer-facing roles and four reported office locations suggest potential cross-market coordination, but travel requirements were not confirmed. The company\u2019s careers page identifies a UK-regulated benchmark entity; the number of legal entities and the full country footprint were not established. \ue200cite\ue202S2\ue202S8\ue201\n\n**Gaps and caveats:** No extracted source confirmed travel expectations, legal-entity count, or a LinkedIn employee-size range. The approximate headcount and office list come from a job posting. No material identity doubt surfaced: the official site, LinkedIn page and Greenhouse board consistently identify Modo Energy.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://modoenergy.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2900
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 291
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.modoenergy.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2435
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/modoenergy/jobs/4954236101",
+        "https://job-boards.eu.greenhouse.io/modoenergy/jobs/5026637101",
+        "https://job-boards.eu.greenhouse.io/modoenergy",
+        "https://job-boards.greenhouse.io/onenergy",
+        "https://job-boards.greenhouse.io/equilibriumenergy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/modoenergy"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/modoenergy",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 216
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy number of employees",
+      "status": "ok",
+      "urls": [
+        "https://modoenergy.com/transmission-podcast/e559e5ec-ef3a-4337-8f5f-ae7c5d534716",
+        "https://modoenergy.com/transmission-podcast/98811748-0775-4e4b-a930-462ed53aab57",
+        "https://modoenergy.com/transmission-podcast/0c9dab05-39c6-46eb-8b47-fefcb1738c9a",
+        "https://modoenergy.com/transmission-podcast/64bf5ed8-0907-4ab9-9c1f-f5a8491619f0",
+        "https://modoenergy.com/website-terms-of-service"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 16 Nov 2022 00:00:00 GMT",
+        "Wed, 13 Sep 2023 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://modoenergy.com/transmission-podcast/e559e5ec-ef3a-4337-8f5f-ae7c5d534716"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/transmission-podcast/e559e5ec-ef3a-4337-8f5f-ae7c5d534716",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/D4q4EBDt9lcB",
+        "https://www.linkedin.com/company/modo-energy",
+        "https://au.linkedin.com/company/modo-energy-apac",
+        "https://uk.linkedin.com/company/modo-energy-europe-gb",
+        "https://leadiq.com/c/modo-energy/5e396480626d3b6fe08e6d22"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/modo-energy",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2666
+    },
+    {
+      "tool": "search",
+      "query": "site:modoenergy.com/jobs Modo Energy careers roles travel London New York Australia",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy jobs careers open roles 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/modo-energy",
+        "https://scoutify.com/companies/modoenergy",
+        "https://jobs.nonlinearproject.com/companies/modo-energy",
+        "https://www.glassdoor.co.uk/Job/london-england-modo-energy-jobs-SRCH_IL.0,14_IC2671300_KO15,26.htm",
+        "https://workingreen.jobs/offers/account-manager-at-modo-energy-new-york"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/modoenergy/jobs/5026637101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/modoenergy",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/modoenergy/jobs/4953434101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:job-boards.eu.greenhouse.io/modoenergy Modo Energy jobs New York",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/modoenergy/jobs/4954236101",
+        "https://job-boards.eu.greenhouse.io/modoenergy/jobs/4977079101"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/modoenergy/jobs/4954236101",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 251
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/modoenergy/jobs/4977079101",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 506
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy opens office New York Sydney Madrid expansion funding news",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/modo-energy/5e396480626d3b6fe08e6d22",
+        "https://workingreen.jobs/offers/market-analyst-at-modo-energy-madrid",
+        "https://jobs.mmc.vc/companies/modo-energy-2-4cbb58a3-abf9-4b11-9c96-99607d5c87ba/jobs/98941232-director-americas",
+        "https://cvrocket.ai/jobs/modo-energy/account-executive-f0a504a18964",
+        "https://workingreen.jobs/offers/account-manager-at-modo-energy-new-york"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 01 Oct 2026 00:00:00 GMT",
+        null,
+        "Mon, 28 Sep 2026 02:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy $30 million Series B official press release 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.youtube.com/watch?v=chIL-jZbzXE&xstg=CAMSBhUDzO3xHw%3D%3D",
+        "https://seedtable.com/companies/modo-energy/funding-rounds/series-b-2025-12",
+        "https://www.youtube.com/watch?v=chIL-jZbzXE",
+        "https://modoenergy.com/research/es/series-b-modo-energy-molten-ventures-etf-partners-mmc-ventures-fred-olsen-limited-strategy-2025-2026",
+        "https://vcpedia.com/rounds/8231"
+      ],
+      "published_dates": [
+        "Wed, 03 Dec 2025 00:00:00 GMT",
+        "Tue, 02 Dec 2025 00:00:00 GMT",
+        "Wed, 03 Dec 2025 00:00:00 GMT",
+        "Tue, 02 Dec 2025 22:11:18 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/research/es/series-b-modo-energy-molten-ventures-etf-partners-mmc-ventures-fred-olsen-limited-strategy-2025-2026",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6267
+    },
+    {
+      "tool": "search",
+      "query": "site:modoenergy.com \"travel\" \"Modo Energy\" jobs client site",
+      "status": "ok",
+      "urls": [
+        "https://modoenergy.com/careers",
+        "https://modoenergy.com/customers",
+        "https://modoenergy.com",
+        "https://modoenergy.com/transmission-podcast/37d432d4-0066-422b-9e1f-8733079dd787",
+        "https://modoenergy.com/transmission-podcast/ee774084-ded5-4995-8f44-179913065482"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 02 Apr 2026 17:42:38 GMT",
+        "Wed, 07 Dec 2022 00:00:00 GMT",
+        "Wed, 02 Aug 2023 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://inspiratia.com/event/energy-storage-summit-europe",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Modo Energy company legal entities countries offices London New York Sydney Madrid official",
+      "status": "ok",
+      "urls": [
+        "https://bambuup.com/opportunities/modo-energy-terminal",
+        "https://akta.pro/company-profiles/0002qc9/modo-energy",
+        "https://leadiq.com/c/modo-energy/5e396480626d3b6fe08e6d22",
+        "https://www.inspiratia.com/event/investing-in-the-energy-transition-2026"
+      ],
+      "published_dates": [
+        null,
+        "Sun, 06 Dec 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://modoenergy.com/transmission-podcast/98811748-0775-4e4b-a930-462ed53aab57",
+        "https://modoenergy.com/transmission-podcast/0c9dab05-39c6-46eb-8b47-fefcb1738c9a",
+        "https://modoenergy.com/transmission-podcast/64bf5ed8-0907-4ab9-9c1f-f5a8491619f0",
+        "https://modoenergy.com/website-terms-of-service",
+        "https://modoenergy.com/customers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/transmission-podcast/98811748-0775-4e4b-a930-462ed53aab57",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/transmission-podcast/0c9dab05-39c6-46eb-8b47-fefcb1738c9a",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/transmission-podcast/64bf5ed8-0907-4ab9-9c1f-f5a8491619f0",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/website-terms-of-service",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "extract",
+      "url": "https://modoenergy.com/customers",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7023
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E18: value 250000000-250000000 USD is not written in the excerpt; dropped",
+    "E19: value 2500000000-2500000000 USD is not written in the excerpt; dropped",
+    "E24: value 1000000000-1000000000 USD is not written in the excerpt; dropped",
+    "E25: value 10000000000-10000000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S5: The supplied official_site describes Instinct as a personal assistant, while the retrieved article says Instinct is offered by Spear Street Technology. The article does not establish that Spear Street Technology is the company at instinct.com; therefore the observations are scoped to the Instinct brand, not the entity at the supplied domain.",
+    "S6: The supplied document is on techcrunch.com, not the supplied domain, and describes Instinct as operated by Spear Street Technology; the official_site text describes Instinct as a personal assistant but does not identify its operator. Scope is therefore unknown for these observations."
+  ],
+  "missing_information": [
+    "S1: No headcount, hiring, footprint, funding, official filing, staff travel, spend, or annual travel booking value is stated.",
+    "S7: The document does not provide Instinct's user numbers or growth metrics.",
+    "S8: No employee headcount, hiring, office footprint, funding, business-travel, travel-spend, or annual travel booking value is stated.",
+    "S9: The document provides no company headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking value, or official filing information.",
+    "S10: The document provides no factual information about headcount, hiring, footprint, funding, travel, growth, support, business model, spend, or annual travel booking value.",
+    "S11: The document provides no factual information about headcount, hiring, footprint, funding, travel, growth, support, business model, spend, or annual travel booking value."
+  ]
+}

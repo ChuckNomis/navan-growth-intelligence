@@ -1,0 +1,277 @@
+{
+  "run_id": "20261212T113430Z",
+  "provider": "shadow",
+  "research": "live",
+  "from_run": null,
+  "split": "holdout",
+  "dataset": "C:\\Users\\nadav\\Documents\\GitHub\\navan-growth-intelligence\\data\\prospects.csv",
+  "row_errors": [],
+  "rows": [
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-002",
+      "baseline_tier": 3,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "upgrade",
+      "follow_up": [
+        "high",
+        "ae_review"
+      ],
+      "rules": [
+        "R05_HEADCOUNT_CROSSING",
+        "R06_QUALIFY_GROWTH"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-006",
+      "baseline_tier": 3,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "upgrade",
+      "follow_up": [
+        "high",
+        "ae_review"
+      ],
+      "rules": [
+        "R05_HEADCOUNT_CROSSING",
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-008",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "follow_up": [
+        "medium",
+        "sales_qualification"
+      ],
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-012",
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "onboarding_assist"
+      ],
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-014",
+      "baseline_tier": 1,
+      "recommended_tier": 1,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "ae_review"
+      ],
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M05_NEAR_ABOVE_THRESHOLD"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-015",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "follow_up": [
+        "medium",
+        "sales_qualification"
+      ],
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-017",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "research_review"
+      ],
+      "rules": [
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-018",
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "onboarding_assist"
+      ],
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-027",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "research_review"
+      ],
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-028",
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "onboarding_assist"
+      ],
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-030",
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "follow_up": [
+        "medium",
+        "sales_qualification"
+      ],
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R08_EMPLOYEE_CRITERION_ONLY",
+        "M02_STALE_EVIDENCE"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-033",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "medium",
+        "research_review"
+      ],
+      "rules": [
+        "R02_ENTITY_UNCERTAIN",
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-038",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "research_review"
+      ],
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-042",
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "research_review"
+      ],
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    },
+    {
+      "run_id": "20261212T113430Z",
+      "scenario_id": "P-043",
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "follow_up": [
+        "low",
+        "onboarding_assist"
+      ],
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "status": "ok",
+      "degraded_stages": []
+    }
+  ]
+}

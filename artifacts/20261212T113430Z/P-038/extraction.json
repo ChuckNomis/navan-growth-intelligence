@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E16: value 2.1-2.1 GBP is not written in the excerpt; dropped",
+    "E17: value 1.8-1.8 GBP is not written in the excerpt; dropped",
+    "E26: value 499800-499800 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The document reports PitchBook total funding of USD 335,000 and separately reports a GBP 350,000 UKI2S investment; these are different reported figures and may reflect different coverage or definitions.",
+    "S6: The document describes the GBP 50,000 convertible loan as authorized, not confirmed as received."
+  ],
+  "missing_information": [
+    "S1: The website says it is being updated and provides no headcount, hiring, travel, funding, spend, booking value, or other operating details.",
+    "S3: The supplied document contains no factual observations about RevoNA Bio beyond the page title/name; it provides no company-specific details, hiring, headcount, travel, funding, footprint, or business-model information.",
+    "S4: No employee headcount, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S5: The document does not state employee headcount, hiring, staff business travel, funding, spend, or annual travel booking value.",
+    "S5: Incorporation and accounts/confirmation statement dates are redacted as [phone].",
+    "S6: The document contains no open job roles, employee headcount, staff business-travel figures, office count, or annual travel booking value.",
+    "S6: The document's funding table includes a pre-seed VC amount described as not consistently disclosed; no single public round total is established.",
+    "S7: No employee headcount, hiring, business travel, funding, spend, or annual travel booking value is stated."
+  ]
+}

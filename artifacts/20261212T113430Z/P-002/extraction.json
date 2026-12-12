@@ -1,0 +1,40 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E4: value 125000000-125000000 USD is not written in the excerpt; dropped",
+    "S3: the job board is the company's; scope unknown of its roles set to entity",
+    "E8: value 116000000-116000000 USD is not written in the excerpt; dropped",
+    "E12: value 116-116 USD is not written in the excerpt; dropped",
+    "E13: value 135000-170000 GBP is not written in the excerpt; dropped",
+    "E19: value 116-116 USD is not written in the excerpt; dropped",
+    "E20: value 125-165 USD is not written in the excerpt; dropped",
+    "E23: value 1-1 countries is not written in the excerpt; dropped",
+    "E24: value 116-116 USD is not written in the excerpt; dropped",
+    "E45: value 1-1 offices is not written in the excerpt; dropped",
+    "E81: value 116000000-116000000 USD is not written in the excerpt; dropped",
+    "E83: value 1-1 countries is not written in the excerpt; dropped",
+    "E86: value 116-116 USD is not written in the excerpt; dropped",
+    "E87: value 130000-170000 USD is not written in the excerpt; dropped",
+    "E94: value 4-4 x ARR is not written in the excerpt; dropped",
+    "S14: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E100: value 1-1 offices is not written in the excerpt; dropped",
+    "S1: the home page and the about and contact pages do not name Attio"
+  ],
+  "possible_conflicts": [
+    "S4: The supplied official_site text mentions a Series C, while this job listing states that Attio has raised $116M; the official_site text does not state a funding amount.",
+    "S5: The supplied official_site text mentions a Series C and $125M raised, while this job document states $116M raised; the official_site text also mentions 14 open AE roles, whereas this document is a Customer Success Manager listing.",
+    "S6: The supplied official_site text mentions a Series C and 14 open AE roles, while this document states $116M raised and presents a Senior Design Engineer role; the official_site text may refer to different or additional information.",
+    "S9: The page says \u201c26 open positions match the current filters,\u201d while the supplied text lists 27 numbered positions plus a General Application."
+  ],
+  "missing_information": [
+    "S1: The document does not establish that the 14 open AE roles are Attio roles; it mentions them in sample email text about Maya White.",
+    "S1: No company headcount, Attio hiring roles, staff travel, offices, or annual travel booking value are stated.",
+    "S2: The supplied document contains only a JavaScript-required message and provides no extractable facts about Attio, open roles, role locations, or countries.",
+    "S7: The document says 'close to 200' people, but does not state a numeric headcount value.",
+    "S9: The page states 26 open positions match the current filters, but only 28 distinct role listings are transcribed here including the General Application; the page's role count and listing count do not reconcile. Additional open roles beyond the 12-role extraction limit may exist.",
+    "S12: The document states 26 open positions, but does not list the roles or their locations, so distinct hiring items and country-specific footprint items cannot be extracted.",
+    "S14: The document does not provide a specific Attio open role with its location; the 'Additional jobs info' section lists general job-board categories and counts, not Attio vacancies.",
+    "S14: The document does not state a numeric value for 'hundreds of millions' of records."
+  ]
+}

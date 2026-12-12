@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-focusriteplc.com-20261212T114855Z",
+  "evidence_bundle_sha256": "473880668b37f5635c5e62466c43b27a18c2ae07ff8c94121d0c539630fb4649",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $85,000; no direct, current evidence of travel spend or booking volume supports changing its band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A current role explicitly requires regular travel between sites, but the evidence does not quantify frequency or overall company-wide travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E38",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Only one distinct current role; FY24 revenue decline is stale for the next 6–12 months, and the company growth claims are undated."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E46",
+        "E54",
+        "E38",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The 2025 annual-report footprint is dated and hiring evidence refers to Focusrite Group sites, so entity and current operating scope may vary."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E38",
+        "E46",
+        "E54",
+        "E55"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant scoped information exists, but much of the footprint and performance evidence is dated and there is no direct current GBV or booking evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E38",
+        "E46",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence of regular multi-site travel and international operations may indicate needs beyond the baseline, but does not establish a different spend tier or support follow-up conclusively."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E35",
+        "E46",
+        "E61"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount values differ, but are company page member counts/official counts and are corrections under the rubric; no material contradiction identified."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16260,
+    "output_tokens": 395,
+    "latency_ms": 2553,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

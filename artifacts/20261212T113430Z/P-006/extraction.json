@@ -1,0 +1,25 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E9: value 1-100 GBP million is not written in the excerpt; dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E33: value 1-1 countries is not written in the excerpt; dropped",
+    "E38: value 2026-2026 year is not written in the excerpt; dropped",
+    "E49: value 18-18 countries is not written in the excerpt; dropped",
+    "E50: value 2021-2021 year is not written in the excerpt; dropped",
+    "E57: value 1-1 retail space is not written in the excerpt; dropped",
+    "E65: value 2-2 days is not written in the excerpt; dropped",
+    "E74: value 8.1-8.1 % is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring, company travel, travel spend, annual travel booking value, funding, or office footprint is stated in the supplied document.",
+    "S4: The LinkedIn document is off the supplied domain, and the official-site text does not establish whether this LinkedIn profile describes the same Healf business; therefore the scope of its claims is unknown.",
+    "S4: The document does not state a numeric value for the \u00a31m starting point or the \u00a31bn target in digits, so no numeric value is extracted for those claims.",
+    "S7: The document is not on the supplied domain; the official_site text describes Healf's wellbeing products and pillars but does not establish that the external release concerns the same business, so observations are scoped unknown.",
+    "S7: The annualized revenue amount is stated as \u201c\u00a3100 million\u201d but the required numeric value is not written as a number in the excerpt, so no value is recorded.",
+    "S13: The document provides no company headcount, hiring, staff business-travel, travel-spend, or annual travel-booking value information.",
+    "S14: The supplied document contains no factual information about Healf's identity, headcount, hiring, footprint, funding, staff business travel, growth, support, business model, spend, or annual travel booking value."
+  ]
+}

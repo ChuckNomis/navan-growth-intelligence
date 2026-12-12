@@ -1,0 +1,294 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 9,
+  "summary": "### Gaussion \u2014 gaussion.com\n\n- **Identity:** Gaussion Ltd is the company associated with the supplied domain. Its official site describes battery-charging technology combining magnetic hardware and control software. LinkedIn describes it as a UK deep-tech company spun out from UCL in 2022. Companies House confirms **GAUSSION LTD** is active, registered in London (company no. 13474140).\n- **Size and locations:** The LinkedIn page was retrieved, but the extracted content did not provide a company-size range. A third-party company profile reports 13 employees, but this is not an official headcount and should be treated cautiously. The evidence points to London as its base; no additional offices or operating locations were verified.\n- **Business model and travel signals:** The company presents a B2B technology intended for integration into battery systems. A search surfaced a London-based Senior Engineer, Product Design Engineering listing, but the listing could not be extracted. I found no verified evidence about field work, customer-site visits, or travel requirements.\n- **Growth:** A 2024 Series A announcement surfaced in search, but its page could not be retrieved. An extracted 2026 UKTN report says Gaussion secured a $28 million (\u00a321.2 million) investment round. A job listing also suggests hiring, though its details could not be verified.\n- **Onboarding and support complexity:** The retrieved evidence identifies a UK company and London base, but does not establish other countries, offices, or legal entities.\n\n**Gaps and caveats:** No verified LinkedIn size range, official headcount, accessible job-posting details, or evidence of travel requirements. The 13-employee figure is third-party. The 2026 funding report is later than the current date supplied to this research session, so its timing should be treated as a date inconsistency rather than relied on without confirmation.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://gaussion.com",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://gaussion.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2301
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/niantic-spatial/7d21bc69-aeb7-4c9d-84bd-98b9680313e3",
+        "https://jobs.ashbyhq.com/gamma?ref=employbl",
+        "https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc",
+        "https://jobs.ashbyhq.com/fortyfive/f7d24e81-7ff7-4cc0-a388-f8129053ef42",
+        "https://job-boards.greenhouse.io/miris/jobs/4485406009"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Fri, 13 Nov 2026 04:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion number of employees",
+      "status": "ok",
+      "urls": [
+        "https://gaussion.com",
+        "https://www.gaussion.com",
+        "https://gaussion.com/diversity-statement",
+        "https://www.gaussion.com/privacy-policy.html",
+        "https://www.gaussion.com/terms.html"
+      ],
+      "published_dates": [
+        "Sat, 04 Apr 2026 12:18:23 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:gaussion.com Gaussion about team careers locations employees",
+      "status": "ok",
+      "urls": [
+        "https://gaussion.com",
+        "https://www.gaussion.com",
+        "https://www.gaussion.com/privacy-policy.html",
+        "https://gaussion.com/diversity-statement",
+        "https://www.gaussion.com/terms.html"
+      ],
+      "published_dates": [
+        "Sat, 04 Apr 2026 12:18:23 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/gaussion_battery-fastcharging-investment-activity-7054813387230187520-UQBT",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/ouJRdrtbyth4",
+        "https://www.linkedin.com/company/gaussion",
+        "https://www.linkedin.com/company/gassion",
+        "https://www.vcbacked.co/company/gaussion"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/gaussion",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2478
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/gaussion Gaussion employees company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/gaussion",
+        "https://uk.linkedin.com/company/gaussion"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/electrochemist-at-gaussion-3755971445",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion careers jobs battery engineer London travel job",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/gb/jobs/senior-engineer-product-design-engineering-gaussion-london--jooble-4459086448743485097--9a72e760cf4b349e77ce6a958297cc0f",
+        "https://builtin.com/company/gaussion",
+        "https://uk.whatjobs.com/company/gaussion/jobs",
+        "https://ev.careers/battery-engineer-jobs"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion Ltd funding investment 2024 2025 official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.uktech.news/deep-tech/gaussion-raises-over-21m-to-scale-its-energy-intelligence-tech-20260629",
+        "https://omm.com/news/press-releases/o-melveny-advises-autotech-ventures-as-lead-investor-in-gaussion-s-us-12-million-series-a-funding-round",
+        "https://o.parsers.vc/startup/gaussion.com",
+        "https://tavily.com/knowledge/company/ouJRdrtbyth4",
+        "https://www.sunya.ai/news/gaussion-raises-12mm-series-a-for-ev-battery-charging-tech"
+      ],
+      "published_dates": [
+        "Mon, 29 Jun 2026 10:00:25 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.uktech.news/deep-tech/gaussion-raises-over-21m-to-scale-its-energy-intelligence-tech-20260629",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1593
+    },
+    {
+      "tool": "extract",
+      "url": "https://omm.com/news/press-releases/o-melveny-advises-autotech-ventures-as-lead-investor-in-gaussion-s-us-12-million-series-a-funding-round",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion Ltd Companies House registered office company number",
+      "status": "ok",
+      "urls": [
+        "https://www.sondedata.com/company/13474140",
+        "https://fundraisingfox.com/companies/gaussion-2",
+        "https://fundraisingfox.com/companies/gaussion",
+        "https://find-and-update.company-information.service.gov.uk/company/13474140",
+        "https://pomanda.com/company/13474140/gaussion-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13474140",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 754
+    },
+    {
+      "tool": "search",
+      "query": "site:gaussion.com/careers OR site:jobs.ashbyhq.com/gaussion OR site:boards.greenhouse.io/gaussion Gaussion jobs",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/electrochemist-at-gaussion-3755971445",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Gaussion jobs London engineer careers 2026",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/gb/jobs/senior-engineer-product-design-engineering-gaussion-london--jooble-4459086448743485097--9a72e760cf4b349e77ce6a958297cc0f",
+        "https://www.reveliolabs.com/companies/gaussion/employees",
+        "https://builtinlondon.uk/company/gaussion"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://bebee.com/gb/jobs/senior-engineer-product-design-engineering-gaussion-london--jooble-4459086448743485097--9a72e760cf4b349e77ce6a958297cc0f",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://gaussion.com/diversity-statement",
+        "https://www.gaussion.com/privacy-policy.html",
+        "https://www.gaussion.com/terms.html"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.gaussion.com/privacy-policy.html",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2573
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.gaussion.com/terms.html",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1230
+    },
+    {
+      "tool": "extract",
+      "url": "https://gaussion.com/diversity-statement",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

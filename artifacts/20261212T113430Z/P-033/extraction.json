@@ -1,0 +1,21 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E4: the excerpt does not name the headcount fact; value dropped",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E13: the excerpt does not name the headcount fact; value dropped",
+    "E18: value 1-1 offices is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The supplied document is not on the supplied company domain, and official_site text was not retrieved, so the company identity and scope cannot be verified against the official site.",
+    "S2: The document's web traffic monthly visits value is incomplete or corrupted: 'Monthly visits: [phone]% change)'.",
+    "S4: The supplied document is a LinkedIn page, not on the supplied company domain, and official_site text was not retrieved; the company/domain match cannot be verified.",
+    "S5: Incorporation date and filing dates are redacted as [phone].",
+    "S5: No employee headcount, hiring, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S6: The supplied document is a Companies House filing-history page outside the supplied company domain, and official_site text was not retrieved, so the relationship between this filing entity and the supplied domain cannot be verified.",
+    "S6: The document does not state employee headcount, hiring, business travel, travel spend, or annual travel booking value."
+  ]
+}

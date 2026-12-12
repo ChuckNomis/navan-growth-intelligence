@@ -1,0 +1,112 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-puttshack.com-20261212T114734Z",
+  "evidence_bundle_sha256": "fc210048b720cf9150f499bf989e57ecae6de9545ea5f2948a7c1e57885914bf",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $290,000, but there is no direct, current, scoped evidence of travel spend or booking volume to validate or change it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle has no travel evidence; venue footprint and business model do not establish company travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E15",
+        "E24",
+        "E25",
+        "E73",
+        "E83"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The growth statement is undated and available expansion evidence is stale; no current hiring roles are reported."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Locations span the U.S. and U.K. but sources do not establish number of legal entities or operational support requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E24",
+        "E25",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and operational footprint evidence exists, but direct current travel spend, booking volume and travel-intensity evidence are missing; several dated expansion items are stale."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A substantial international venue footprint and employee-count proxy may indicate needs not reflected by the entered baseline, but neither establishes travel spend or intensity."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence directly disagrees with entered GBV; E40 is a company page employee count, which is a correction to the supplied employee estimate under the rubric, not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18604,
+    "output_tokens": 392,
+    "latency_ms": 2589,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

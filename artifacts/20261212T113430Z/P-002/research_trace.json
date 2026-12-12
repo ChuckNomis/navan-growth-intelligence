@@ -1,0 +1,284 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 14,
+  "summary": "### Attio \u2014 attio.com\n\n- **Identity and business:** Attio\u2019s official site and LinkedIn page identify it as a CRM software company. LinkedIn lists its industry as Software Development and headquarters as London. The company describes its product as an AI-native/agentic CRM for go-to-market teams.\n- **Headcount:** LinkedIn lists a **company-size range of 51\u2013200 employees**. This is a range, not an exact headcount.\n- **Locations and hiring:** Attio\u2019s careers page and extracted job postings show roles in **London, New York, and San Francisco**, including GTM recruiting and engineering. The postings indicate hiring across both commercial and technical functions. They do not establish a complete office list.\n- **Growth:** A 2025 funding announcement reports a **$52 million Series B** and says Attio had grown to **5,000 paying customers** over the prior two years.\n- **Travel and operating complexity:** The evidence supports a B2B SaaS business with customer-facing GTM teams and hiring in multiple cities. The reviewed postings do not establish routine travel, field work, or client-site requirements. The sources reviewed also do not clarify the number of countries served or legal entities.\n\n**Gaps and caveats:** No reliable exact headcount or comprehensive office/country/legal-entity picture was established. LinkedIn extraction succeeded, but its displayed company-size range is not an exact employee count. The funding announcement and job postings support growth and multi-city hiring, but do not by themselves establish travel frequency.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://attio.com",
+      "status": "ok",
+      "urls": 1
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 860
+    },
+    {
+      "tool": "search",
+      "query": "Attio jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766",
+        "https://jobs.ashbyhq.com/attio/88050a69-b889-43e2-875b-fe8bfcdb8763",
+        "https://jobs.ashbyhq.com/attio/72c41b8f-7a33-4285-8204-fff00ca4b9c8",
+        "https://jobs.ashbyhq.com/attio/98e8228d-661f-4795-8c6b-a4caedb03c2c",
+        "https://jobs.ashbyhq.com/attio/d3f7d63a-2646-449e-b244-cd74e270fb5c"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 19 Aug 2026 00:00:00 GMT",
+        "Fri, 11 Sep 2026 00:00:00 GMT",
+        "Wed, 29 Jul 2026 00:00:00 GMT",
+        "Fri, 29 May 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/attio"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attio",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "board_jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766",
+        "https://jobs.ashbyhq.com/attio/88050a69-b889-43e2-875b-fe8bfcdb8763",
+        "https://jobs.ashbyhq.com/attio/72c41b8f-7a33-4285-8204-fff00ca4b9c8",
+        "https://jobs.ashbyhq.com/attio/98e8228d-661f-4795-8c6b-a4caedb03c2c"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3731
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attio/88050a69-b889-43e2-875b-fe8bfcdb8763",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5196
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attio/72c41b8f-7a33-4285-8204-fff00ca4b9c8",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5223
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/attio/98e8228d-661f-4795-8c6b-a4caedb03c2c",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7436
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.attio.com/help/reference/managing-your-data/objects/manage-standard-objects",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Attio number of employees",
+      "status": "ok",
+      "urls": [
+        "https://attio.com/blog/the-system-that-runs-our-gtm?_bhiiv=opp_156536ad-0ee7-42dd-96a2-36a4ce80c700_2d7a5811&bhcl_id=d454e388-179e-47a4-a72d-5fb228c9c41a__",
+        "https://attio.com/careers/account-executive",
+        "https://attio.com/about",
+        "https://www.attio.com/help/reference/attio-101/attios-data-model/define-your-data-model-objects-lists-and-views"
+      ],
+      "published_dates": [
+        "Mon, 05 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        "Fri, 18 Jul 2025 14:54:07 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://attio.com/blog/the-system-that-runs-our-gtm?_bhiiv=opp_156536ad-0ee7-42dd-96a2-36a4ce80c700_2d7a5811&bhcl_id=d454e388-179e-47a4-a72d-5fb228c9c41a__"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/blog/the-system-that-runs-our-gtm?_bhiiv=opp_156536ad-0ee7-42dd-96a2-36a4ce80c700_2d7a5811&bhcl_id=d454e388-179e-47a4-a72d-5fb228c9c41a__",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 12491
+    },
+    {
+      "tool": "search",
+      "query": "Attio LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/attio",
+        "https://uk.linkedin.com/company/attio",
+        "https://www.tamtam.ai/c/attio",
+        "https://tavily.com/knowledge/company/abGyA2r0ISGD",
+        "https://craft.co/attio"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/attio",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1901
+    },
+    {
+      "tool": "search",
+      "query": "site:attio.com Attio team employees office London New York hiring 2025",
+      "status": "ok",
+      "urls": [
+        "https://attio.com/careers",
+        "https://attio.com/careers/gtm-recruiter-london-hybrid-hybrid",
+        "https://attio.com/careers/senior-product-engineer-backend-london-hybrid",
+        "https://attio.com/careers/gtm-recruiter-new-york-hybrid",
+        "https://attio.com/careers/open-application"
+      ],
+      "published_dates": [
+        "Thu, 02 Apr 2026 16:43:07 GMT",
+        "Fri, 13 Nov 2026 00:00:00 GMT",
+        null,
+        "Thu, 15 Oct 2026 00:00:00 GMT",
+        "Fri, 22 Aug 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/careers",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4669
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/careers/gtm-recruiter-london-hybrid-hybrid",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3899
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/careers/gtm-recruiter-new-york-hybrid",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4485
+    },
+    {
+      "tool": "extract",
+      "url": "https://attio.com/careers/senior-product-engineer-backend-london-hybrid",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1888
+    },
+    {
+      "tool": "search",
+      "query": "Attio funding Series B 2025 official press release office New York San Francisco",
+      "status": "ok",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/attio-raises-52m-series-b-to-scale-the-first-ai-native-crm-for-go-to-market-builders-302538357.html",
+        "https://finance.yahoo.com/news/attio-raises-52m-series-b-120000128.html",
+        "https://www.vcnewsdaily.com/attio/venture-capital-funding/mhwhcltndk",
+        "https://www.thesaasnews.com/news/attio-raises-52-million-in-series-b",
+        "https://golden.com/wiki/Attio_Series_B_Round%2C_August_2025-9MXM5RK"
+      ],
+      "published_dates": [
+        "Tue, 26 Aug 2025 12:00:00 GMT",
+        "Tue, 26 Aug 2025 12:00:00 GMT",
+        null,
+        "Wed, 27 Aug 2025 05:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/attio-raises-52m-series-b-to-scale-the-first-ai-native-crm-for-go-to-market-builders-302538357.html",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6811
+    },
+    {
+      "tool": "search",
+      "query": "Attio employees headcount LinkedIn 51-200 2025 company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/ATTIO",
+        "https://www.tamtam.ai/c/attio",
+        "https://www.trueup.io/co/attio",
+        "https://www.reveliolabs.com/companies/attio/employees",
+        "https://reveliolabs.vercel.app/companies/attio/employees"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Sat, 05 Dec 2026 00:00:00 GMT",
+        "Sat, 15 Aug 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/ATTIO",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8254
+    }
+  ]
+}

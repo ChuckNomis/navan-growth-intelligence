@@ -1,0 +1,103 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-moorsideengineering.com-20261212T114958Z",
+  "evidence_bundle_sha256": "b0ff3ecb02641d776d80e042ce869aa21c59b2a1284bd2d41f5e8054f09d2517",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is present, but there is no direct, current evidence of travel spend or booking volume to support or change its band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel frequency or travel-dependent operations; travel evidence is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion or reduction; growth evidence is missing."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence confirms a registered office in one location, but does not establish the company's full operating footprint, entities, or support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E12",
+        "E17",
+        "E18",
+        "E19",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity is supported by matching company names and prior-name evidence, but there is no direct, current evidence for travel spend, travel intensity, or growth."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The available evidence does not establish whether the baseline tier matches likely spend, growth, or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E12",
+        "E17",
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence aligns the lead name with the official entity via a previous company name; no evidence conflicts with the entered GBV or headcount."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 5221,
+    "output_tokens": 339,
+    "latency_ms": 2226,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

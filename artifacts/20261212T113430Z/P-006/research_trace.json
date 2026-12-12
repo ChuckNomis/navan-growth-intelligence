@@ -1,0 +1,344 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Healf \u2014 healf.com\n\n- **Identity and business:** Healf is the London-based wellbeing commerce company associated with healf.com. Its official careers page describes a wellbeing business; SEMCAP\u2019s investment announcement characterizes it as a personalized wellbeing platform combining product curation, diagnostics, wearable technology and recommendations. This is a consumer-facing business, not a similarly named company.\n- **Headcount and locations:** LinkedIn\u2019s company page was extracted, but the available page text did not expose a company-size range or a reliable employee count. The official job board describes a \u201clean, talent-dense team.\u201d London is the clearest evidenced work location: a Founding AI Engineer listing specified \u201cLondon Office\u201d and hybrid work. I found no verified list of additional company offices.\n- **Travel requirements:** The role listing reviewed was office-based/hybrid; it did not establish routine travel, field work or client-site visits. The evidence is insufficient to conclude that travel is a material job requirement.\n- **Growth and funding:** The official careers page says Healf grew from \u00a31m to more than \u00a3100m in under three years. The company\u2019s supplied official Sifted-related page also signals rapid growth. SEMCAP\u2019s announcement confirms a minority investment led by SEMCAP Beauty & Wellness, with financial terms undisclosed.\n- **Onboarding/support complexity:** Evidence points to a UK/London base, but does not establish the number of legal entities, operating countries or international offices. Cross-border onboarding complexity therefore remains unclear.\n\n**Gaps and caveats:** LinkedIn extraction did not provide a usable size range. The job listing could not be extracted, so its search result is the only evidence for that role\u2019s location and hybrid status. I found no extracted evidence of routine employee travel or a multi-country legal-entity footprint. No material identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://healf.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://healf.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2341
+    },
+    {
+      "tool": "search",
+      "query": "Healf jobs",
+      "status": "ok",
+      "urls": [
+        "https://healf-1731942581.teamtailor.com/jobs/show_more",
+        "https://healf-1731942581.teamtailor.com/jobs",
+        "https://healf-1731942581.teamtailor.com/jobs/show_more?page=2",
+        "https://healf-1731942581.teamtailor.com",
+        "https://jobs.ashbyhq.com/healf/62b8feaf-2e86-4904-b7a4-7cc04002e7a1"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/healf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/healf",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2276
+    },
+    {
+      "tool": "search",
+      "query": "Healf number of employees",
+      "status": "ok",
+      "urls": [
+        "https://healf.com/blogs/health-journal/healf-named-fastest-growing-startup-europe-sifted-2026",
+        "https://ie.healf.com/pages/about-us",
+        "https://fi.healf.com/blogs/health-journal/healf-named-fastet-growing-company-financial-times",
+        "https://www.healf.com/about",
+        "https://healf.com/blogs/health-journal/healf-named-fastest-growing-company-sifted"
+      ],
+      "published_dates": [
+        "Thu, 01 Oct 2026 12:00:00 GMT",
+        null,
+        "Mon, 05 Oct 2026 12:00:00 GMT",
+        null,
+        "Wed, 18 Mar 2026 11:40:00 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://healf.com/blogs/health-journal/healf-named-fastest-growing-startup-europe-sifted-2026"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://healf.com/blogs/health-journal/healf-named-fastest-growing-startup-europe-sifted-2026",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2255
+    },
+    {
+      "tool": "search",
+      "query": "Healf LinkedIn company page healf.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://gridinsoft.com/online-virus-scanner/url/healf-com",
+        "https://tavily.com/knowledge/company/ar67uAibfDYx",
+        "https://www.linkedin.com/company/healf",
+        "https://www.linkedin.com/company/healf-mx",
+        "https://uk.linkedin.com/company/healf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/healf",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2669
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/healf/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/healf Healf employees company size London",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/healf",
+        "https://www.linkedin.com/company/healf",
+        "https://www.linkedin.com/company/healf-be-well",
+        "https://www.linkedin.com/company/healforever-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Healf careers jobs Ashby London travel role Healf 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/healf",
+        "https://wellfound.com/company/healf",
+        "https://jobs.ashbyhq.com/healf/21938c76-7b6b-4acb-a341-c29ccf4d6fff",
+        "https://jobilize.com/jobs/company/healf",
+        "https://jobs.ashbyhq.com/healf"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/healf/21938c76-7b6b-4acb-a341-c29ccf4d6fff",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Healf company employees 40 London office expansion funding news",
+      "status": "ok",
+      "urls": [
+        "https://www.eu.vc/p/healf-undisclosed-minority-investment-personalised-wellbeing",
+        "https://app.dealroom.co/news/feed/semcap-invests-in-uk-wellness-platform-healf-to-fuel-global-expansion",
+        "https://www.youtube.com/watch?v=OdCRc59Rh2U",
+        "https://tavily.com/knowledge/company/ar67uAibfDYx",
+        "https://wwd.com?p=1237903788"
+      ],
+      "published_dates": [
+        "Sun, 30 Aug 2026 23:00:00 GMT",
+        null,
+        "Tue, 08 Sep 2026 00:00:00 GMT",
+        null,
+        "Tue, 10 Jun 2025 04:01:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:healf.com Healf London office team employees about company locations",
+      "status": "ok",
+      "urls": [
+        "https://healf.com/blogs/health-journal/sanctum-digital-workouts",
+        "https://healf.com/blogs/health-journal/healf-hosts-hx26",
+        "https://ch.healf.com/pages/terms-and-conditions",
+        "https://fi.healf.com/blogs/health-journal/healf-named-fastet-growing-company-financial-times",
+        "https://healf.com/blogs/health-journal/10-alcohol-free-locations-in-london"
+      ],
+      "published_dates": [
+        "Wed, 15 Apr 2026 17:00:00 GMT",
+        "Thu, 25 Jun 2026 12:00:00 GMT",
+        null,
+        "Mon, 05 Oct 2026 12:00:00 GMT",
+        "Wed, 04 Dec 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Healf investment funding official press release SEMCAP 2026 Healf expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.wboc.com/online_features/press_releases/semcap-beauty-wellness-leads-funding-round-for-healf/article_ecfae2f4-9a50-5db4-9f4e-94d7d96a9aec.html",
+        "https://www.mycarrollcountynews.com/online_features/press_releases/article_467ff27a-9cbb-5978-811a-23756cdad951.html",
+        "https://www.globenewswire.com/news-release/2026/08/31/3353334/0/en/semcap-beauty-wellness-leads-funding-round-for-healf.html",
+        "https://finance.yahoo.com/healthcare/articles/semcap-beauty-wellness-leads-funding-130000092.html",
+        "https://www.semcap.com/post/semcap-beauty-wellness-leads-funding-round-for-healf"
+      ],
+      "published_dates": [
+        "Mon, 31 Aug 2026 13:00:00 GMT",
+        "Mon, 31 Aug 2026 13:00:00 GMT",
+        "Mon, 31 Aug 2026 13:00:00 GMT",
+        "Mon, 31 Aug 2026 13:00:00 GMT",
+        "Mon, 31 Aug 2026 12:59:58 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.semcap.com/post/semcap-beauty-wellness-leads-funding-round-for-healf",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4272
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.globenewswire.com/news-release/2026/08/31/3353334/0/en/semcap-beauty-wellness-leads-funding-round-for-healf.html",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5261
+    },
+    {
+      "tool": "search",
+      "query": "Healf jobs Ashby open roles London office location Healf careers 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/healf",
+        "https://jobs.ashbyhq.com/healf",
+        "https://wellfound.com/company/healf",
+        "https://www.jackandjill.ai/companies/healf",
+        "https://sportstechjobs.com/founding-ai-engineer-healf/6a9f914c08ac2fc1e352dfa0"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Tue, 08 Sep 2026 04:38:36 GMT"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://ie.healf.com/pages/about-us",
+        "https://www.healf.com/about",
+        "https://fi.healf.com/blogs/health-journal/healf-named-fastet-growing-company-financial-times",
+        "https://healf.com/blogs/health-journal/healf-named-fastest-growing-company-sifted",
+        "https://healf.com/blogs/health-journal/sanctum-digital-workouts",
+        "https://healf.com/blogs/health-journal/healf-hosts-hx26",
+        "https://ch.healf.com/pages/terms-and-conditions"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ie.healf.com/pages/about-us",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4699
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.healf.com/about",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2004
+    },
+    {
+      "tool": "extract",
+      "url": "https://fi.healf.com/blogs/health-journal/healf-named-fastet-growing-company-financial-times",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2670
+    },
+    {
+      "tool": "extract",
+      "url": "https://healf.com/blogs/health-journal/healf-named-fastest-growing-company-sifted",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3223
+    },
+    {
+      "tool": "extract",
+      "url": "https://healf.com/blogs/health-journal/healf-hosts-hx26",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4847
+    },
+    {
+      "tool": "extract",
+      "url": "https://ch.healf.com/pages/terms-and-conditions",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6924
+    },
+    {
+      "tool": "extract",
+      "url": "https://healf.com/blogs/health-journal/sanctum-digital-workouts",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Puttshack \u2014 puttshack.com\n\n- **Identity and business:** The supplied domain is Puttshack\u2019s official site. Its LinkedIn company page describes an upscale, technology-enabled mini-golf experience paired with food and drink; LinkedIn lists the industry as hospitality and Chicago, Illinois as its location. The company operates physical entertainment venues, so its business is location-based rather than primarily remote.\n- **Headcount:** LinkedIn\u2019s company page was extracted, but the accessible page text did not provide a company-size range. A third-party search result suggested 501\u20131,000 employees, but that was not verified from an extracted source, so it should be treated as unconfirmed. LinkedIn\u2019s \u201cEmployees Now\u201d figure is a member count, not an official headcount.\n- **Locations and growth:** The already-extracted official locations page covers venue locations. Official press releases confirm a $150 million growth-capital round in October 2022 intended to support U.S. expansion, and later announcements of planned venues in Skokie and Minneapolis. A search result for Puttshack\u2019s hiring portal listed U.S. venue markets and a home-office category, but the portal could not be extracted.\n- **Travel and hiring:** Venue operations and guest-service roles imply work at physical sites, but the job-posting pages found in this search could not be extracted. I therefore could not verify whether roles require travel between venues or client-site work.\n- **Onboarding and support complexity:** Evidence supports operations in the U.S. and UK, but I did not verify the number of countries or legal entities.\n\n**Gaps and caveats:** No verified headcount range, extractable current job postings, or confirmed legal-entity/country breakdown. The available evidence supports Puttshack\u2019s identity and U.S. expansion; it does not establish a precise workforce size or direct employee travel requirements.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://puttshack.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4617
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7644
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8657
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.com/locations",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4342
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.com/our-story",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4642
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/prolific/jobs/4831027101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/hillpointe/jobs/4929876008",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/payhawkio/jobs/4673614101",
+        "https://job-boards.greenhouse.io/betsson/jobs/6754555",
+        "https://job-boards.greenhouse.io/podium81/jobs/7590107"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://puttshack.com/careers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.puttshack.com/uk/careers",
+        "https://www.puttshack.com/blog/press/puttshack-signs-lease-at-the-terminal-in-pittsburgh",
+        "https://clouddev-wwp.puttshack.com/blog/press/puttshack-continues-ambitious-expansion-with-second-location-in-chicago-suburbs",
+        "https://www.puttshack.com/blog/press/puttshack-opens-first-ohio-location-bringing-tech-infused-mini-golf-to-columbus"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 20 May 2025 23:14:40 GMT",
+        "Tue, 20 Jun 2023 22:44:00 GMT",
+        "Tue, 28 Apr 2026 13:54:53 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.puttshack.com/uk/careers"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/uk/careers",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4737
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/puttshack",
+        "https://my.linkedin.com/company/puttshack",
+        "https://tavily.com/knowledge/company/MVWC1R681IRR",
+        "https://uk.linkedin.com/company/puttshack-uk",
+        "https://leadiq.com/c/puttshack/5b17a20a390000f500bacffd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/puttshack",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2606
+    },
+    {
+      "tool": "search",
+      "query": "site:puttshack.com/jobs Puttshack careers jobs travel field operations locations",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack jobs careers open roles UK US 2026",
+      "status": "ok",
+      "urls": [
+        "https://market.youthactionalliance.org/jobs/companies/puttshack-bank/guest-services-host-666b35494e2b76796a746b704b384a2f73673d3d",
+        "https://migratemate.co/companies-hiring/puttshack",
+        "https://jobilize.com/jobs/company/puttshack",
+        "https://www.reveliolabs.com/companies/puttshack/employees",
+        "https://www.breakroom.cc/en-us/jobs/listing/45429787-puttshack-server-columbus-43240-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack official press release new location expansion 2024 2025 funding",
+      "status": "ok",
+      "urls": [
+        "https://www.owler.com/company/puttshack",
+        "https://chainstoreage.com/indoor-mini-golfdining-concept-puttshack-continues-us-expansion-new-capital",
+        "https://blooloop.com/technology/news/puttshack-mini-golf-growth-capital-funding-us-expansion",
+        "https://restaurantbusinessonline.com/financing/puttshack-gets-60m-investment",
+        "https://shoppingcenterbusiness.com/puttshack-raises-150-million-in-growth-capital-unveils-expansion-plans"
+      ],
+      "published_dates": [
+        "Wed, 15 Oct 2025 00:00:00 GMT",
+        "Mon, 24 Oct 2022 12:00:00 GMT",
+        "Wed, 12 Oct 2022 11:51:33 GMT",
+        "Tue, 08 Dec 2026 16:21:49 GMT",
+        "Wed, 12 Oct 2022 18:23:22 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:puttshack.com \"Puttshack\" \"BlackRock\" $150 million press release",
+      "status": "ok",
+      "urls": [
+        "https://www.puttshack.com/blog/press/puttshack-raises-150-million-in-growth-capital",
+        "https://www.puttshack.com/blog/press/puttshack-continues-ambitious-expansion-with-second-location-in-chicago-suburbs",
+        "https://www.puttshack.com/blog/press/puttshack-expands-presence-in-the-midwest-with-new-lease-in-minneapolis",
+        "https://www.puttshack.com/blog/jams/puttshack-grows-south-florida-footprint-with-new-lease-near-fort-lauderdale",
+        "https://www.puttshack.com/blog/press/puttshack-continues-expansion-in-the-midwest-with-second-location-near-the-twin-cities"
+      ],
+      "published_dates": [
+        "Mon, 19 Dec 2022 22:56:00 GMT",
+        "Tue, 20 Jun 2023 22:44:00 GMT",
+        "Wed, 22 Mar 2023 22:53:35 GMT",
+        "Tue, 07 Mar 2023 22:55:00 GMT",
+        "Thu, 30 Mar 2023 22:49:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/blog/press/puttshack-raises-150-million-in-growth-capital",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3054
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/blog/press/puttshack-continues-ambitious-expansion-with-second-location-in-chicago-suburbs",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4797
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/blog/press/puttshack-expands-presence-in-the-midwest-with-new-lease-in-minneapolis",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3972
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack job posting \"travel\" careers Puttshack operations manager",
+      "status": "ok",
+      "urls": [
+        "https://bebee.com/us/jobs/hospitality-operations-manager-puttshack-fl--appcast-13509_99785707",
+        "https://puttshack.isolvedhire.com/jobs/559016.html",
+        "https://www.careers-page.com/puttshack-philadelphia/job/W3446VRW",
+        "https://talents.vaia.com/companies/puttshack/columbus/director-of-operations-general-manager-74202766",
+        "https://www.glassdoor.com/job-listing/director-of-operations-general-manager-puttshack-JV_IC1137724_KO0,38_KE39,48.htm?jl=1009876735757"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.isolvedhire.com/jobs/559016.html",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.careers-page.com/puttshack-philadelphia/job/W3446VRW",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack number employees LinkedIn 501 1000 company",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/puttshack",
+        "https://greaterlouisvillekycoc.weblinkconnect.com/external/wcpages/referral.aspx?ProfileID=1143355&ReferralType=SNLI&URL=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fputtshack%2F",
+        "https://leadiq.com/c/puttshack/5b17a20a390000f500bacffd/employee-directory",
+        "https://leadiq.com/c/puttshack/5b17a20a390000f500bacffd",
+        "https://prospeo.io/c/puttshack-revenue"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/puttshack-jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Puttshack official job openings careers jobs Puttshack USA hiring locations",
+      "status": "ok",
+      "urls": [
+        "https://builtin.com/company/puttshack",
+        "https://www.ziprecruiter.com/co/Puttshack-USA/Jobs",
+        "https://puttshack.isolvedhire.com",
+        "https://www.ziprecruiter.com/co/Puttshack/Jobs/-in-Boston,MA"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://puttshack.isolvedhire.com",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Error fetching content",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.puttshack.com/blog/press/puttshack-signs-lease-at-the-terminal-in-pittsburgh"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.puttshack.com/blog/press/puttshack-signs-lease-at-the-terminal-in-pittsburgh",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3014
+    }
+  ]
+}

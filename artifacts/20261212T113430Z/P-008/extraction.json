@@ -1,0 +1,30 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E1: the excerpt does not name the headcount fact; value dropped",
+    "E15: value 4000-4000 employees is not written in the excerpt; dropped",
+    "E16: value 4-4 countries is not written in the excerpt; dropped",
+    "S7: the job board is the company's; scope unknown of its roles set to entity",
+    "S8: the job board is the company's; scope unknown of its roles set to entity",
+    "E49: value 5-20 markets is not written in the excerpt; dropped",
+    "E54: the count is not next to a headcount word in the excerpt; value dropped",
+    "E67: value 1000-1000 MW is not written in the excerpt; dropped",
+    "E74: value 4-4 people is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S14: The page gives two different customer/team formulations: \u201c200+ companies across 15 regions\u201d and \u201cover 200 teams globally\u201d; these are not necessarily contradictory because they refer to different units."
+  ],
+  "missing_information": [
+    "S2: No open roles or role locations are stated in the supplied document.",
+    "S2: No headcount, travel, spend, or annual travel booking value is stated.",
+    "S3: The supplied careers page contains no distinct open roles, role locations, or explicit hiring information.",
+    "S3: No staff business-travel activity, headcount, funding, spend, or annual travel booking value is stated.",
+    "S7: The supplied job-board document lists 4 roles; it is not clear whether these listings are currently open.",
+    "S7: The document does not state the employing entity or confirm that the roles are for Modo Energy.",
+    "S8: The page states 4 jobs; all 4 listed roles are included.",
+    "S9: The document does not state a numeric employee headcount, staff travel activity, travel spend, or annual travel booking value.",
+    "S10: The document is a Modo Energy podcast page but includes substantial information about SMT Energy and its guest; those third-party facts are scoped unknown because they concern a different company.",
+    "S10: The transcript is truncated before the conversation ends."
+  ]
+}

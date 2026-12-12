@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "### Valarian \u2014 valarian.com\n\n- **Identity:** The official site and extracted LinkedIn company page identify Valarian as a UK-founded sovereign-infrastructure/software company. The LinkedIn URL is `linkedin.com/company/valarian`; its extracted page describes infrastructure for high-trust, high-stakes environments. This is distinct from the similarly named Valarian Group.\n- **Headcount:** LinkedIn lists a **51\u2013200 employee size range**. That is a range, not an exact headcount. The available evidence does not establish a precise current employee count.\n- **Locations:** London is the clearest evidenced base. The Lever job board lists London roles, including hybrid and on-site positions. Valarian\u2019s official site says deployments span four continents, but that does not establish offices in those locations.\n- **Business and travel relevance:** Valarian builds infrastructure and software for government, defence and enterprise use. A Solutions Engineer posting describes deployment, integration and delivery of client outcomes, suggesting some customer-facing implementation work. The extracted postings do not explicitly require travel or specify field/client-site travel, so direct travel needs remain uncertain.\n- **Growth:** Valarian\u2019s official funding announcement reports a **$50 million Series A led by NEA**, bringing total investment to **$70 million**. The official site also says it is hiring engineers and operators; the Lever board shows multiple open roles, primarily in London. A second office or international expansion was not confirmed by the official sources reviewed.\n- **Onboarding/support complexity:** The company describes government and enterprise deployments and deployments across four continents, which may imply varied customer environments. The evidence reviewed does not establish the number of countries where it has offices, employees or legal entities.\n\n**Gaps:** No verified exact headcount, office list, legal-entity/country count, or explicit travel requirement in the extracted job postings. The LinkedIn page\u2019s extracted text did not provide additional location or size details beyond the company identity; the size range appeared in search results, not the extracted page.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://valarian.com",
+      "status": "ok",
+      "urls": 16
+    },
+    {
+      "tool": "extract",
+      "url": "https://valarian.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8111
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.valarian.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 908
+    },
+    {
+      "tool": "extract",
+      "url": "https://valarian.com/press",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1229
+    },
+    {
+      "tool": "extract",
+      "url": "https://valarian.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1501
+    },
+    {
+      "tool": "extract",
+      "url": "https://valarian.com/about",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3133
+    },
+    {
+      "tool": "search",
+      "query": "Valarian jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/valarian",
+        "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+        "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd",
+        "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+        "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 22 Oct 2026 00:00:00 GMT",
+        "Wed, 30 Sep 2026 18:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/valarian"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 901
+    },
+    {
+      "tool": "search",
+      "query": "Valarian number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.valarian.com/about",
+        "https://www.valarian.com/team",
+        "https://www.valarian.com/article/valarian-x-second-front-systems",
+        "https://www.valarian.com/press",
+        "https://www.valarian.com/article/valarian-technologies-names-darktraces-nick-trim-chairman"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 10 Feb 2026 00:00:00 GMT",
+        null,
+        "Tue, 05 Nov 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Valarian LinkedIn company page valarian.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/worldr",
+        "https://tavily.com/knowledge/company/IW88oPsJ4irY",
+        "https://www.tamtam.ai/c/valarian",
+        "https://www.linkedin.com/company/valarian",
+        "https://www.linkedin.com/company/valarian-group"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/valarian",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2962
+    },
+    {
+      "tool": "search",
+      "query": "site:valarian.com/jobs OR site:jobs.lever.co/valarian Valarian careers travel field client site country",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/valarian",
+        "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+        "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+        "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+        "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 30 Sep 2026 18:00:00 GMT",
+        null,
+        "Thu, 22 Oct 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5418
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8502
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6153
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6587
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/wrahim_london-startup-valarian-raises-50-million-activity-7482504062798594048-9GxE",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Valarian $50 million Series A NEA office London expansion hiring 2025",
+      "status": "ok",
+      "urls": [
+        "https://theweekinukstartups.substack.com/p/the-week-in-uk-startups-b94",
+        "https://www.tectonicdefense.com/valarian-raises-50m-series-a",
+        "https://app.dealroom.co/news/note/the-1trn-ambition-valarian-s-max-buchan-on-the-50m-series-a-and-building-sovereign-infra-from-london",
+        "https://techfundingnews.com/every-ai-startup-in-europe-is-selling-sovereignty-valarian-just-raised-50m-to-prove-infrastructure-governance-is-different"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 14 Jul 2026 13:58:04 GMT",
+        "Wed, 15 Jul 2026 00:00:00 GMT",
+        "Tue, 14 Jul 2026 08:30:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:valarian.com Valarian Series A $50m NEA press release",
+      "status": "ok",
+      "urls": [
+        "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+        "https://valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+        "https://www.valarian.com/press",
+        "https://www.valarian.com/blog",
+        "https://www.valarian.com/team"
+      ],
+      "published_dates": [
+        "Tue, 14 Jul 2026 00:00:00 GMT",
+        "Sat, 07 Nov 2026 07:03:41 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5906
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.valarian.com/team",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3268
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.lever.co/valarian \"travel\" OR \"customer\" OR \"on-site\" Valarian Solutions Engineer",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+        "https://jobs.lever.co/valarian",
+        "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+        "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866?lever-source%5B%5D=careers.nea.com",
+        "https://jobs.lever.co/valarian/20d5c9b1-3928-4ce4-a8f6-0e9bb3594151/apply"
+      ],
+      "published_dates": [
+        "Wed, 30 Sep 2026 18:00:00 GMT",
+        null,
+        "Thu, 22 Oct 2026 00:00:00 GMT",
+        "Sat, 17 Oct 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6617
+    }
+  ]
+}

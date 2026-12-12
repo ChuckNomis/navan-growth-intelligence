@@ -1,0 +1,131 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-greyparrot.ai-20261212T114449Z",
+  "evidence_bundle_sha256": "763e50a311103f348a48068494f1e524cd71540ef8ab64bb0db9ca65cc66a7d1",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current annual travel-spend or booking-volume evidence; retaining entered GBV $395,000."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E37",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is indirect and/or event-specific; it does not establish a frequent travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E21",
+        "E22",
+        "E2",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring has two distinct roles, below the rubric threshold; broad deployed-country footprint does not establish recent expansion trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E60",
+        "E104"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Global deployment footprint and distributed staff suggest cross-border coordination, but staff/customer deployment countries do not prove legal entities or a detailed operating setup."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E2",
+        "E12",
+        "E13",
+        "E14",
+        "E21",
+        "E22",
+        "E37",
+        "E60",
+        "E68",
+        "E102",
+        "E104"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant for footprint, hiring and company scale, but lacks direct current annual travel spend/booking volume and robust support/travel-run-rate detail."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E37",
+        "E60",
+        "E104"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International footprint and distributed team indicate potentially greater travel or support needs, but no direct booking volume or spend demonstrates a different tier/follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E12",
+        "E19",
+        "E30",
+        "E41",
+        "E50",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount sources provide varying known minimums (including 50+, 55 and 66); rubric treats company headcount differences as non-contradictory corrections/minima. No travel spend evidence conflicts with the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 24714,
+    "output_tokens": 454,
+    "latency_ms": 2850,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

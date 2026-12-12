@@ -1,0 +1,1276 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Valarian identifies its headquarters as London.",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "Valarian states that its deployments span 4 continents.",
+    "value": "4 continents",
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "other",
+    "found": "Valarian states that its ACRA platform has 100s of enclaves deployed.",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "business_model",
+    "found": "Valarian describes ACRA as a control architecture that extends Kubernetes.",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "Valarian states that ACRA can support hundreds of concurrent users.",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "Valarian states that ACRA can be deployed across cloud, on-premises, and air-gapped environments.",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "Valarian identifies London HQ as its headquarters location.",
+    "value": null,
+    "source_url": "https://www.valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The page lists investors NEA, Scout Ventures, Artis Ventures, Lightbank, XTX Ventures, Sequel, Litquidity Ventures, IQ Capital, Molten Ventures, Gokul Rajaram, and Nikesh Arora.",
+    "value": null,
+    "source_url": "https://www.valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "hiring",
+    "found": "Head of DevOps role is shown at Valarian, London HQ; the page does not explicitly state that it is open.",
+    "value": null,
+    "source_url": "https://www.valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "Valarian is described as a U.K.-based sovereign infrastructure company headquartered in London.",
+    "value": null,
+    "source_url": "https://valarian.com/press",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "Valarian's platform enables organisations to control communications, data access, and operations for critical applications, AI systems, and operational workloads, with governance enforced at the infrastructure layer.",
+    "value": null,
+    "source_url": "https://valarian.com/press",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "Valarian serves enterprise and defence customers through Valarian Enterprise and Valarian Defence deployment tracks.",
+    "value": null,
+    "source_url": "https://valarian.com/press",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "identity",
+    "found": "Valarian was founded by Max Buchan and Josh McLaughlin and is headquartered in London.",
+    "value": null,
+    "source_url": "https://valarian.com/press",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "funding",
+    "found": "Valarian raised a $50 million Series A in July 2026, bringing total funding to $70 million.",
+    "value": "50 USD",
+    "source_url": "https://valarian.com/press",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "Valarian identifies London as its headquarters location.",
+    "value": null,
+    "source_url": "https://valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "footprint",
+    "found": "Valarian states that it is made in the UK.",
+    "value": null,
+    "source_url": "https://valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "other",
+    "found": "The page describes Valarian as controlling infrastructure for high-consequence systems.",
+    "value": null,
+    "source_url": "https://valarian.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "identity",
+    "found": "Valarian describes its infrastructure product as ACRA.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "identity",
+    "found": "Valarian was founded in 2020 in London.",
+    "value": "2020 year",
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "Valarian is hiring engineers and operators.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "Valarian is based in London.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "Valarian reports deployments across 4 continents.",
+    "value": "4 continents",
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "funding",
+    "found": "Valarian reports $70M raised to date.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "funding",
+    "found": "Valarian says its Series A was led by NEA.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "Valarian reports hundreds of enclaves deployed.",
+    "value": null,
+    "source_url": "https://valarian.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "Open role: InfoSec Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "hiring",
+    "found": "Open role: Tech Recruiter, on-site, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "Open role: DevSecOps Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Open role: MLOps Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Customer Deployment Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Data Engineer - Ontology & Knowledge Graphs, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior DataOps Engineer \u2014 Data Platform Reliability, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Software Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Technical Product Manager, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: Solutions Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "Open role: UI Engineer, hybrid, full time, London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "The job listings identify London as a hiring location.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "identity",
+    "found": "Valarian builds infrastructure for organisations operating in high-trust, high-stakes environments.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "Valarian's core product is ACRA, a secure, compartmentalised backbone designed to run and protect mission-critical applications.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "footprint",
+    "found": "Valarian is UK-founded and UK-led.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "headcount",
+    "found": "The document states a current employee count of 41.",
+    "value": "41 employees",
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 41 < 150; the tier stays Tier 1 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "other",
+    "found": "The document lists 8,975 LinkedIn followers.",
+    "value": "8975 followers",
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "travel",
+    "found": "A Valarian founder and CEO joined a panel at the Future Investment Initiative in Riyadh.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "funding",
+    "found": "Valarian is described as backed by leading defence and national security investors.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/valarian",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "hiring",
+    "found": "Valarian is advertising an open Solutions Engineer role; the role is associated with London HQ, but no explicit role location is stated in the supplied document.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "funding",
+    "found": "The document states that Valarian is backed by a Series A funding round of $50m led by NEA.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "The document refers to a London HQ.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "footprint",
+    "found": "The document states that the company regularly gathers in its London office.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "business_model",
+    "found": "Valarian provides control infrastructure for government and regulated enterprise to use frontier-class AI safely.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "business_model",
+    "found": "The Solutions Engineer role involves deploying, extending, and integrating the secure Kubernetes platform ACRA.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "other",
+    "found": "The document describes Valarian as a dual-use technology company.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "The document states that the company was built in Britain by veterans of the Ministry of Defence, British Forces, Darktrace, and elite engineering backgrounds.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "The document describes an office-first hybrid work model and regular gatherings in the London office.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/a0609dfd-394e-4c3d-a08d-0292ebb163d8",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "identity",
+    "found": "The job posting identifies the company as Valarian Technologies.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "hiring",
+    "found": "An open Senior Software Engineer role is listed; the posting describes joining the London HQ or wider global organisation.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "The posting refers to a London HQ.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "footprint",
+    "found": "The posting says the company gathers in its London office three days a week.",
+    "value": "3 days per week",
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "business_model",
+    "found": "The company describes itself as a dual-use technology company building tools for security challenges.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "business_model",
+    "found": "The posting says Acra is the platform foundation for the company's work.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "support",
+    "found": "The posting lists equity, competitive salary, employer pension contributions, private health insurance, hybrid work, and company retreats and meetups as benefits.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/872aec4d-d770-4962-a374-b278dcd513e2",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "hiring",
+    "found": "Open role: MLOps Engineer, London (London HQ is mentioned as a joining location).",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "funding",
+    "found": "Valarian is described as backed by a Series A funding round of $50m led by NEA.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "footprint",
+    "found": "The role description identifies London as the company's HQ and office location.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "business_model",
+    "found": "Valarian provides control infrastructure for government and regulated enterprise to use frontier-class AI safely.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "business_model",
+    "found": "The role description says the company operates an office-first hybrid model and regularly gathers in its London office.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/924e389c-6cbd-40dc-a3e1-e7f2f4b930ec",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Technical Product Manager, London (office-first hybrid model).",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "funding",
+    "found": "Valarian is described as having a Series A funding round of $50m led by NEA.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "footprint",
+    "found": "The role description refers to a London office.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/9e2fefb5-5b7f-4001-8e73-d959256be4fd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "funding",
+    "found": "Valarian secured a Series A investment led by NEA.",
+    "value": "50 USD",
+    "source_url": "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "funding",
+    "found": "Valarian's total investment after the funding was $70 million.",
+    "value": "70 USD",
+    "source_url": "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "identity",
+    "found": "Valarian is headquartered in London.",
+    "value": null,
+    "source_url": "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "business_model",
+    "found": "Valarian builds secure digital infrastructure for organisations using sensitive data with advanced AI.",
+    "value": null,
+    "source_url": "https://www.valarian.com/article/valarian-raises-50m-series-a-led-by-nea",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "identity",
+    "found": "Valarian is described as a control infrastructure company for high-consequence systems.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "identity",
+    "found": "Valarian was founded in 2020 in London.",
+    "value": "2020 year",
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "footprint",
+    "found": "Valarian is established in London.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "growth",
+    "found": "Valarian reports deployments across four continents.",
+    "value": "4 continents",
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "funding",
+    "found": "Valarian reports having raised $70M to date.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "funding",
+    "found": "Valarian describes its Series A as led by NEA.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "hiring",
+    "found": "Valarian says it is hiring engineers and operators.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "travel",
+    "found": "The co-founder and COO reports operational deployments across the Middle East, Europe, Africa and Asia.",
+    "value": null,
+    "source_url": "https://www.valarian.com/team",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "hiring",
+    "found": "An open DevSecOps Engineer role is listed for Valarian Technologies Limited; the role is associated with London HQ.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "footprint",
+    "found": "The role description identifies London as the company's HQ location.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "funding",
+    "found": "The company description states that Valarian is backed by a Series A funding round of $50m led by NEA.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "other",
+    "found": "The role description specifies a 99.9% uptime target for the platform's control plane and deployment management.",
+    "value": "99.9 percent",
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E86",
+    "evidence_type": "other",
+    "found": "The role description says the platform and applications should support large concurrent user bases of 25+ users.",
+    "value": "25 users",
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E87",
+    "evidence_type": "business_model",
+    "found": "Valarian describes providing control infrastructure for government and regulated enterprise to use frontier-class AI safely.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E88",
+    "evidence_type": "business_model",
+    "found": "The company says its technology supports mission-critical workflows across government, healthcare, and enterprise.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/valarian/b84391ed-0476-4022-9f23-262148bbf866",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E89",
+    "evidence_type": "identity",
+    "found": "https://valarian.com names Valarian (code check, no model).",
+    "value": null,
+    "source_url": "https://valarian.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

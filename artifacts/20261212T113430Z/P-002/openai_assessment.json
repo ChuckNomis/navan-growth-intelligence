@@ -1,0 +1,144 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-attio.com-20261212T113537Z",
+  "evidence_bundle_sha256": "be8eb78944d72227d57cb66d22663efd9f1cf96d5a7bdbedbc76ebecce4fe765",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $47,000; no direct current evidence of annual travel spend or booking volume supports changing the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E16",
+        "E21",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Offsite references are occasional or do not establish attendance or a recurring travel run rate; no direct evidence of frequent business travel."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E48",
+        "E51",
+        "E54",
+        "E57",
+        "E59",
+        "E60",
+        "E62",
+        "E64",
+        "E65",
+        "E67",
+        "E68",
+        "E70",
+        "E72",
+        "E73",
+        "E85"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring is a scoped expansion signal; role list includes a general application, but distinct_current_roles is reported as 14.",
+        "Evidence supports growth, not rapid growth from two independent current sources."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E45",
+        "E46",
+        "E47",
+        "E85",
+        "E89"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Europe and US are broad footprint descriptions and do not establish legal-entity structure or operational travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E16",
+        "E21",
+        "E29",
+        "E36",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E85"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is current hiring and footprint evidence but no direct current annual travel spend/booking-volume evidence; travel intensity and support requirements are not fully established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E16",
+        "E21",
+        "E29",
+        "E36",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E85"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Large headcount and distributed footprint are proxies, not proof of higher travel spend; offsite references do not establish frequent travel or a higher GBV band."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E29",
+        "E36",
+        "E44",
+        "E88",
+        "E99"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The reported employee estimate of 24 differs from company headcount evidence, but official/company-page counts and ranges are corrections under the rubric, not contradictions. No direct travel-spend evidence is missing-data, not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 22463,
+    "output_tokens": 505,
+    "latency_ms": 3976,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}
