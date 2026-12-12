@@ -1,0 +1,1852 @@
+{
+  "policy_version": "1.8",
+  "runs": [
+    "20261212T101219Z",
+    "20261212T110854Z",
+    "20261212T112322Z",
+    "20261212T113430Z"
+  ],
+  "rows": 43,
+  "counts": {
+    "baseline_tier": {
+      "3": 26,
+      "2": 14,
+      "1": 3
+    },
+    "recommended_tier": {
+      "3": 23,
+      "2": 17,
+      "1": 3
+    },
+    "potential_tier": {
+      "2": 7,
+      "None": 30,
+      "1": 6
+    },
+    "tier_action": {
+      "keep": 38,
+      "upgrade": 3,
+      "review": 2
+    },
+    "follow_up": {
+      "sales_qualification": 13,
+      "ae_review": 8,
+      "research_review": 14,
+      "onboarding_assist": 5,
+      "self_service": 3
+    },
+    "provisional": {
+      "True": 30,
+      "False": 13
+    }
+  },
+  "totals": {
+    "evidence_items": 3267,
+    "evidence_verified": 3177,
+    "sources": 487,
+    "labels": 301,
+    "labels_agree": 122
+  },
+  "decisions": [
+    {
+      "scenario_id": "P-001",
+      "company": "Gradient Labs",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "28000",
+      "estimated_employees": 21,
+      "employees_used": 57,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R07_HIGH_SUPPORT_NEED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-002",
+      "company": "Attio",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "47000",
+      "estimated_employees": 24,
+      "employees_used": 200,
+      "baseline_tier": 3,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "upgrade",
+      "priority": "high",
+      "follow_up": "ae_review",
+      "provisional": false,
+      "rules": [
+        "R05_HEADCOUNT_CROSSING",
+        "R06_QUALIFY_GROWTH"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 6,
+        "bookings": 21,
+        "growth_pct": "80",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-002-v1-v2",
+          "previous_decision_id": "decision-lead-P-002-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-002",
+          "action": "confirm",
+          "new_decision": {
+            "decision_id": "decision-lead-P-002-v1",
+            "version": 2,
+            "event_id": "post-signup-P-002",
+            "company_id": "attio.com",
+            "baseline_tier": 3,
+            "prior_approved_tier": 2,
+            "recommended_tier": 2,
+            "potential_tier": 1,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "sales_qualification",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E29",
+              "E48",
+              "E51",
+              "E54",
+              "E57",
+              "E59",
+              "E60",
+              "E62",
+              "E64",
+              "E65",
+              "E67",
+              "E68",
+              "E70",
+              "E72",
+              "E73",
+              "E85"
+            ],
+            "uncertainties": [],
+            "reason_codes": [
+              "HEADCOUNT_CROSSING",
+              "QUALIFY_GROWTH",
+              "ADOPTION_GROWTH"
+            ],
+            "rule_ids": [
+              "P05_ADOPTION_GROWTH"
+            ],
+            "provisional": false,
+            "review_triggers": [
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-002-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T11:34:30Z",
+            "last_tier_change_at": "2026-12-12T11:35:42Z",
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "potential_tier",
+            "tier_action",
+            "follow_up_priority",
+            "follow_up_action",
+            "needs_human_approval"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_GROWTH"
+          ],
+          "rule_ids": [
+            "P05_ADOPTION_GROWTH"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-002"
+          ],
+          "next_review_at": "2027-02-10T11:34:30Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:34:30Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-003",
+      "company": "Basecamp Research",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "120000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": false,
+      "rules": [
+        "R06_QUALIFY_GROWTH"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-004",
+      "company": "Callosum",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "42000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 1,
+        "bookings": 4,
+        "growth_pct": "0",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-004-v1-v2",
+          "previous_decision_id": "decision-lead-P-004-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-004",
+          "action": "confirm",
+          "new_decision": null,
+          "changed_fields": [],
+          "follow_up_changed": false,
+          "reason_codes": [
+            "LOW_SAMPLE"
+          ],
+          "rule_ids": [
+            "P03_LOW_SAMPLE"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-004"
+          ],
+          "next_review_at": "2027-02-10T10:12:19Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T10:12:19Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-005",
+      "company": "FintechOS",
+      "run_id": "20261212T110854Z",
+      "entered_gbv_usd": "240000",
+      "estimated_employees": 310,
+      "employees_used": 350,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-006",
+      "company": "Healf",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "31000",
+      "estimated_employees": null,
+      "employees_used": 210,
+      "baseline_tier": 3,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "upgrade",
+      "priority": "high",
+      "follow_up": "ae_review",
+      "provisional": true,
+      "rules": [
+        "R05_HEADCOUNT_CROSSING",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-007",
+      "company": "IMU Biosciences",
+      "run_id": "20261212T110854Z",
+      "entered_gbv_usd": "48000",
+      "estimated_employees": 155,
+      "employees_used": 79,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "review",
+      "priority": "medium",
+      "follow_up": "ae_review",
+      "provisional": false,
+      "rules": [
+        "R11_QUALIFIED_DOWNWARD_CROSSING",
+        "R08_EMPLOYEE_CRITERION_ONLY",
+        "M05_NEAR_ABOVE_THRESHOLD"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 19,
+        "bookings": 57,
+        "growth_pct": "62",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-007-v1-v2",
+          "previous_decision_id": "decision-lead-P-007-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-007",
+          "action": "confirm",
+          "new_decision": {
+            "decision_id": "decision-lead-P-007-v1",
+            "version": 2,
+            "event_id": "post-signup-P-007",
+            "company_id": "imubiosciences.com",
+            "baseline_tier": 2,
+            "prior_approved_tier": 2,
+            "recommended_tier": 2,
+            "potential_tier": 1,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "sales_qualification",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E31"
+            ],
+            "uncertainties": [
+              "The tier depends on one value within the near band above its threshold."
+            ],
+            "reason_codes": [
+              "QUALIFIED_DOWNWARD_CROSSING",
+              "EMPLOYEE_CRITERION_ONLY",
+              "NEAR_THRESHOLD_ABOVE",
+              "ADOPTION_GROWTH"
+            ],
+            "rule_ids": [
+              "P05_ADOPTION_GROWTH"
+            ],
+            "provisional": false,
+            "review_triggers": [
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-007-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T11:08:54Z",
+            "last_tier_change_at": null,
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "potential_tier",
+            "tier_action",
+            "follow_up_action",
+            "needs_human_approval"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_GROWTH"
+          ],
+          "rule_ids": [
+            "P05_ADOPTION_GROWTH"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-007"
+          ],
+          "next_review_at": "2027-02-10T11:08:54Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:08:54Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-008",
+      "company": "Modo Energy",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "18000",
+      "estimated_employees": null,
+      "employees_used": 96,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-009",
+      "company": "NexGen Cloud",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "460000",
+      "estimated_employees": 280,
+      "employees_used": 280,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "high",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "M01_NEAR_THRESHOLD",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 83,
+        "bookings": 318,
+        "growth_pct": "12",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-009-v1-v2",
+          "previous_decision_id": "decision-lead-P-009-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-009",
+          "action": "confirm",
+          "new_decision": null,
+          "changed_fields": [],
+          "follow_up_changed": false,
+          "reason_codes": [
+            "ADOPTION_NEAR_THRESHOLD"
+          ],
+          "rule_ids": [
+            "P07_ADOPTION_NEAR_THRESHOLD"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-009"
+          ],
+          "next_review_at": "2027-02-10T10:12:19Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T10:12:19Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-010",
+      "company": "Qargo",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "76000",
+      "estimated_employees": 220,
+      "employees_used": 206,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": false,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R08_EMPLOYEE_CRITERION_ONLY"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-011",
+      "company": "Quantum Motion",
+      "run_id": "20261212T110854Z",
+      "entered_gbv_usd": "42000",
+      "estimated_employees": null,
+      "employees_used": 113,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R07_HIGH_SUPPORT_NEED",
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-012",
+      "company": "Recraft",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "168000",
+      "estimated_employees": null,
+      "employees_used": 59,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "onboarding_assist",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-013",
+      "company": "Shellworks",
+      "run_id": "20261212T110854Z",
+      "entered_gbv_usd": "24000",
+      "estimated_employees": null,
+      "employees_used": 50,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R07_HIGH_SUPPORT_NEED",
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-014",
+      "company": "Valarian",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "510000",
+      "estimated_employees": 175,
+      "employees_used": 41,
+      "baseline_tier": 1,
+      "recommended_tier": 1,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "ae_review",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M05_NEAR_ABOVE_THRESHOLD"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 38,
+        "bookings": 132,
+        "growth_pct": "51",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-014-v1-v2",
+          "previous_decision_id": "decision-lead-P-014-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-014",
+          "action": "confirm",
+          "new_decision": null,
+          "changed_fields": [],
+          "follow_up_changed": false,
+          "reason_codes": [
+            "ADOPTION_GROWTH"
+          ],
+          "rule_ids": [
+            "P05_ADOPTION_GROWTH"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-014"
+          ],
+          "next_review_at": "2027-02-10T11:34:30Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:34:30Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-015",
+      "company": "Metaview",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "45000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 5,
+        "bookings": 19,
+        "growth_pct": "-22",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-015-v1-v2",
+          "previous_decision_id": "decision-lead-P-015-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-015",
+          "action": "investigate",
+          "new_decision": {
+            "decision_id": "decision-lead-P-015-v1",
+            "version": 2,
+            "event_id": "post-signup-P-015",
+            "company_id": "metaview.ai",
+            "baseline_tier": 3,
+            "prior_approved_tier": 3,
+            "recommended_tier": 3,
+            "potential_tier": 2,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "onboarding_assist",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E23",
+              "E24",
+              "E25",
+              "E26",
+              "E27",
+              "E28",
+              "E29",
+              "E30",
+              "E31",
+              "E32",
+              "E33",
+              "E36",
+              "E42",
+              "E34",
+              "E35"
+            ],
+            "uncertainties": [
+              "The employee count is unknown."
+            ],
+            "reason_codes": [
+              "MISSING_HEADCOUNT",
+              "QUALIFY_GROWTH",
+              "ADOPTION_DECLINE"
+            ],
+            "rule_ids": [
+              "P04_ADOPTION_DECLINE"
+            ],
+            "provisional": true,
+            "review_triggers": [
+              "A verified employee count of 150 or more",
+              "A verified annual GBV of 100000 USD or more",
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-015-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T11:34:30Z",
+            "last_tier_change_at": null,
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "follow_up_action"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_DECLINE"
+          ],
+          "rule_ids": [
+            "P04_ADOPTION_DECLINE"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-015"
+          ],
+          "next_review_at": "2027-02-10T11:34:30Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:34:30Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-016",
+      "company": "Axle Energy",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "46000",
+      "estimated_employees": null,
+      "employees_used": 36,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-017",
+      "company": "Gaussion",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "48000",
+      "estimated_employees": null,
+      "employees_used": 25,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-018",
+      "company": "Greyparrot",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "395000",
+      "estimated_employees": 42,
+      "employees_used": 66,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "onboarding_assist",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 42,
+        "bookings": 151,
+        "growth_pct": "58",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-018-v1-v2",
+          "previous_decision_id": "decision-lead-P-018-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-018",
+          "action": "confirm",
+          "new_decision": {
+            "decision_id": "decision-lead-P-018-v1",
+            "version": 2,
+            "event_id": "post-signup-P-018",
+            "company_id": "greyparrot.ai",
+            "baseline_tier": 2,
+            "prior_approved_tier": 2,
+            "recommended_tier": 2,
+            "potential_tier": 1,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "sales_qualification",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E41"
+            ],
+            "uncertainties": [
+              "No current public evidence shows if the company is growing."
+            ],
+            "reason_codes": [
+              "GROWTH_UNKNOWN",
+              "ADOPTION_GROWTH"
+            ],
+            "rule_ids": [
+              "P05_ADOPTION_GROWTH"
+            ],
+            "provisional": false,
+            "review_triggers": [
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-018-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T11:34:30Z",
+            "last_tier_change_at": null,
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "potential_tier",
+            "follow_up_priority",
+            "follow_up_action"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_GROWTH"
+          ],
+          "rule_ids": [
+            "P05_ADOPTION_GROWTH"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-018"
+          ],
+          "next_review_at": "2027-02-10T11:34:30Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:34:30Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-019",
+      "company": "CloudNC",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "44000",
+      "estimated_employees": 125,
+      "employees_used": 125,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": 2,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": false,
+      "rules": [
+        "R12_HEADCOUNT_RANGE_SPANS",
+        "R06_QUALIFY_GROWTH"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-020",
+      "company": "HIVED",
+      "run_id": "20261212T110854Z",
+      "entered_gbv_usd": "325000",
+      "estimated_employees": 286,
+      "employees_used": 201,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": false,
+      "rules": [
+        "R06_QUALIFY_GROWTH"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-021",
+      "company": "Balfour Beatty",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "620000",
+      "estimated_employees": 26000,
+      "employees_used": 27000,
+      "baseline_tier": 1,
+      "recommended_tier": 1,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "ae_review",
+      "provisional": true,
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 135,
+        "bookings": 240,
+        "growth_pct": "24",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-021-v1-v2",
+          "previous_decision_id": "decision-lead-P-021-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-021",
+          "action": "confirm",
+          "new_decision": null,
+          "changed_fields": [],
+          "follow_up_changed": false,
+          "reason_codes": [],
+          "rule_ids": [
+            "P06_CONFIRM"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-021"
+          ],
+          "next_review_at": "2027-02-10T10:12:19Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T10:12:19Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-022",
+      "company": "Ageas Retail",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "140000",
+      "estimated_employees": null,
+      "employees_used": 400,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R02_ENTITY_UNCERTAIN",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-023",
+      "company": "Dalkia Facilities",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "475000",
+      "estimated_employees": 2900,
+      "employees_used": 5000,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R02_ENTITY_UNCERTAIN",
+        "M01_NEAR_THRESHOLD"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-024",
+      "company": "Drinks Wholesale Group",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "35000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R02_ENTITY_UNCERTAIN",
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-025",
+      "company": "Bionical Solutions",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "82000",
+      "estimated_employees": 85,
+      "employees_used": 632,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "review",
+      "priority": "medium",
+      "follow_up": "ae_review",
+      "provisional": true,
+      "rules": [
+        "R03_MATERIAL_CONFLICT"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 9,
+        "bookings": 24,
+        "growth_pct": "-35",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-025-v1-v2",
+          "previous_decision_id": "decision-lead-P-025-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-025",
+          "action": "investigate",
+          "new_decision": {
+            "decision_id": "decision-lead-P-025-v1",
+            "version": 2,
+            "event_id": "post-signup-P-025",
+            "company_id": "bionical.com",
+            "baseline_tier": 3,
+            "prior_approved_tier": 3,
+            "recommended_tier": 3,
+            "potential_tier": null,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "onboarding_assist",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E27",
+              "E4"
+            ],
+            "uncertainties": [
+              "A material contradiction is not resolved."
+            ],
+            "reason_codes": [
+              "CONFLICTING_EVIDENCE",
+              "ADOPTION_DECLINE"
+            ],
+            "rule_ids": [
+              "P04_ADOPTION_DECLINE"
+            ],
+            "provisional": true,
+            "review_triggers": [
+              "A verified employee count of 150 or more",
+              "A verified annual GBV of 100000 USD or more",
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-025-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T10:12:19Z",
+            "last_tier_change_at": null,
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "tier_action",
+            "follow_up_action",
+            "needs_human_approval"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_DECLINE"
+          ],
+          "rule_ids": [
+            "P04_ADOPTION_DECLINE"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-025"
+          ],
+          "next_review_at": "2027-02-10T10:12:19Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T10:12:19Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-026",
+      "company": "Retail Merchant Services",
+      "run_id": "20261212T112322Z",
+      "entered_gbv_usd": "18000",
+      "estimated_employees": null,
+      "employees_used": 176,
+      "baseline_tier": 3,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "upgrade",
+      "priority": "high",
+      "follow_up": "ae_review",
+      "provisional": true,
+      "rules": [
+        "R05_HEADCOUNT_CROSSING",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": true
+    },
+    {
+      "scenario_id": "P-027",
+      "company": "Kellan Group",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "42000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-028",
+      "company": "Puttshack",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "290000",
+      "estimated_employees": 1100,
+      "employees_used": 682,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "onboarding_assist",
+      "provisional": true,
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false,
+      "post_signup": {
+        "travelers": 44,
+        "bookings": 140,
+        "growth_pct": "42",
+        "revision": {
+          "revision_id": "revision-decision-lead-P-028-v1-v2",
+          "previous_decision_id": "decision-lead-P-028-v1",
+          "previous_version": 1,
+          "post_signup_event_id": "post-signup-P-028",
+          "action": "confirm",
+          "new_decision": {
+            "decision_id": "decision-lead-P-028-v1",
+            "version": 2,
+            "event_id": "post-signup-P-028",
+            "company_id": "puttshack.com",
+            "baseline_tier": 2,
+            "prior_approved_tier": 2,
+            "recommended_tier": 2,
+            "potential_tier": 1,
+            "tier_action": "keep",
+            "follow_up_priority": "medium",
+            "follow_up_action": "sales_qualification",
+            "misalignment_risk": "possible",
+            "supporting_evidence_ids": [
+              "E40"
+            ],
+            "uncertainties": [
+              "No current public evidence shows if the company is growing.",
+              "Cited evidence is older than its freshness window."
+            ],
+            "reason_codes": [
+              "GROWTH_UNKNOWN",
+              "STALE_EVIDENCE",
+              "ADOPTION_GROWTH"
+            ],
+            "rule_ids": [
+              "P05_ADOPTION_GROWTH"
+            ],
+            "provisional": true,
+            "review_triggers": [
+              "A verified annual GBV of 500000 USD or more"
+            ],
+            "needs_human_approval": false,
+            "previous_decision_id": "decision-lead-P-028-v1",
+            "authoritative_provider": "openai",
+            "status": "ok",
+            "policy_version": "1.8",
+            "decided_at": "2027-01-11T11:34:30Z",
+            "last_tier_change_at": null,
+            "rule_evidence": {}
+          },
+          "changed_fields": [
+            "potential_tier",
+            "follow_up_priority",
+            "follow_up_action"
+          ],
+          "follow_up_changed": true,
+          "reason_codes": [
+            "ADOPTION_GROWTH"
+          ],
+          "rule_ids": [
+            "P05_ADOPTION_GROWTH"
+          ],
+          "new_evidence_ids": [
+            "post-signup-P-028"
+          ],
+          "next_review_at": "2027-02-10T11:34:30Z",
+          "policy_version": "1.8",
+          "revised_at": "2027-01-11T11:34:30Z"
+        }
+      }
+    },
+    {
+      "scenario_id": "P-029",
+      "company": "A.G. Barr",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "250000",
+      "estimated_employees": null,
+      "employees_used": 950,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "onboarding_assist",
+      "provisional": true,
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-030",
+      "company": "Focusrite",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "85000",
+      "estimated_employees": 580,
+      "employees_used": 565,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": 1,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "sales_qualification",
+      "provisional": true,
+      "rules": [
+        "R06_QUALIFY_GROWTH",
+        "R08_EMPLOYEE_CRITERION_ONLY",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-031",
+      "company": "Thomas Brown Engineering Ltd",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "12000",
+      "estimated_employees": 18,
+      "employees_used": 11,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "self_service",
+      "provisional": true,
+      "rules": [
+        "R10_BASELINE_SUPPORTED",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-032",
+      "company": "Castlebroom Engineering Limited",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "22000",
+      "estimated_employees": null,
+      "employees_used": 2,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-033",
+      "company": "Moorside Manufacturing Ltd",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "7500",
+      "estimated_employees": 11,
+      "employees_used": 11,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R02_ENTITY_UNCERTAIN",
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-034",
+      "company": "Ashley Engineering (Accrington) LLP",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "30000",
+      "estimated_employees": null,
+      "employees_used": 5,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-035",
+      "company": "Ackerman Engineering Ltd",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "18000",
+      "estimated_employees": 35,
+      "employees_used": 7,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "self_service",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-036",
+      "company": "Metsol Engineering",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "14000",
+      "estimated_employees": 10,
+      "employees_used": 12,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "self_service",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-037",
+      "company": "Creiform Ltd",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "8500",
+      "estimated_employees": null,
+      "employees_used": 1,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-038",
+      "company": "RevoNA Bio",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "32000",
+      "estimated_employees": 6,
+      "employees_used": 8,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-039",
+      "company": "J.E.M. Precision Engineering Ltd",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "5000",
+      "estimated_employees": 4,
+      "employees_used": 2,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "medium",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R02_ENTITY_UNCERTAIN"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-040",
+      "company": "Precision Engineers (Pontefract) Ltd",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "24000",
+      "estimated_employees": null,
+      "employees_used": 2,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA",
+        "M02_STALE_EVIDENCE"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-041",
+      "company": "Anthropic",
+      "run_id": "20261212T101219Z",
+      "entered_gbv_usd": "850000",
+      "estimated_employees": 1200,
+      "employees_used": 501,
+      "baseline_tier": 1,
+      "recommended_tier": 1,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "ae_review",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.4",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-042",
+      "company": "Instinct",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "35000",
+      "estimated_employees": null,
+      "employees_used": null,
+      "baseline_tier": 3,
+      "recommended_tier": 3,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "research_review",
+      "provisional": true,
+      "rules": [
+        "R09_MISSING_DATA"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    },
+    {
+      "scenario_id": "P-043",
+      "company": "Port",
+      "run_id": "20261212T113430Z",
+      "entered_gbv_usd": "200000",
+      "estimated_employees": 300,
+      "employees_used": 300,
+      "baseline_tier": 2,
+      "recommended_tier": 2,
+      "potential_tier": null,
+      "tier_action": "keep",
+      "priority": "low",
+      "follow_up": "onboarding_assist",
+      "provisional": false,
+      "rules": [
+        "R10_BASELINE_SUPPORTED"
+      ],
+      "label_rubrics": {
+        "contradictions": "1.5",
+        "evidence_sufficiency": "1.0",
+        "gbv_band": "1.1",
+        "growth": "1.4",
+        "misalignment_risk": "1.0",
+        "support_complexity": "1.0",
+        "travel_intensity": "1.0"
+      },
+      "changed_from_stored": false
+    }
+  ]
+}
