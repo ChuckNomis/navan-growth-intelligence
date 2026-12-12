@@ -1,0 +1,16 @@
+<section id="controls" class="tint">
+<div class="row mid" style="justify-content:space-between"><h2>Appendix: how production stays safe</h2><p class="pill" style="align-self:center">Proposed design, not deployed</p></div>
+<table class="data">
+<tr><th style="width:21%">Concern</th><th style="width:79%">Design on AWS</th></tr>
+<tr><td><b>Retries</b></td><td>Step Functions retries only short faults: research twice, each model once. After that, the baseline decision stays.</td></tr>
+<tr><td><b>Duplicate events</b></td><td>DynamoDB saves each event ID once. A repeat returns the stored decision and creates no second CRM task.</td></tr>
+<tr><td><b>Lost messages</b></td><td>Failed events go to a dead-letter queue, with an alarm.</td></tr>
+<tr><td><b>Guardrails</b></td><td>Bedrock Guardrails checks page text for attacks and personal data. Code checks every quote and evidence ID again.</td></tr>
+<tr><td><b>Access</b></td><td>One narrow IAM role for each Lambda. API keys in Secrets Manager. Encrypted S3 and DynamoDB.</td></tr>
+<tr><td><b>Monitoring</b></td><td>CloudWatch: failed steps, time, cost, share of provisional decisions, rejected proposals.</td></tr>
+<tr><td><b>Quality</b></td><td>AgentCore Evaluations on samples of research. A new prompt, model or rule must pass the labeled set first.</td></tr>
+<tr><td><b>Approval</b></td><td>The CRM shows the quotes. Every tier change needs a person. Each answer is saved as a label.</td></tr>
+<tr><td><b>Rollback</b></td><td>Prompts, rules and decisions have versions. An old version can be restored.</td></tr>
+</table>
+<p class="foot">Built today: versions in every run, quote and ID checks, keys outside the code, baseline tier when the deciding model fails. Everything that names an AWS service is design only.</p><div class="pageno"></div>
+</section>

@@ -25,3 +25,6 @@ cdk.out/
 Thumbs.db
 .idea/
 .vscode/
+
+# Built deck (presentation/build.py writes it again)
+presentation/dist/

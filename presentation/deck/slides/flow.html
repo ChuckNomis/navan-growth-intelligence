@@ -1,0 +1,24 @@
+<section id="flow">
+<h2>AI does two steps. Code checks and controls the rest.</h2>
+<div class="row lane">
+<div class="step node"><p class="tag">1. Code</p><h3>Check the input</h3><p class="tiny">Validate the form and apply today’s tier rule.</p><p class="tiny"><b>Out:</b> baseline tier</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step node hotcard"><p class="tag-ai">2. AI: Strands and Tavily</p><h3>Research</h3><p class="tiny">Read the company site, job pages and LinkedIn company page.</p><p class="tiny"><b>Out:</b> pages with URL and date</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step node"><p class="tag">3. Code</p><h3>Check the evidence</h3><p class="tiny">Is the quote on the page? Right company? Recent? Counted once?</p><p class="tiny"><b>Out:</b> frozen evidence bundle</p></div>
+</div>
+<div class="row lane">
+<div class="step node hotcard"><p class="tag-ai">4. AI: OpenAI gpt-6-luna</p><h3>Assess</h3><p class="tiny">Answer seven fixed questions and cite evidence. Jev answers too, for comparison only.</p><p class="tiny"><b>Out:</b> seven labels, no tier</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step node"><p class="tag">5. Code</p><h3>Decide</h3><p class="tiny">Apply versioned business rules in a fixed order.</p><p class="tiny"><b>Out:</b> tier, next action, reasons</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step node"><p class="tag">6. Person</p><h3>Approve</h3><p class="tiny">See the quotes and what is unknown. Approve or reject a tier change.</p><p class="tiny"><b>Out:</b> approved tier</p></div>
+</div>
+<div class="row rule" style="gap:64px">
+<p class="grow small"><b>If the deciding model fails,</b> the baseline tier stays and the decision says why. If one page fails, the rest is still used.</p>
+<p class="grow small"><b>Every step passes a typed record</b> (Pydantic). Unknown fields, tiers from a model and invented evidence IDs are refused.</p>
+<p class="grow small"><b>Activity after signup is held back,</b> so it cannot leak into the first decision.</p>
+</div>
+<p class="foot">This is the proof of concept as built. It runs locally. Step 6 is a flag in the output: no approval screen exists yet.</p><div class="pageno"></div>
+<aside>The six steps run in order. Two use a model. The model returns labels and never a tier, and the schema refuses a tier if it tries. In code, the records are LeadSubmitEvent, BaselineDecision, EvidenceBundle, ClassificationResult, RoutingDecision and, after signup, DecisionRevision. Every run stores its inputs, evidence, labels, versions and decision, so a result can be checked later.</aside>
+</section>

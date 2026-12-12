@@ -24,6 +24,9 @@ python -m venv .venv; .venv/Scripts/python -m pip install -e ".[dev,research]"  
 pytest -m integration      # opt-in, costs money: one live Bedrock call (AWS_PROFILE=navan-growth)
 python scripts/profile_dataset.py
 python scripts/make_split.py
+python scripts/final_results.py       # all 43 decisions from stored evidence; no model call
+python scripts/compare_providers.py   # OpenAI against Jev from stored labels; no model call
+python presentation/build.py          # the deck: presentation/dist/ and navan-growth-deck.pdf (needs Chrome or Edge)
 ```
 
 CLI (reads `.env`; an exported variable wins):

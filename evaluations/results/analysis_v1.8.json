@@ -1,0 +1,439 @@
+{
+  "policy_version": "1.8",
+  "leads": 43,
+  "labels": {
+    "gbv_band": {
+      "agree": 21,
+      "one_uncertain": 22
+    },
+    "travel_intensity": {
+      "agree": 22,
+      "one_uncertain": 20,
+      "openai_higher": 1
+    },
+    "growth": {
+      "one_uncertain": 28,
+      "agree": 13,
+      "jev_higher": 2
+    },
+    "support_complexity": {
+      "one_uncertain": 25,
+      "agree": 13,
+      "jev_higher": 3,
+      "openai_higher": 2
+    },
+    "evidence_sufficiency": {
+      "one_uncertain": 32,
+      "jev_higher": 5,
+      "agree": 5,
+      "openai_higher": 1
+    },
+    "misalignment_risk": {
+      "jev_higher": 4,
+      "one_uncertain": 23,
+      "agree": 16
+    },
+    "contradictions": {
+      "agree": 32,
+      "one_uncertain": 11
+    }
+  },
+  "labels_total": {
+    "agree": 122,
+    "one_uncertain": 161,
+    "openai_higher": 4,
+    "jev_higher": 14
+  },
+  "unknown": {
+    "openai": {
+      "gbv_band": 34,
+      "travel_intensity": 38,
+      "growth": 27,
+      "support_complexity": 12,
+      "evidence_sufficiency": 0,
+      "misalignment_risk": 16,
+      "contradictions": 8
+    },
+    "jev": {
+      "gbv_band": 20,
+      "travel_intensity": 24,
+      "growth": 11,
+      "support_complexity": 15,
+      "evidence_sufficiency": 0,
+      "misalignment_risk": 39,
+      "contradictions": 9
+    }
+  },
+  "status": {
+    "openai": {
+      "ok": 43
+    },
+    "jev": {
+      "ok": 43
+    }
+  },
+  "jev_uncertain_mapped_by_adapter": {
+    "evidence_sufficiency": 37,
+    "gbv_band": 20,
+    "growth": 11,
+    "support_complexity": 15,
+    "travel_intensity": 24,
+    "misalignment_risk": 39,
+    "contradictions": 9
+  },
+  "latency_ms": {
+    "openai": {
+      "n": 43,
+      "median": 2740,
+      "max": 4142
+    },
+    "jev": {
+      "n": 43,
+      "median": 731,
+      "max": 1781
+    }
+  },
+  "tokens": {
+    "openai": {
+      "median": 15763
+    },
+    "jev": {
+      "median": 16327
+    }
+  },
+  "routing_if_jev_decides": {
+    "same": {
+      "tier": 42,
+      "jev_usable": 43,
+      "follow_up": 28
+    },
+    "changed": [
+      {
+        "scenario_id": "P-001",
+        "company": "Gradient Labs",
+        "openai": [
+          3,
+          "keep",
+          "sales_qualification",
+          "R06_QUALIFY_GROWTH"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-006",
+        "company": "Healf",
+        "openai": [
+          2,
+          "upgrade",
+          "ae_review",
+          "R05_HEADCOUNT_CROSSING"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-009",
+        "company": "NexGen Cloud",
+        "openai": [
+          2,
+          "keep",
+          "sales_qualification",
+          "R06_QUALIFY_GROWTH"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-012",
+        "company": "Recraft",
+        "openai": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-014",
+        "company": "Valarian",
+        "openai": [
+          1,
+          "keep",
+          "ae_review",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          1,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-016",
+        "company": "Axle Energy",
+        "openai": [
+          3,
+          "keep",
+          "sales_qualification",
+          "R06_QUALIFY_GROWTH"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-018",
+        "company": "Greyparrot",
+        "openai": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-028",
+        "company": "Puttshack",
+        "openai": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-029",
+        "company": "A.G. Barr",
+        "openai": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-030",
+        "company": "Focusrite",
+        "openai": [
+          2,
+          "keep",
+          "sales_qualification",
+          "R06_QUALIFY_GROWTH"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R08_EMPLOYEE_CRITERION_ONLY"
+        ]
+      },
+      {
+        "scenario_id": "P-031",
+        "company": "Thomas Brown Engineering Ltd",
+        "openai": [
+          3,
+          "keep",
+          "self_service",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-035",
+        "company": "Ackerman Engineering Ltd",
+        "openai": [
+          3,
+          "keep",
+          "self_service",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-036",
+        "company": "Metsol Engineering",
+        "openai": [
+          3,
+          "keep",
+          "self_service",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          3,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-041",
+        "company": "Anthropic",
+        "openai": [
+          1,
+          "keep",
+          "ae_review",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          1,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      },
+      {
+        "scenario_id": "P-043",
+        "company": "Port",
+        "openai": [
+          2,
+          "keep",
+          "onboarding_assist",
+          "R10_BASELINE_SUPPORTED"
+        ],
+        "jev": [
+          2,
+          "keep",
+          "research_review",
+          "R09_MISSING_DATA"
+        ]
+      }
+    ]
+  },
+  "sales_qualification_by_baseline_tier": {
+    "tier_3": 7,
+    "tier_2": 6
+  },
+  "ae_review": [
+    [
+      "Attio",
+      "upgrade",
+      2
+    ],
+    [
+      "Healf",
+      "upgrade",
+      2
+    ],
+    [
+      "IMU Biosciences",
+      "review",
+      2
+    ],
+    [
+      "Valarian",
+      "keep",
+      1
+    ],
+    [
+      "Balfour Beatty",
+      "keep",
+      1
+    ],
+    [
+      "Bionical Solutions",
+      "review",
+      3
+    ],
+    [
+      "Retail Merchant Services",
+      "upgrade",
+      2
+    ],
+    [
+      "Anthropic",
+      "keep",
+      1
+    ]
+  ],
+  "provisional_by_first_rule": {
+    "R06_QUALIFY_GROWTH": 9,
+    "R09_MISSING_DATA": 9,
+    "R05_HEADCOUNT_CROSSING": 2,
+    "R10_BASELINE_SUPPORTED": 4,
+    "R02_ENTITY_UNCERTAIN": 5,
+    "R03_MATERIAL_CONFLICT": 1
+  },
+  "provisional_by_follow_up": {
+    "sales_qualification": 9,
+    "research_review": 14,
+    "ae_review": 4,
+    "onboarding_assist": 2,
+    "self_service": 1
+  },
+  "what_if_wider_conflict_rule": {
+    "changed": [
+      {
+        "scenario_id": "P-006",
+        "company": "Healf",
+        "run": "20261212T113430Z",
+        "before": [
+          "upgrade",
+          [
+            "R05_HEADCOUNT_CROSSING",
+            "R09_MISSING_DATA"
+          ]
+        ],
+        "after": [
+          "review",
+          [
+            "R03_MATERIAL_CONFLICT",
+            "R05_HEADCOUNT_CROSSING",
+            "R09_MISSING_DATA"
+          ]
+        ]
+      }
+    ],
+    "note": "Not in the policy. Healf showed the problem, so a result on Healf is not a test."
+  }
+}

@@ -1,0 +1,32 @@
+<section id="production" class="tint">
+<div class="row mid" style="justify-content:space-between"><h2>From local PoC to production on AWS</h2><p class="pill" style="align-self:center">Proposed design, not deployed</p></div>
+<div class="col" style="gap:26px">
+<div class="row lane">
+<div class="lane-name"><h3>At signup</h3><p class="tiny">Target: under 0.3 s</p></div>
+<div class="step"><p class="strong">Lambda</p><p class="small">Validate, set the baseline tier</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">DynamoDB</p><p class="small">Save decision version 1</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">EventBridge</p><p class="small">Start research, once per event</p></div>
+</div>
+<div class="row lane">
+<div class="lane-name"><h3>Background</h3><p class="tiny">Target: under 3 min</p></div>
+<div class="step"><p class="strong">Step Functions</p><p class="small">Run, retry, keep the history</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">Strands and Bedrock</p><p class="small">Research and label, evidence in S3</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">Rules, then CRM</p><p class="small">Version 2, approval by a person</p></div>
+</div>
+<div class="row lane">
+<div class="lane-name"><h3>Feedback</h3><p class="tiny">Day 30 and later</p></div>
+<div class="step"><p class="strong">Product events</p><p class="small">Bookings start a new review</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">Sales answers</p><p class="small">Each yes or no becomes a label</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="strong">Evaluation</p><p class="small">Test a new version before use</p></div>
+</div>
+</div>
+<p class="lead">Signup never waits for AI. If research fails, the baseline tier is already there.</p>
+<p class="foot">Retries, duplicate events, guardrails, access rights and monitoring: <a href="{{S:controls}}">slide {{N:controls}}</a>.</p><div class="pageno"></div>
+<aside>Nothing here is deployed. The proof of concept runs on one computer, and the same Python package would run in the Lambda functions. The important split is between the first row and the second. The third row is the feedback loop from the assignment: each approval or rejection becomes a label, and labels are how accuracy finally gets measured. The times are targets, not measurements.</aside>
+</section>

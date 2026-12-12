@@ -1,0 +1,21 @@
+<section id="prompt" class="tint">
+<h2>AI assesses. Business policies decide.</h2>
+<div class="row lane">
+<div class="step" style="gap:12px"><p class="tag-ai">Prompt, shortened</p><p class="mono">Distinguish direct observations from proxies. […] If missing, stale or contradictory material evidence prevents a defensible answer, select unknown. […] <b>Do not assign a tier.</b></p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step" style="gap:12px"><p class="tag-ai">Output for Quantum Motion</p><p class="mono">growth: <b>growing</b><br>evidence: E24, E25 […]</p><p class="mono">travel: <b>unknown</b><br>“…do not establish employee travel frequency”</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step" style="gap:12px"><p class="tag">Rule R06, in plain words</p><p class="mono">If growth is growing and the company is in Tier 2 or 3:</p><p class="mono"><b>keep the tier,<br>ask Sales to call</b></p></div>
+</div>
+<div class="col rule" style="gap:18px">
+<h3>Two models read the same evidence. They often disagree on labels, rarely on tiers.</h3>
+<div class="row" style="gap:56px">
+<div class="row mid grow" style="gap:20px"><p class="num2 hot">41%</p><p class="small">of labels are the same (122 of 301)</p></div>
+<div class="row mid grow" style="gap:20px"><p class="num2">42 of 43</p><p class="small">tier decisions are the same. Healf differs.</p></div>
+<div class="row mid grow" style="gap:20px"><p class="num2">28 of 43</p><p class="small">next actions are the same</p></div>
+</div>
+<p>In 161 of the 179 differences, one model was unsure. In 18, the models gave different answers. Agreement is not accuracy.</p>
+</div>
+<p class="foot">OpenAI gpt-6-luna decides, Jev is only recorded. Full prompt and output: <a href="{{S:prompt-full}}">slide {{N:prompt-full}}</a>. Comparison: <a href="{{S:models}}">slide {{N:models}}</a>.</p><div class="pageno"></div>
+<aside>The input here is incomplete: no employee estimate and no travel data. The model says growing, with evidence, and refuses to guess travel. Then a plain rule decides. Below is an important result that I do not want to hide: the two models give the same label only 41 percent of the time. Most of that is caution. When I let Jev decide instead, offline with the same rules, 42 of 43 tiers stay the same. The next action changes more, mostly because Jev is more often unsure about the evidence.</aside>
+</section>

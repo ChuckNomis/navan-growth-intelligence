@@ -1,0 +1,22 @@
+<section id="evaluation">
+<h2>The workflow is tested. Routing accuracy is not known yet.</h2>
+<div class="row" style="gap:72px">
+<div class="col grow" style="gap:20px">
+<p class="tag">Measured</p>
+<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">15 of 15</p><p class="grow">test prospects finished without a failed step, in 77 seconds on average. For all prospects: 40 of 43.</p></div>
+<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">97%</p><p class="grow">of extracted quotes match the page text (3,177 of 3,267). That does not prove the page is right.</p></div>
+<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">0 of 5</p><p class="grow">tier decisions changed in 3 repeat runs on the same evidence, while 6 of 35 labels did</p></div>
+<div class="row mid" style="gap:28px"><p class="num2" style="width:290px">552</p><p class="grow">automated tests pass, for rules, limits and bad input</p></div>
+</div>
+<div class="card hotcard" style="width:700px; gap:18px; padding:36px">
+<p class="tag-ai">Not measured: is the routing right?</p>
+<p>Nobody has labeled the correct tiers yet, and the account figures are fictional. With labels from Sales I would report:</p>
+<p><b>Routing accuracy,</b> with the share of cases it could decide</p>
+<p><b>Too little or too much support,</b> counted apart</p>
+<p><b>Good prospects missed,</b> and calls that were not worth it</p>
+<p><b>Business effect:</b> workload, conversion, real bookings</p>
+</div>
+</div>
+<p class="foot">The 15 are only partly independent: Attio had earlier runs, and I saw all 43 rows before the split. A new web search can find other pages and change a decision. Plan: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>.</p><div class="pageno"></div>
+<aside>On the left is what I measured. On the right is what I cannot claim. These are small tests, so they show that the workflow holds together, not that it is ready for production. In 3 of the 43 runs, one extraction step failed in part. Those prospects still got a decision from the other evidence. The repeat runs used stored evidence and an earlier policy version, 1.5. Between live runs with new searches, some decisions did change, for example Retail Merchant Services and Bionical.</aside>
+</section>

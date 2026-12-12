@@ -1,0 +1,23 @@
+<section id="healf">
+<h2>Healf shows why uncertainty is part of the decision</h2>
+<div class="row" style="gap:56px">
+<div class="col" style="width:900px; gap:26px">
+<div class="row" style="gap:28px">
+<div class="card grow" style="gap:8px"><p class="tag">The system used</p><p class="num" style="font-size:104px">210</p><p class="small">“Employees Now: 210”, <a href="https://www.linkedin.com/company/healf">LinkedIn</a></p></div>
+<div class="card hotcard grow" style="gap:8px"><p class="tag-ai">It found this, and stayed silent</p><p class="num hot" style="font-size:104px">&lt; 100</p><p class="small">“fewer than 100 people”, <a href="https://www.semcap.com/post/semcap-beauty-wellness-leads-funding-round-for-healf">investor news</a>, August 2026</p></div>
+</div>
+<p><b>Result:</b> a proposed upgrade that I would not approve yet.</p>
+<p><b>Cause:</b> my conflict rule checks only the company site and LinkedIn. The main model saw no conflict either.</p>
+<p><b>Proposed fix:</b> any confirmed source about the company can raise a conflict. In an offline check, Healf becomes a review and no other decision changes.</p>
+</div>
+<div class="col grow" style="gap:22px">
+<h3>Cases it handled well</h3>
+<div class="col" style="gap:2px"><p class="strong">Conflicting: Bionical</p><p class="small">Its own reports say “fewer than 100” and 632. It asks a person.</p></div>
+<div class="col" style="gap:2px"><p class="strong">Missing: Callosum</p><p class="small">No estimate, and research found no count. Tier 3 stays, marked provisional.</p></div>
+<div class="col" style="gap:2px"><p class="strong">Stale: NexGen Cloud</p><p class="small">Some evidence is too old. The decision is provisional.</p></div>
+<div class="col" style="gap:2px"><p class="strong">Duplicate: IMU Biosciences</p><p class="small">Two jobs, each on two sites, count as two and not four.</p></div>
+</div>
+</div>
+<p class="foot">The original result is unchanged and the fix is not in the policy. Details: <a href="{{S:healf-fix}}">slide {{N:healf-fix}}</a>. More input cases: <a href="{{S:cases}}">slide {{N:cases}}</a>.</p><div class="pageno"></div>
+<aside>I chose to show this failure. The rule did what I wrote, but I wrote it too narrowly. It is also the best argument for approval by a person: anyone who sees both quotes stops this upgrade in seconds. Jev, the second model, was unsure here, so with Jev in charge the upgrade would not have passed. I did not change the result after the run, because this prospect is in the test set.</aside>
+</section>

@@ -1,0 +1,27 @@
+<section id="signup" class="tint">
+<h2>The decision evolves after signup</h2>
+<div class="col" style="gap:24px">
+<div class="row lane">
+<div class="lane-name"><h3>Greyparrot</h3><p class="tiny blue"><b>Use is growing</b></p></div>
+<div class="step"><p class="tag">At signup</p><p class="strong">Tier 2, onboarding help</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="tag">First 30 days</p><p class="strong">151 bookings, up 58%</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="tag">New decision</p><p class="strong">Tier 2, sales call about Tier 1 potential</p></div>
+</div>
+<div class="row lane">
+<div class="lane-name"><h3>Metaview</h3><p class="tiny hot"><b>Use is falling</b></p></div>
+<div class="step"><p class="tag">At signup</p><p class="strong">Tier 3, sales call</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step"><p class="tag">First 30 days</p><p class="strong">19 bookings, down 22%</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step hotcard"><p class="tag">New decision</p><p class="strong">Tier 3, investigate and help with onboarding first</p></div>
+</div>
+</div>
+<div class="row rule" style="gap:64px">
+<div class="col grow" style="gap:8px"><h3>Use changes the next action, not the tier</h3><p>A tier can move only on a verified yearly amount or a verified employee count, and a person approves. A booking count is neither.</p></div>
+<div class="col grow" style="gap:8px"><h3>How a downgrade would work</h3><p><b>Synthetic example:</b> a Tier 2 company with 42 employees books only $36,500 a year. The system asks a person to review the tier. With 150 employees, it stays in Tier 2.</p></div>
+</div>
+<p class="foot">Activity figures are fictional. “Up” and “down” compare days 16–30 with days 1–15. All 10 prospects with activity: <a href="{{S:signup-all}}">slide {{N:signup-all}}</a>.</p><div class="pageno"></div>
+<aside>The first decision is frozen before the system reads any activity. Ten prospects have activity data. Eight decisions are confirmed, two need investigation, and the next action changes for six. For Attio, growing use is a good reason to stay in touch, but it does not prove the employee count that the upgrade needs. The downgrade is a synthetic case from the automated tests, because the file has no dollar amounts after signup. A missing activity record is never read as zero.</aside>
+</section>

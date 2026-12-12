@@ -1,0 +1,34 @@
+<section id="models">
+<h2>Appendix: the two models differ mostly in caution</h2>
+<div class="row" style="gap:64px">
+<div class="col" style="width:960px; gap:16px">
+<table class="data" style="width:960px">
+<tr><th style="width:34%">Question (43 each)</th><th style="width:14%">Same</th><th style="width:20%">One unsure</th><th style="width:16%">OpenAI higher</th><th style="width:16%">Jev higher</th></tr>
+<tr><td>Contradictions</td><td>32</td><td>11</td><td>0</td><td>0</td></tr>
+<tr><td>Travel intensity</td><td>22</td><td>20</td><td>1</td><td>0</td></tr>
+<tr><td>Yearly bookings band</td><td>21</td><td>22</td><td>0</td><td>0</td></tr>
+<tr><td>Wrong-tier risk</td><td>16</td><td>23</td><td>0</td><td>4</td></tr>
+<tr><td>Growth</td><td>13</td><td>28</td><td>0</td><td>2</td></tr>
+<tr><td>Support complexity</td><td>13</td><td>25</td><td>2</td><td>3</td></tr>
+<tr><td>Enough evidence?</td><td>5</td><td>32</td><td>1</td><td>5</td></tr>
+<tr><td><b>Total of 301</b></td><td><b>122</b></td><td><b>161</b></td><td><b>4</b></td><td><b>14</b></td></tr>
+</table>
+<p class="small">If Jev decides, 1 tier decision and 15 next actions change. In 14 of the 15, the prospect goes to research.</p>
+<p class="small">* Not a fair speed test: I timed OpenAI on my computer, and Jev reports its own time.</p>
+</div>
+<div class="col grow" style="gap:16px">
+<table class="data" style="width:640px">
+<tr><th style="width:44%">Measure</th><th style="width:28%">OpenAI</th><th style="width:28%">Jev</th></tr>
+<tr><td>Valid answers</td><td>43 of 43</td><td>43 of 43</td></tr>
+<tr><td>Unsure answers</td><td>135 of 301</td><td>155 of 301</td></tr>
+<tr><td>Cites evidence</td><td>yes</td><td>no</td></tr>
+<tr><td>Median time*</td><td>2.7 s</td><td>0.7 s</td></tr>
+<tr><td>Median tokens</td><td>15,763</td><td>16,327</td></tr>
+<tr><td>Cost</td><td>not measured</td><td>not measured</td></tr>
+<tr><td>Accuracy</td><td>not known</td><td>not known</td></tr>
+</table>
+<p class="small"><b>Why OpenAI decides:</b> it cites evidence, so a person can check each answer. I do not know which model is more accurate.</p>
+</div>
+</div>
+<p class="foot">Same frozen evidence, rubrics and rules for both. “Unsure” includes 37 Jev answers of “Uncertain” on evidence, stored as “insufficient”. File: evaluations/results/analysis_v1.8.json.</p><div class="pageno"></div>
+</section>

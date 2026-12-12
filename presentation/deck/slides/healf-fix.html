@@ -1,0 +1,12 @@
+<section id="healf-fix" class="tint">
+<h2>Appendix: the Healf fix, and how I would test it</h2>
+<div class="row" style="gap:40px">
+<div class="card grow" style="gap:12px"><p class="tag">Today, policy 1.8</p><p>A “fewer than” number raises a conflict only if it is on the <b>company site</b> or the <b>LinkedIn company page</b>.</p><p>The investor page (E30) did not count, so 210 won.</p></div>
+<div class="card hotcard grow" style="gap:12px"><p class="tag-ai">Proposed, not in the policy</p><p>A “fewer than” number from <b>any source</b> raises a conflict, if it passes three checks:</p><p>1. The quote is on the page.<br>2. The page is about this company.<br>3. The number is recent, for example under 12 months old.</p></div>
+</div>
+<div class="row rule" style="gap:64px">
+<div class="col grow" style="gap:10px"><h3>What I checked offline</h3><p class="small">I ran checks 1 and 2 on the stored evidence of all 43 prospects. One decision changed: Healf goes from a proposed upgrade to a review by a person.</p><p class="small">This shows no side effects on these prospects. It is not proof, because Healf gave me the idea.</p></div>
+<div class="col grow" style="gap:10px"><h3>What must happen before use</h3><p class="small">1. Write a synthetic test that fails today, then add the rule.<br>2. Run it again on the 28 development prospects.<br>3. Release it as a new policy version.<br>4. Judge it on new prospects, not on these 43.</p></div>
+</div>
+<p class="foot">Code: _below_150 in src/navan_growth/routing/decision_engine.py. The date check (3) was not part of the offline check. Original run: artifacts/20261212T113430Z/P-006.</p><div class="pageno"></div>
+</section>

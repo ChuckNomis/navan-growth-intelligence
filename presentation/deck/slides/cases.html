@@ -1,0 +1,16 @@
+<section id="cases">
+<h2>Appendix: bad input, and what happens to it</h2>
+<table class="data">
+<tr><th style="width:22%">Problem</th><th style="width:27%">Example</th><th style="width:37%">What the system does</th><th style="width:14%">Status</th></tr>
+<tr><td><b>Missing count</b></td><td>Callosum, Tier 3</td><td>Keeps “unknown”, never zero. Baseline tier, more research.</td><td>Built</td></tr>
+<tr><td><b>Conflicting counts</b></td><td>Bionical: “fewer than 100”, 172, 632, “over 700”</td><td>Rule R03 asks a person to decide</td><td>Built</td></tr>
+<tr><td><b>Old evidence</b></td><td>NexGen Cloud</td><td>Marks the decision provisional</td><td>Built</td></tr>
+<tr><td><b>Identity not confirmed</b></td><td>Moorside Manufacturing</td><td>Rule R02 keeps the baseline tier</td><td>Built</td></tr>
+<tr><td><b>Same job on two sites</b></td><td>IMU Biosciences</td><td>Counts different roles once</td><td>Built</td></tr>
+<tr><td><b>Model fails</b></td><td>Synthetic test</td><td>Rule R01 keeps the baseline tier and says why</td><td>Built</td></tr>
+<tr><td><b>Page gives orders to the AI</b></td><td>Synthetic test</td><td>Page text is data. A tier in a model answer is refused.</td><td>Built, no live attack test</td></tr>
+<tr><td><b>Same event sent twice</b></td><td>Synthetic test</td><td>Flags the repeat today. Later: return the stored decision, no second sales task.</td><td>Flag built, rest proposed</td></tr>
+<tr><td><b>Company signs up again</b></td><td>Synthetic test</td><td>Flags the shared domain and does not merge. Later: reuse recent evidence.</td><td>Flag built, rest proposed</td></tr>
+</table>
+<p class="foot">Possible miss: LinkedIn shows 428 for Kellan Group, but the system could not confirm that the page belongs to this company. It did not use the number.</p><div class="pageno"></div>
+</section>
