@@ -1,0 +1,987 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The company presents itself as a provider of payment solutions for small businesses.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company offers card machines for face-to-face payments, online payment solutions, and integrated payments software.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company offers revenue finance with funding partners Liberis.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "support",
+    "found": "The company says its customer support team helps customers get started and resolve technical problems.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company states that its online payment gateway accepts major cards and digital wallets in more than 140 currencies.",
+    "value": "140 currencies",
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "A recent survey found that 85% of customers were very or extremely happy with transaction speeds.",
+    "value": "85 percent",
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The company says it can set up customers in a few days.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company says same-day settlement can deliver card-payment funds to a bank account in a few hours.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services provides card payment processing and related payment products for small businesses.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "support",
+    "found": "The company offers a dedicated Customer Support team to answer questions.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "The company offers online payment acceptance in 140+ currencies.",
+    "value": "140 currencies",
+    "source_url": "https://retailmerchantservices.co.uk/en/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as Retail Merchant Services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services describes itself as a payment services and software provider offering payment solutions and related services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "headcount",
+    "found": "The profile lists 176 employees.",
+    "value": "176 employees",
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "yes: count 176 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "The profile lists headquarters in Milton Keynes, Buckinghamshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The profile lists Technology Crossover Ventures as the parent company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "support",
+    "found": "Retail Merchant Services provides customer support with stated opening hours Monday through Friday, 9am\u20135pm, and is closed Saturday and Sunday.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "Retail Merchant Services Ltd. is listed at an address in Milton Keynes, UK.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: insufficient"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "business_model",
+    "found": "The company offers card machines, online payments, ePOS, and other bolt-on services.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "identity",
+    "found": "The registered company is RETAIL MERCHANT SERVICES LIMITED, company number 06079704.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "official_filing",
+    "found": "The company is listed as active and as a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: insufficient",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The listed nature of business is SIC 96090, Other service activities n.e.c.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "The register lists three registered charges, all satisfied, with none outstanding or part satisfied.",
+    "value": "3 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "CARD PAYMENT SERVICES LIMITED is listed as a previous company name.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists full accounts made up to 31 December 2025, filed 21 September 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a confirmation statement made on 1 February 2026 with updates, filed 13 February 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history records termination of Christopher John Hartley's director appointment on 31 December 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "official_filing",
+    "found": "Registered office address changed from Milton Gate 60 Chiswell Street London EC1Y 4AG United Kingdom to 41 Lothbury London EC2R 7HF on 8 December 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists full accounts made up to 31 December 2024, filed 6 October 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "official_filing",
+    "found": "Registered office address changed from Third Floor 20 Old Bailey London EC4M 7AN United Kingdom to Milton Gate 60 Chiswell Street London EC1Y 4AG on 2 September 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists notification of Teya Europe Ltd. as a person with significant control on 20 December 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists cessation of Retail Merchant Group Limited as a person with significant control on 20 December 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists full accounts made up to 31 December 2023, filed 30 September 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists full accounts made up to 31 December 2022, filed 9 February 2024.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists appointment of Hanna Elizabeth Seminario as a director on 2 November 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists appointment of Christopher John Hartley as a director on 2 November 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists termination of Felipe Pinto's director appointment on 9 October 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists termination of Grigoris Kouteris's director appointment on 4 October 2023.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "identity",
+    "found": "Retail Merchant Services is described as a payment services and software provider.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "headcount",
+    "found": "The document reports 176 employees.",
+    "value": "176 employees",
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "yes: count 176 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "Headquarters are listed in Milton Keynes, Buckinghamshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "The company provides payment solutions including POS terminals and payments over phone, online, and mobile.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "The document lists Technology Crossover Ventures as the parent company.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/retail-merchant-services",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers SmartBridge\u2122 cloud software that connects payment channels and card machines to an EPOS system.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "business_model",
+    "found": "SmartBridge\u2122 can connect different payment channels and point of sale within a business.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "business_model",
+    "found": "SmartBridge\u2122 passes commands from the ePOS system to the card machine and returns payment data to the ePOS system through the cloud.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "business_model",
+    "found": "CounterPay is the standard mode for SmartBridge\u2122 enabled card machines, normally used by businesses with a fixed sales point.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "business_model",
+    "found": "SmartBridge\u2122 links the ePOS system and card machine to pass data between them, enabling faster service, reduced manual error, and automatically matched sales reports.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "business_model",
+    "found": "SmartBridge\u2122 can return transaction data to the ePOS system, consolidate reporting, adjust stock levels, and track employee performance and daily takings.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "business_model",
+    "found": "Revenue Finance is described as funding for businesses, repaid automatically as a percentage of card takings or daily revenue, with a fixed fee and no interest.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "business_model",
+    "found": "The product is provided by Liberis Ltd, rather than identified as a Retail Merchant Services product.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "funding",
+    "found": "Liberis had funded 25,892 businesses globally as of September 2023.",
+    "value": "25892 businesses",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "funding",
+    "found": "Liberis had funded \u00a3988m worldwide as of September 2023.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "The example states an advance total of \u00a310,000 and a fixed fee of \u00a31,800, equal to 18% of the advance.",
+    "value": "10000 GBP",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "other",
+    "found": "The example states a payment total from card transactions of \u00a311,800 and a payment percentage of 10% of card transactions.",
+    "value": "11800 GBP",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "other",
+    "found": "The example says that with average monthly card receipts of \u00a310,000, repayment takes approximately 12 months.",
+    "value": "12 months",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "As of September 2023, 79% of successful applications received funding within 2 working days.",
+    "value": "79 percent",
+    "source_url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers mobile card machines that accept card payments using mobile network connectivity.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers card readers that can be owned outright for an upfront cost in the stated range.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers a Same Day Settlement bolt-on feature for card-sale funds.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services' contactless payments are compatible up to the stated per-transaction limit.",
+    "value": "100 GBP per transaction",
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers mobile card machines usable in the UK or Ireland where a mobile network is present.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers portable card machines for staff to take payments at different points on premises.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "business_model",
+    "found": "Retail Merchant Services offers countertop card machines using wired internet or phoneline connections.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "Kenwick Park Professional Golf shop has a 1,600 square foot showroom and an indoor practice area for custom club fitting.",
+    "value": "1600 square feet",
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "business_model",
+    "found": "Kenwick Park Professional Golf shop is a Retail Merchant Services member and uses its card machine for payment transactions.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "other",
+    "found": "Kenwick Park Professional Golf shop has been a Retail Merchant Services member for around 18 months.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "other",
+    "found": "During summer months, the Pro shop makes around 30-40 card transactions a day.",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "identity",
+    "found": "https://retailmerchantservices.co.uk/en/contact-us names Retail Merchant Services (code check, no model).",
+    "value": null,
+    "source_url": "https://retailmerchantservices.co.uk/en/contact-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

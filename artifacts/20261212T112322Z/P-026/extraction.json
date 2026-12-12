@@ -1,0 +1,16 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E54: value 988-988 GBP is not written in the excerpt; dropped",
+    "E60: value 29-99 GBP is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied Companies House filing-history document is not on the supplied company domain, and the document does not explicitly identify the company name; its relationship to Retail Merchant Services at retailmerchantservices.co.uk cannot be confirmed from the supplied text."
+  ],
+  "missing_information": [
+    "S5: Incorporation date, accounts dates, and confirmation statement dates are redacted as [phone].",
+    "S11: The document does not state Retail Merchant Services' headcount, hiring, offices or countries of operation, staff business travel, travel spend, or annual travel booking value."
+  ]
+}

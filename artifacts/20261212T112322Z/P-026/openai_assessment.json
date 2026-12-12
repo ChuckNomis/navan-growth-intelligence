@@ -1,0 +1,105 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261212T112441Z",
+  "evidence_bundle_sha256": "6b774c5064ae55fadb2e77a331c60bf2a6f3413c5642374c616b4a51990b6916",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but the bundle contains no direct current evidence of annual travel spend or booking volume to validate or materially contradict it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes the company's own frequency or volume of business travel; product mobility/customer operations are not evidence of employee travel."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence supports a 6–12 month growth trajectory; the undated 'fast-growing' profile wording is not usable for this assessment, and current distinct hiring roles are zero."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E15",
+        "E18",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence gives UK locations but does not establish entity, country, team or operational complexity sufficiently to classify onboarding/support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E18",
+        "E20",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence confirms identity and basic business/location details, but lacks direct, current, scoped evidence on travel spend, travel intensity, growth, or operational complexity needed to support a tier/follow-up change."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel-spend, travel-intensity and growth evidence is insufficient to determine whether the baseline tier or follow-up is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E1",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No lead input is contradicted. The London registered office and Milton Keynes contact/headquarters information are different address types and are not an established conflict. No travel spend/volume evidence is present; missing evidence is not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11325,
+    "output_tokens": 409,
+    "latency_ms": 2890,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

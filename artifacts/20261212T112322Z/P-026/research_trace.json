@@ -1,0 +1,338 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 13,
+  "summary": "## Research summary \u2014 Retail Merchant Services\n\n- **Identity:** The supplied domain is the official site for Retail Merchant Services (RMS). Companies House identifies **RETAIL MERCHANT SERVICES LIMITED**, company number **06079704**, as an active UK private limited company. Its registered office is listed as **41 Lothbury, London**. The official site\u2019s contact page gives a separate business address at **Matrix House, North Fourth Street**.\n- **Business model:** RMS provides payment services and related software to small businesses, including card-payment processing, payment terminals, same-day settlement, integrated payments and revenue finance. Its SmartBridge product connects payment channels with EPOS systems. This is primarily a merchant-services business; the evidence reviewed does not establish how much employee travel is required.\n- **Headcount:** LinkedIn\u2019s company page was retrieved, but the extracted text did not expose a company-size range or employee count. Third-party estimates conflict: one reports 283 employees, while another gives a 51\u2013200 range and an estimate of about 175. These are not reliable enough to treat as an official headcount.\n- **Locations and operating footprint:** The official contact page lists UK and Republic of Ireland customer-support numbers, suggesting service coverage in both markets. The evidence gathered does not establish a complete office list or the number of countries in which RMS operates.\n- **Growth and ownership:** Companies House filing history shows accounts filed for the year ended 31 December 2024. A third-party source says RMS was acquired by Teya in 2022, but I did not retrieve a primary source confirming that transaction. No dependable evidence of current hiring, office expansion or funding was established.\n- **Gaps and caveats:** The careers and locations pages could not be extracted, and no relevant RMS job postings were verified. Consequently, field-work, client-site travel and role-specific travel requirements remain unknown. The LinkedIn page extraction did not provide usable size or location details. The company\u2019s identity is clear, but the relationship to Teya and the conflicting third-party headcount estimates remain unconfirmed.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://retailmerchantservices.co.uk",
+      "status": "ok",
+      "urls": 8
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6089
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/idt/64aaa341-a06d-4f8f-ae27-2af5220105ee",
+        "https://jobs.lever.co/idt/2250db58-ed7a-4144-acd3-24677d35b90f",
+        "https://jobs.lever.co/idt/bdc907bc-0d45-4e14-949b-8a71eaf103e9",
+        "https://jobs.ashbyhq.com/alma/76d5fe18-bf29-4099-ab88-bf2bb9e64ceb",
+        "https://job-boards.greenhouse.io/verifone/jobs/7820464003"
+      ],
+      "published_dates": [
+        null,
+        "Sat, 26 Sep 2026 00:00:00 GMT",
+        "Wed, 07 Oct 2026 22:00:00 GMT",
+        null,
+        "Tue, 04 Aug 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services number of employees",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk",
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://www.retailmerchantservices.co.uk",
+        "https://retailmerchantservices.co.uk/en/mobile-card-machines"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/about-us"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2867
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company \"Retail Merchant Services\" retailmerchantservices.co.uk company size",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/retail-merchant-services",
+        "https://jo.linkedin.com/company/retail-merchant-services",
+        "https://uy.linkedin.com/company/retail-merchant-services",
+        "https://ru.linkedin.com/company/retail-merchant-services",
+        "https://www.linkedin.com/company/retail-merchant-services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/retail-merchant-services",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2817
+    },
+    {
+      "tool": "search",
+      "query": "site:retailmerchantservices.co.uk careers jobs Retail Merchant Services field sales travel locations",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk/en/integrated-payments",
+        "https://retailmerchantservices.co.uk/en/business-cash-advance"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/contact-us",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 638
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs careers UK sales representative travel job posting",
+      "status": "ok",
+      "urls": [
+        "https://careers.virginatlantic.com/retail-jobs",
+        "https://www.indeed.com/q-merchant-services-sales-representative-jobs.html",
+        "https://www.audleytravel.com/careers/vacancies",
+        "https://careers.travelandleisureco.com",
+        "https://www.pgcareers.com/global/en/sales"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 06 Nov 2024 09:42:23 GMT",
+        "Thu, 01 Jul 2021 00:00:00 GMT",
+        "Thu, 20 Mar 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Retail Merchant Services\" jobs \"Matrix House\" careers",
+      "status": "ok",
+      "urls": [
+        "https://www.rmservicing.com/careers/field-careers/open-positions-merchandiser",
+        "https://nrsplus.com/careers/merchant-services-sales-specialist",
+        "https://globalmerchantservices.com/careers",
+        "https://tavily.com/knowledge/company/EqVfngw2UBsz",
+        "https://axcessms.com/company/careers"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 07 Feb 2023 00:00:00 GMT",
+        "Sat, 18 Jan 2014 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd Companies House employees annual accounts 2024",
+      "status": "ok",
+      "urls": [
+        "https://uk.globaldatabase.com/company/retail-merchant-services-limited",
+        "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://find-and-update.company-information.service.gov.uk/company/06079704",
+        "https://pitchbook.com/profiles/company/171001-99"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06079704",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 796
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06079704/filing-history",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2459
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services office expansion hiring funding acquisition news UK Ireland",
+      "status": "ok",
+      "urls": [
+        "https://www.jobzmall.com/news/m-s-expands-hiring-across-uk-and-ireland-0r77hzczlm",
+        "https://mergr.com/company/retail-merchant-services/ownership",
+        "https://www.tlt.com/insights-and-events/news/tlt-completes-largest-office-acquisition-on-record-in-northern-ireland",
+        "https://akta.pro/company-profiles/00093ju/retail-merchant-services",
+        "https://leadiq.com/c/retail-merchant-services/5a1d7ebc2400002400597978"
+      ],
+      "published_dates": [
+        "Wed, 16 Sep 2026 02:58:03 GMT",
+        null,
+        "Thu, 01 Apr 2021 00:00:00 GMT",
+        "Tue, 30 Nov 2021 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:teya.com \"Retail Merchant Services\" acquisition 2022 Teya",
+      "status": "ok",
+      "urls": [
+        "https://www.teya.com/legal/services",
+        "https://www.teya.com/online-payments",
+        "https://www.teya.com/legal/payment-terms",
+        "https://www.teya.com",
+        "https://www.teya.com/log-in"
+      ],
+      "published_dates": [
+        "Mon, 22 Apr 2024 00:00:00 GMT",
+        "Mon, 21 Feb 2022 00:00:00 GMT",
+        "Wed, 30 Sep 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd annual report 2024 employees 2025 accounts headcount",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://uk.globaldatabase.com/company/retail-merchant-services-limited",
+        "https://leadiq.com/c/retail-merchant-services/5a1d7ebc2400002400597978/employee-directory",
+        "https://leadiq.com/c/retail-merchant-services/5a1d7ebc2400002400597978/employee-directory?page=3",
+        "https://rocketreach.co/retail-merchant-services-profile_b5ccdcf7f42e0aec"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/retail-merchant-services",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2817
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/careers",
+      "source_id": "S8",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/locations",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/integrated-payments",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1413
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/business-cash-advance",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2467
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7636
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 708
+    }
+  ]
+}
