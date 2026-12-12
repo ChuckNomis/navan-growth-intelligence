@@ -1,0 +1,42 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E7: value 111-111 employees is not written in the excerpt; dropped",
+    "E8: value 3-3 countries is not written in the excerpt; dropped",
+    "E15: value 160-160 USD is not written in the excerpt; dropped",
+    "E16: value 1-1 countries is not written in the excerpt; dropped",
+    "S6: the job board is the company's; scope unknown of its roles set to entity",
+    "E36: value 1-1 countries is not written in the excerpt; dropped",
+    "E37: value 1-1 countries is not written in the excerpt; dropped",
+    "E38: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E41: value 1-1 offices is not written in the excerpt; dropped",
+    "E50: value 1-1 offices is not written in the excerpt; dropped",
+    "E51: value 4-4 countries/regions is not written in the excerpt; dropped",
+    "E57: value 1-1 offices is not written in the excerpt; dropped",
+    "E58: value 1-1 offices is not written in the excerpt; dropped",
+    "E59: value 1-1 offices is not written in the excerpt; dropped",
+    "E60: value 1-1 offices is not written in the excerpt; dropped",
+    "S11: the job board is the company's; scope unknown of its roles set to entity",
+    "E62: value 4-4 locations is not written in the excerpt; dropped",
+    "S12: the job board is the company's; scope unknown of its roles set to entity",
+    "E67: the excerpt does not name the headcount fact; value dropped",
+    "E68: value 1-1 countries is not written in the excerpt; dropped",
+    "E69: value 1-1 countries is not written in the excerpt; dropped",
+    "E70: value 1-1 countries is not written in the excerpt; dropped",
+    "E71: value 1-1 countries is not written in the excerpt; dropped",
+    "E72: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E74: value 160000000-160000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S3: The document shows the heading \u201cOur Vacancies\u201d but lists no distinct open roles.",
+    "S5: No distinct open roles are listed on the supplied careers page.",
+    "S6: The document lists 20 open roles; only 12 hiring items are returned due to the per-page limit. Additional roles include Senior Quantum Engineer - Quantum Processors; Senior Quantum Engineer - Quantum-Classical Circuits; Senior IC Validation Engineer; Electronics Technician; Lead Engineer, 3D Integration & Advanced Packaging; Senior Electrical Characterisation Engineer; QEC and Algorithms Scientist; Quantum Theory Internship Programme 2027.",
+    "S6: The document does not state employee headcount, travel activity, travel spend, or annual travel booking value.",
+    "S11: The supplied document does not include a job title or location for the role, so no hiring item can be extracted.",
+    "S12: The document contains one distinct role; its location is indicated as Sydney, Australia, but the role title and location are not presented together in a single short excerpt.",
+    "S12: The document does not state a numeric upper bound for the 110+ team size."
+  ]
+}

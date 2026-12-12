@@ -1,0 +1,331 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## FintechOS research summary\n\n- **Identity and business:** The supplied domain, **fintechos.com**, is the official site for FintechOS. Its company description presents it as a software platform for financial institutions, helping banks and insurers build, launch, and manage financial products. The LinkedIn company page describes the same business and says it was founded in 2017. Sources: official site (previously extracted, S1\u2013S2); LinkedIn company page (S6).\n- **Headcount and locations:** An official FintechOS culture page states **over 350 employees** and names offices in **London, New York, Amsterdam, and Bucharest** (S11). This is a company-published figure, not a current verified count. LinkedIn\u2019s page was extractable, but the retrieved text did not provide a usable company-size range.\n- **Business model and travel signals:** The company sells software to financial-services organizations, and its materials refer to building products and supporting clients. The careers page and a job-page URL were retrieved, but the extracted job-page text did not expose role details or travel requirements. I found no extracted evidence establishing routine field work, client-site visits, or travel expectations.\n- **Growth and funding:** The official site has a 2021 Series B announcement for **US$60 million** (S10), and the previously extracted official announcement covers an **\u20ac11 million post-seed investment** (S5). The careers page describes hiring and growth, but the retrieved job evidence was limited; a third-party listing for a Bucharest role was marked expired when extracted (S9).\n- **Onboarding and support complexity:** The official privacy statement identifies at least two group entities: **FINTECH OS SRL** in Romania and **FINTECHOS TECHNOLOGY UK LTD** (S13). The company also reports operations across four named office cities. These facts suggest cross-border operations, but the sources reviewed do not establish the full set of legal entities or countries where employees are employed.\n\n**Gaps and caveats:** No reliable current headcount range, complete list of employing entities/countries, or clear job-posting evidence of travel requirements was obtained. The 350+ employee figure is from company material and may be dated. No material identity doubt surfaced; the LinkedIn page and official domain align.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechos.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4166
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/freenow/jobs/7031455",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/boxinc/jobs/7201477",
+        "https://job-boards.greenhouse.io/vonage/jobs/8346447002",
+        "https://job-boards.greenhouse.io/tekion/jobs/7479310003",
+        "https://job-boards.greenhouse.io/intercom/jobs/7522636"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS number of employees",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment",
+        "https://inside.fintechos.com/life-at-fintechos",
+        "https://docs.fintechos.com/CN/KeysFinConnector/1.0/UserGuide/Content/CompanyGeneralInformation.htm",
+        "https://docs.fintechos.com/CN/DunAndBradstreetConnector/1.0/UserGuide/Content/CompayProfiles.htm",
+        "https://inside.fintechos.com/teodor-blidarus-co-founder-ceo-london-uk"
+      ],
+      "published_dates": [
+        "Sat, 06 Apr 2019 12:33:00 GMT",
+        "Thu, 21 Jan 2021 14:24:58 GMT",
+        null,
+        null,
+        "Fri, 22 Apr 2022 12:25:32 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/in-the-news/fintechos-raises-eur-11m-post-seed-investment",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4048
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/fintechos",
+        "https://fintechos.com/wp-content/uploads/2022/09/Teo-Blidarus-CEO-FintechOS.pdf",
+        "https://fr.linkedin.com/company/fintechos",
+        "https://uk.linkedin.com/company/fintechos",
+        "https://tavily.com/knowledge/company/AgunaULgAob8"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/careers FintechOS jobs location travel client site implementation",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechos.com/careers",
+        "https://fintechos.com/careers#job-openings",
+        "https://fintechos.com/careers",
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers#job-openings",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4166
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/opening/digital-business-analyst",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11215
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS open jobs 2026 careers location jobs FintechOS UK Romania Netherlands",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechcareers.com/job/23893/senior-financial-planning-analyst-bucharest",
+        "https://www.fintechcareers.com/job/24506/blockchain-developer-bucharest",
+        "https://www.fintechcareers.com/job/29437/information-technology-project-manager-bucharest",
+        "https://www.jobsinforex.com/jobs?q=FintechOS&l=Bucharest%2C+Romania",
+        "https://leadiq.com/c/fintechos/5b9d16431d0000a2c92c0838/employee-directory"
+      ],
+      "published_dates": [
+        "Wed, 28 Jan 2026 13:57:13 GMT",
+        "Fri, 06 Feb 2026 11:15:50 GMT",
+        "Tue, 31 Mar 2026 09:40:56 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechcareers.com/job/23893/senior-financial-planning-analyst-bucharest",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2814
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS office expansion hiring funding 2024 2025 official press release offices countries",
+      "status": "ok",
+      "urls": [
+        "https://fintechmagazine.com/sustainability/fintechos-raises-usdollar60m-series-b-funding-round",
+        "https://www.prnewswire.com/ae/news-releases/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-301271723.html",
+        "https://techstartups.com/2021/04/20/london-based-fintech-startup-fintechos-raises-60-million-series-b-funding-led-draper-esprit-led-fuel-global-expansion",
+        "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+        "https://www.retailbankerinternational.com/news/fintechos-raises-60m"
+      ],
+      "published_dates": [
+        "Tue, 20 Apr 2021 09:25:24 GMT",
+        "Tue, 20 Apr 2021 08:00:00 GMT",
+        "Tue, 20 Apr 2021 17:53:54 GMT",
+        "Tue, 20 Apr 2021 08:10:55 GMT",
+        "Tue, 20 Apr 2021 07:59:57 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11219
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS employees 350 offices London New York Amsterdam Bucharest official 2022 headcount",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://meetfrank.com/company/fintechos",
+        "https://inside.fintechos.com/life-at-fintechos",
+        "https://research.crustdata.com/company/fintechos",
+        "https://startupintros.com/orgs/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 21 Jan 2021 14:24:58 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://inside.fintechos.com/life-at-fintechos",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3240
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com \"travel\" \"FintechOS\" job client implementation consultant",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/careers",
+        "https://docs.fintechos.com/Service/DistributionManagement/24.0/UserGuide/DistributionManagement24.0UserGuide.pdf",
+        "https://docs.fintechos.com/RN/FintechOS%20Release%20Notes.pdf",
+        "https://fintechos.com/job/senior-presales-consultant-uk",
+        "https://docs.fintechos.com/Studio/21.1.0/UserGuide/FintechOS%20Studio%2021.1.0%20User%20Guide.pdf"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        null,
+        "Mon, 20 Dec 2021 00:00:00 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/job/senior-presales-consultant-uk",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11220
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS legal entities countries subsidiaries company registry Fintech OS SRL UK Romania",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/fintechos/___bIdiqfH1qyHy9mYOzCK8zTEHBM7n_Y8jEwKiQ5_R1s",
+        "https://fintechos.com?p=545",
+        "https://fintechos.com/privacy-policy",
+        "https://find-and-update.company-information.service.gov.uk/company/11857916/persons-with-significant-control",
+        "https://www.risco.ro/en/verifica-firma/fintech-os-cui-38120136"
+      ],
+      "published_dates": [
+        "Wed, 18 Nov 2026 00:00:00 GMT",
+        "Wed, 01 Apr 2026 12:11:37 GMT",
+        "Wed, 01 Apr 2026 12:11:37 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/privacy-policy",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13047
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://docs.fintechos.com/CN/KeysFinConnector/1.0/UserGuide/Content/CompanyGeneralInformation.htm"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://docs.fintechos.com/CN/KeysFinConnector/1.0/UserGuide/Content/CompanyGeneralInformation.htm",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3231
+    }
+  ]
+}

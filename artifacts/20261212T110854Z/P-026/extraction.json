@@ -1,0 +1,19 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E31: value 29-99 GBP is not written in the excerpt; dropped",
+    "E38: value 30-40 card transactions is not written in the excerpt; dropped",
+    "E48: value 10000-10000 GBP is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Retail Merchant Services"
+  ],
+  "possible_conflicts": [
+    "S5: The document is hosted on tcv.com rather than the supplied company domain, and the supplied official-site text describes Retail Merchant Services as a payments provider; the document's company identity and claims are not independently confirmed by the supplied-domain text."
+  ],
+  "missing_information": [
+    "S6: No open job roles are listed in the supplied document, so hiring and country footprint from open roles cannot be extracted.",
+    "S6: The supplied document is not on the supplied company domain, and the official_site text does not establish that this Indeed page describes the same business; scope is therefore unknown.",
+    "S10: The document describes Liberis Ltd's Revenue Finance product, not Retail Merchant Services' own business; no Retail Merchant Services-specific facts are stated."
+  ]
+}

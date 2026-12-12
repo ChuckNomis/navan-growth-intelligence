@@ -1,0 +1,27 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "S2: the job board is the company's; scope unknown of its roles set to entity",
+    "E18: value 36-36 employees is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "S6: the job board is the company's; scope unknown of its roles set to entity",
+    "E36: value 40000-50000 GBP is not written in the excerpt; dropped",
+    "E41: value 6-6 years is not written in the excerpt; dropped",
+    "E48: value 2019-2019 year is not written in the excerpt; dropped",
+    "E49: value 5000000-5000000 units is not written in the excerpt; dropped",
+    "E63: value 1.5-2 times conventional plastic cost is not written in the excerpt; dropped",
+    "E69: value 3-3 countries is not written in the excerpt; dropped",
+    "E79: value 15-100 ml is not written in the excerpt; dropped",
+    "E80: value 30-500 ml is not written in the excerpt; dropped",
+    "E81: value 100-400 ml is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Shellworks"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The page states 7 jobs, but only 7 role listings are included; no additional roles are shown.",
+    "S7: The supplied job page states that the position was filled or the ad expired; it does not provide an open role to report.",
+    "S9: The supplied document is not on shellworks.com; the official-site text describes Vivomer but does not establish that the article's company is the same entity, so observations are scoped unknown.",
+    "S9: No employee headcount, staff business travel, travel spend, or annual travel booking value is stated."
+  ]
+}

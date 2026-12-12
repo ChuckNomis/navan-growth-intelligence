@@ -21,7 +21,7 @@ from navan_growth.domain.enums import (
 from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
-from navan_growth.research.tools import ResearchSession, _page_key, about_page, job_board, linked_company_page
+from navan_growth.research.tools import ResearchSession, _page_key, identity_page, job_board, linked_company_page
 from navan_growth.research.validation import (
     HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
@@ -234,10 +234,13 @@ def build_bundle(lead: NormalizedLead, evidence: list[Evidence], completeness: R
         draft.model_copy(update={"bundle_sha256": draft.compute_sha256()}).model_dump_json())
 
 
+_LEGAL_FORM = r"(?:ltd|limited|llp|plc|inc|llc|gmbh)"
+
+
 def _names(lead: NormalizedLead) -> set[str]:
     """The lead's company name, also without a legal suffix, normalized. A domain alone names no company."""
     name = normalize_text(lead.lead.company_name)
-    short = re.sub(r"\b(ltd|limited|llp|plc|inc|llc|gmbh)\.?$", "", name).strip(" ,.")
+    short = re.sub(rf"\b{_LEGAL_FORM}\.?$", "", name).strip(" ,.")
     return {n for n in (name, short) if len(n) >= 3}
 
 
@@ -246,10 +249,16 @@ def _name_pattern(name: str) -> str:
     return rf"(?<![\w.]){re.escape(name)}(?![\w]|\.\w)"
 
 
+def _legal_name_pattern(name: str) -> str:
+    return rf"(?<![\w.]){re.escape(name)},?\s+{_LEGAL_FORM}\b"
+
+
 def home_identity(lead: NormalizedLead, session: ResearchSession, evidence_id: str,
                   as_of: datetime) -> tuple[Evidence | None, str | None]:
     """The entity check by code (ADR-013): a verified identity item when the home page of the supplied domain, or its
     about page (ADR-024: a home page can show the name as a picture only), names the company. No model call.
+    ADR-026: also a contact page that gives the name in its legal form ("Example Ltd"). Privacy and terms pages are
+    not read: they also name processors, group companies and former owners.
     A parked page, or a page that names another company (a redirect), gives no item.
     shortcut: a name match on the page text; a short common name can match by chance. The review flow checks it.
     """
@@ -259,22 +268,22 @@ def home_identity(lead: NormalizedLead, session: ResearchSession, evidence_id: s
         return None, "home page not retrieved: no entity check by code" if session.home_url else None
     if _PARKED.search(normalize_text(session.contents[source.source_id])):
         return None, f"{source.source_id}: the home page is a parked or for-sale page"
-    about = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK and s.scope == EntityScope.ENTITY
-             and s.source_type == SourceType.OFFICIAL_SITE and s is not source and about_page(s.url)]
-    checks = [(s, n) for s in [source, *about] for n in sorted(_names(lead), key=len, reverse=True)]
-    for page, name in checks:
+    others = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK and s.scope == EntityScope.ENTITY
+             and s.source_type == SourceType.OFFICIAL_SITE and s is not source and identity_page(s.url)]
+    checks = [(s, _name_pattern(n) if identity_page(s.url) != "contact" else _legal_name_pattern(n))
+              for s in [source, *others] for n in sorted(_names(lead), key=len, reverse=True)]
+    for page, pattern in checks:
         text = session.contents[page.source_id]
-        if match := re.search(_name_pattern(name), text, re.IGNORECASE):
+        if match := re.search(pattern, text, re.IGNORECASE):
             excerpt = " ".join(text[max(0, match.start() - 80):match.end() + 120].split())
-            where = "home" if page is source else "about"
             obs = ExtractedObservation(source_id=page.source_id, evidence_type=EvidenceType.IDENTITY,
-                                       observation=f"The {where} page of {lead.canonical_domain} names "
+                                       observation=f"{page.url} names "
                                                    f"{lead.lead.company_name} (code check, no model).",
                                        supporting_excerpt=excerpt, scope=EntityScope.ENTITY)
             item, _ = to_evidence(obs, page, text, evidence_id, as_of)
             if item.validation_status == ValidationStatus.VERIFIED:
                 return item, None
-    return None, f"{source.source_id}: the home page and the about pages do not name {lead.lead.company_name}"
+    return None, f"{source.source_id}: the home page and the about and contact pages do not name {lead.lead.company_name}"
 
 
 def entity_match(lead: NormalizedLead, bundle: EvidenceBundle) -> EntityMatch:

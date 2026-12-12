@@ -157,12 +157,16 @@ def job_page(url: str, domain: str, company_name: str) -> bool:
 
 # Exact names: "company-acquisition" is an article about another company, not the company's own about page.
 _ABOUT_SEGMENTS = {"about", "about-us", "company", "our-company", "who-we-are", "our-story"}
+_CONTACT_SEGMENTS = {"contact", "contact-us"}
 
 
-def about_page(url: str) -> bool:
-    """ADR-024: the path ends with an about name and has no story segment (blog, news, press)."""
-    segments = [s for s in unquote(urlsplit(url).path).lower().split("/") if s]
-    return bool(segments) and segments[-1] in _ABOUT_SEGMENTS and not any(s.startswith(_STORY_SEGMENTS) for s in segments)
+def identity_page(url: str) -> str | None:
+    """ADR-024, ADR-026: "about" or "contact" when the path ends with such a name, else None. Before it, only a
+    locale ("en", "en-gb") or an about name can stand: /customers/acme/contact is about a customer."""
+    *parents, last = [s for s in unquote(urlsplit(url).path).lower().split("/") if s] or [""]
+    if not all(p in _ABOUT_SEGMENTS or re.fullmatch(r"[a-z]{2}(-[a-z]{2})?", p) for p in parents):
+        return None
+    return "about" if last in _ABOUT_SEGMENTS else "contact" if last in _CONTACT_SEGMENTS else None
 
 
 def job_listing(url: str, domain: str) -> bool:

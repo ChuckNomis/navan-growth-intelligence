@@ -988,3 +988,24 @@ def test_the_roles_of_the_own_board_are_entity_scope(job_text, scope, model_scop
              ExtractionResult(observations=[])]
     outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(found.pop(0)))
     assert [e.scope for e in outcome.evidence[:3]] == [scope, scope, EntityScope.UNKNOWN]  # The root names no company.
+
+
+@pytest.mark.parametrize("path, text, confirmed", [
+    ("en/contact-us", "Example Travel Co Ltd. 1 High Street", True),  # P-026: only the contact page names the company.
+    ("contact", "EXAMPLE TRAVEL CO, LIMITED", True),
+    ("contact", "Example Travel Co is our customer.", False),  # Not the legal form.
+    ("contact", "Example Travel Co Limitless", False),
+    # Codex review of ADR-026: a processor, a former owner, a customer page, a story.
+    ("privacy", "Othercorp is the controller. Example Travel Co Ltd is a processor.", False),
+    ("legal", "Operated by Othercorp, not affiliated with Example Travel Co Ltd.", False),
+    ("customers/example/contact", "Example Travel Co Ltd", False), ("customer-stories/acme/about", "Example Travel Co Ltd", False),
+    ("blog/contact", "Example Travel Co Ltd", False),
+])
+def test_a_contact_page_with_the_legal_name_can_confirm_the_entity(path, text, confirmed):
+    """ADR-026. SYNTHETIC: the model gives no identity item."""
+    s = session({"https://example.com": "Payment solutions", f"https://example.com/{path}": text})
+    s.seed()
+    s.extract([f"https://example.com/{path}"])
+    outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(ExtractionResult(observations=[])))
+    bundle = build_bundle(LEAD, outcome.evidence, ResearchCompleteness.COMPLETE, AT, "synthetic", None)
+    assert (entity_match(LEAD, bundle) == EntityMatch.CONFIRMED) == confirmed

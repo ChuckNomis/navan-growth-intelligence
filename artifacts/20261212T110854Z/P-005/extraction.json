@@ -1,0 +1,31 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E4: value 20-20 times is not written in the excerpt; dropped",
+    "E12: value 2-2 offices is not written in the excerpt; dropped",
+    "E14: value 100000000000-100000000000 USD is not written in the excerpt; dropped",
+    "E15: value 25000000-25000000 end-customers is not written in the excerpt; dropped",
+    "E16: value 3-3 regions is not written in the excerpt; dropped",
+    "E18: value 28000000-28000000 USD is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E29: value 1-1 countries is not written in the excerpt; dropped",
+    "E32: value 1.1-1.1 EUR is not written in the excerpt; dropped",
+    "E34: value 8-10 EUR is not written in the excerpt; dropped",
+    "E50: value 2017-2017 year is not written in the excerpt; dropped",
+    "S7: the same text as another copy of this page; not extracted again",
+    "E53: value 4-4 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, travel, travel spend, or annual travel booking value is stated.",
+    "S2: The document does not state employee headcount, staff business travel, travel spend, or annual travel booking value.",
+    "S8: The supplied document contains no distinct open job role title or location, so no hiring or country footprint items can be extracted.",
+    "S9: The supplied page states that the job has expired, and does not provide the role title or location in the supplied document text; no open hiring item or country footprint can be extracted.",
+    "S10: The supplied document does not state company headcount, hiring, office or country footprint, funding, staff business travel, spend, or annual travel booking value.",
+    "S12: The supplied document contains no job title or location for the URL\u2019s purported job posting, and no distinct open roles can be extracted.",
+    "S12: No company headcount, staff business travel, travel spend, annual travel booking value, funding, or office/country footprint is stated.",
+    "S13: The document does not state employee headcount, hiring, staff business travel, travel spend, annual travel booking value, funding, or revenue/growth figures.",
+    "S14: No actual employee headcount, office count, travel activity, hiring, funding, spend, or annual travel booking value is stated."
+  ]
+}

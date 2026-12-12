@@ -1,0 +1,270 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 14,
+  "summary": "### Research summary\n\n- **Identity:** The supplied domain belongs to Quantum Motion, a privately held quantum-computing company. Its LinkedIn company page identifies it as a computer-hardware company headquartered in London. The matching page is `linkedin.com/company/quantum-motion-tech`; a similarly named LinkedIn page describes an unrelated software company and should not be conflated with it.\n- **Headcount:** I did not find a verified exact employee count in the extracted sources. LinkedIn\u2019s company page did not provide a usable size range in the extracted text, so headcount remains unconfirmed.\n- **Locations:** Official contact information lists London and Oxford in the UK and San Sebasti\u00e1n in Spain. The company\u2019s announcement describes the Spanish office as a base for quantum-system development, integration and deployment. Official job postings also show roles in Sydney, Australia, and refer to facilities in London, Sydney, San Sebasti\u00e1n and Maryland, US.\n- **Business and travel needs:** Quantum Motion develops silicon-based quantum-computing technology. The extracted postings cover research software and quantum engineering, including work on designing, validating and operating quantum processors. The sources indicate work across multiple facilities, but do not establish how often employees travel or whether roles require routine client-site visits.\n- **Growth and funding:** The company announced a $160 million Series C in May 2026. Its Spain office announcement and open roles in multiple countries are evidence of international expansion and hiring.\n- **Onboarding and support complexity:** The evidence points to operations or hiring across the UK, Spain, Australia and the US. The sources reviewed do not establish the number of legal entities or provide a complete country-by-country entity structure.\n\n**Gaps and caveats:** No reliable headcount or LinkedIn size range was confirmed, and travel frequency and legal-entity count remain unknown. The extracted LinkedIn page supports the company identity and London headquarters, but not a usable employee-size figure.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://quantummotion.com",
+      "status": "ok",
+      "urls": 18
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2050
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6238
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2348
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/news",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2437
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.quantummotion.com/careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2133
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion jobs",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.jobs.personio.com?language=en",
+        "https://quantummotion.jobs.personio.com/job/2693093?language=en",
+        "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+        "https://quantummotion.jobs.personio.com/job/2858642",
+        "https://quantummotion.jobs.personio.com/job/2855769?language=en"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Fri, 30 Oct 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.jobs.personio.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2010
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion number of employees",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+        "https://quantummotion.com/quantum-motion-and-goldman-sachs-identify-quantum-applications-in-financial-services-project",
+        "https://quantummotion.com/about",
+        "https://quantummotion.com/pipeline-quantum-processor-architecture-for-silicon-spin-qubits",
+        "https://quantummotion.com/quantum-motion-appoints-anna-stockklauser-as-vp-of-product"
+      ],
+      "published_dates": [
+        "Mon, 10 Jul 2023 17:25:40 GMT",
+        "Wed, 30 Oct 2024 12:05:14 GMT",
+        "Thu, 17 Jul 2025 21:01:32 GMT",
+        "Thu, 15 Jun 2023 16:50:42 GMT",
+        "Mon, 06 Feb 2023 10:09:31 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/uk-chancellor-visits-quantum-motion"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2192
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion LinkedIn company page quantummotion.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/EvSv74F9KpR1",
+        "https://uk.linkedin.com/company/quantum-motion-tech",
+        "https://www.linkedin.com/company/quantum-motion",
+        "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+        "https://quantummotion.com/about"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 07 May 2026 08:00:10 GMT",
+        "Thu, 17 Jul 2025 21:01:32 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/quantum-motion-tech",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2302
+    },
+    {
+      "tool": "search",
+      "query": "site:quantummotion.com Quantum Motion offices Spain Australia lab office expansion 2025",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/news",
+        "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+        "https://quantummotion.com?p=3793",
+        "https://quantummotion.com/about",
+        "https://quantummotion.com/contact"
+      ],
+      "published_dates": [
+        "Thu, 17 Jul 2025 21:01:47 GMT",
+        "Wed, 04 Feb 2026 15:42:26 GMT",
+        "Wed, 04 Feb 2026 15:42:26 GMT",
+        "Thu, 17 Jul 2025 21:01:32 GMT",
+        "Thu, 17 Jul 2025 21:02:44 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4690
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/contact",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 377
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion Australia office Sydney 2026 official news hiring jobs",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+        "https://quantummotion.jobs.personio.com/job/2706777?language=en",
+        "https://quantummotion.com/early-career-opportunities",
+        "https://www.landed.jobs/companies/quantum-motion",
+        "https://quantummotion.jobs.personio.com/job/2257336?language=en"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 30 Apr 2026 15:25:35 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1436
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5028
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2706777?language=en",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:quantummotion.com Quantum Motion Series C $160 million 2026 funding official",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+        "https://www.quantummotion.com/series-c-funding",
+        "https://quantummotion.com/series-c-funding",
+        "https://quantummotion.com/quantum-motion-appoints-anna-stockklauser-as-chief-product-officer",
+        "https://quantummotion.com/resources"
+      ],
+      "published_dates": [
+        "Thu, 07 May 2026 08:00:10 GMT",
+        "Thu, 07 May 2026 08:00:03 GMT",
+        "Thu, 07 May 2026 00:00:00 GMT",
+        "Thu, 10 Sep 2026 12:00:22 GMT",
+        "Thu, 26 Feb 2026 18:46:30 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6006
+    }
+  ]
+}

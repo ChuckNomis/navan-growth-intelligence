@@ -1,0 +1,1176 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Quantum Motion builds utility-scale quantum computers based on silicon technology.",
+    "value": null,
+    "source_url": "https://quantummotion.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Quantum Motion develops quantum computing architectures compatible with standard silicon processing and designed for data centres.",
+    "value": null,
+    "source_url": "https://quantummotion.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "funding",
+    "found": "Quantum Motion won a \u00a314 million contract by Innovate UK to deliver a quantum computer based on silicon transistor technology.",
+    "value": "14 GBP",
+    "source_url": "https://quantummotion.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "funding",
+    "found": "Quantum Motion raised $160 million in a Series C.",
+    "value": "160 USD",
+    "source_url": "https://quantummotion.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "Quantum Motion develops fault-tolerant quantum computing hardware using silicon qubits.",
+    "value": null,
+    "source_url": "https://quantummotion.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "growth",
+    "found": "The company states a goal to reach one million qubits and beyond.",
+    "value": null,
+    "source_url": "https://quantummotion.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "headcount",
+    "found": "The team list contains 111 named people.",
+    "value": null,
+    "source_url": "https://quantummotion.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The company lists offices in the United Kingdom, Spain, and Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Quantum Motion builds large-scale quantum computers using silicon-spin architectures.",
+    "value": null,
+    "source_url": "https://quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion states it has 4 global offices.",
+    "value": "4 offices",
+    "source_url": "https://quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "headcount",
+    "found": "Quantum Motion states it has more than 110 team members.",
+    "value": "110 employees",
+    "source_url": "https://quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 110 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "other",
+    "found": "Quantum Motion states its team includes 27+ nationalities.",
+    "value": "27 other",
+    "source_url": "https://quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "funding",
+    "found": "Quantum Motion received a \u00a314 million contract from Innovate UK.",
+    "value": "14 GBP",
+    "source_url": "https://quantummotion.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "funding",
+    "found": "Quantum Motion closed the second tranche of its Series C investment.",
+    "value": null,
+    "source_url": "https://quantummotion.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "funding",
+    "found": "Quantum Motion raised a $160 million Series C.",
+    "value": null,
+    "source_url": "https://quantummotion.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion opened offices in Spain.",
+    "value": null,
+    "source_url": "https://quantummotion.com/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "Quantum Motion builds large-scale quantum computers using silicon-spin architectures.",
+    "value": null,
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "headcount",
+    "found": "Quantum Motion has more than 110 team members.",
+    "value": "110 employees",
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 110 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion has 4 global offices.",
+    "value": "4 offices",
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "Quantum Motion's team includes 27+ nationalities.",
+    "value": "27 other",
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion identifies Oxford, central London, Sydney (Australia), and San Sebastian (Spain) as locations.",
+    "value": null,
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "growth",
+    "found": "Quantum Motion describes its industry as rapidly growing.",
+    "value": null,
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "growth",
+    "found": "Quantum Motion refers to a latest milestone involving a full-stack prototype in 12 months.",
+    "value": "12 months",
+    "source_url": "https://www.quantummotion.com/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior DevOps Engineer in London, UK and San Sebasti\u00e1n, ES.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "hiring",
+    "found": "Open role: Director of Business Operations in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "Open role: Talent Partner in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "hiring",
+    "found": "Open role: R&D Project Manager - Analog/RF IC Design in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Digital IC Design Engineer in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior IC PDK Development Engineer in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Open role: Research Software Engineer in Sydney, AU.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Quantum Engineer in Maryland, US.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Open role: Communications & Events Manager in London, UK (hybrid).",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Technical Writer in London, UK (hybrid).",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "Open role: PhD Programme - 2027/2028 Academic Year in London, UK, Oxford, UK, Sydney, AU, San Sebasti\u00e1n, ES, and Melbourne, AU.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: Director of Systems Delivery in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "Open role locations include the United Kingdom.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "Open role locations include Spain.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "Open role locations include Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "Open role locations include the United States.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "travel",
+    "found": "The UK Chancellor visited Quantum Motion\u2019s London laboratory; this is a visit by an external official, not company staff travel.",
+    "value": null,
+    "source_url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion has a London laboratory.",
+    "value": null,
+    "source_url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "headcount",
+    "found": "The company employs 40 people.",
+    "value": "40 employees",
+    "source_url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 40 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "Quantum Motion is developing a technology platform based on scalable arrays of qubits using silicon technology.",
+    "value": null,
+    "source_url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "The company is developing fault-tolerant quantum computing architectures compatible with CMOS processes.",
+    "value": null,
+    "source_url": "https://quantummotion.com/uk-chancellor-visits-quantum-motion",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "identity",
+    "found": "Quantum Motion is described as developing a silicon-based scalable qubit technology platform.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/quantum-motion-tech",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "headcount",
+    "found": "The document reports 113 employees.",
+    "value": "113 employees",
+    "source_url": "https://uk.linkedin.com/company/quantum-motion-tech",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 113 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "footprint",
+    "found": "Headquarters are listed in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/quantum-motion-tech",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "travel",
+    "found": "A post says a Quantum Motion representative will attend APS2026 in Denver.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/quantum-motion-tech",
+    "reliability": "indirect_proxy",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "The company is listed as privately held.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/quantum-motion-tech",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion opened offices in Spain, establishing a permanent base for quantum system development, integration and deployment in the European Union.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion employs people across the UK, US, Australia and Europe.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "headcount",
+    "found": "Quantum Motion employs more than 100 people.",
+    "value": "100 employees",
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 100 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "business_model",
+    "found": "Quantum Motion develops and deploys full-stack quantum computers manufactured using industry-standard 300 mm CMOS wafer technology.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "business_model",
+    "found": "Quantum Motion develops cryoelectronics integrating qubits with classical control circuits for operation at deep cryogenic temperatures.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "growth",
+    "found": "Quantum Motion says its expansion in Europe demonstrates continued commitment to global collaborations and partnerships.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "other",
+    "found": "Quantum Motion and CIC nanoGUNE are jointly collaborating on initiatives focused on delivering fault-tolerant, utility-scale quantum systems in Europe.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion lists a location in London, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion lists a location in Oxford, UK.",
+    "value": null,
+    "source_url": "https://quantummotion.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion lists a location in San Sebastian, Spain.",
+    "value": null,
+    "source_url": "https://quantummotion.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion lists a location in Sydney, Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.com/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "identity",
+    "found": "Quantum Motion is described as a quantum computing scale-up headquartered in London.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "footprint",
+    "found": "The document describes facilities across London, Sydney, San Sebasti\u00e1n, and Maryland.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "other",
+    "found": "The founders are described as researchers from University College London and Oxford University.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "The document states over 40 years\u2019 experience developing qubits and quantum computing architectures.",
+    "value": "40 years",
+    "source_url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "business_model",
+    "found": "The company is developing quantum processors based on industrial-grade silicon chips.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "hiring",
+    "found": "Quantum Motion Technologies has an open Research Software Engineer role in Sydney, Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "headcount",
+    "found": "The company team is stated to have more than 110 members.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "footprint",
+    "found": "The company team is based in Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "footprint",
+    "found": "The company team is based in Spain.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "footprint",
+    "found": "The company team is based in the United Kingdom.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "footprint",
+    "found": "The company team is based in the United States.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "funding",
+    "found": "The company recently closed a Series C funding round of $160 million.",
+    "value": null,
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "travel",
+    "found": "The role typically requires 60% on-site attendance; this is a work-location requirement, not staff travel.",
+    "value": "60 percent",
+    "source_url": "https://quantummotion.jobs.personio.de/job/2668234?language=en",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "funding",
+    "found": "Quantum Motion announced a Series C financing round of $160 million.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion operates offices and labs in the UK.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion operates offices and labs in Spain.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "footprint",
+    "found": "Quantum Motion operates offices and labs in Australia.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "business_model",
+    "found": "Quantum Motion is building utility-scale quantum computers using industry-standard silicon transistors.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "growth",
+    "found": "Quantum Motion delivered a commercial deployment of a full-stack silicon CMOS quantum computer at the UK National Quantum Computing Centre in 2025.",
+    "value": "2025 year",
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "other",
+    "found": "Quantum Motion's silicon transistor-based approach is stated to reduce cost and space requirements 100-fold and energy consumption 1,000-fold compared to alternatives.",
+    "value": null,
+    "source_url": "https://quantummotion.com/quantum-motion-raises-160-million-series-c-to-deliver-quantum-computings-transistor-moment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "identity",
+    "found": "The home page of quantummotion.com names Quantum Motion (code check, no model).",
+    "value": null,
+    "source_url": "https://quantummotion.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

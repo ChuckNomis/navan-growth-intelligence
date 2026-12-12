@@ -1,0 +1,28 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E3: value 100-100 % is not written in the excerpt; dropped",
+    "E8: value 60-80 % is not written in the excerpt; dropped",
+    "E25: value 42-42 USD million is not written in the excerpt; dropped",
+    "E26: value 8-8 cities is not written in the excerpt; dropped",
+    "E32: value 42-42 USD is not written in the excerpt; dropped",
+    "E56: value 10-10 times is not written in the excerpt; dropped",
+    "S11: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E69: value 8-8 locations is not written in the excerpt; dropped",
+    "E72: value 42-42 USD million is not written in the excerpt; dropped",
+    "E78: value 5-5 days per week is not written in the excerpt; dropped",
+    "E79: value 2-5 years is not written in the excerpt; dropped",
+    "E97: value 42-42 USD million is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S3: The timeline narrative and year labels appear misaligned: the 2024 label follows the Series B expansion text, while the 2025 label follows the London multi-site operating model text."
+  ],
+  "missing_information": [
+    "S3: No distinct open employee roles with role titles and locations are listed in the supplied careers page; therefore no role-specific hiring items can be extracted.",
+    "S4: The page refers to open roles but does not list role titles or locations, so distinct open roles and country footprints cannot be extracted.",
+    "S5: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S12: The document does not state a numeric employee headcount, annual travel booking value, travel spend, or staff business-travel activity.",
+    "S12: The document says the network has been operational in the new locations since early September but does not specify the year."
+  ]
+}

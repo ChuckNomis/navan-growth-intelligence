@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261212T111112Z",
+  "evidence_bundle_sha256": "61fc9465f71dc8f26f10212586431a9fa06bc2a4e61120794f17405c4473a64d",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $48,000, but no direct current evidence of annual travel spend or booking volume supports or contradicts that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E33",
+        "E34"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two conference-related travel posts indicate occasions, not a current run rate; their publication dates are unspecified."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E48",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Two current roles fall below the rubric's growth-hiring threshold; funding and stated expansion intent alone do not establish the trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E23",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence identifies a UK/London location but does not establish the entity's complete geographic footprint or operational support needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E23",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E48",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current scoped evidence exists for hiring and company context, but key travel-spend and travel-intensity evidence is missing or indirect."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes likely travel spend or needs sufficient to assess whether the baseline tier or follow-up is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E31"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The company-page employee count is a correction to the supplied estimate under the rubric; there is no supported travel-spend contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 15126,
+    "output_tokens": 373,
+    "latency_ms": 2675,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

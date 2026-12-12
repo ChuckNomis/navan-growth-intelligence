@@ -1,0 +1,140 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261212T111338Z",
+  "evidence_bundle_sha256": "b2bdc11bd93932ecef6d9c14c50ead753100e74cf1f6b8ee34070b8043062e61",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E60",
+        "E61",
+        "E74",
+        "E75",
+        "E76",
+        "E77"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of annual travel spend or booking volume; product-order quantities do not establish travel GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E30",
+        "E56",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A role requires domestic and international partner travel, but frequency or company-wide travel volume is not specified."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Seven distinct current roles are hiring evidence from one source; this does not establish rapid growth independently."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E56",
+        "E67",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence identifies facilities across the UK, EU and US and integrated manufacturing/quality/logistics operations, but does not establish multiple legal entities or regulated travel controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E30",
+        "E56",
+        "E67",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend or booking-volume evidence; operational footprint and hiring inform some dimensions but are not comprehensive."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E30",
+        "E56",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring and partner-travel evidence may suggest needs beyond the entered low GBV, but there is no direct booking/spend evidence to establish a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E56",
+        "E3",
+        "E69",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No lead input conflicts with the evidence; operational sites across regions do not contradict the separate UK-based production statement."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16749,
+    "output_tokens": 445,
+    "latency_ms": 3791,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

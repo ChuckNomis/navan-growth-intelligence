@@ -1,0 +1,111 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261212T111458Z",
+  "evidence_bundle_sha256": "d1d19c3d108cd8c9ad06949ce442d4ba75cfc83f238b1a81a04ec6ec8ce1f302",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000, but there is no direct, current, scoped evidence of annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes HIVED's own business-travel frequency or run rate; delivery operations and site-to-site travel for one role do not establish company travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E40",
+        "E76",
+        "E84"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Three distinct current roles meet the rubric's growth-hiring threshold; hiring alone does not establish rapid growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E10",
+        "E77",
+        "E83"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates London operations and work across depots/sites, but does not establish multiple legal entities or countries."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E40",
+        "E76",
+        "E77",
+        "E84"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current, entity-scoped evidence supports growth hiring and some operational/site complexity, but there is no direct current travel-spend or booking-volume evidence, and travel intensity remains unclear."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E40",
+        "E76",
+        "E84"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current growth hiring suggests the baseline follow-up may merit review, but evidence does not establish a different travel-spend tier or travel intensity."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E10",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity match is confirmed; there is no evidence contradicting the entered GBV or other lead input. Absence of travel-spend evidence is not a contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 21440,
+    "output_tokens": 392,
+    "latency_ms": 3000,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

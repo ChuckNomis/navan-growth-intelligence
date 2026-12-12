@@ -1,0 +1,271 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 14,
+  "summary": "### IMU Biosciences \u2014 research summary\n\n- **Identity and business:** The supplied domain is IMU Biosciences\u2019 official site. The company describes a platform for high-resolution immune profiling and analysis, applying AI/ML to understand immune health and disease. Its work includes collaborations with research and technology partners, including UK Biobank, Waters Corporation and Ultima Genomics.\n- **Headcount:** LinkedIn\u2019s extracted company page confirms the company identity and description, but the extracted text does not provide a size range. The search result showed **11\u201350 employees**, but that snippet is not extracted evidence, so I have not treated it as confirmed.\n- **Locations and roles:** The extracted job postings list London for both a full-time, on-site Scientist II \u2013 Molecular Biology role and a full-time, hybrid Corporate Counsel role. The available evidence points to London-based hiring; it does not establish other offices or countries of operation.\n- **Travel requirements and operating complexity:** The postings reviewed do not state travel requirements. The UK Biobank collaboration indicates work with external partners, but the evidence does not establish routine employee travel, multiple legal entities, or a multi-country operating footprint.\n- **Growth:** The company\u2019s official news page reports that its Series A financing reached **over $53 million**. Another official announcement describes a UK Biobank project to profile samples from an initial cohort of 80,000 participants, with a \u00a31.57 million UK government Sovereign AI grant noted in the announcement.\n\n**Gaps and caveats:** The extracted LinkedIn page did not expose employee range or locations. Evidence on office footprint, travel in roles, and legal-entity/country complexity is limited. No identity contradiction surfaced; the LinkedIn page and official domain are consistent with IMU Biosciences.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://imubiosciences.com",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4915
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1383
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 882
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/bringing-hd-immunology-to-uk-biobank",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8817
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.imubiosciences.com/careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 882
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/immunic-therapeutics",
+        "https://job-boards.greenhouse.io/imvtcorporation"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 420
+    },
+    {
+      "tool": "search_result",
+      "url": "https://imubiosciences.com/careers",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences number of employees",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/careers",
+        "https://www.imubiosciences.com/careers",
+        "https://www.imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer",
+        "https://imubiosciences.com/news/imu-biosciences-expands-leadership-team-with-appointment-of-industry-experts-dr-john-baker-as-chief-executive-officer-and-dr-jason-brown-as-chief-business-officer"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Tue, 17 Sep 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/melio-health",
+        "https://www.linkedin.com/company/imubiosciences",
+        "https://uk.linkedin.com/company/imubiosciences",
+        "https://tavily.com/knowledge/company/ixRpIqcfW3Pq",
+        "https://telescoped.com/company/imu-biosciences"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/imubiosciences",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2529
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/imubiosciences IMU Biosciences jobs location travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/imubiosciences/3162f062-fe31-4028-962b-d65a860f0323",
+        "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+        "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+        "https://jobs.ashbyhq.com/imubiosciences/3f39ac1e-87fb-4481-9ded-6be735f17b22",
+        "https://jobs.ashbyhq.com/imubiosciences/99b9590e-6032-41e5-8d19-301656c25eb1"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 27 Oct 2026 13:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162610d-3e2a-4bee-b87c-7e79cc82e6c3",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6429
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/a2ae2e1f-4529-4ea7-950c-bc2a2c84a26f",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4170
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3162f062-fe31-4028-962b-d65a860f0323",
+      "source_id": "S10",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/3f39ac1e-87fb-4481-9ded-6be735f17b22",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/imubiosciences/99b9590e-6032-41e5-8d19-301656c25eb1",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "IMU Biosciences funding expansion office hiring news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://afterraise.com/company/imu-biosciences",
+        "https://seedtable.com/companies/imu-biosciences",
+        "https://www.fundz.net/fundings/imu-biosciences-funding-round-9bf56a",
+        "https://dealroom.co/companies/imu-1",
+        "https://canvasbusinessmodel.com/products/imu-biosciences-bcg-matrix"
+      ],
+      "published_dates": [
+        "Sat, 28 Nov 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Sat, 13 Jul 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "site:imubiosciences.com/news IMU Biosciences funding Series A 2024",
+      "status": "ok",
+      "urls": [
+        "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+        "https://www.imubiosciences.com/news/53-million-in-series-a-funding-secured",
+        "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+        "https://imubiosciences.com/news/nvidia-inception-programme"
+      ],
+      "published_dates": [
+        "Mon, 01 Jun 2026 00:00:00 GMT",
+        null,
+        "Mon, 19 Oct 2026 00:00:00 GMT",
+        "Sun, 01 Feb 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/53-million-in-series-a-funding-secured",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8363
+    },
+    {
+      "tool": "extract",
+      "url": "https://imubiosciences.com/news/imu-is-collaborating-with-uk-biobank-waters-corporation-and-ultima-genomics",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7370
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "warnings": [
+    "E5: value 100000000-100000000 data points is not written in the excerpt; dropped",
+    "E6: value 2-2 ml is not written in the excerpt; dropped",
+    "E11: value 100000000-100000000 datapoints is not written in the excerpt; dropped",
+    "S5: the same text as another copy of this page; not extracted again",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E29: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E32: value 1-1 countries is not written in the excerpt; dropped",
+    "E37: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E51: value 100000000-100000000 immune data points is not written in the excerpt; dropped",
+    "E57: value 100000000-100000000 data points per sample is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S9: The supplied document is hosted on an external Ashby jobs domain rather than imubiosciences.com; the official-site text describes IMU Biosciences and the job document identifies IMU Biosciences, so the company identity appears consistent."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open role titles or locations, office footprint, funding amounts, travel activity, travel spend, or annual travel booking value is stated in the supplied document.",
+    "S3: The document lists 2 distinct open roles; neither role has a stated location.",
+    "S3: No country is stated for the open roles.",
+    "S4: The document does not state IMU Biosciences\u2019 employee headcount, staff travel, travel spend, or annual travel booking value."
+  ]
+}

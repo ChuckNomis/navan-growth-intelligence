@@ -1,0 +1,351 @@
+{
+  "prompt_version": "1.6",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Shellworks \u2014 shellworks.com\n\n- **Identity and business:** The supplied domain is Shellworks\u2019 official site. Shellworks describes itself as a design-led materials company developing VIVOMER, a plastic-free material for packaging and consumer goods. Its site describes working with brands from concept through to retail, and says it has shipped more than 8 million parts globally. (Official site pages S1, S10\u2013S11; LinkedIn page extraction S4.)\n- **Headcount and location:** LinkedIn search results list the company size as **11\u201350 employees** and London as its location. The LinkedIn page itself could not be extracted, so those details are not independently confirmed from the page. The official careers pages place roles in London, N4.\n- **Hiring and work pattern:** The careers listing showed seven openings, all appearing London-based. Extracted engineering postings describe scaling manufacturing and materials production; one specifies four days in the office and one from home. These roles indicate active hiring and a manufacturing-focused operation, but the reviewed postings did not establish routine travel or field/client-site work.\n- **Growth:** Press coverage reports a **$15 million Series A** intended to scale VIVOMER production and support expansion into the US and EU wellness markets. This is secondary reporting, not an extracted company announcement.\n- **Offices and operating complexity:** Evidence reviewed points to London as the work location. The US/EU expansion reference concerns target markets; it does not establish offices, legal entities, or hiring in those regions.\n\n**Gaps and caveats:** No verified exact headcount, additional office locations, legal-entity/country footprint, or clear direct employee travel requirement was found. LinkedIn extraction failed. The funding and expansion information comes from press coverage rather than a primary company source. No material identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://shellworks.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6620
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks jobs",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs",
+        "https://shellworks.teamtailor.com",
+        "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+        "https://shellworks.teamtailor.com/jobs/7838956-product-manufacturing-engineer",
+        "https://shellworks.teamtailor.com/jobs/8190711-process-engineer"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Fri, 07 Aug 2026 13:22:04 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 426
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/faqs",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks number of employees",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team",
+        "https://www.shellworks.com/team",
+        "https://www.shellworks.com",
+        "https://shellworks.com/faq"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/team",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3374
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks shellworks.com LinkedIn company page employees locations",
+      "status": "ok",
+      "urls": [
+        "https://contactout.com/company/Shellworks-82757",
+        "https://graphiq.ai/dossier/shellworks",
+        "https://uk.linkedin.com/company/shellworks",
+        "https://tavily.com/knowledge/company/0VQWRYPfzxQV",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/employee-directory?page=3"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 11 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/shellworks",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2713
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.teamtailor.com/jobs Shellworks jobs travel customer site field work",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+        "https://shellworks.teamtailor.com/jobs",
+        "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+        "https://shellworks.teamtailor.com/jobs/7838956-product-manufacturing-engineer",
+        "https://shellworks.teamtailor.com/jobs/7360727-mechanical-design-engineer"
+      ],
+      "published_dates": [
+        "Fri, 07 Aug 2026 13:22:04 GMT",
+        null,
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Tue, 10 Mar 2026 11:59:32 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4406
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4492
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/7360727-mechanical-design-engineer",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1297
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/finscann_startups-startupfunding-climatetech-activity-7435226762059333633--xAo",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/datapile-co_uk-startup-shellworks-activity-7436780620405538816-Ko79",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks funding investment expansion manufacturing facility London 2024 2025 official",
+      "status": "ok",
+      "urls": [
+        "https://re-sources.co/london-based-biomaterials-startup-shellworks-has-successfully-raised-15-million-in-a-series-a-funding-round",
+        "https://www.fundz.net/fundings/shellworks-funding-round-4a9452",
+        "https://www.greenqueen.com.hk?p=84450"
+      ],
+      "published_dates": [
+        "Thu, 12 Mar 2026 16:25:21 GMT",
+        null,
+        "Mon, 09 Mar 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks $15 million Series A official press release 2025 Vivomer",
+      "status": "ok",
+      "urls": [
+        "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89",
+        "https://ambienteplastico.com/shellworks-bioplastico-vivomer-financiacion-produccion-envases-biodegradables",
+        "https://spnews.com/shellworks-vivomer",
+        "https://www.mapco.ai/company/shellworks"
+      ],
+      "published_dates": [
+        "Wed, 04 Mar 2026 16:05:00 GMT",
+        null,
+        "Wed, 04 Mar 2026 18:09:02 GMT",
+        "Wed, 04 Mar 2026 14:11:30 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2409
+    },
+    {
+      "tool": "extract",
+      "url": "https://re-sources.co/london-based-biomaterials-startup-shellworks-has-successfully-raised-15-million-in-a-series-a-funding-round",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2091
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/faqs",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.com Shellworks London manufacturing facility Vivomer expansion US EU",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/products",
+        "https://shellworks.com/faq",
+        "https://shellworks.com",
+        "https://shellworks.com/catalogue"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 03 Apr 2026 06:34:30 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/faq",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17938
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/products",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6806
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks company employees headcount LinkedIn 11-50 London official",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/the-shellworks",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/email-format",
+        "https://contactout.com/company/Shellworks-82757",
+        "https://uk.linkedin.com/company/shellworks",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89/employee-directory"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/the-shellworks",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.teamtailor.com/jobs Shellworks London jobs 2026 open roles countries",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs",
+        "https://shellworks.teamtailor.com/jobs/7838956-manufacturing-design-engineer",
+        "https://shellworks.teamtailor.com/jobs/7838956-product-manufacturing-engineer",
+        "https://shellworks.teamtailor.com/jobs/8190711-process-engineer",
+        "https://shellworks.teamtailor.com/jobs/7360727-mechanical-design-engineer"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Tue, 02 Jun 2026 14:38:06 GMT",
+        "Fri, 07 Aug 2026 13:22:04 GMT",
+        "Tue, 10 Mar 2026 11:59:32 GMT"
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/catalogue",
+        "https://shellworks.teamtailor.com"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/catalogue",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14806
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 312
+    }
+  ]
+}

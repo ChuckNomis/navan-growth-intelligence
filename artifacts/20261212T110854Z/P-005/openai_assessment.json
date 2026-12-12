@@ -1,0 +1,127 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261212T111010Z",
+  "evidence_bundle_sha256": "fbf5f469d054df83d345c8a55fe49461df31e31dcd7a1ab238f5f08d47d15891",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000; no direct current travel-spend or booking-volume evidence supports changing the entered band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes a travel run rate; office locations and a one-off personal marathon reference do not establish company travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Three distinct current roles constitute growth hiring, but no independent current source establishes rapid growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Group policy lists multiple legal entities across countries and states security certifications; the evidence may describe group scope rather than the exact signup entity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E22",
+        "E45",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and organizational footprint evidence exist, but there is no direct current travel-spend or travel-intensity evidence, and some footprint evidence concerns group or subsidiary scope."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E22",
+        "E45",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring and multi-country organizational complexity may warrant a different follow-up, but available evidence does not establish spend or travel needs sufficiently to conclude the baseline is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E44",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The differing headquarters descriptions have a scope distinction: one identifies the LinkedIn company page HQ as London, while the privacy policy identifies Fintech OS SRL HQ as Bucharest; the evidence does not establish a conflict for the same scoped entity."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13677,
+    "output_tokens": 457,
+    "latency_ms": 3703,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

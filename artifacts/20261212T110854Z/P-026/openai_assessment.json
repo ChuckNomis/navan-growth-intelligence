@@ -1,0 +1,102 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.5",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261212T111607Z",
+  "evidence_bundle_sha256": "5de76fcff6cce8fd5e4b8df8d615c3081ba48597dd97c6e3880df08c6da0ec91",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of this company's annual travel spend or booking volume; entered GBV is not supported or materially contradicted by direct spend evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes payment products and customer operations, not the company's own business travel frequency or run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "E13 is an undated profile description calling the company fast-growing; no dated or current expansion evidence is provided, and current distinct hiring roles are zero."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E15",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence locates the company in Milton Keynes but does not establish its full entity, country, office, or operating complexity; entity match is uncertain."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Lead entity match is uncertain and the bundle has no direct, current, scoped travel evidence for the material dimensions."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is insufficient travel-spend, travel-intensity, or current growth evidence to judge whether the baseline tier or follow-up is misaligned."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E12"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead entity match is explicitly uncertain; the website and profile identify a similarly named entity but do not resolve whether it is the lead company. No substantive disagreement is established."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9254,
+    "output_tokens": 362,
+    "latency_ms": 2867,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}
