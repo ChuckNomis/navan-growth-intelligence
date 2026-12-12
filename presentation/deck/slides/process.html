@@ -10,9 +10,9 @@
 </svg>
 <p class="strong mid-text">live development rounds</p>
 </div>
-<div class="card hotcard grow" style="padding:40px 44px; gap:12px"><p class="tag-ai">Evaluation</p><p class="num hot" style="font-size:170px">15</p><h3>evaluation prospects</h3><p>One final run, after the rules were fixed: <b>15 of 15 finished without a failed step.</b></p></div>
+<div class="card hotcard grow" style="padding:40px 44px; gap:12px"><p class="tag-ai">Evaluation</p><p class="num hot" style="font-size:170px">15</p><h3>evaluation prospects</h3><p>One final run, after the rules were fixed. <b>15 of 15 finished without a failed step,</b> in 77 seconds on average.</p></div>
 </div>
-<p class="lead">This shows that the system runs reliably on these prospects. It does not show that the recommendations are correct.</p>
+<p class="lead"><b>553 automated tests pass.</b> These results show that the system runs reliably. They do not show that the recommendations are correct.</p>
 <p class="foot">Partially independent evaluation set. Methodology and limits: <a href="{{S:method}}">slide {{N:method}}</a>. Development log: <a href="{{S:devlog}}">slide {{N:devlog}}</a>.</p><div class="pageno"></div>
-<aside>I split the 43 prospects before the full test rounds: 28 to develop on and 15 to evaluate. Then I worked in a loop: run the 28 with live research, find the cause of each problem, fix it, add a test, and run again. There were five full live rounds. Then I fixed the version of the rules and ran the 15 once. All 15 finished without a failed step. This is a separate evaluation, not a blind test. Attio was my first test case, and I saw all 43 rows before the split. The exact method and all limits are in the appendix.</aside>
+<aside>I split the 43 prospects before the full test rounds: 28 to develop on and 15 to evaluate. Then I worked in a loop: run the 28 with live research, find the cause of each problem, fix it, add a test, and run again. There were five full live rounds. Then I fixed the version of the rules and ran the 15 once. All 15 finished without a failed step, in 77 seconds on average. The 553 tests check the code, not the recommendations. This is a separate evaluation, not a blind test. Attio was my first test case, and I saw all 43 rows before the split. The exact method and all limits are in the appendix.</aside>
 </section>

@@ -1,5 +1,5 @@
 <section id="eval-design" class="tint">
-<h2>Appendix: how the golden set stays fair</h2>
+<h2>Appendix: how the golden dataset stays fair</h2>
 <div class="row" style="gap:56px">
 <div class="col" style="width:800px; gap:14px">
 <p class="strong">Rules for the labels</p>
@@ -7,7 +7,7 @@
 <tr><th style="width:28%">Risk</th><th style="width:72%">Rule</th></tr>
 <tr><td><b>Easy cases only</b></td><td>Sample by tier, sector, country and size. Include leads that were not flagged.</td></tr>
 <tr><td><b>Future facts</b></td><td>Freeze the signup view. Keep later outcomes in another record with its own date.</td></tr>
-<tr><td><b>Copied answers</b></td><td>Reviewers work alone and do not see the recommendation.</td></tr>
+<tr><td><b>Copied answers</b></td><td>Reviewers work alone and do not see the recommendation. Sales feedback does not go into the set automatically.</td></tr>
 <tr><td><b>Forced labels</b></td><td>Keep “unknown”. With no verified annual GBV, do not invent a tier.</td></tr>
 <tr><td><b>Same company twice</b></td><td>Split by company group and by time. Add new leads later.</td></tr>
 <tr><td><b>Moving target</b></td><td>Keep development cases apart from the test. Lock labels, evidence, rubric, models and rules. Set pass limits first.</td></tr>

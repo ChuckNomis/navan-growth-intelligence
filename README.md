@@ -15,6 +15,7 @@ It is a local proof of concept. Nothing is deployed on AWS. All account figures 
 | One full run, from signup to decision (Attio) | [artifacts/20261212T113430Z/P-002/](artifacts/20261212T113430Z/P-002/) |
 | The prompts and the scoring guides | [prompts/](prompts/), [rubrics/](rubrics/) |
 | The routing rules | [policies/routing_policy.yaml](policies/routing_policy.yaml) |
+| How the agent and the LLM calls work | [src/navan_growth/research/README.md](src/navan_growth/research/README.md) |
 | The design decisions | [docs/decisions.md](docs/decisions.md) |
 
 Each run folder has a `report.html` for Sales. GitHub shows the source of an HTML file, so download the report and open it in a browser.

@@ -1,20 +1,17 @@
-<section id="evaluation" class="tint">
-<h2>What I measured, and what is still unknown</h2>
-<div class="row" style="gap:64px">
-<div class="col" style="width:610px; gap:22px">
-<div class="col" style="gap:4px"><p class="num hot">97%</p><h3>of quotes match the source page</h3><p class="small">3,177 of 3,267. The others were excluded. This shows where a fact comes from, not that it is true.</p></div>
-<div class="col rule" style="gap:8px"><h3>The system finished its work</h3><p class="small"><b>43 of 43</b> prospects got a recommendation, <b>40 of 43</b> with no failed step.</p><p class="small"><b>15 of 15</b> evaluation prospects had no failed step, in 77 seconds on average.</p></div>
-<div class="card hotcard" style="padding:20px 26px"><p class="small"><b class="hot">Next step: measure accuracy</b> on a golden dataset that sales experts review. Today, no result shows that the recommendations are correct.</p></div>
+<section id="evaluation" class="tint" style="padding:84px 128px 120px; gap:30px">
+<h2>Comparing two AI classification approaches</h2>
+<div class="row" style="gap:32px">
+<div class="card grow case" style="gap:8px; padding:26px 32px"><p class="tag">Primary model</p><h3>OpenAI GPT-6 Luna</h3><p class="small">A general-purpose LLM. It cites evidence, and the routing rules use its answers.</p></div>
+<div class="card hotcard grow case" style="gap:8px; padding:26px 32px"><p class="tag-ai">Experimental model, comparison only</p><h3>TypeSafe Jev</h3><p class="small">A specialized decision model. It writes no text: it selects a label and gives a probability.</p></div>
 </div>
-<div class="card grow" style="gap:20px; padding:32px 40px">
-<h3>Does the choice of AI model change the recommendation?</h3>
-<p class="small">Two models answered the same seven questions for 43 prospects: 301 answers each. For example: how much does the company travel, does it grow, is the evidence enough?</p>
-<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same AI assessment</p><p><b>41%</b> (122 of 301)</p></div><div class="track"><div class="bar" style="width:40.5%"></div></div></div>
-<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same sales follow-up</p><p><b>65%</b> (28 of 43)</p></div><div class="track"><div class="bar" style="width:65.1%"></div></div></div>
-<div class="col" style="gap:8px"><div class="row" style="justify-content:space-between"><p>Same tier recommendation</p><p><b>98%</b> (42 of 43)</p></div><div class="track"><div class="bar" style="width:97.7%"></div></div></div>
-<p class="small">The models often read the same evidence differently. Under the same rules, the tier recommendations mostly agree.</p>
+<p class="lead" style="font-size:32px"><b>Does the routing depend on the model?</b> Both got the same evidence, questions and rules.</p>
+<div class="card" style="gap:22px; padding:30px 40px">
+<h3>How often the two approaches agree</h3>
+<div class="row mid" style="gap:40px"><div class="col" style="width:330px; gap:0px"><p class="strong">AI assessments</p><p class="tiny">122 of 301 answers</p></div><div class="track grow" style="height:48px"><div class="bar" style="width:40.5%; height:48px; background:#B9431A"></div></div><p class="num2" style="width:140px; text-align:right">41%</p></div>
+<div class="row mid" style="gap:40px"><div class="col" style="width:330px; gap:0px"><p class="strong">Follow-up actions</p><p class="tiny">28 of 43 prospects</p></div><div class="track grow" style="height:48px"><div class="bar" style="width:65.1%; height:48px"></div></div><p class="num2" style="width:140px; text-align:right">65%</p></div>
+<div class="row mid" style="gap:40px"><div class="col" style="width:330px; gap:0px"><p class="strong">Recommended tiers</p><p class="tiny">42 of 43 prospects</p></div><div class="track grow" style="height:48px"><div class="bar" style="width:97.7%; height:48px"></div></div><p class="num2" style="width:140px; text-align:right">98%</p></div>
 </div>
-</div>
-<p class="foot">Models: OpenAI gpt-6-luna (its answers are used) and Jev (comparison only). Where they differ: <a href="{{S:models}}">slide {{N:models}}</a>. Golden dataset: <a href="{{S:golden}}">slide {{N:golden}}</a>.</p><div class="pageno"></div>
-<aside>There are three different questions here. Can I trace each fact? Yes: 97 percent of the quotes match the text of the source page, and the others are excluded. That is traceability. A page can still be wrong. Does the system finish its work? On this sample, yes. In 3 of the 43, a part of the page reading failed, and the rest of the evidence was used. Does the choice of the model matter? I let a second model, Jev, answer the same seven questions on the same evidence, and I ran the same rules on its answers offline. The two models give the same assessment only 41 percent of the time, mostly because one of them is unsure. The follow-up is the same for 28 of 43. The tier is the same for 42 of 43; only Healf differs. Is it correct? I do not know yet. That needs reference decisions from sales experts. I also do not know which model is more accurate. The 553 tests check the code, not the recommendations.</aside>
+<p class="lead" style="font-size:32px"><b>The rules keep the tier stable when the models disagree.</b> The follow-up stays sensitive to the model.</p>
+<p class="foot" style="bottom:44px">Agreement is not accuracy. Accuracy needs decisions from sales experts: <a href="{{S:golden}}">slide {{N:golden}}</a>. Each question and the uncertainty: <a href="{{S:models}}">slide {{N:models}}</a>.</p><div class="pageno" style="bottom:44px"></div>
+<aside>How much does the result depend on the model? To find out, I compared two different approaches. GPT-6 Luna from OpenAI is a general-purpose LLM, and it is the primary model. Jev from TypeSafe is a specialized decision model: it writes no text, it selects a label and gives a probability. Both got the same frozen evidence and the same seven questions, for all 43 prospects. Then I ran the same rules on the answers of each model. The individual answers agree in only 41 percent of the cases, mostly because one model is unsure and the other is not. The follow-up actions agree in 65 percent. The tiers agree in 98 percent: only Healf is different. The reason is the design: a tier change needs a verified number, and not a model opinion. But the follow-up action uses the growth label, so it is more sensitive. This does not show which model is correct. For that we need the golden dataset.</aside>
 </section>

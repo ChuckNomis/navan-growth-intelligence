@@ -1,5 +1,31 @@
 # Deck changelog
 
+## 2026-12-12: simpler slides and the post-signup rules
+
+Source: the revision brief "Deck simplification and post-signup revision". No new experiment, model call, rule change or deployment.
+
+**Structure.** 19 main slides (was 18) and 28 appendix slides, with the divider (was 24).
+
+- New main slide `reassess`: the inputs, the order of the rules, the limits and the approval after signup. `signup` shows the same rules on Greyparrot and Metaview.
+- New main slide `reliability`: four failures and the recovery from each. The old `workflow` diagram is now `state-machine` in the appendix.
+- New appendix slides: `tavily` (what Tavily offers, and what applies here), `contract` (the Pydantic schema and all labels) and `signup-rules` (the exact reassessment rules and the known gaps).
+- `results` has one visual. The 13 calls and the 30 provisional decisions are in `workload`.
+- `agent`, `assess`, `evaluation`, `golden`, `feedback` and `next` have less text and one message each.
+
+**Moved to the appendix.** The 97% quote match, 43 of 43 and 40 of 43 (`method`, `component-evals`), and the Python classes (`contract`).
+
+**Links.** `build.py` now links each `{{L:...}}` to the public repository. Its history has other commit IDs, so `method` shows `79f33fd` in place of `fc175c2`.
+
+**Facts found in this revision.**
+
+| Fact | Source |
+|---|---|
+| A verified GBV can change a tier only if the signup evidence is "sufficient". None of the 43 has this label, so today the rule gives an investigation | `reassessment.py`, the stored `openai_assessment.json` files |
+| The annual rate has no minimum period in the code. The policy file only has a note about a "sustained window" | `reassessment.py`, `routing_policy.yaml` |
+| Tavily advertises filters for prompt injection, PII and malicious sources. Its API reference has no setting for them, and they were not tested | tavily.com and docs.tavily.com, read on 12 December 2026 |
+
+`build.py` also stops when the reassessment limits in the policy do not agree with the slides.
+
 ## 2026-12-12: clarity and AI architecture
 
 Source: the revision brief "Make the technical story clear to a first-time reader". No new experiment, model call, rule change or deployment.
@@ -21,7 +47,7 @@ Source: the revision brief "Make the technical story clear to a first-time reade
 | "policy 1.8" | "rules version 1.8" | Plain language |
 | 552 tests | 553 tests | One new test for the report text |
 
-**Open.** The repository has no public address, so the file references on `close`, `feedback` and `sources` are text. Set `REPO_URL` and `REPO_REF` in `build.py` to make them links.
+**Open at that time.** The repository had no public address, so the file references were text.
 
 ## 2026-12-12: production architecture, golden set and sales feedback
 

@@ -1,0 +1,23 @@
+<section id="contract">
+<h2>Appendix: the schema for the seven assessments</h2>
+<div class="row" style="gap:48px">
+<div class="col" style="width:900px; gap:14px">
+<table class="data" style="width:900px">
+<tr><th style="width:36%">Question</th><th style="width:64%">Permitted labels</th></tr>
+<tr><td><b>Annual GBV band</b></td><td>under_100k, 100k_to_under_500k, 500k_plus, unknown</td></tr>
+<tr><td><b>Travel intensity</b></td><td>low, medium, high, unknown</td></tr>
+<tr><td><b>Growth</b></td><td>declining, stable, growing, rapidly_growing, unknown</td></tr>
+<tr><td><b>Support complexity</b></td><td>low, medium, high, unknown</td></tr>
+<tr><td><b>Evidence sufficiency</b></td><td>insufficient, partial, sufficient</td></tr>
+<tr><td><b>Misalignment risk</b></td><td>unlikely, possible, likely, unknown</td></tr>
+<tr><td><b>Contradictions</b></td><td>none_detected, minor, material, unknown</td></tr>
+</table>
+<p class="small"><b class="out">How it is enforced.</b> Strands sends the Pydantic schema to the model as a tool definition. Pydantic validates the answer after the model writes it. The provider’s native strict mode is not used.</p>
+<p class="small"><b class="out">When it fails.</b> The error goes back to the model for one more attempt. Then rule R01 keeps the tier and records the reason.</p>
+</div>
+<div class="col grow" style="gap:14px"><p class="strong">The contract in Python, shortened</p>
+<p class="mono" style="background:#E6ECF2; border-radius:12px; padding:22px 24px; line-height:1.42">class Growth(StrEnum):<br>&#160;&#160;DECLINING = "declining"<br>&#160;&#160;STABLE = "stable"<br>&#160;&#160;GROWING = "growing"<br>&#160;&#160;RAPIDLY_GROWING = "rapidly_growing"<br>&#160;&#160;UNKNOWN = "unknown"<br><br>class DimensionAssessment(<br>&#160;&#160;&#160;&#160;ModelOutputModel, Generic[LabelT]):<br>&#160;&#160;label: LabelT<br>&#160;&#160;evidence_ids: list[str]<br>&#160;&#160;uncertainty: list[str]<br><br>class Assessments(ModelOutputModel):<br>&#160;&#160;growth: DimensionAssessment[Growth]<br>&#160;&#160;…&#160;&#160;# 7 required fields</p>
+<p class="small">ModelOutputModel sets <b class="out">extra="forbid"</b>: an extra field, for example a tier, is refused.</p></div>
+</div>
+<p class="foot">Code: {{L:src/navan_growth/domain/schemas.py|schemas.py}}, {{L:src/navan_growth/domain/enums.py|enums.py}}, {{L:src/navan_growth/classification/model.py|model.py}}. Each question has a versioned scoring guide in {{L:rubrics/|rubrics/}}.</p><div class="pageno"></div>
+</section>

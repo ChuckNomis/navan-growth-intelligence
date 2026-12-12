@@ -95,3 +95,14 @@ th { text-align:left; color:#14233B; }
 .loopstep h3 { font-size:28px; line-height:1.15; }
 .loopstep .tiny { line-height:1.22; }
 .thin { width:40px; }
+.ladder { font-size:27px; line-height:1.2; }
+.ladder th { font-size:24px; padding:6px 18px; color:#5A6779; }
+.ladder td { padding:13px 18px; }
+.ladder td b { color:#14233B; }
+.ladder .hot { color:#B9431A; }
+.ladder .blue { color:#24558F; }
+.ladder .key td { background:#E6ECF2; }
+.failcard { width:420px; display:flex; flex-direction:column; gap:4px; justify-content:center; background:#FDFCFA; border:2px dashed #B9431A; border-radius:12px; padding:14px 22px; }
+.failcard h3 { font-size:32px; }
+.failcard ~ .step { padding:14px 22px; gap:0px; }
+.grow2 { flex:1.35; }

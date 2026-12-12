@@ -1,18 +1,19 @@
 <section id="next">
-<h2>Start without customer impact, then expand</h2>
+<h2>What I would improve next</h2>
+<div class="row lane" style="gap:32px; margin-top:-8px">
+<div class="card grow case" style="gap:12px; padding:30px 34px"><p class="tag">1. Better evidence</p><h3>More reliable company intelligence</h3><p>Confirm the company behind each source. Compare recent headcounts from independent sources.</p><p>Ask a person when sources disagree across a tier limit.</p></div>
+<div class="card hotcard grow case" style="gap:12px; padding:30px 34px"><p class="tag-ai">2. Better signals</p><h3>Navan’s own travel and support data</h3><p>Travel intensity is unknown for <b class="hot">38 of 43</b> prospects, because public pages rarely show it.</p><p>Verified bookings and support history can fill this gap.</p></div>
+<div class="card grow case" style="gap:12px; padding:30px 34px"><p class="tag">3. Better focus</p><h3>Prioritized sales outreach</h3><p>Order accounts by expected value and strength of evidence, within the capacity of the sales team.</p><p>Keep one open task for each account.</p></div>
+</div>
+<div class="col rule" style="gap:22px; padding-top:28px">
+<h3>How I would introduce it</h3>
 <div class="row lane">
-<div class="step stage hotcard" style="gap:8px; padding:26px 30px"><p class="tag-ai">1. Shadow mode</p><h3>Compare with today’s routing</h3><p class="small">The system runs beside today’s rule on real signups. No effect on customers.</p></div>
+<div class="col grow case" style="gap:4px"><p class="strong">Shadow mode</p><p class="small">The system runs beside today’s rule, with no effect on customers.</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step stage" style="gap:8px; padding:26px 30px"><p class="tag">2. Sales pilot</p><h3>A small group of AEs tries it</h3><p class="small">They receive account recommendations and evidence, review the usefulness and record feedback. Compare with a control group where feasible.</p></div>
+<div class="col grow case" style="gap:4px; padding-left:24px"><p class="strong">Sales pilot</p><p class="small">A small group of AEs uses the recommendations and rates them.</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step stage" style="gap:8px; padding:26px 30px"><p class="tag">3. Controlled rollout</p><h3>Enable tier changes</h3><p class="small">Only with approval by a person, and when the evaluation criteria are met.</p></div>
-</div>
-<h3 class="rule">What I would improve next</h3>
-<div class="row" style="gap:48px; margin-top:-14px">
-<div class="col grow" style="gap:8px; width:100px"><p class="tag">1. Company size</p><p class="strong">Catch each conflict between sources</p><p class="small">Compare every confirmed and dated source, so that a case like Healf goes to a person.</p></div>
-<div class="col grow" style="gap:8px; width:100px"><p class="tag">2. Travel and support</p><p class="strong">Use Navan’s own data</p><p class="small">Travel intensity is unknown for <b class="hot">38 of 43</b> prospects, because public pages rarely show it. Bookings and support history can.</p></div>
-<div class="col grow" style="gap:8px; width:100px"><p class="tag">3. Sales capacity</p><p class="strong">Prioritize accounts</p><p class="small">Order them by expected value and evidence quality, within the sales team’s capacity. Avoid multiple follow-up tasks for the same account.</p></div>
-</div>
-<p class="foot">All of this is proposed. Success measures: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>. Pilot plan: <a href="{{S:pilot}}">slide {{N:pilot}}</a>. Roadmap details: <a href="{{S:roadmap-more}}">slide {{N:roadmap-more}}</a>.</p><div class="pageno"></div>
-<aside>My recommendation is to start with shadow mode: the system runs beside today’s routing, and nobody outside the team sees a difference. At the same time, we build the golden set. Then a small group of account executives gets the recommendations with the evidence. I would start with calls, because a wrong call costs little and a wrong tier costs more. Tier changes come last, and a person approves each one. What do I improve first? The conflict check on company size, with a failing test before the fix. Then the biggest gap: for 38 of 43 prospects, the model could not judge the travel intensity. Public pages do not show travel spend, but Navan’s own data can. Then the output must fit into a sales day. I do not promise an increase in GBV, because there is no data for that yet.</aside>
+<div class="col grow case" style="gap:4px; padding-left:24px"><p class="strong">Controlled rollout</p><p class="small">Tier changes start when the accuracy targets are met.</p></div>
+</div></div>
+<p class="foot">All of this is proposed. Roadmap: <a href="{{S:roadmap-more}}">slide {{N:roadmap-more}}</a>. Pilot plan: <a href="{{S:pilot}}">slide {{N:pilot}}</a>.</p><div class="pageno"></div>
+<aside>Three improvements give the most value. First, more reliable company intelligence. A wrong company or an old employee count gives a wrong tier. So I would confirm the company for each source, compare recent estimates from independent sources, and ask a person when they disagree across a limit. Second, better signals. For 38 of the 43 prospects, the model could not judge the travel intensity, because public pages do not show it. Navan has its own data on bookings and support. This is the largest gap. Third, better focus. Sales has limited time, so the system must order the accounts by expected value and strength of evidence. To introduce the system, I would start in shadow mode, while we build the golden dataset. Then a small group of account executives uses it. Tier changes come last. I do not promise an increase in GBV, because there is no data for that yet.</aside>
 </section>

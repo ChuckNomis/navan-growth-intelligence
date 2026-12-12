@@ -10,7 +10,7 @@
 <tr><td><b>Bedrock and Guardrails</b></td><td>Model access with IAM. Guardrails can <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-independent-api.html">check text without a model call</a>.</td><td>The prompt attack filter <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-prompt-attack.html">does not check tool results</a>, so we call it on the page text</td></tr>
 <tr><td><b>AgentCore Observability</b></td><td>Sessions, steps, time, tokens and errors of the agent, in CloudWatch</td><td><a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability-configure.html">OpenTelemetry format</a>. Our own code needs the AWS OpenTelemetry package.</td></tr>
 <tr><td><b>AgentCore Evaluations</b></td><td>Scores the research steps, on demand and on live samples</td><td><a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations-types.html">Online</a> runs on live traffic, with no reference answers</td></tr>
-<tr><td><b>S3</b></td><td>Files that never change: evidence, decisions, golden set</td><td>Each evidence file keeps its SHA-256 hash</td></tr>
+<tr><td><b>S3</b></td><td>Files that never change: evidence, decisions, golden dataset</td><td>Each evidence file keeps its SHA-256 hash</td></tr>
 </table>
 <p class="small"><b>Outside AWS:</b> Tavily, and Jev only as a test. <b>Check before the build:</b> models and quotas in the Region, the guardrail on page text, cost for each lead, load, p95 and p99 times. A limit on parallel research only if a provider limits our rate.</p>
 <p class="foot">Pages read on 12 December 2026. The final results use no AWS service. Icons: official AWS Architecture Icons, July 2026.</p><div class="pageno"></div>

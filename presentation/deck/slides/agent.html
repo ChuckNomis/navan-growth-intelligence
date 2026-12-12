@@ -1,34 +1,28 @@
-<section id="agent" class="map tint">
-<h2>How the AI agent researches a company</h2>
-<p class="pill" style="position:absolute; left:1612px; top:40px; background:#24558F">Built, runs today</p>
-<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke="#37455A" stroke-width="3" stroke-linejoin="round" aria-label="The company name and domain and the research goals go to a Strands agent with an LLM. The agent uses the Tavily search and extract tools and gets short results. If a gap is left, it goes back to the agent for another search inside the budget. The output is structured evidence.">
-<defs><marker id="ag" orient="auto" markerWidth="5" markerHeight="5" refX="3" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" fill="#37455A" stroke="none"/></marker><marker id="ah" orient="auto" markerWidth="5" markerHeight="5" refX="3" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" fill="#B9431A" stroke="none"/></marker></defs>
-<path marker-end="url(#ag)" d="M316 236H364"/><path marker-end="url(#ag)" d="M624 236H672"/><path marker-end="url(#ag)" d="M932 236H980"/><path marker-end="url(#ag)" d="M1240 236H1288"/><path marker-end="url(#ag)" d="M1548 236H1596"/>
-<path marker-end="url(#ah)" stroke="#B9431A" stroke-width="4" d="M1422 344V388H806V352"/>
-</svg>
-<div class="bx" style="left:64px; top:126px; width:252px; height:218px"><p class="tag">Input</p><h3>Company name and domain</h3><p class="tiny">No GBV, no tier, no activity data</p></div>
-<div class="bx" style="left:372px; top:126px; width:252px; height:218px"><p class="tag">Prompt</p><h3>Research goals</h3><p class="tiny">Size, offices, hiring, growth, travel, support</p></div>
-<div class="bx hotcard" style="left:680px; top:126px; width:252px; height:218px"><p class="tag-ai">AI agent</p><h3>Strands agent with an LLM</h3><p class="tiny">Selects the next search or page</p></div>
-<div class="bx" style="left:988px; top:126px; width:252px; height:218px"><p class="tag">Read-only tools</p><h3>Tavily Search and Extract</h3><p class="tiny">Find public pages and get their text</p></div>
-<div class="bx" style="left:1296px; top:126px; width:252px; height:218px"><p class="tag">Findings</p><h3>Sources and short previews</h3><p class="tiny">Code keeps up to 20,000 characters</p></div>
-<div class="bx bxdark" style="left:1604px; top:126px; width:252px; height:218px"><p class="tag-light">Output</p><h3 class="on">Structured evidence</h3><p class="tiny on">An LLM copies quotes. Code checks each one.</p></div>
-<p class="lb mid-text" style="left:816px; top:396px; width:596px"><b class="hot">Is a gap left? Search again, inside the budget</b></p>
-<div style="position:absolute; left:64px; top:452px; width:1180px; display:flex; flex-direction:column; gap:12px">
-<h3>Two real searches from the Attio run</h3>
-<table class="trace" style="width:1180px">
-<tr><th style="width:15%"></th><th style="width:46%">Search that the agent wrote</th><th style="width:39%">Fixed search, always made by code</th></tr>
-<tr><td><b>Search</b></td><td>“site:attio.com Attio team employees office London New York hiring 2025”</td><td>“Attio number of employees”, on attio.com only</td></tr>
-<tr><td><b>Page read</b></td><td><a href="https://attio.com/careers">attio.com/careers</a></td><td><a href="https://attio.com/blog/the-system-that-runs-our-gtm">attio.com/blog/the-system-that-runs-our-gtm</a></td></tr>
-<tr><td><b>Quote</b></td><td><b class="out">“190+ team members.”</b></td><td><b class="out">“…with close to 200 people in the team.”</b></td></tr>
-<tr><td><b>Evidence ID</b></td><td>E44</td><td>E29</td></tr>
-<tr><td><b>Page date</b></td><td>Unknown. Read on 12 December 2026.</td><td>5 October 2026</td></tr>
-</table>
+<section id="agent" class="tint" style="padding:76px 128px 120px; gap:26px">
+<h2>The agent researches. Code validates the evidence.</h2>
+<div class="row" style="gap:64px">
+<div class="col grow" style="gap:6px; width:100px"><p class="strong">What is Tavily?</p><p class="small">A web search and extraction API for AI agents. <b class="out">Search</b> finds public sources. <b class="out">Extract</b> returns the text of a page.</p></div>
+<div class="col grow" style="gap:6px; width:100px"><p class="strong">Why is retrieval separate from the LLM?</p><p class="small">The evidence is current, code controls the sources, and the tools work with each LLM provider.</p></div>
 </div>
-<div class="card" style="position:absolute; left:1296px; top:452px; width:560px; gap:8px; padding:18px 26px"><h3>When does it stop?</h3>
-<div class="row" style="gap:40px"><div class="col" style="gap:0px"><p class="num2">6 of 10</p><p class="tiny">searches in this run</p></div><div class="col" style="gap:0px"><p class="num2">14 of 14</p><p class="tiny">pages in this run</p></div></div>
-<p class="tiny">Then code refuses more requests. The run ends at 24 turns or 4 minutes.</p>
-<p class="tiny"><b class="hot">Proposed:</b> stop when new pages add nothing.</p></div>
-<div class="card" style="position:absolute; left:1296px; top:806px; width:560px; gap:6px; padding:18px 26px"><h3>Safe by design</h3><p class="tiny">Page text is data, never an instruction. Code refuses personal LinkedIn profiles and hides e-mail addresses and phone numbers.</p></div>
-<p class="foot">Typical sources, not guaranteed: official site, job board, LinkedIn company page, announcements. All searches: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a>.</p><div class="pageno"></div>
-<aside>This is the first AI box. Before the agent starts, code does three fixed steps: it reads the home page and key official pages, it looks for the company’s job board, and it makes one search for the employee count. Then the agent gets the company name, the domain and the list of pages that we already have. The prompt gives the goals and says: use your budget for the gaps. The agent has two tools, search and extract. Both only read. It sees a title, a link and 300 characters of each page, and it selects the next search. For Attio, two of the six searches were fixed and the agent wrote four. One of them found the careers page with “190+ team members”. After the agent, a second LLM step reads the stored text of each page, up to 20,000 characters, and copies quotes in a fixed format. Code then checks that each quote is really on the page. How does it stop? Code refuses more searches and pages after the limits, and it ends the run at 24 turns or 4 minutes. In this run, the page budget was used completely. The agent can also stop by itself, but no code checks if the evidence is sufficient. A stop when new pages add nothing is a proposed improvement.</aside>
+<div class="row lane">
+<div class="card hotcard grow case" style="gap:10px; padding:24px 28px"><p class="tag-ai">1. AI agent</p><h3>Agentic research</h3><p class="small">A Strands agent, an LLM with two Tavily tools, selects each search and page.</p><p class="small"><b class="hot">↻ If evidence is missing, it searches again, inside a fixed budget.</b></p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="card hotcard grow case" style="gap:10px; padding:24px 28px"><p class="tag-ai">2. Separate LLM call</p><h3>Evidence extraction</h3><p class="small">An LLM reads each page and copies facts into a fixed schema, each with a literal quote.</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="card grow case" style="gap:10px; padding:24px 28px; border-color:#24558F"><p class="tag">3. Deterministic code, no LLM</p><h3>Evidence validation</h3><p class="small">Code checks that the quote is on the page and that the company is correct. If not, the fact is not used.</p></div>
+</div>
+<div class="row" style="gap:0px; align-items:stretch; background:#14233B; border-radius:12px; padding:22px 0px">
+<div class="col grow case" style="gap:6px; padding:0px 28px"><p class="tag-light">Attio: a search that the agent wrote</p><p class="small" style="color:#F7F6F2">“site:attio.com Attio team employees office London New York hiring 2025”</p></div>
+<div style="width:56px"></div>
+<div class="col grow case" style="gap:6px; padding:0px 28px"><p class="tag-light">Quote from <a href="https://attio.com/careers" style="color:#8FB4DE">attio.com/careers</a></p><p class="num2" style="color:#F7F6F2; font-size:42px">“190+ team members.”</p></div>
+<div style="width:56px"></div>
+<div class="col grow case" style="gap:6px; padding:0px 28px"><p class="tag-light">Result of the check</p><p class="small" style="color:#F7F6F2">✓ The quote is on the page<br>✓ The page is about Attio</p></div>
+</div>
+<div class="row" style="gap:48px">
+<p class="tiny grow case"><b class="blue">Built:</b> page text is untrusted data. The tools only read. Code refuses personal LinkedIn profiles.</p>
+<p class="tiny grow case"><b class="out">Advertised by Tavily:</b> filters for prompt injection, PII and malicious sources. Not verified here.</p>
+<p class="tiny grow case"><b class="hot">Proposed:</b> Bedrock Guardrails screen each tool result before an LLM reads it.</p>
+</div>
+<p class="foot" style="bottom:44px">In this run, the agent wrote 4 searches and code made 2 fixed ones. All searches: <a href="{{S:research-trace}}">slide {{N:research-trace}}</a>. Tavily security: <a href="{{S:tavily}}">slide {{N:tavily}}</a>.</p><div class="pageno" style="bottom:44px"></div>
+<aside>This slide opens the research box. Tavily is a web search and extraction API for AI agents. Search finds public sources, and Extract returns the text of a page. I keep retrieval apart from the LLM for three reasons: the evidence is current, my code controls the sources, and I can change the LLM provider without a change to the tools. There are three different steps here. Step one is agentic: a Strands agent, an LLM with two read-only tools, selects the next search or page. If something is missing, it searches again, until it reaches the budget. Before the agent starts, code makes some fixed requests, such as the site map, the job board and one search for the employee count. So not each search is autonomous: in this run, code wrote two and the agent wrote four. Step two is a separate LLM call for each page. It does not search. It copies facts with a literal quote. Step three has no LLM. Code checks that the quote is in the page text and that the page is about this company. The dark row is the real example: the agent wrote this search, it led to the careers page, and the quote passed the checks. About security: Tavily says on its site that it blocks prompt injection, PII leakage and malicious sources. I found no setting or response field for this in the API reference, and I did not test it. So the design treats all page text as untrusted.</aside>
 </section>

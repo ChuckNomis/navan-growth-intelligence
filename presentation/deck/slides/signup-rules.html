@@ -1,0 +1,20 @@
+<section id="signup-rules" style="padding:76px 128px 120px; gap:22px">
+<h2>Appendix: the reassessment rules, exactly as built</h2>
+<table class="data" style="line-height:1.22">
+<tr><th style="width:7%">Rule</th><th style="width:46%">Condition, in this order</th><th style="width:47%">Result</th></tr>
+<tr><td><b>P01</b></td><td>No activity record</td><td>No revision</td></tr>
+<tr><td><b>P02</b></td><td>Window GBV × 365 ÷ days covered, with the headcount, gives a different tier. Tier 1 is checked first.</td><td>Higher: propose the upgrade. Lower: tier review. Both: AE review, high priority, approval. If a gate fails: investigate.</td></tr>
+<tr><td><b>P03</b></td><td>Bookings &lt; 10 or active travelers &lt; 3</td><td>Confirm, nothing changes</td></tr>
+<tr><td><b>P04</b></td><td>Booking growth ≤ −20%</td><td>Investigate: onboarding assistance, medium priority</td></tr>
+<tr><td><b>P07</b></td><td>At signup, GBV or headcount was up to 10% below a tier limit, the sample is sufficient, and growth &gt; −20%</td><td>Confirm the tier. Sales qualification, high priority. *</td></tr>
+<tr><td><b>P05</b></td><td>Booking growth ≥ +40%</td><td>Confirm the tier. Sales qualification, medium priority. *</td></tr>
+<tr><td><b>P06</b></td><td>No rule above matches</td><td>Confirm, nothing changes</td></tr>
+<tr><td><b>PM01</b></td><td>Added to each result: active travelers ≥ known headcount</td><td>Refresh the employee count. Never a tier change.</td></tr>
+</table>
+<div class="row" style="gap:44px">
+<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Gates for P02</h3><p class="tiny">Evidence at signup is “sufficient”, with contradictions “none detected” or “minor”. No tier change in the last 30 days. A new headcount needs a new research run (rule R05).</p></div>
+<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Synthetic downgrade test</h3><p class="tiny">Tier 2, 42 employees, about $36,500 GBV a year: a person reviews the tier. With 150 employees, the headcount keeps Tier 2.</p></div>
+<div class="col grow case" style="gap:6px"><h3 class="hot" style="font-size:30px">Known gaps, with a proposal</h3><p class="tiny">None of the 43 has “sufficient” evidence, so each P02 would now give an investigation. Use a quality check on Navan’s own booking data. Add a minimum period for the annual rate, a scheduler and support signals.</p></div>
+</div>
+<p class="foot" style="bottom:40px">* Tier 1 keeps its normal AE support. Approval is a flag; the replay counts a proposed tier as approved. {{L:policies/routing_policy.yaml|routing_policy.yaml}}, {{L:src/navan_growth/feedback/reassessment.py|reassessment.py}}, {{L:tests/unit/test_reassessment.py|tests}}.</p><div class="pageno" style="bottom:40px"></div>
+</section>

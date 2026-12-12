@@ -1,0 +1,17 @@
+<section id="tavily" class="tint">
+<h2>Appendix: Tavily, and what protects the research</h2>
+<table class="data">
+<tr><th style="width:25%">What Tavily offers</th><th style="width:37%">What its public pages say</th><th style="width:38%">Does it apply to this PoC?</th></tr>
+<tr><td><b>Filters for prompt injection, PII and malicious sources</b></td><td>Its <a href="https://www.tavily.com/">home page</a> says that requests pass through security, privacy and content validation layers</td><td><b class="hot">Not verified.</b> The API reference gives no setting or response field for it. I did not test it.</td></tr>
+<tr><td><b>safe_search</b></td><td><a href="https://docs.tavily.com/documentation/api-reference/endpoint/search">Search API</a>: removes adult or unsafe content. The default is off.</td><td><b>Not enabled</b> in our calls</td></tr>
+<tr><td><b>SOC 2, zero data retention</b></td><td>Stated in the <a href="https://docs.tavily.com/faq/faq">FAQ</a></td><td><b>A vendor statement.</b> Check the contract before production.</td></tr>
+<tr><td><b>include_domains</b></td><td><a href="https://docs.tavily.com/documentation/api-reference/endpoint/search">Search API</a>: limits a search to named sites</td><td><b class="blue">Used</b> in the fixed searches: the company site and the job boards</td></tr>
+<tr><td><b>Advice on untrusted content</b></td><td>A <a href="https://docs.tavily.com/documentation/integrations/langfuse">guide</a> says to treat the content as untrusted data in the prompt</td><td><b class="blue">Applied</b> in the research, extraction and assessment prompts</td></tr>
+</table>
+<div class="row" style="gap:48px">
+<div class="col grow case" style="gap:8px"><h3>Controls in our code</h3><p class="small">HTTPS and public addresses only. Personal LinkedIn profiles are refused. Email addresses and phone numbers are masked. Limits on searches, pages, tokens and time.</p></div>
+<div class="col grow case" style="gap:8px"><h3>If a page tricks the LLM</h3><p class="small">The tools only read, so it can change nothing. A model answer has no tier field. A false quote fails the page check. A page that lies can still mislead.</p></div>
+<div class="col grow case" style="gap:8px"><h3>Still to do</h3><p class="small">A live injection test. Bedrock Guardrails on each tool result, through a separate call: the built-in prompt attack filter does not check tool results.</p></div>
+</div>
+<p class="foot">Tavily pages read on 12 December 2026. I did not compare Tavily with other search APIs. Code: {{L:src/navan_growth/research/tools.py|research/tools.py}}. Controls: <a href="{{S:controls}}">slide {{N:controls}}</a>.</p><div class="pageno"></div>
+</section>

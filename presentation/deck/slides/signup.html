@@ -1,27 +1,31 @@
-<section id="signup">
-<h2>The decision evolves after signup</h2>
-<div class="col" style="gap:28px">
+<section id="signup" class="tint">
+<h2>Same rules, two different outcomes</h2>
+<div class="col" style="gap:30px">
 <div class="row lane">
-<div class="lane-name"><h3>Greyparrot</h3><p class="small blue"><b>Use is growing</b></p></div>
-<div class="step"><p class="tag">At signup</p><p class="lead">Tier 2,<br>onboarding help</p></div>
+<div class="lane-name" style="width:230px"><h3>Greyparrot</h3><p class="small blue"><b>Use is growing</b></p></div>
+<div class="step case"><p class="tag">At signup</p><p class="strong">Tier 2</p><p class="small">Onboarding assistance</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step"><p class="tag">First 30 days</p><p class="lead">151 bookings,<br>up 58%</p></div>
+<div class="step case"><p class="tag">Observed in 30 days</p><p class="strong">+58% bookings</p><p class="small">151 bookings,<br>42 travelers</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step bluecard"><p class="tag">New action</p><p class="lead"><b>Sales call</b> about<br>Tier 1 potential</p></div>
+<div class="step case"><p class="tag">Rule that matches</p><p class="strong">Growth ≥ 40%</p><p class="small">Sample: 10+ bookings, 3+ travelers</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step bluecard case" style="flex:1.25"><p class="tag">New recommendation</p><p class="strong">Sales qualification</p><p class="small">Tier 2 stays. Ask about Tier 1 potential.</p></div>
 </div>
 <div class="row lane">
-<div class="lane-name"><h3>Metaview</h3><p class="small hot"><b>Use is falling</b></p></div>
-<div class="step"><p class="tag">At signup</p><p class="lead">Tier 3,<br>sales call</p></div>
+<div class="lane-name" style="width:230px"><h3>Metaview</h3><p class="small hot"><b>Use is falling</b></p></div>
+<div class="step case"><p class="tag">At signup</p><p class="strong">Tier 3</p><p class="small">Sales qualification</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step"><p class="tag">First 30 days</p><p class="lead">19 bookings,<br>down 22%</p></div>
+<div class="step case"><p class="tag">Observed in 30 days</p><p class="strong">−22% bookings</p><p class="small">19 bookings,<br>5 travelers</p></div>
 <div class="arrowbox">{{A}}</div>
-<div class="step hotcard"><p class="tag-ai">New action</p><p class="lead"><b>Investigate</b> and help with onboarding first</p></div>
+<div class="step case"><p class="tag">Rule that matches</p><p class="strong">Decline ≥ 20%</p><p class="small">Sample: 10+ bookings, 3+ travelers</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step hotcard case" style="flex:1.25"><p class="tag-ai">New recommendation</p><p class="strong">Onboarding assistance</p><p class="small">Tier 3 stays. Find the cause first.</p></div>
 </div>
 </div>
-<div class="row rule" style="gap:64px">
-<div class="col grow" style="gap:8px"><h3>Activity changes the action</h3><p>Both companies keep their tier. Booking count alone cannot establish annual GBV.</p></div>
-<div class="col grow" style="gap:8px"><h3>A tier change needs more</h3><p>Verified annual GBV or a qualifying headcount, then approval by a person. This is also true for a downgrade.</p></div>
+<div class="row rule" style="gap:64px; padding-top:32px">
+<div class="col grow case" style="gap:8px"><h3>The follow-up changes, the tier does not</h3><p>Activity shows adoption, not annual GBV.</p></div>
+<div class="col grow case" style="gap:8px"><h3>Across all ten prospects with activity</h3><p>6 got a new follow-up action. 0 got a new tier.</p></div>
 </div>
-<p class="foot">Fictional activity, and the replay assumes approval. Change: days 16–30 against 1–15. All 10, and a synthetic downgrade: <a href="{{S:signup-all}}">slide {{N:signup-all}}</a>.</p><div class="pageno"></div>
-<aside>The first decision is frozen before the system reads any activity. Ten prospects have activity data. Eight decisions are confirmed, two need investigation, and the next action changes for six. Greyparrot uses the product more, so Sales should ask about Tier 1 potential. Metaview uses it less, so help comes before a sales call. The tier stays in both cases, because a booking count alone cannot establish annual GBV. A missing activity record is never read as zero.</aside>
+<p class="foot">Fictional activity. The replay assumes approval of each proposed tier. All ten: <a href="{{S:signup-all}}">slide {{N:signup-all}}</a>. Downgrade example: <a href="{{S:signup-rules}}">slide {{N:signup-rules}}</a>.</p><div class="pageno"></div>
+<aside>Here are the rules on two of the supplied prospects. Greyparrot started in Tier 2 with onboarding assistance. In 30 days it made 151 bookings, and the second half was 58 percent higher than the first. The sample is large enough, and the growth is above 40 percent. So the rules recommend sales qualification, with a question about Tier 1 potential. Metaview started in Tier 3 with sales qualification. Its bookings fell by 22 percent, so the rules say: first find the cause and help with onboarding. In both cases the tier stays, because a number of bookings does not show the annual GBV. Ten prospects have activity data. Six got a new follow-up action, and none got a new tier. In the language of the code, eight decisions are confirmed and two are investigated.</aside>
 </section>

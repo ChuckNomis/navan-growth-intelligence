@@ -6,7 +6,7 @@
 <tr><td><b>Structured output</b></td><td>Pydantic contracts for evidence, answers and decisions. Two tries, then today’s tier.</td><td>The same contracts between all workflow steps</td></tr>
 <tr><td><b>Traceability</b></td><td>URL, quote, date and evidence ID for each fact. Evidence hash, run ID and all versions for each run.</td><td>The same records in DynamoDB and S3. One ID follows a lead from signup to decision.</td></tr>
 <tr><td><b>Observability</b></td><td>Status, time and tokens of each stage in manifest.json. Cost is not measured.</td><td>AgentCore Observability (OpenTelemetry) in CloudWatch: steps, tools, time, tokens, errors, cost. Logs hold no page text.</td></tr>
-<tr><td><b>Evaluation</b></td><td>Quote and ID checks, 553 tests, replay, two-model comparison</td><td>Golden set, Strands and AgentCore evaluations, regression tests before each release</td></tr>
+<tr><td><b>Evaluation</b></td><td>Quote and ID checks, 553 tests, replay, two-model comparison</td><td>Golden dataset, Strands and AgentCore evaluations, regression tests before each release</td></tr>
 <tr><td><b>Access and data</b></td><td>Keys are outside the code. No personal profiles. Emails and phone numbers are hidden.</td><td>One narrow IAM role for each task, Secrets Manager, KMS. The agent has no CRM access. S3 files have an end date.</td></tr>
 <tr><td><b>Approval</b></td><td>A flag on each tier change. No approval screen.</td><td>The API checks who answers and which version they saw. It saves the person, the reason and the time.</td></tr>
 <tr><td><b>Events</b></td><td>Repeated events are flagged</td><td>Event status with an expiry time, version checks, fixed CRM keys, dead-letter queue, alarms, daily check</td></tr>

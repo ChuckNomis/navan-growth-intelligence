@@ -2,16 +2,16 @@
 <h2>Appendix: the evaluation method and its limits</h2>
 <table class="data">
 <tr><th style="width:21%">Item</th><th style="width:79%">What I did</th></tr>
-<tr><td><b>Split</b></td><td>28 development and 15 evaluation prospects, split by company with a fixed seed. Both groups have a similar mix of tiers, missing estimates and activity data. File: evaluations/datasets/split.yaml</td></tr>
+<tr><td><b>Split</b></td><td>28 development and 15 evaluation prospects, split by company with a fixed seed: {{L:evaluations/datasets/split.yaml|split.yaml}}</td></tr>
 <tr><td><b>Development</b></td><td>Five full live rounds on the 28 prospects, with smaller live runs between them</td></tr>
-<tr><td><b>Frozen evidence</b></td><td>Each run stores its evidence with a SHA-256 hash. I can replay one change on the same evidence and see only its effect.</td></tr>
-<tr><td><b>Fixed version</b></td><td>Rules version 1.8 was committed (fc175c2) before the evaluation run. No rule, prompt or scoring guide changed after it.</td></tr>
+<tr><td><b>Frozen evidence</b></td><td>Each run stores its evidence with a SHA-256 hash. So I can replay one change and see only its effect.</td></tr>
+<tr><td><b>Fixed version</b></td><td>Rules version 1.8 was committed (<a href="{{COMMIT}}79f33fd">79f33fd</a>) before the evaluation run. Nothing changed after it.</td></tr>
 <tr><td><b>Evaluation run</b></td><td>One live run, 20261212T113430Z. 15 of 15 without a failed step, 77 seconds on average.</td></tr>
-<tr><td><b>All 43 decisions</b></td><td>Calculated again with rules version 1.8 on stored evidence. No later fix is mixed in.</td></tr>
+<tr><td><b>All 43 decisions</b></td><td>Calculated again with rules version 1.8. 43 of 43 got a recommendation, 40 with no failed step.</td></tr>
+<tr><td><b>Quote check</b></td><td>97% match the page text (3,177 of 3,267), the others were excluded. This shows a source, not the truth.</td></tr>
 </table>
 <div class="card hotcard" style="gap:10px; padding:24px 30px"><h3>Why the 15 are only partially independent</h3>
 <p class="small"><b>Attio was seen early.</b> It had three runs with old versions, before the evaluation run.</p>
-<p class="small"><b>All rows were seen.</b> I read all 43 rows, also the activity after signup, before the split.</p>
-<p class="small"><b>The sample is small, with no reference answers.</b> So there is no accuracy figure. After the run I found weak results, for example Healf, and I changed nothing.</p></div>
-<p class="foot">The last change (version 1.8) came from a development prospect, Retail Merchant Services. Each run records its models, prompts, scoring guides and rules in manifest.json.</p><div class="pageno"></div>
+<p class="small"><b>All rows were seen.</b> I read all 43 rows before the split. <b>The sample is small, with no reference answers.</b> So there is no accuracy figure.</p></div>
+<p class="foot">The last change (version 1.8) came from a development prospect, Retail Merchant Services. Each manifest.json records the models, prompts and rules. The manifests show the commit with its old ID, fc175c2: {{L:docs/commit-map.md|commit map}}.</p><div class="pageno"></div>
 </section>

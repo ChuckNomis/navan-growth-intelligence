@@ -16,17 +16,16 @@ DIST, PDF = HERE / "dist", HERE / "navan-growth-deck.pdf"
 URL = "https://claude.ai/artifact/JjjwuDpbPDfVdMjdEM5v14"
 BROWSERS = ["C:/Program Files/Google/Chrome/Application/chrome.exe",
             "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"]
-MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "assess", "process", "improvements", "evaluation", "signup",
-        "production", "workflow", "golden", "feedback", "next", "close"]
-APPENDIX = ["appendix", "attio-trace", "research-trace", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
-            "workload", "method", "devlog", "models", "healf", "cases", "signup-all", "accuracy", "eval-design", "component-evals",
-            "pilot", "roadmap-more", "controls", "aws-why", "sources"]
+MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "assess", "process", "improvements", "evaluation", "reassess",
+        "signup", "production", "reliability", "golden", "feedback", "next", "close"]
+APPENDIX = ["appendix", "attio-trace", "research-trace", "tavily", "contract", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
+            "workload", "method", "devlog", "models", "healf", "cases", "signup-rules", "signup-all", "accuracy", "eval-design", "component-evals",
+            "state-machine", "controls", "aws-why", "pilot", "roadmap-more", "sources"]
 ORDER = MAIN + APPENDIX
-# Set REPO_URL (for example https://github.com/<owner>/<name>) when the repository is public, and REPO_REF to the pushed branch or
-# commit. Each {{L:path|text}} in a slide then becomes a link. Without REPO_URL, a slide shows the text only: do not guess an address.
-REPO_URL, REPO_REF = "", ""
-REPO_NOTE = "" if REPO_URL else "The files are in the repository that comes with this deck. "
-ACTION = {"research_review": "Research", "ae_review": "AE review", "sales_qualification": "Sales call",
+# Each {{L:path|text}} in a slide is a link to the public repository. Its history has other commit IDs than the local one (docs/commit-map.md there).
+REPO_URL, REPO_REF = "https://github.com/ChuckNomis/navan-growth-intelligence", "main"
+PUBLIC_ONLY = {"docs/commit-map.md"}  # In the public repository, not in the local one.
+ACTION = {"research_review": "Research", "ae_review": "AE review", "sales_qualification": "Qualification",
           "onboarding_assist": "Onboarding", "self_service": "Self-service"}
 ARROW = ('<svg width="40" height="24" viewBox="0 0 40 24" aria-label="leads to" fill="none" stroke="#37455A" stroke-width="3" '
          'stroke-linecap="round" stroke-linejoin="round"><path d="M3 12H36M27 3l9 9-9 9"/></svg>')
@@ -46,14 +45,14 @@ def dots():
     return f'<svg width="690" height="132" viewBox="0 0 690 132" aria-label="{label}">{"".join(out)}</svg>'
 
 
-def circles(colors, columns, pitch, gaps=()):
-    """Dots from left to right; a color that starts with "o" is an outline. gaps: indexes with extra space before the dot (one row only)."""
+def circles(colors, columns, pitch):
+    """Dots from left to right; a color that starts with "o" is an outline."""
     out = []
     for i, color in enumerate(colors):
-        x, y = i % columns * pitch + pitch // 2 + 60 * sum(i >= g for g in gaps), i // columns * pitch + pitch // 2
+        x, y = i % columns * pitch + pitch // 2, i // columns * pitch + pitch // 2
         style = f'fill="none" stroke="{color[1:]}" stroke-width="3"' if color[0] == "o" else f'fill="{color}"'
         out.append(f'<circle cx="{x}" cy="{y}" r="{pitch * .38:.1f}" {style}/>')
-    width, height = columns * pitch + 60 * len(gaps), -(-len(colors) // columns) * pitch
+    width, height = columns * pitch, -(-len(colors) // columns) * pitch
     label = "43 dots, one for each prospect: 5 tier reviews (3 of them proposed upgrades), 7 sales calls in Tier 3 and 31 others"
     return f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" aria-label="{label}">{"".join(out)}</svg>'
 
@@ -68,9 +67,8 @@ def icon(name, x, y, size):
 
 def repo_link(path, text):
     """A link to a file or a folder (path ends with "/") of the repository. The path must exist, so a moved file stops the build."""
-    assert (HERE.parent / path.partition("#")[0]).exists(), path
-    assert not REPO_URL or REPO_REF, "REPO_URL needs REPO_REF"
-    return f'<a href="{REPO_URL}/{"tree" if path.endswith("/") else "blob"}/{REPO_REF}/{path}">{text}</a>' if REPO_URL else text
+    assert path in PUBLIC_ONLY or (HERE.parent / path.partition("#")[0]).exists(), path
+    return f'<a href="{REPO_URL}/{"tree" if path.endswith("/") else "blob"}/{REPO_REF}/{path}">{text}</a>'
 
 
 def slide(sid, title, table, foot, tint=False):
@@ -121,10 +119,8 @@ def signup_all(leads):
                      f"<b>{after}</b>" if changed else "No change"])
     foot = ("Fictional activity data, first 30 days. The replay assumes that a person approved the proposed tier, so Attio shows Tier 2. "
             "It converts no booking count into dollars.")
-    down = ('<p class="small"><b>Synthetic downgrade, from the automated tests:</b> a Tier 2 company with 42 employees books about $36,500 a year. '
-            'The system asks a person to review the tier. With 150 employees, it stays in Tier 2.</p>')
     return {"signup-all": slide("signup-all", "Appendix: ten prospects, 30 days after signup",
-                                table([19, 6, 20, 11, 10, 9, 11, 14], rows) + down, foot, True)}
+                                table([19, 6, 20, 11, 10, 9, 11, 14], rows), foot, True)}
 
 
 def check_figures(final, analysis):
@@ -139,6 +135,13 @@ def check_figures(final, analysis):
     assert (final["totals"]["evidence_verified"], final["totals"]["evidence_items"]) == (3177, 3267)
     assert (labels["agree"], labels["one_uncertain"], sum(labels.values()), jev["tier"], jev["follow_up"]) == (122, 161, 301, 42, 28)
     assert analysis["unknown"]["openai"]["travel_intensity"] == 38
+    revisions = [(r["follow_up"], r["recommended_tier"], r["post_signup"]["revision"]["new_decision"]) for r in leads if r.get("post_signup")]
+    assert len(revisions) == 10 and sum(bool(n) and n["follow_up_action"] != f for f, _, n in revisions) == 6
+    assert all(n is None or n["recommended_tier"] == t for _, t, n in revisions)
+    policy = (HERE.parent / "policies/routing_policy.yaml").read_text(encoding="utf-8")  # The limits on "reassess" and "signup-rules".
+    for limit in ("min_bookings: 10", "min_travelers: 3", "decline_pct: -20", "growth_pct: 40", "cooldown_days_between_tier_changes: 30",
+                  "gbv_pct_below: 10 ", "employees_pct_below: 10 "):
+        assert f"  {limit}" in policy, limit
 
 
 def main():
@@ -153,8 +156,9 @@ def main():
     def fill(text, link):
         text = re.sub(r"\{\{I:(\w+) (\d+) (\d+) (\d+)\}\}", lambda m: icon(*m.groups()), text)
         text = re.sub(r"\{\{L:([^|}]+)\|([^}]+)\}\}", lambda m: repo_link(m[1], m[2]), text)
-        text = text.replace("{{A}}", ARROW).replace("{{DOTS}}", dots()).replace("{{REPO_NOTE}}", REPO_NOTE)
-        text = text.replace("{{STRIP}}", circles(["#B9431A"] * 3 + ["o#B9431A"] * 2 + ["#24558F"] * 7 + ["o#6F7C8F"] * 31, 43, 35, (5, 12)))
+        text = text.replace("{{A}}", ARROW).replace("{{DOTS}}", dots())
+        text = text.replace("{{COMMIT}}", f"{REPO_URL}/commit/").replace("{{REPOTEXT}}", REPO_URL.removeprefix("https://")).replace("{{REPO}}", REPO_URL)
+        text = text.replace("{{RESULTDOTS}}", circles(["#B9431A"] * 3 + ["#D98A66"] * 2 + ["#24558F"] * 7 + ["o#A9B4C2"] * 31, 8, 76))
         text = text.replace("{{COVERDOTS}}", circles(["#F0906A"] * 5 + ["#8FB4DE"] * 7 + ["o#5A6779"] * 31, 8, 64))
         text = re.sub(r"\{\{S:([\w-]+)\}\}", lambda m: link(m[1]), text)
         text = re.sub(r"\{\{N:([\w-]+)\}\}", lambda m: str(ORDER.index(m[1]) + 1), text)

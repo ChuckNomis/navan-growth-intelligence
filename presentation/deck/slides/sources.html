@@ -8,8 +8,8 @@
 <p class="tiny">Retail Merchant Services: <a href="https://www.linkedin.com/company/retail-merchant-services">LinkedIn</a>, 176 employees, the only source</p>
 <p class="tiny">Bionical: <a href="https://www.bionical.com/modern-slavery-statement-2026.pdf">2026 statement</a>, <a href="https://www.bionical.com/gender-pay-report-2024.pdf">2024 pay report</a></p>
 <p class="tiny">IMU Biosciences: <a href="https://imubiosciences.com/careers">careers</a>, <a href="https://jobs.ashbyhq.com/imubiosciences">job board</a></p>
-<p class="tiny">Models in all final runs: gpt-6-luna (OpenAI) and jev-latest, as recorded in each manifest.json</p>
-<p class="tiny">AWS: links on <a href="{{S:aws-why}}">slide {{N:aws-why}}</a></p>
+<p class="tiny">Models, as recorded in each manifest.json: <a href="https://developers.openai.com/api/docs/models/gpt-6-luna">gpt-6-luna</a> (OpenAI) and jev-latest (<a href="https://strandsagents.com/docs/user-guide/sdk/decision-models/models/typesafe/">TypeSafe</a>)</p>
+<p class="tiny">AWS: <a href="{{S:aws-why}}">slide {{N:aws-why}}</a>. Tavily: <a href="{{S:tavily}}">slide {{N:tavily}}</a>.</p>
 <p class="tiny">Market: <a href="https://gbta.org/wp-content/uploads/2025-GBTA-x-ASTA-ROI-Company-View-Benchmarking-Report_-FINAL-Nov-2025.pdf">GBTA and ASTA report</a> on company travel spend</p>
 </div>
 <div class="col grow" style="gap:16px"><h3>Stored runs (12 December 2026)</h3>
@@ -17,6 +17,7 @@
 <p class="tiny">28 development prospects: 20261212T101219Z. Newer runs replace 6 of them (20261212T110854Z) and 1 (20261212T112322Z).</p>
 <p class="tiny">3 repeat runs on 5 prospects, rules version 1.5: 20261211T222718Z, T223255Z, T223318Z</p>
 <h3>{{L:README.md#replay-without-paid-calls|See it yourself, no paid calls}}</h3>
+<p class="tiny">Clone <a href="{{REPO}}">the repository</a>, then run these commands in its folder:</p>
 <p class="mono">pip install -e ".[dev,research]"<br>pytest<br>python -m navan_growth replay<br>&#160;&#160;--run-id 20261212T113430Z<br>python scripts/final_results.py<br>python scripts/compare_providers.py</p>
 </div>
 </div>

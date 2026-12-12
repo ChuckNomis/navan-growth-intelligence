@@ -1,0 +1,29 @@
+<section id="reassess" style="padding:80px 128px 120px; gap:26px">
+<h2>From predicted potential to observed behavior</h2>
+<div class="row lane">
+<div class="step" style="padding:16px 20px"><h3 style="font-size:28px">Decision at signup</h3><p class="tiny">Frozen, with its evidence</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step" style="padding:16px 20px; flex:1.35"><h3 style="font-size:28px">First 30 days of activity</h3><p class="tiny">Bookings, active travelers, growth*</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step bluecard" style="padding:16px 20px"><h3 style="font-size:28px">Reassessment rules</h3><p class="tiny">Code, no LLM</p></div>
+<div class="arrowbox">{{A}}</div>
+<div class="step" style="padding:16px 20px"><h3 style="font-size:28px">New decision version</h3><p class="tiny">The old version is kept</p></div>
+</div>
+<table class="ladder">
+<tr><th style="width:42%">Check, in this order. The first match decides.</th><th style="width:33%">Recommendation</th><th style="width:25%">Example, fictional activity</th></tr>
+<tr><td><b>No activity record</b></td><td>No change. Missing is not zero.</td><td>33 of 43 prospects</td></tr>
+<tr class="key"><td><b>Verified GBV gives a different tier</b></td><td><b class="hot">Propose or review a new tier</b></td><td>Synthetic tests only</td></tr>
+<tr><td><b>Under 10 bookings or under 3 active travelers</b></td><td>No change. The sample is too small.</td><td>Callosum: 4 bookings</td></tr>
+<tr class="key"><td><b>Bookings down by 20% or more</b></td><td><b class="hot">Onboarding assistance</b></td><td><b class="out">Metaview: −22%</b></td></tr>
+<tr><td><b>Near a tier limit at signup,</b> with no such decline</td><td><b class="blue">Sales qualification,</b> high priority</td><td>NexGen Cloud: $460K</td></tr>
+<tr class="key"><td><b>Bookings up by 40% or more</b></td><td><b class="blue">Sales qualification</b> for the next tier</td><td><b class="out">Greyparrot: +58%</b></td></tr>
+<tr><td><b>None of these</b></td><td>Confirm the tier and the action</td><td>Balfour Beatty: +24%</td></tr>
+</table>
+<div class="row" style="gap:44px">
+<p class="small grow case"><b class="out">A tier change needs dollars or headcount.</b> Verified GBV becomes an annual rate for Navan’s tier limits. Booking counts never become dollars.</p>
+<p class="small grow case"><b class="out">Uncertainty keeps the tier.</b> If GBV gives a new tier but the evidence is weak, the system asks for an investigation. A person approves each change.</p>
+<p class="small grow case"><b class="out">Today,</b> a command starts the replay. The limits are my proposals, not calibrated. <b class="hot">Proposed:</b> automatic checks on days 7, 30, 60, 90.</p>
+</div>
+<p class="foot" style="bottom:44px">* Days 16–30 against days 1–15. The supplied data has no GBV after signup. Exact rules and gaps: <a href="{{S:signup-rules}}">slide {{N:signup-rules}}</a>.</p><div class="pageno" style="bottom:44px"></div>
+<aside>At signup we predict potential. After signup we can observe behavior. This slide shows how the system revises its decision. The signup decision is frozen before the system reads any activity. Then it receives three facts for the first 30 days: the number of bookings, the number of active travelers, and the booking growth, which compares days 16 to 30 with days 1 to 15. The rules are code, with no LLM, and the first rule that matches decides. No record: nothing changes, because missing is not zero. Verified GBV: if a dollar amount is available, code converts it to an annual rate, adds the headcount and applies Navan's own tier limits, Tier 1 first. A higher tier is a proposed upgrade. A lower tier is a review, never an automatic downgrade. The supplied file has no dollar amounts after signup, so only synthetic tests cover this rule. A small sample, under 10 bookings or under 3 travelers, changes nothing. A decline of 20 percent or more gives onboarding assistance, because low activity can be a problem with the launch. If the company was just below a tier limit at signup and its use is healthy, Sales gets a high-priority call. Growth of 40 percent or more gives a call about the next tier. In all other cases, the decision is confirmed. These numbers are my proposals. Ten rows are not enough to calibrate them. Today I start the replay with a command. The code already calculates the next check date, but no scheduler exists.</aside>
+</section>

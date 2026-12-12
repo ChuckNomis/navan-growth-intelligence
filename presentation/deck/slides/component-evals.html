@@ -5,9 +5,9 @@
 <tr><td><b>Research</b></td><td>Does it find the right pages?</td><td>Each search and page is stored. Code enforces the limits.</td><td>Share of known facts that the agent finds, on companies with a hand-made fact list</td></tr>
 <tr><td><b>Extraction</b></td><td>Is each fact copied correctly?</td><td>97% of quotes are on the page (3,177 of 3,267)</td><td>Correct facts ÷ extracted facts, and ÷ all facts on hand-labeled pages</td></tr>
 <tr><td><b>AI assessment</b></td><td>Are the seven answers right?</td><td>The contract check, and the comparison of two models (41% the same)</td><td>Correct labels ÷ labels from experts, for each of the seven questions</td></tr>
-<tr><td><b>Routing rules</b></td><td>Do the rules give the right tier?</td><td>553 automated tests and the replay of stored evidence</td><td>Tier accuracy, under-routing and over-routing on the golden set</td></tr>
+<tr><td><b>Routing rules</b></td><td>Do the rules give the right tier?</td><td>553 automated tests and the replay of stored evidence</td><td>Tier accuracy, under-routing and over-routing on the golden dataset</td></tr>
 <tr><td><b>Prioritization</b></td><td>Do the best accounts come first?</td><td>Not built. Each account only gets low, medium or high.</td><td>Useful accounts in the first K ÷ K. K is the number that Sales can handle.</td></tr>
-<tr><td><b>Whole system</b></td><td>Is it useful, fast and worth the cost?</td><td>43 of 43 recommendations, 40 with no failed step, 77 seconds on average (15 evaluation prospects)</td><td>Golden set, then the pilot: conversion, actual GBV, support load, cost for each lead</td></tr>
+<tr><td><b>Whole system</b></td><td>Is it useful, fast and worth the cost?</td><td>43 of 43 recommendations, 40 with no failed step, 77 seconds on average (15 evaluation prospects)</td><td>Golden dataset, then the pilot: conversion, actual GBV, support load, cost for each lead</td></tr>
 </table>
 <p class="small"><b>Why separate tests:</b> if a recommendation is wrong, we see which component to fix. A wrong page needs a search fix, not a new rule.</p>
 <p class="foot">The last column is proposed. No accuracy was measured for any component. Definitions: <a href="{{S:accuracy}}">slide {{N:accuracy}}</a>. Fair labels: <a href="{{S:eval-design}}">slide {{N:eval-design}}</a>.</p><div class="pageno"></div>
