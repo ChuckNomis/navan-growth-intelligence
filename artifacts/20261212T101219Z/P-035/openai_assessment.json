@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ackermanengineering.co.uk-20261212T104548Z",
+  "evidence_bundle_sha256": "96c44d27123e761258549959d8cac25d1305defa84406701fb630cca6a6f9b0c",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $18,000, but no direct current evidence of annual travel spend or booking volume supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A job description mentions future customer visits as desirable, but it does not establish frequency or a current travel run rate; the source is not dated current."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13",
+        "E20",
+        "E25",
+        "E36",
+        "E73"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No distinct current roles are counted in current_hiring; open-ended apprenticeship invitations and a single role do not establish growth hiring, and land available for growth is not evidence of actual expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E42",
+        "E49",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Customers span UK, Europe and beyond, but the company footprint is centered at one UK registered office; international customer reach alone does not establish multiple operating countries."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E41",
+        "E42",
+        "E53",
+        "E40"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint are supported, but there is no direct current booking/spend evidence, and growth and travel intensity are not established."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E40",
+        "E53"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International customer reach and a role mentioning possible customer visits suggest travel needs may differ from baseline, but provide no frequency or booking-volume evidence to establish a tier change."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "LinkedIn's Employees Now count of 7 corrects rather than contradicts the supplied estimate of 35 under the headcount rule; there is no comparable direct travel-spend evidence against the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17049,
+    "output_tokens": 425,
+    "latency_ms": 2991,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,101 @@
+{
+  "provider": "jev",
+  "model_id": "jev-latest",
+  "model_version": "jev-1.14.0",
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": null,
+  "evidence_bundle_id": "bundle-basecamp-research.com-20261212T101531Z",
+  "evidence_bundle_sha256": "e03175416115d62dba1237021ae1ff06f9774613ceb57d4dbb555ca4c68054f4",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "100k_to_under_500k",
+      "evidence_ids": [],
+      "provider_confidence": 0.94,
+      "probabilities": {
+        "under_100k": 0.03,
+        "100k_to_under_500k": 0.96,
+        "500k_plus": 0.01
+      },
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "low",
+      "evidence_ids": [],
+      "provider_confidence": 0.53,
+      "probabilities": {
+        "low": 0.69,
+        "medium": 0.29,
+        "high": 0.02
+      },
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [],
+      "provider_confidence": 0.57,
+      "probabilities": {
+        "declining": 0.0,
+        "stable": 0.01,
+        "growing": 0.68,
+        "rapidly_growing": 0.31
+      },
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "sufficient",
+      "evidence_ids": [],
+      "provider_confidence": 0.55,
+      "probabilities": {
+        "insufficient": 0.11,
+        "partial": 0.19,
+        "sufficient": 0.7
+      },
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": 0.72,
+      "probabilities": {
+        "none_detected": 0.81,
+        "minor": 0.06,
+        "material": 0.13
+      },
+      "uncertainty": []
+    }
+  },
+  "warnings": [
+    "misalignment_risk: Jev answered Uncertain; mapped to unknown",
+    "support_complexity: Jev answered Uncertain; mapped to unknown"
+  ],
+  "usage": {
+    "input_tokens": 19480,
+    "output_tokens": 327,
+    "latency_ms": 790,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

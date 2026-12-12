@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-balfourbeatty.com-20261212T103209Z",
+  "evidence_bundle_sha256": "ec2cb5db4cdc2699b16551802ddfd41d74e462080024a31bfd57f57104b81773",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $620,000, but the bundle contains no direct, current, scoped travel-spend or booking-volume evidence to validate or materially contradict it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The evidence describes infrastructure operations and geographic footprint but provides no direct evidence of travel frequency or travel-dependent activity."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E73",
+        "E77",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion is supported by a dated workforce-growth plan and current revenue growth, though these are forward-looking/current signals rather than evidence of realized future outcomes."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E29",
+        "E30",
+        "E52",
+        "E18",
+        "E28"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes operations across multiple countries, a broad US state footprint, multiple business segments, and an India capability centre; exact legal-entity and travel-control requirements are not stated."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E73",
+        "E77",
+        "E29",
+        "E30",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant company-scoped evidence supports growth and operational complexity, but there is no direct travel-spend or travel-intensity evidence; several source dates/freshness fields are unknown."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E73",
+        "E77",
+        "E29",
+        "E30",
+        "E18"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence suggests significant growth and operational complexity that may affect tier or follow-up, but travel spend and intensity are not established, so a different tier is not sufficiently demonstrated."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E26",
+        "E33",
+        "E34",
+        "E39",
+        "E45",
+        "E80"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount values differ, but rubric treats company headcount figures as known minima/corrections rather than contradictions; no comparable current travel-spend values conflict."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 19378,
+    "output_tokens": 441,
+    "latency_ms": 3094,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,126 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-callosum.com-20261212T101632Z",
+  "evidence_bundle_sha256": "2a33f3e1b7ff31a78c0522cfa2df7e15261c12dec3b85d7ebe115d5230c8a106",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $42,000; no direct current booking or travel-spend evidence changes it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E28",
+        "E31",
+        "E33",
+        "E41",
+        "E48"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes a London-based technical operation and physical compute work, but does not establish frequency or amount of business travel; travel field is missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One current role is below the rubric threshold for growth hiring and does not establish expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E14",
+        "E29",
+        "E31",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports a UK entity and London work location, but does not establish operational/support complexity or whether there are additional entities, countries, or teams."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E12",
+        "E14",
+        "E17",
+        "E20",
+        "E31",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and there is relevant company/footprint and current hiring material, but no direct travel-spend, travel-intensity, headcount, or operational-complexity evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E6",
+        "E17",
+        "E19",
+        "E30",
+        "E33",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Funding and physical-compute operations may indicate needs unlike the low entered GBV, but these are proxies and do not establish a different travel-spend band or follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E17",
+        "E19",
+        "E30",
+        "E43"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No contradiction found between lead inputs and evidence. Funding announcements differ in amount/timing, but are not comparable travel-spend or GBV values; no direct GBV evidence conflicts with the entered value."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9446,
+    "output_tokens": 447,
+    "latency_ms": 2790,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,366 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### FintechOS research summary\n\n- **Identity:** The supplied domain, **fintechos.com**, is FintechOS\u2019s official site. LinkedIn describes the company as a financial-services technology platform founded in 2017. The extracted LinkedIn company page is `linkedin.com/company/fintechos`.\n- **Size:** LinkedIn\u2019s search result showed **221 employees** and **47,887 followers**; the employee figure is a LinkedIn member count, not an official headcount. The extracted page did not provide a verifiable company-size range, so that remains unconfirmed.\n- **Locations:** Official contact pages list offices in **London, New York and Bucharest**. A separate official contact page gives a different London address, and an older company deck/search result also mentions Amsterdam. Current status of Amsterdam and the differing London addresses is unclear.\n- **Business model and travel signals:** FintechOS sells a platform to financial institutions, including banks and insurers. The available careers evidence includes a UK-based hybrid Sales Operations Lead role; third-party job listings surfaced Bucharest-based roles. I did not find extracted evidence establishing routine field work, client-site visits or travel requirements.\n- **Growth:** FintechOS\u2019s official 2021 press release announces a **$60 million Series B** and describes international expansion plans. The release supports funding and planned growth, but does not establish that all proposed offices or hiring targets were realized.\n- **Onboarding/support complexity:** The listed offices span the UK, US and Romania, and the company serves financial institutions. The sources reviewed did not establish the number of legal entities or countries where it currently employs staff.\n\n**Gaps and caveats:** Current headcount range, active hiring by country, travel expectations, and legal-entity footprint remain unverified. The location evidence is inconsistent over time; Amsterdam appears in older material but not the extracted current contact pages.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechos.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4166
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/fin/ba7e5976-ee3f-4567-8113-da2d44d9d736",
+        "https://jobs.ashbyhq.com/possible-finance",
+        "https://jobs.ashbyhq.com/winklevosscapital/1736f72c-439b-434f-8e9b-9b956c592551",
+        "https://jobs.ashbyhq.com/SigNoz/787b09cc-c86c-4173-869c-57ca1d5cb7f1",
+        "https://jobs.ashbyhq.com/eventual"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 18 Jun 2026 00:00:00 GMT",
+        "Tue, 01 Dec 2026 15:00:00 GMT",
+        "Mon, 24 Aug 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS number of employees",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://info.fintechos.com/hubfs/whitepapers/whitepaper-fintechos-low-code-innovation-for-financial-services.pdf",
+        "https://fintechos.com/wp-content/uploads/2021/04/Executive_bios.pdf",
+        "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+        "https://fintechos.com/leadership-team"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Tue, 20 Apr 2021 08:10:55 GMT",
+        "Fri, 04 Dec 2026 10:10:25 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 933
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/yntrx_fintech-startupfunding-fintechos-activity-7515396239568551936-d3gk",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company page company size locations fintechos.com",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/fintechos",
+        "https://tavily.com/knowledge/company/AgunaULgAob8",
+        "https://www.linkedin.com/company/fintechos",
+        "https://getleadwave.io/dossier/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.fintechos.com/careers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/careers FintechOS jobs location country field travel client site",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechos.com/careers",
+        "https://fintechos.com/careers",
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs Greenhouse Lever Ashby Workable careers open roles UK Romania 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechcareers.com/employer/fintechos",
+        "https://www.jobsinforex.com/company/11006/fintechos",
+        "https://tidewellsoftware.com/ats-jobs-api",
+        "https://www.efinancialcareers-canada.com/news/the-london-fintechs-raising-money-in-2024-aren-t-all-hiring-in-london",
+        "https://apify.com/argonaut/career-site-jobs-search"
+      ],
+      "published_dates": [
+        "Tue, 22 Apr 2025 11:43:56 GMT",
+        null,
+        "Sun, 08 Nov 2026 01:02:43 GMT",
+        "Wed, 17 Jul 2024 10:31:40 GMT",
+        "Sat, 28 Nov 2026 08:37:36 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official news office expansion countries employees funding 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://fintechmagazine.com/sustainability/fintechos-raises-usdollar60m-series-b-funding-round",
+        "https://techstartups.com/2021/04/20/london-based-fintech-startup-fintechos-raises-60-million-series-b-funding-led-draper-esprit-led-fuel-global-expansion",
+        "https://financialit.net/news/financial/fintechos-raises-usd60-million-draper-esprit-led-series-b-funding-round-fuel-global",
+        "https://www.retailbankerinternational.com/news/fintechos-raises-60m",
+        "https://www.hollandfintech.com/2021/04/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion"
+      ],
+      "published_dates": [
+        "Tue, 20 Apr 2021 09:25:24 GMT",
+        "Tue, 20 Apr 2021 17:53:54 GMT",
+        null,
+        "Tue, 20 Apr 2021 07:59:57 GMT",
+        "Mon, 26 Apr 2021 09:19:53 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com \"office\" FintechOS Dubai Singapore Romania London locations",
+      "status": "ok",
+      "urls": [
+        "https://partner.fintechos.com/hubfs/partner-assets/fintechos-corporate-deck-for-partners.pdf?hsLang=en",
+        "https://info.fintechos.com/hubfs/customer-case-studies/fintechos-brd-socgen-case-study.pdf",
+        "https://fintechos.com/contact-us-careers",
+        "https://www.fintechos.com/contact-us",
+        "https://fintechos.com/press-release/fintechos-announces-results-beyond-expectations-in-2018"
+      ],
+      "published_dates": [
+        null,
+        "Sat, 04 Apr 2026 13:34:18 GMT",
+        "Wed, 15 Jun 2022 12:25:14 GMT",
+        "Fri, 21 Jan 2022 10:10:26 GMT",
+        "Tue, 12 Feb 2019 18:35:40 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/contact-us-careers",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11215
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechos.com/contact-us",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1482
+    },
+    {
+      "tool": "search_result",
+      "url": "https://ro.linkedin.com/jobs/view/sales-operations-lead-at-finastra-4310899831",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://ro.linkedin.com/jobs/view/sales-operations-account-support-manager-at-fintechos-4308053342",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official job posting \"Bucharest\" \"Sales Operations Lead\"",
+      "status": "ok",
+      "urls": [
+        "https://startup.jobs/sales-operations-account-support-manager-fintech-os-srl-7331026",
+        "https://scalestack.ai/jobboard/jobs/sales-operations-and-account-support-manager-at-fintech-os-srl-5hiw4g",
+        "https://fintechos.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Wed, 25 Mar 2026 11:03:28 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS company employees headcount LinkedIn 51-200 201-500",
+      "status": "ok",
+      "urls": [
+        "https://prospeo.io/c/fintechos-email-format",
+        "https://www.zoominfo.com/c/fintechos-srl/452296489",
+        "https://leadiq.com/c/fintechos/5b9d16431d0000a2c92c0838",
+        "https://www.salezshark.com/company/fintechos",
+        "https://www.linkedin.com/company/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS official press release Series B $60 million 120 employees expansion offices",
+      "status": "ok",
+      "urls": [
+        "https://www.prnewswire.com/ae/news-releases/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion-301271723.html",
+        "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+        "https://techstartups.com/2021/04/20/london-based-fintech-startup-fintechos-raises-60-million-series-b-funding-led-draper-esprit-led-fuel-global-expansion",
+        "https://fintechmagazine.com/sustainability/fintechos-raises-usdollar60m-series-b-funding-round",
+        "https://hubbis.com/news/fintechos-raises-usd60-million-in-draper-esprit-led-series-b-funding-round-to-fuel-global-expansion"
+      ],
+      "published_dates": [
+        "Tue, 20 Apr 2021 08:00:00 GMT",
+        "Tue, 20 Apr 2021 08:10:55 GMT",
+        "Tue, 20 Apr 2021 17:53:54 GMT",
+        "Tue, 20 Apr 2021 09:25:24 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-raises-usd60-million-series-b",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11219
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst",
+        "https://fintechos.com/press-release/fintechos-announces-results-beyond-expectations-in-2018",
+        "https://info.fintechos.com/hubfs/whitepapers/whitepaper-fintechos-low-code-innovation-for-financial-services.pdf",
+        "https://fintechos.com/wp-content/uploads/2021/04/Executive_bios.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/openings",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11200
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/opening/digital-business-analyst",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11215
+    },
+    {
+      "tool": "extract",
+      "url": "https://info.fintechos.com/hubfs/whitepapers/whitepaper-fintechos-low-code-innovation-for-financial-services.pdf",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13810
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2021/04/Executive_bios.pdf",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4332
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-announces-results-beyond-expectations-in-2018",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13987
+    }
+  ]
+}

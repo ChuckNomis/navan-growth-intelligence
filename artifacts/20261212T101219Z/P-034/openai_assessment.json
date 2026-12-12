@@ -1,0 +1,108 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ashleyengineering.co.uk-20261212T104433Z",
+  "evidence_bundle_sha256": "4acce49c14a422529be469937fff487f57a3b952ebf9b863da02b0054dc1d4e6",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $30,000, but no direct current evidence of annual travel spend or booking volume; proxies cannot establish a band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The company’s single UK facility is not evidence of travel frequency; travel evidence is explicitly missing."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13",
+        "E14"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion is indicated, but the evidence is undated or has unknown freshness and cannot establish the 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "low",
+      "evidence_ids": [
+        "E2",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence identifies one facility in one country, but does not establish all operational or legal-entity complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E15",
+        "E16",
+        "E19",
+        "E25",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint are supported, but direct current evidence for travel spend, intensity, growth trajectory and support needs is lacking."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel spend, travel intensity and current growth evidence are insufficient to assess whether the baseline tier or follow-up fits."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicts are listed and the supplied GBV has no comparable direct travel-spend evidence against which to check; current growth evidence is undated."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 10430,
+    "output_tokens": 355,
+    "latency_ms": 2707,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "20261212T101219Z",
+  "scenario_id": "P-005",
+  "created_at": "2026-12-12T10:18:22Z",
+  "code_commit": "e80e79a-dirty",
+  "provider_mode": "shadow",
+  "research_mode": "live",
+  "input_sha256": "cf8fceba5cccf51f93a28f3d39d268726cdb4b52f4210155e383abe4230f5ec4",
+  "evidence_bundle_sha256": "68c13f502b6602b2925b5e79a9bb2d914bfdb0905814982f60cd13af73c02a1a",
+  "versions": {
+    "schema": "1.0",
+    "routing_policy": "1.7",
+    "source_quality": "1.6",
+    "rubric.contradictions": "1.4",
+    "rubric.evidence_sufficiency": "1.0",
+    "rubric.gbv_band": "1.1",
+    "rubric.growth": "1.4",
+    "rubric.misalignment_risk": "1.0",
+    "rubric.support_complexity": "1.0",
+    "rubric.travel_intensity": "1.0",
+    "model.openai": "gpt-6-luna",
+    "model.jev": "jev-latest",
+    "prompt.classification": "1.0",
+    "prompt.research": "1.5",
+    "prompt.evidence_extraction": "1.4",
+    "model.research": "openai:gpt-6-luna",
+    "model.extraction": "openai:gpt-6-luna"
+  },
+  "config": {
+    "submitted_at": "2026-12-12T10:12:19+00:00",
+    "time_basis": "simulated: run time",
+    "region": "us-east-1",
+    "model_provider": "openai",
+    "entity_match": "confirmed",
+    "from_run": null
+  },
+  "stage_status": {
+    "research": "ok",
+    "extraction": "degraded",
+    "classify_openai": "ok",
+    "classify_jev": "ok",
+    "route": "ok"
+  },
+  "blocked_reasons": [],
+  "usage": {
+    "research": {
+      "input_tokens": 46643,
+      "output_tokens": 796,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "extraction": {
+      "input_tokens": 48849,
+      "output_tokens": 9993,
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    "classify_openai": {
+      "input_tokens": 16853,
+      "output_tokens": 403,
+      "latency_ms": 2825,
+      "cost_usd": null
+    },
+    "classify_jev": {
+      "input_tokens": 17870,
+      "output_tokens": 324,
+      "latency_ms": 712,
+      "cost_usd": null
+    }
+  },
+  "elapsed_ms": 107073
+}

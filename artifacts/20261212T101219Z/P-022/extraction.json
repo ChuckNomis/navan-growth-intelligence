@@ -1,0 +1,31 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E9: value 6.9-6.9 million customers is not written in the excerpt; dropped",
+    "E24: value 6-6 offices is not written in the excerpt; dropped",
+    "E25: value 4-4 offices is not written in the excerpt; dropped",
+    "E36: value 4000000-4000000 customers is not written in the excerpt; dropped",
+    "E37: value 2100000-2100000 policies is not written in the excerpt; dropped",
+    "E38: value 1-1 GBP billion is not written in the excerpt; dropped",
+    "E59: value 20-20 years is not written in the excerpt; dropped",
+    "E64: value 8-8 rank is not written in the excerpt; dropped",
+    "E68: value 13000000-13000000 employees is not written in the excerpt; dropped",
+    "E70: value 5-5 years is not written in the excerpt; dropped",
+    "E71: value 2-2 years is not written in the excerpt; dropped",
+    "E72: value 10-10 rank is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Ageas Retail"
+  ],
+  "possible_conflicts": [
+    "S5: The document lists six named office locations, while separately stating that the company has four offices."
+  ],
+  "missing_information": [
+    "S1: No information about company employee headcount, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S4: The LinkedIn document is not on the supplied domain, and the supplied official-site text describes Ageas insurance products; the relationship between the LinkedIn-listed Ageas UK and the supplied-domain entity is not established.",
+    "S4: No employee headcount for the supplied-domain entity is established.",
+    "S4: No staff business-trip, conference-attendance travel, field-visit, or job-travel requirement is established.",
+    "S5: The document lists six office locations but also says 'Our four offices'; the number of offices is not consistent within the document.",
+    "S6: No distinct open roles, role locations, employee headcount, or other quantified company facts are stated in the supplied document.",
+    "S7: No distinct open role titles or role locations are provided in the supplied document, so role-specific hiring items and country footprint items cannot be extracted."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-anthropic.com-20261212T105203Z",
+  "evidence_bundle_sha256": "d25067c6db7d7b4fce00e658ace981ebdd09600ea15a2e0ac118efad8270d30f",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E79",
+        "E80",
+        "E84",
+        "E85",
+        "E72",
+        "E73",
+        "E71",
+        "E88"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E15",
+        "E91",
+        "E98",
+        "E89",
+        "E86",
+        "E87"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E79",
+        "E80",
+        "E84",
+        "E85",
+        "E15",
+        "E91",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E79",
+        "E80",
+        "E84",
+        "E85",
+        "E15",
+        "E91",
+        "E98"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 25174,
+    "output_tokens": 302,
+    "latency_ms": 1847,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

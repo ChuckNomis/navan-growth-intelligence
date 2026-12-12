@@ -1,0 +1,312 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Thomas Brown Engineering Ltd\n\n- **Identity:** The supplied domain is the official site for Thomas Brown Engineering Ltd, a Huddersfield-based subcontract precision-machining business. The official site says it was established in 1982 and serves customers across Yorkshire, the Midlands, the South East and the UK. Companies House identifies an active private limited company, number **05083015**, with a registered office at Crosland Moor Mills, Oldfield Street, Huddersfield.\n- **Headcount:** LinkedIn lists a company-size range of **11\u201350 employees**. This is a range, not an exact headcount. The company describes itself as a long-established local employer, but I found no extracted official source giving a precise employee count.\n- **Locations:** Evidence points to one main operating base in Huddersfield. The site describes UK-wide service coverage, but I found no evidence of additional offices or international locations.\n- **Business model and travel:** The company manufactures precision components as a subcontractor and offers machining and related technical services. Its customer reach is broad within the UK, but the evidence reviewed does not establish routine employee travel to client sites or field work. A 2024 company news post describes a visit to Thomas Broadbent Centrifuges; that is evidence of a visit, not of regular travel requirements. A third-party job listing for a CNC machinist in Huddersfield said the company was seeking to expand its team, but the listing could not be extracted, so its details are not verified here.\n- **Growth:** The company\u2019s history describes growth from its beginnings and a move to its current premises in 1990. An official 2019 news post reports investment in CNC technology to meet customer needs and target aerospace work. I found no verified recent funding announcement or evidence of a multi-office expansion.\n- **Onboarding/support complexity:** The evidence suggests a UK-based operation with one identified site and no confirmed overseas entities or locations. The company\u2019s UK-wide customer coverage alone does not establish a complex travel footprint.\n\n**Gaps and caveats:** The LinkedIn page was extracted and supports the 11\u201350 range. The job listing could not be extracted, and I found no verified current careers page or open-role countries. No evidence reviewed establishes exact headcount, current hiring scale, or regular client-site travel. No material identity conflict emerged; similarly named businesses were not used as evidence.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://thomas-brown-engineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2412
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/news",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4020
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/xometry/jobs/5261836007",
+        "https://apply.workable.com/thomas-5a/j/7581DDD067",
+        "https://jobs.lever.co/tandh/b70c72f5-be24-4025-914d-2a6d1214a8c0",
+        "https://jobs.lever.co/tandh/27f55102-91bb-40dc-b77a-5cf4a2bde144",
+        "https://jobs.lever.co/tandh/72043afc-1e07-499a-923f-894a8d8d4a3b"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Sun, 17 Feb 2019 15:59:48 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9262
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://www.linkedin.com/company/t-brown-engineering-services-limited",
+        "https://www.linkedin.com/company/thomas-brown-pty-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9316
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk careers jobs Thomas Brown Engineering Huddersfield",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/our-community",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/precision-machining",
+        "https://www.thomas-brown-engineering.co.uk/contact"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-team",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 820
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/contact",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 949
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2180
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-community",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1677
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Huddersfield expansion investment hiring jobs 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://talents.studysmarter.co.uk/companies/thomas-brown-engineering",
+        "https://www.examinerlive.co.uk/news/west-yorkshire-news/huddersfield-jobs-boost-engineering-firm-30543417",
+        "https://uk.jobeka.com/job-49640173442"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Mon, 09 Dec 2024 11:06:46 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.theengineer.co.uk/job/cnc-machine-operative-machinist/646b4ada-bc64-41f3-abb5-95f39c66fca5",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk \"travel\" \"Thomas Brown Engineering\" client site",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+        "https://www.thomas-brown-engineering.co.uk",
+        "https://www.thomas-brown-engineering.co.uk/our-team",
+        "https://www.thomas-brown-engineering.co.uk/contact",
+        "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us"
+      ],
+      "published_dates": [
+        "Fri, 19 Jan 2024 11:55:41 GMT",
+        "Thu, 02 Apr 2026 22:23:57 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 953
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2739
+    },
+    {
+      "tool": "search",
+      "query": "Thomas Brown Engineering Ltd Companies House company number registered office accounts employees",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/05083015",
+        "https://tracxn.com/d/legal-entities/united-kingdom/thomas-brown-engineering-limited/__Y_3v6s8eApUQe6ds9cP0Cp38mhd9ZM1CLosNac8w2MU",
+        "https://tavily.com/knowledge/company/pTOpNyEUHHAz",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+        "https://find-and-update.company-information.service.gov.uk/company/SC749120"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 786
+    },
+    {
+      "tool": "search",
+      "query": "site:thomas-brown-engineering.co.uk/jobs OR site:thomas-brown-engineering.co.uk/careers machinist vacancy",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "\"Thomas Brown Engineering\" Huddersfield investment new machinery expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+        "https://www.aero-mag.com/subcontractor-targets-aerospace-with-hardinge-cnc-machine-investment",
+        "https://www.thomas-brown-engineering.co.uk/our-history",
+        "https://mtdcnc.com/news/citizen-machinery/thomas-brown-engineering-expands-capacity-with-miyano-lathe",
+        "https://www.linkedin.com/company/thomas-brown-engineering-limited"
+      ],
+      "published_dates": [
+        "Sun, 17 Feb 2019 15:59:48 GMT",
+        null,
+        null,
+        "Thu, 29 Oct 2026 11:14:58 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2006
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.thomas-brown-engineering.co.uk/our-history",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4040
+    }
+  ]
+}

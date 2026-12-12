@@ -1,0 +1,40 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E19: value 39000-39000 employees is not written in the excerpt; dropped",
+    "E28: value 3-3 segments is not written in the excerpt; dropped",
+    "E29: value 2-2 countries is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E40: value 19.5-19.5 GBP billion is not written in the excerpt; dropped",
+    "E45: the count is not next to a headcount word in the excerpt; value dropped",
+    "E54: value 18.4-18.4 GBP billion is not written in the excerpt; dropped",
+    "E55: value 10015-10015 GBP million is not written in the excerpt; dropped",
+    "E56: value 1.3-1.3 GBP billion is not written in the excerpt; dropped",
+    "E57: value 289-289 GBP million is not written in the excerpt; dropped",
+    "E60: value 15.2-15.2 GBP billion is not written in the excerpt; dropped",
+    "E61: value 3.2-3.2 GBP billion is not written in the excerpt; dropped",
+    "E62: the count is not next to a headcount word in the excerpt; value dropped",
+    "E63: value 10767-10767 GBP million is not written in the excerpt; dropped",
+    "E64: value 291-291 GBP million is not written in the excerpt; dropped",
+    "E71: value 14000-14000 employees is not written in the excerpt; dropped",
+    "E72: the count is not next to a headcount word in the excerpt; value dropped",
+    "E74: value 4000000-4000000 people is not written in the excerpt; dropped",
+    "E81: the count is not next to a headcount word in the excerpt; value dropped",
+    "E87: value 4-4 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S2: The document repeats the leadership biographies for Philip and Myles.",
+    "S6: The document gives two different employee figures: 27,000 employees in the description and 15,182 under Employees Now.",
+    "S10: The document states UK workforce figures of approximately 14,000 at the end of 2025 and around 26,000 employees for the group; these refer to different scopes (UK workforce versus group-wide employees), not necessarily conflicting."
+  ],
+  "missing_information": [
+    "S3: The supplied document contains no job listings or distinct open roles, so hiring roles and role locations cannot be extracted.",
+    "S4: The supplied page content contains no job listings or open roles, so hiring information cannot be extracted.",
+    "S5: The page includes UK and US employee-count labels but provides no numeric values for either geography.",
+    "S6: The document is a LinkedIn company page, not on the supplied domain; the supplied official-site text does not establish whether this LinkedIn page describes the same entity, so scope is unknown.",
+    "S6: The document does not state a numeric value for the \u00a31,000 fundraising mention in a sufficiently complete excerpt? It mentions \u00a31,000, but the post is truncated.",
+    "S8: The document excerpt is truncated during the business model section; additional facts may be present in the full report.",
+    "S9: The document does not state business-travel activity, travel spend, or annual travel booking value."
+  ]
+}

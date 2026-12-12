@@ -1,0 +1,270 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 6,
+  "extracts": 14,
+  "summary": "### HIVED (hived.space) \u2014 research summary\n\n- **Identity and business:** The supplied domain belongs to HIVED, a London-based parcel-delivery company. Its LinkedIn company page describes an AI-powered, all-electric delivery service for ecommerce. The company\u2019s official materials and job postings support a logistics and last-mile delivery business serving retailers.\n- **Headcount:** LinkedIn lists a **company size range of 51\u2013200 employees**. Separately, HIVED\u2019s 2023 year-in-review says it had more than 1,000 people across its driver and other teams. These figures may reflect different dates or definitions of workforce; they should not be treated as directly comparable.\n- **Locations and travel needs:** HIVED reports expanding beyond London to eight new locations and opening a West London depot. Its 2025 review also describes a Hayes depot. An official Operations Director posting is full-time, on-site at the Rainham Depot. This supports operational work tied to depots and delivery networks, but the evidence reviewed does not establish routine employee travel between sites or to customer locations.\n- **Growth:** The already-reviewed official Series B announcement documents a $42 million raise. HIVED\u2019s official posts describe geographic expansion and depot growth. The 2025 review and current job-board results also indicate ongoing hiring.\n- **Onboarding and support complexity:** The evidence points to a UK-centered operation with multiple depots and delivery locations. I found no evidence in the reviewed sources establishing multiple countries of operation or multiple legal entities.\n\n**Gaps and caveats:** The LinkedIn page was extracted, but the available extracted text did not provide additional detail beyond the company description. One Ashby job posting failed to extract, and the reviewed job evidence is limited. The headcount figures conflict in scale, likely because of timing or differing treatment of drivers, but the sources do not resolve that discrepancy. No identity doubt surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://hived.space",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4476
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1171
+    },
+    {
+      "tool": "extract",
+      "url": "https://hived.space/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9066
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15468
+    },
+    {
+      "tool": "search",
+      "query": "HIVED jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived/9ff6d185-494a-4459-a64c-ffe1632f5976",
+        "https://jobs.ashbyhq.com/hived/3a476589-01e3-41dd-b187-e72e91ccc8e6",
+        "https://jobs.ashbyhq.com/hived/b2171589-21e9-4fd6-b464-9e07f50eb50d",
+        "https://jobs.ashbyhq.com/hived/95d1b098-487b-4079-a6b3-776f1771208b",
+        "https://jobs.ashbyhq.com/hived/383b4cce-df15-4c1c-a2d4-e9ecdd1e5915"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 22 Oct 2026 20:00:00 GMT",
+        null,
+        "Wed, 14 Oct 2026 10:00:00 GMT",
+        "Mon, 16 Nov 2026 09:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/hived"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search",
+      "query": "HIVED number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+        "https://www.hived.space/blog/hiveds-2023-year-in-review",
+        "https://www.hived.space/blog/year-in-review-a-look-back-at-hived-2022",
+        "https://www.hived.space/blog/announcing-hiveds-12-4m-series-a",
+        "https://www.hived.space/blog/maersk-growth-announces-its-investment-in-hived"
+      ],
+      "published_dates": [
+        "Thu, 03 Jul 2025 00:00:00 GMT",
+        "Wed, 20 Dec 2023 00:00:00 GMT",
+        "Thu, 05 Jan 2023 00:00:00 GMT",
+        "Thu, 27 Apr 2023 00:00:00 GMT",
+        "Thu, 15 Sep 2022 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3729
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/gpcWhqX4lvhb",
+        "https://uk.linkedin.com/company/hived-space",
+        "https://www.linkedin.com/company/hived-space",
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://parsers.vc/startup/hived.space"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Thu, 30 Oct 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/hived-space",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2907
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5356
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space careers HIVED jobs driver operations London field travel client sites",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-our-42-million-series-b",
+        "https://www.hived.space/blog/from-driver-to-hq",
+        "https://www.hived.space/blog/hiveds-2023-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+        "https://www.hived.space/blog/3-years-on-looking-back-at-our-graduate-scheme"
+      ],
+      "published_dates": [
+        "Thu, 03 Jul 2025 00:00:00 GMT",
+        null,
+        "Wed, 20 Dec 2023 00:00:00 GMT",
+        "Thu, 01 May 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2480
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hiveds-2023-year-in-review",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4207
+    },
+    {
+      "tool": "search",
+      "query": "HIVED hived.space jobs 2026 operations driver country locations careers Ashby",
+      "status": "ok",
+      "urls": [
+        "https://www.landed.jobs/companies/hived",
+        "https://www.theantijobboard.com/startups/companies/hived",
+        "https://jobs.ashbyhq.com/hived/a8514720-bc45-449d-8a28-c3d926849398",
+        "https://jobs.ashbyhq.com/hived/101d5bc3-462c-4aea-97e8-9fb1cd33ff06",
+        "https://www.thejobsmap.com/company/hived"
+      ],
+      "published_dates": [
+        "Sat, 05 Dec 2026 16:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/a8514720-bc45-449d-8a28-c3d926849398",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8610
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/hived/101d5bc3-462c-4aea-97e8-9fb1cd33ff06",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "site:hived.space/blog HIVED eight new cities locations expansion cities",
+      "status": "ok",
+      "urls": [
+        "https://www.hived.space/blog/hived-announces-expansion-to-eight-new-cities",
+        "https://www.hived.space/blog/hived-2025-a-year-in-review",
+        "https://www.hived.space/blog/hived-announces-expansion-to-multi-site-model-with-new-depot",
+        "https://www.hived.space/blog/how-hived-is-cutting-delivery-emissions-for-who-gives-a-crap",
+        "https://www.hived.space/blog/hived-partners-with-flexis-for-purpose-built-innovation"
+      ],
+      "published_dates": [
+        "Thu, 30 Oct 2025 00:00:00 GMT",
+        "Thu, 18 Dec 2025 00:00:00 GMT",
+        "Thu, 01 May 2025 00:00:00 GMT",
+        "Wed, 15 Jul 2026 00:00:00 GMT",
+        "Thu, 13 Feb 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/hived-2025-a-year-in-review",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7667
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.hived.space/blog/how-hived-is-cutting-delivery-emissions-for-who-gives-a-crap",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3715
+    }
+  ]
+}

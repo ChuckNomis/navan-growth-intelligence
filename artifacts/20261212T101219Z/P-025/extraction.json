@@ -1,0 +1,28 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 2-2 countries is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S4: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E16: value 2-2 countries is not written in the excerpt; dropped",
+    "E20: value 1-1 countries is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E46: value 2000000-2000000 patients is not written in the excerpt; dropped",
+    "E51: the count is not next to a headcount word in the excerpt; value dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The document says fewer than 100 employees but does not state an exact headcount or numeric range.",
+    "S3: The supplied document is a LinkedIn page, not on the supplied company domain; official-site text was not retrieved, so company-at-domain scope cannot be verified.",
+    "S4: The supplied document is a LinkedIn page, not on the supplied company domain, and no official_site text was provided, so the company identity and scope cannot be verified against the official site.",
+    "S5: The supplied document is a Companies House register page, not a page on bionical.com, and official_site text was not retrieved; the relationship to the company at the supplied domain cannot be verified.",
+    "S5: Incorporation date and accounting/confirmation statement dates are redacted as [phone].",
+    "S6: The supplied document is for BIONICAL SOLUTIONS GROUP LIMITED, while the supplied company is Bionical Solutions at bionical.com; the document does not establish that they are the same entity.",
+    "S6: Incorporation date and several accounts and confirmation statement dates are redacted as [phone].",
+    "S10: The document does not state employee headcount, open job roles, staff business-travel activity, travel spend, annual travel booking value, funding, or office count.",
+    "S12: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing information is stated.",
+    "S13: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, or annual travel booking value is stated."
+  ]
+}

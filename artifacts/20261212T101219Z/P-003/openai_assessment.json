@@ -1,0 +1,131 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-basecamp-research.com-20261212T101531Z",
+  "evidence_bundle_sha256": "e03175416115d62dba1237021ae1ff06f9774613ceb57d4dbb555ca4c68054f4",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $120,000, but no direct, current evidence of annual travel spend or booking volume confirms or materially contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence establishes a recurring travel run rate; an old expedition reference does not establish staff travel, and offices are only a weak proxy."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E25",
+        "E33",
+        "E46",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Four distinct current roles support growth hiring, but this is one short-term expansion signal, not evidence of rapid growth from two independent sources."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E29",
+        "E36",
+        "E47",
+        "E48",
+        "E53",
+        "E54",
+        "E67",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current evidence supports London and US locations, but does not establish multiple legal entities or more extensive operational complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E25",
+        "E33",
+        "E46",
+        "E52",
+        "E29",
+        "E36",
+        "E47",
+        "E48",
+        "E53",
+        "E54",
+        "E67",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current scoped evidence covers hiring and two-country footprint, but direct current travel-spend and travel-frequency evidence is absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E25",
+        "E33",
+        "E46",
+        "E52",
+        "E29",
+        "E36",
+        "E47",
+        "E48",
+        "E53",
+        "E54",
+        "E67",
+        "E68"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current growth hiring and cross-country offices may affect likely support needs, but the bundle does not establish travel intensity or a different GBV band."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting lead inputs and evidence identified; the bundle provides no direct travel-spend observation to compare with entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17852,
+    "output_tokens": 440,
+    "latency_ms": 2764,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,43 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "E17: the count is not next to a headcount word in the excerpt; value dropped",
+    "E18: value 0-9 employees is not written in the excerpt; dropped",
+    "S6: the page does not name J.E.M. Precision Engineering Ltd; scope set to unknown",
+    "E27: the count is not next to a headcount word in the excerpt; value dropped",
+    "E33: value 50-50 GBP thousands is not written in the excerpt; dropped",
+    "S8: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E42: value 1-1 countries is not written in the excerpt; dropped",
+    "E45: value 3-3 days per week is not written in the excerpt; dropped",
+    "E46: value 2001-2001 year is not written in the excerpt; dropped",
+    "E59: value 1-1 countries is not written in the excerpt; dropped",
+    "E60: value 1-1 countries is not written in the excerpt; dropped",
+    "E61: value 1-1 countries is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name J.E.M. Precision Engineering Ltd"
+  ],
+  "possible_conflicts": [
+    "S2: The LinkedIn profile describes a company headquartered in Kent, while the supplied official-site text describes J.E.M. Precision Engineering Ltd as based in Taunton, Somerset; the document may refer to a different business.",
+    "S4: The document is not on the supplied company domain, and the official-site text describes a precision engineering machine shop in Taunton, while the retrieved document describes a company with a similar name and a Taunton registered office; scope is therefore unknown.",
+    "S4: The document's headcount statements differ in precision: it reports 6 employees in the financial section and separately says under 10 employees.",
+    "S8: The LinkedIn document describes a consumer services company, while the official-site text describes a precision engineering machine shop; because the source is off-domain and the business descriptions differ, the observations have unknown scope.",
+    "S10: The document describes Observable Space and a Los Angeles role, while the supplied official-site text describes J.E.M. Precision Engineering Ltd, a machine shop based in Taunton, Somerset.",
+    "S12: The retrieved job board identifies Precision AQ and related entities, whereas the supplied official-site text identifies J.E.M. Precision Engineering Ltd, a Taunton-based precision machine shop."
+  ],
+  "missing_information": [
+    "S1: No employee count is stated; the document only describes the workforce as highly skilled and experienced.",
+    "S1: The extension is described as being built in 2013; no completion status is provided.",
+    "S2: The document does not establish whether the LinkedIn profile is for J.E.M. Precision Engineering Ltd.",
+    "S2: No open roles or staff business-travel information are stated.",
+    "S3: Incorporation date and accounts/confirmation-statement dates are shown as [phone] in the supplied document.",
+    "S5: The document does not state whether the role is currently open or provide a posting status/date.",
+    "S6: No business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S9: The address is incomplete; no city or country is stated.",
+    "S9: No headcount, hiring, travel, funding, spend, or annual travel booking value is stated.",
+    "S10: The retrieved job posting is for Observable Space, not J.E.M. Precision Engineering Ltd; the supplied document does not establish any open roles or locations for J.E.M. Precision Engineering Ltd.",
+    "S11: The supplied job-board document describes Infinitesima, not J.E.M. Precision Engineering Ltd; the company at the supplied domain has no matching role information in this document.",
+    "S12: The page states 38 jobs, but only 12 distinct open roles are returned due to the 12-role limit. The remaining 26 roles are not individually listed here.",
+    "S12: The job board is for Precision AQ, while the supplied company and official-site text describe J.E.M. Precision Engineering Ltd, a different business; the job-board roles cannot be attributed to the supplied company."
+  ]
+}

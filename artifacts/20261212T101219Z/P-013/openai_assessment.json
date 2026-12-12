@@ -1,0 +1,116 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-shellworks.com-20261212T102555Z",
+  "evidence_bundle_sha256": "8d3f548bb0d1efe029d9946a0df8bb1c3c5707c719ec40afff754f20cc1d5fbc",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $24,000, but no direct current evidence of annual travel spend or booking volume is provided; manufacturing/order volumes are not travel spend."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle marks travel as missing and contains no direct evidence of travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The claimed increasing shipment volume is undated/currentness unknown and does not establish a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E38",
+        "E48",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International manufacturing footprint and integrated manufacturing/quality/logistics imply some operational complexity, but evidence does not establish several legal entities or distributed field operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E5",
+        "E38",
+        "E48",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is relevant scoped company evidence about operations and footprint, but no travel evidence and no direct current evidence on travel spend or intensity; several sources are undated or freshness-unknown."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E38",
+        "E39",
+        "E48",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International manufacturing and an asserted growing shipment volume may indicate needs differing from baseline, but do not establish travel spend, travel intensity, or a sufficient basis for a tier change."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "E11",
+        "E39",
+        "E5",
+        "E38",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No comparable conflicting lead/evidence value is apparent; differently worded manufacturing-site statements are consistent."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 11810,
+    "output_tokens": 402,
+    "latency_ms": 2770,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

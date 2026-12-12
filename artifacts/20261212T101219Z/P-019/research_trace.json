@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "## CloudNC research summary\n\n- **Identity:** CloudNC is the company at **cloudnc.com**. Its LinkedIn company page describes it as a software-development company using AI to accelerate CAM programming. The page lists **51\u2013200 employees**\u2014a range, not an exact headcount\u2014and London, England. The LinkedIn page was extractable.\n- **Business model and travel signals:** CloudNC sells AI software for precision machining, including CAM Assist and Quote Agent, with subscription plans for individual users and machine shops. Its pricing and support pages describe guided onboarding and product support, including a typical response within eight working hours. The evidence reviewed does not establish how much employee travel is required; the careers material and job evidence available here do not confirm regular field work or client-site travel.\n- **Locations and growth:** A company announcement says CloudNC opened a Shanghai office to support Chinese manufacturers. Its 2022 Series B announcement reports a **$45 million** raise; a later company announcement reports **$20 million** in new investment to support product adoption and market growth. These indicate funding and geographic expansion, but do not establish current hiring scale.\n- **Onboarding and support complexity:** The company serves machine shops internationally and has announced a China office. The reviewed sources do not establish the number of countries served through staffed operations or the number of legal entities.\n\n**Gaps and caveats:** No verified exact headcount, comprehensive office list, or extracted job posting with clear travel requirements was found. The LinkedIn page provides a size range only. No identity contradiction surfaced; third-party search results were not treated as evidence.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://cloudnc.com",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 15726
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3216
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2667
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/newsroom",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 458
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3596
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/caylent/jobs/5808435004",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/caylent/jobs/5499977004",
+        "https://job-boards.greenhouse.io/caylent/jobs/5733413004",
+        "https://job-boards.greenhouse.io/caylent/jobs/5691232004?gh_src=e0c235874us",
+        "https://job-boards.greenhouse.io/caylent/jobs/5755493004"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/blog/machinery-standardised-model-for-subcontracting",
+        "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+        "https://www.cloudnc.com/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+        "https://www.cloudnc.com/news-room/cam-assist-software-release-fusion-360",
+        "https://www.cloudnc.com/blog/pioneering-people-rosie-hadley"
+      ],
+      "published_dates": [
+        "Fri, 13 Sep 2019 00:00:00 GMT",
+        "Tue, 21 Jun 2022 00:00:00 GMT",
+        null,
+        "Tue, 12 Sep 2023 00:00:00 GMT",
+        "Mon, 15 Jan 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/blog/machinery-standardised-model-for-subcontracting"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/blog/machinery-standardised-model-for-subcontracting",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/10273467",
+        "https://tavily.com/knowledge/company/O39FLmCz7GcI",
+        "https://getleadwave.io/dossier/cloudnc",
+        "https://www.tamtam.ai/c/cloudnc",
+        "https://getlatka.com/companies/cloudnc.com"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/10273467",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9355
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/jobs OR site:jobs.lever.co/cloudnc OR site:boards.greenhouse.io/cloudnc OR site:jobs.ashbyhq.com/cloudnc CloudNC careers jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/jobs",
+        "https://www.glassdoor.com/Job/new-york-cloud-computing-jobs-SRCH_IL.0,8_IC1132348_KO9,24.htm",
+        "https://cloudhq.com/careers",
+        "https://jobs.ashbyhq.com/concurrence",
+        "https://job-boards.greenhouse.io/axuall"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 06 Oct 2026 00:00:00 GMT",
+        "Wed, 05 Apr 2023 00:00:00 GMT",
+        "Tue, 22 Sep 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/jobs",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2849
+    },
+    {
+      "tool": "search",
+      "query": "CloudNC open roles jobs 2026 location careers software engineer manufacturing",
+      "status": "ok",
+      "urls": [
+        "https://4dayweek.io/company/cloudnc",
+        "https://startupmap.one/jobs/cloudnc_uk",
+        "https://www.cloudnc.com/careers",
+        "https://builtin.com/company/cloudnc",
+        "https://builtin.com/job/software-engineer/11226332"
+      ],
+      "published_dates": [
+        "Fri, 25 Sep 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com/news CloudNC office expansion funding hiring 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+        "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+        "https://cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+        "https://www.cloudnc.com/newsroom?9af6b9c1_page=4"
+      ],
+      "published_dates": [
+        "Tue, 21 Jun 2022 00:00:00 GMT",
+        "Wed, 09 Sep 2026 00:00:00 GMT",
+        null,
+        "Thu, 07 May 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloundnc-raises-45million",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6555
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/news-room/cloudnc-raises-20m-to-expand-ai-tools-for-precision-machining",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5262
+    },
+    {
+      "tool": "extract",
+      "url": "https://cloudnc.com/news-room/cloudnc-opens-shanghai-office-to-expand-ai-support-for-chinese-manufacturers",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2838
+    },
+    {
+      "tool": "search",
+      "query": "site:cloudnc.com \"Onboarding & Support Manager\" CloudNC US customer travel job",
+      "status": "ok",
+      "urls": [
+        "https://www.cloudnc.com/careers",
+        "https://www.cloudnc.com/pricing",
+        "https://cloudnc.com/pricing",
+        "https://www.cloudnc.com/contact",
+        "https://help.cloudnc.com/contact-support"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/pricing",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3186
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cloudnc.com/contact",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 505
+    },
+    {
+      "tool": "extract",
+      "url": "https://help.cloudnc.com/contact-support",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 207
+    }
+  ]
+}

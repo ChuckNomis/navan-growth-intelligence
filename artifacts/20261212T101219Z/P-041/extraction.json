@@ -1,0 +1,45 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E7: value 500-500 USD is not written in the excerpt; dropped",
+    "E15: value 1-1 offices is not written in the excerpt; dropped",
+    "E18: value 70-71 platforms is not written in the excerpt; dropped",
+    "E19: value 90-91 percent is not written in the excerpt; dropped",
+    "S4: the same text as another copy of this page; not extracted again",
+    "E42: the count is not next to a headcount word in the excerpt; value dropped",
+    "E51: value 1-1 offices is not written in the excerpt; dropped",
+    "E52: value 5-5 offices is not written in the excerpt; dropped",
+    "E54: value 6-6 organizations is not written in the excerpt; dropped",
+    "E71: value 1-1 countries is not written in the excerpt; dropped",
+    "E72: value 1-1 countries is not written in the excerpt; dropped",
+    "E73: value 1-1 countries is not written in the excerpt; dropped",
+    "E96: value 2-2 hackathons is not written in the excerpt; dropped",
+    "E97: value 2-2 hackathons is not written in the excerpt; dropped",
+    "E118: value 5000000000-5000000000 USD is not written in the excerpt; dropped",
+    "E119: value 13000000000-13000000000 USD is not written in the excerpt; dropped",
+    "E120: value 183000000000-183000000000 USD is not written in the excerpt; dropped",
+    "E121: value 300-300 times is not written in the excerpt; dropped",
+    "E128: value 2100000-2100000 documents is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S7: The headcount growth figures are personal expectations from an internal poll and explicitly do not represent Anthropic's plans or its view of headcount."
+  ],
+  "missing_information": [
+    "S2: No distinct open roles or role locations are listed in the supplied document, so hiring items and country footprint items cannot be extracted.",
+    "S2: The document does not state employee headcount, office count, annual travel booking value, or a travel budget.",
+    "S5: No headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S6: The page contains more than 12 distinct roles; only the first 12 listed roles were returned, as required.",
+    "S6: The supplied text lists additional roles beyond the first 12, but does not provide complete role-location pairs for many of them.",
+    "S6: No role is explicitly marked closed or expired in the supplied text.",
+    "S8: The supplied document is a LinkedIn company profile, not the supplied company domain; the profile's company-size range and other claims are not independently verified against anthropic.com.",
+    "S8: No staff business-travel trips, conference attendance, field/site visits, travel requirements, travel spend, or annual travel booking value are stated.",
+    "S9: The page lists more than 12 distinct roles; only the first 12 distinct roles are included, as required. The total number of roles is not stated in the supplied document.",
+    "S9: Some listed roles have no location shown in the supplied document.",
+    "S10: The page lists more than 12 distinct roles; only the first 12 are included as hiring observations. The total number of roles is not stated as a numeric count in the document.",
+    "S10: The document does not state employee headcount, travel spend, or annual travel booking value.",
+    "S12: The document refers to career opportunities at the Tokyo office but does not list open roles.",
+    "S14: The document states over 100 new roles across Dublin and London but does not provide distinct role titles or a role-by-role breakdown.",
+    "S14: The document says additional European office locations will be announced in coming months but does not identify them."
+  ]
+}

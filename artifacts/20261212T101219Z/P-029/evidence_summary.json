@@ -1,0 +1,1281 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The supplied-domain company is identified as AG Barr.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports revenue of \u00a3437.3m for the year ended 25 January 2025; the adjacent figure is 4.0%.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports \u00a362.6m; the adjacent figure is 17.7%, for the year ended 25 January 2025.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports \u00a365.8m; the adjacent figure is 12.5%, for the year ended 25 January 2025.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports 14.8% and 120 bps for the year ended 25 January 2025.",
+    "value": "14.8 percent",
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports 20.4% and (40 bps) for the year ended 25 January 2025.",
+    "value": "20.4 percent",
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports \u00a341.6m and (34.9%) for the year ended 25 January 2025.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports 42.27 p and 18.0% for the year ended 25 January 2025.",
+    "value": "42.27 pence",
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "growth",
+    "found": "A.G. Barr reports 18.71 p and 11.0% for the year ended 25 January 2025.",
+    "value": "18.71 pence",
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "A.G. Barr describes sales careers involving sales and relationship-building for its brands in UK areas.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/careers/vacancies",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "AG Barr describes its purpose as building great brands.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "growth",
+    "found": "AG Barr says it grows organically and through acquisitions.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "growth",
+    "found": "AG Barr reports acquiring Fentimans and Frobishers.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk/about-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "BOOST agreed a multi-year partnership as the exclusive Official Sports and Energy Drink of Betfred Super League.",
+    "value": null,
+    "source_url": "https://agbarr.co.uk/about-us",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "The LinkedIn profile identifies the company as AG Barr Group.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "headcount",
+    "found": "The profile states that the company employs around 1,000 people across the UK.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "headcount",
+    "found": "The profile lists 949 employees now.",
+    "value": "949 employees",
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The profile lists the headquarters as Cumbernauld, Scotland, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "other",
+    "found": "The profile lists 51,693 followers.",
+    "value": "51693 followers",
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "The profile describes AG Barr as having a soft drinks business and names IRN-BRU, RUBICON, and BARR as brands.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "growth",
+    "found": "The profile says the company has grown through acquisitions including Boost, FUNKIN, and MOMA.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/agbarrgroup",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "identity",
+    "found": "A.G. Barr is a UK-based branded beverage business.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "headcount",
+    "found": "The company employs over 900 people across the UK.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 900 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "headcount",
+    "found": "Group-wide employee count is 900 or more.",
+    "value": "900 employees",
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "footprint",
+    "found": "The company operates across five UK sites.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "The company operates across the UK and has export markets throughout the world.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The company produces about 83% of Soft Drink products in-house.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "business_model",
+    "found": "The company operates a branded beverage business with a portfolio of four core brands and challenger brands.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "growth",
+    "found": "Revenue was \u00a3420.4 million, up 5.1%.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "spend",
+    "found": "Annual capital expenditure was \u00a319.2 million.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The company has four core brands.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/ujrbbntc/47153_ag-barr-annual-report-2025_aw4-sq-web.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "identity",
+    "found": "A.G. Barr is a UK-based branded beverage business focused on growth and long-term shareholder value.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "headcount",
+    "found": "A.G. Barr employs over 900 people across the UK.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "headcount",
+    "found": "A.G. Barr reports 900+ employees.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "footprint",
+    "found": "A.G. Barr operates across the UK and has export markets throughout the world.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "A.G. Barr operates across five UK sites.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "footprint",
+    "found": "Cumbernauld is the head office and one of two primary UK sites; the other is in Milton Keynes.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "Soft Drinks production sites are in Cumbernauld, Milton Keynes and Forfar.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "growth",
+    "found": "Revenue was \u00a3420.4 million, up 5.1%.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "growth",
+    "found": "Adjusted operating margin was 13.6%, up 130 basis points.",
+    "value": "13.6 percent",
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "growth",
+    "found": "Adjusted profit before tax was \u00a358.5 million, up 15.8%.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "growth",
+    "found": "Profit before tax was \u00a353.2 million, up 3.7%.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "growth",
+    "found": "Net cash at bank was \u00a363.9 million, up 19.2%.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "business_model",
+    "found": "A.G. Barr produces approximately 83% of Soft Drink products in-house.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "business_model",
+    "found": "A.G. Barr's portfolio comprises four core brands: IRN-BRU, Rubicon, Boost and FUNKIN.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "spend",
+    "found": "A.G. Barr paid \u00a317.2 million in dividends during the year.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "spend",
+    "found": "A.G. Barr reinvested \u00a319.2 million in long-term business growth through annual capital expenditure.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "spend",
+    "found": "A.G. Barr paid \u00a363.7 million to employees across the UK.",
+    "value": null,
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "A.G. Barr generated 95% of its revenue in the UK.",
+    "value": "95 percent",
+    "source_url": "https://www.marketscreener.com/quote/stock/A-G-BARR-P-L-C-10759245/news/A-G-BARR-p-l-c-Annual-Report-and-Accounts-FY-2024-25-49673254",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "identity",
+    "found": "A.G. BARR p.l.c. is a branded multi-beverage business with a portfolio of UK brands.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "growth",
+    "found": "Revenue for the year ended 25 January 2025 was \u00a3420.4 million, up 5.1% year over year.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "growth",
+    "found": "Adjusted profit before tax for 2024/25 was \u00a358.5 million.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "growth",
+    "found": "Net cash at bank was \u00a363.9 million at the end of 2024/25.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "growth",
+    "found": "The company reported 5.1% revenue growth for 2024/25.",
+    "value": "5.1 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "growth",
+    "found": "Soft Drinks revenue grew 6.4%.",
+    "value": "6.4 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "growth",
+    "found": "The company\u2019s soft drinks portfolio grew 4.6% in volume and 6.4% in value over the period.",
+    "value": "4.6-6.4 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "growth",
+    "found": "Rubicon sales increased 17%.",
+    "value": "17 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "growth",
+    "found": "FUNKIN revenue decreased 6% year over year.",
+    "value": "6 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "growth",
+    "found": "The company\u2019s soft drinks portfolio delivered 6.4% value growth, ahead of the market.",
+    "value": "6.4 percent",
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "footprint",
+    "found": "The company has a manufacturing site in Forfar, Scotland; possible closure is subject to employee consultation.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "footprint",
+    "found": "The company operates a site in Cumbernauld.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "footprint",
+    "found": "The company has a site in Milton Keynes, with expansion phases approved.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "travel",
+    "found": "The business is holding a Capital Markets event in London on 3 June 2025; the document does not state that company staff will travel to attend.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "The company announced an intention to discontinue the Strathmore brand later in the financial year.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "other",
+    "found": "The company announced the closure of its Barr Direct operation during the year.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "The company reported that employee engagement increased over the past 12 months.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/yeudtz1d/agb-2025-final-results-announcement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "identity",
+    "found": "The presentation identifies A.G. Barr as the company whose business and financial results are being discussed.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "growth",
+    "found": "Revenue for the 52 weeks ended 25 January 2025 was \u00a3420.4m, up 5.1%.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "growth",
+    "found": "Adjusted operating margin was 13.6%, an increase of 130 basis points.",
+    "value": "13.6 percent",
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "growth",
+    "found": "ROCE was 20.1%, an increase of 170 basis points.",
+    "value": "20.1 percent",
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "growth",
+    "found": "Soft Drinks revenue grew 6.4%.",
+    "value": "6.4 percent",
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "growth",
+    "found": "The company reported \u00a357.6m cash generated from operations.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "spend",
+    "found": "Cash used in investing and financing was \u00a347.3m.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "spend",
+    "found": "Capital expenditure was approximately \u00a330m in the 2025/26 outlook.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "footprint",
+    "found": "The company has a manufacturing site in Cumbernauld.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "footprint",
+    "found": "The company has a manufacturing site in Milton Keynes.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "other",
+    "found": "The company proposed stopping Strathmore sales and closing the Forfar manufacturing site, subject to employee consultation.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "other",
+    "found": "The company plans to complete insourcing of Rio and Boost manufacturing by the end of 2027.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "other",
+    "found": "The company scheduled investor site visits to Cumbernauld and Milton Keynes.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/2xpamrwx/2025-final-results-presentation-deck-final.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "identity",
+    "found": "A.G. Barr p.l.c. is a UK-based branded consumer goods business.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "headcount",
+    "found": "The company reports 950 employees across the UK.",
+    "value": "950 employees",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 950 >= 150; the tier stays Tier 2 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "footprint",
+    "found": "The company operates across 9 UK locations.",
+    "value": "9 locations",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "footprint",
+    "found": "The company has 3 UK manufacturing facilities.",
+    "value": "3 facilities",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "business_model",
+    "found": "The company operates a branded soft drinks business through its Barr Soft Drinks business unit.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "growth",
+    "found": "Funkin revenue increased by over 20% during the year.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E86",
+    "evidence_type": "funding",
+    "found": "The company made a 20% minority investment in Elegantly Spirited Limited.",
+    "value": "20 percent",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E87",
+    "evidence_type": "other",
+    "found": "The company reports 18 brands in its portfolio.",
+    "value": "18 brands",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E88",
+    "evidence_type": "other",
+    "found": "The company reports a fleet of more than 80 vehicles.",
+    "value": "80 vehicles",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E89",
+    "evidence_type": "spend",
+    "found": "The company reports annual supplier spend of over \u00a3100m.",
+    "value": null,
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E90",
+    "evidence_type": "other",
+    "found": "The company reports that 95% of its revenue is generated in the UK.",
+    "value": "95 percent",
+    "source_url": "https://www.agbarr.co.uk/media/xkffqayt/annual-report-and-accounts-fy-2019_20.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E91",
+    "evidence_type": "identity",
+    "found": "The home page of agbarr.co.uk names A.G. Barr (code check, no model).",
+    "value": null,
+    "source_url": "https://agbarr.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

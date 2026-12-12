@@ -1,0 +1,108 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-hived.space-20261212T103021Z",
+  "evidence_bundle_sha256": "ffe977bc72d4111cf42c6f2d333d6691a3f26cfabe9f92947d40f06c8baccf03",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $325,000, but no direct, current, entity-scoped annual travel spend or booking-volume evidence validates or contradicts it. Headcount and business model are not sufficient to change the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle explicitly lacks travel evidence; parcel delivery operations and a UK service footprint do not establish employee business-travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E79"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Only one distinct current role is identified, below the stated threshold for growth hiring; older footprint expansion and self-described growth claims do not establish the next 6–12 months trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E80",
+        "E81",
+        "E99",
+        "E103"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current evidence identifies a UK-wide/southern UK operating footprint and multiple London sites, but does not establish several legal entities, international operation, or travel-policy requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E99",
+        "E103",
+        "E79"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity is confirmed and some current footprint and hiring evidence exists, but there is no direct travel-spend evidence and the material dimensions are not sufficiently supported for a defensible baseline change."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E79",
+        "E80",
+        "E81",
+        "E99",
+        "E103"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Operational footprint and a depot leadership role may indicate needs differing from the baseline, but no direct evidence establishes travel intensity or GBV sufficiently to conclude likely mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current travel-spend evidence is available to check the entered GBV against; the bundle's declared conflicts list is empty, but this does not resolve the missing travel evidence."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 22747,
+    "output_tokens": 429,
+    "latency_ms": 3074,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

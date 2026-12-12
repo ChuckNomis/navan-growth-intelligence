@@ -1,0 +1,329 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "### Metsol Engineering \u2014 research summary\n\n- **Identity:** The supplied domain is the official site for Metsol Engineering CNC, a UK precision/CNC machining business. Its site describes a subcontract machining business serving oil and gas, as well as other sectors. Companies House has a record for **METSOL ENGINEERING CNC LIMITED** (company no. 13160564), though the registered-office address shown there is in Aldridge/Walsall rather than the West Bromwich operating location.\n- **Size:** The official site\u2019s services page says it has **8 skilled employees and 2 apprentices/trainees**. LinkedIn\u2019s company page was extracted, but it reports **0 \u201cEmployees Now\u201d**\u2014a LinkedIn member count, not a company headcount\u2014and does not provide a usable company-size range.\n- **Locations:** The company\u2019s operating facility is in **West Bromwich, West Midlands**; the Companies House registered office is in **Aldridge/Walsall**. No other company offices or countries were evidenced.\n- **Business and travel:** It makes machined parts as a B2B subcontractor, including for oil and gas. The evidence reviewed describes production at its facility; no job postings or other extracted evidence established field work, client-site visits, or routine employee travel.\n- **Growth and complexity:** The official site describes steady growth since 1990, adding machines and expanding its workforce, and mentions apprenticeships. No current hiring, funding, or additional-office evidence was found. The available evidence points to a small UK operation, with no evidence of multiple countries or legal entities requiring complex onboarding.\n\n**Gaps and caveats:** No relevant job posting was verified, so travel requirements remain unclear. LinkedIn\u2019s zero member count conflicts with the official site\u2019s stated workforce and should not be treated as headcount. The registered-office and operating-location difference is noted; the evidence does not suggest a different company, but the exact relationship between the legal entity and the site\u2019s \u201csince 1990\u201d history is not fully established.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.metsolengineering.co.uk",
+      "status": "ok",
+      "urls": 12
+    },
+    {
+      "tool": "extract",
+      "url": "https://metsolengineering.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 271
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2237
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/news",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 253
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/smith-engineering",
+        "https://jobs.lever.co/zeeco",
+        "https://jobs.ashbyhq.com/treeswift/ec957fe9-0bb1-4445-b702-8e258057bf5b",
+        "https://jobs.ashbyhq.com/Red%20Tree%20Engineering",
+        "https://jobs.ashbyhq.com/sunde-engineering"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Tue, 27 Oct 2026 19:00:00 GMT",
+        "Tue, 18 Aug 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/services",
+        "https://www.metsolengineering.co.uk",
+        "https://www.metsolengineering.co.uk/about-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 11 Dec 2026 13:42:56 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/services/oil"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services/oil",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1145
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering LinkedIn company page metsolengineering.co.uk employees locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.linkedin.com/company/metsol-engineering-ltd",
+        "https://www.metsolengineering.co.uk/services",
+        "https://www.metsolengineering.co.uk/services/oil"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/metsol-engineering-cnc",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 265
+    },
+    {
+      "tool": "search",
+      "query": "site:metsolengineering.co.uk careers jobs Metsol Engineering CNC",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.metsolengineering.co.uk/services",
+        "https://www.metsolengineering.co.uk/equipment",
+        "https://www.metsolengineering.co.uk/gallery"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering CNC jobs hiring West Bromwich apprenticeship 2025",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.metsolengineering.co.uk/about-us",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://www.careerstructure.com/job/cnc-programmer/simpson-recruitment-services-job107414893",
+        "https://www.adzuna.co.uk/jobs/land/ad/5700335531?se=vNWEdsI68RGQ5KBXGzDiPQ&title=CNC_Lathe_Operator&v=892989C73F7D1B6DDEB233E28C88F55624A0D5B1"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "\"Metsol Engineering\" West Bromwich expansion news CNC",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.businessmagnet.co.uk/company/metsolengineeringcncltd-52150.htm",
+        "https://www.metsolengineering.co.uk/about-us"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Metsol\" Engineering",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/13160564",
+        "https://find-and-update.company-information.service.gov.uk/company/14306873",
+        "https://find-and-update.company-information.service.gov.uk/company/14306873/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/14306873/more",
+        "https://find-and-update.company-information.service.gov.uk/company/03986668/filing-history?page=2"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13160564",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 569
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/metsol-engineering-cnc \"Company size\"",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-cnc"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Metsol Engineering CNC Ltd office location West Bromwich UK oil gas machining apprentices",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/metsol-engineering-cnc",
+        "https://tavily.com/knowledge/company/zDhR5qvCVjtg",
+        "https://www.metsolengineering.co.uk/services/oil",
+        "https://www.businessmagnet.co.uk/company/metsolengineeringcncltd-52150.htm",
+        "https://www.metsolengineering.co.uk/services"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/services",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 271
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.metsolengineering.co.uk/equipment",
+        "https://www.metsolengineering.co.uk/gallery",
+        "https://jobs.ashbyhq.com/smith-engineering",
+        "https://jobs.lever.co/zeeco",
+        "https://jobs.ashbyhq.com/treeswift/ec957fe9-0bb1-4445-b702-8e258057bf5b",
+        "https://jobs.ashbyhq.com/Red%20Tree%20Engineering",
+        "https://jobs.ashbyhq.com/sunde-engineering"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/equipment",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 838
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.metsolengineering.co.uk/gallery",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 235
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/smith-engineering",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 566
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/zeeco",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 903
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/treeswift/ec957fe9-0bb1-4445-b702-8e258057bf5b",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7984
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/Red%20Tree%20Engineering",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3393
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/sunde-engineering",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 402
+    }
+  ]
+}

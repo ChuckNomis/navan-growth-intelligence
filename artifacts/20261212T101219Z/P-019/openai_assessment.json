@@ -1,0 +1,133 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-cloudnc.com-20261212T102853Z",
+  "evidence_bundle_sha256": "909770b78d076fe91e1dfe583719f7d361fec0192bfebf9149ae8c06731f4ca2",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $44,000, but no direct scoped evidence of current annual travel spend or booking volume supports or materially contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; hiring locations and office footprint do not establish business travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current roles support growth hiring across multiple countries, and the dated company announcement reports rapid customer-base growth in new markets; no two independent current sources establish rapid growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E63",
+        "E73",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "London and Chelmsford are two UK sites and a Shanghai office is reported, suggesting multi-site and international coordination; the Shanghai item lacks a publication date."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E56",
+        "E63",
+        "E73",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence is relevant for growth and some operational complexity, but annual travel spend/intensity is missing and some footprint/support items are undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E56",
+        "E63",
+        "E73",
+        "E76"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Growth and multi-site/international signals could imply different follow-up needs, but travel spend and intensity are not evidenced, so a different tier is not established."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No explicit conflict is recorded, but travel data is missing and the supplied employee estimate has no date; material contradictions across those dimensions cannot be fully checked."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17964,
+    "output_tokens": 462,
+    "latency_ms": 3635,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

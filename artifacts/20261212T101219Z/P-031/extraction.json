@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E23: value 30-30 minutes is not written in the excerpt; dropped",
+    "E60: value 3-450 mm is not written in the excerpt; dropped",
+    "E73: value 35-35 years is not written in the excerpt; dropped",
+    "E77: value 1-1 office is not written in the excerpt; dropped",
+    "E78: value 2-2 employees is not written in the excerpt; dropped",
+    "E80: value 40-40 years is not written in the excerpt; dropped",
+    "E86: value 80-80 mm bar size is not written in the excerpt; dropped",
+    "E87: value 32-32 mm bar size is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The document lists ISO9001:2015 and AS9100D in the overview, but its Specialties section lists ISO 9001:2008 and AS9100C."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, business travel, travel spend, annual travel booking value, funding, or office count is stated.",
+    "S3: No employee headcount, hiring information, business-travel activity, travel spend, annual travel booking value, or funding amount is stated.",
+    "S4: The hiring post does not provide a role location or confirm whether the role remains open.",
+    "S4: No annual travel booking value or travel-and-expense budget is stated.",
+    "S4: No funding amount is stated.",
+    "S5: No employee headcount, specific travel activity or travel spend amount is stated.",
+    "S6: No headcount, hiring, footprint, funding, travel, spend, or annual travel booking value is stated in the supplied document.",
+    "S12: The document does not state employee headcount, hiring, staff business travel, travel spend, annual travel booking value, funding, or office count.",
+    "S14: No current employee headcount is stated.",
+    "S14: No business-travel activity, travel spend, or annual travel booking value is stated."
+  ]
+}

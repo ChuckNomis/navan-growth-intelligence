@@ -1,0 +1,34 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: the count is not next to a headcount word in the excerpt; value dropped",
+    "E3: the excerpt does not name the headcount fact; value dropped",
+    "E6: the count is not next to a headcount word in the excerpt; value dropped",
+    "E7: value 2-2 employees is not written in the excerpt; dropped",
+    "E10: the count is not next to a headcount word in the excerpt; value dropped",
+    "E11: the excerpt does not name the headcount fact; value dropped",
+    "E17: the count is not next to a headcount word in the excerpt; value dropped",
+    "E27: the count is not next to a headcount word in the excerpt; value dropped",
+    "E28: the excerpt does not name the headcount fact; value dropped",
+    "E33: value 5-750 mm is not written in the excerpt; dropped",
+    "E35: value 360-1040 mm is not written in the excerpt; dropped",
+    "E36: value 600-600 mm is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S5: The LinkedIn page reports 0 employees, while the official_site text says the company employs 8 employees and has 2 apprentices and trainees ongoing. The LinkedIn page is not on the supplied domain, and its scope is unknown.",
+    "S10: The document concerns Smith Engineering, while the supplied company is Metsol Engineering; the official-site text describes Metsol as a subsea oil and gas subcontract machining company, so the job listings cannot be attributed to Metsol Engineering.",
+    "S12: The retrieved job listing is for Treeswift, not Metsol Engineering; the supplied official-site text describes a machining company, so the document's claims cannot be attributed to Metsol Engineering."
+  ],
+  "missing_information": [
+    "S3: The supplied news page contains no posts, so it provides no factual observations about company identity, headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking value, or other company facts.",
+    "S6: The supplied document does not establish whether METSOL ENGINEERING CNC LIMITED is the same entity as Metsol Engineering at metsolengineering.co.uk.",
+    "S9: The supplied gallery page contains no factual company observations beyond navigation and a contact prompt.",
+    "S10: The supplied document is for Smith Engineering, not Metsol Engineering; it lists 5 open positions, but the supplied domain is not the document's domain. The official-site text describes a different company, so the observations have unknown scope.",
+    "S10: The document says Open Positions (5), but only four role entries are clearly separated in the text; the Sr. Energy Engineer entry appears embedded in the preceding listing. No additional role is identifiable.",
+    "S11: The supplied document lists divisions and engineering functions but provides no distinct open role titles, locations, or explicit hiring status.",
+    "S11: The document is on jobs.lever.co/zeeco, not the supplied company domain; it appears to concern Zeeco rather than Metsol Engineering, so no company-specific observations can be attributed to Metsol Engineering.",
+    "S13: The supplied job-board document is for Red Tree Engineering, not Metsol Engineering; under the supplied-domain comparison rule, its roles and locations cannot be attributed to Metsol Engineering. The document lists 37 open positions, so no role-level hiring or country footprint items are reported.",
+    "S14: The supplied document lists 3 open positions, all captured above. The document is for Sunde Engineering, not Metsol Engineering; the supplied official-site text describes a different business, so the document's company scope is unknown."
+  ]
+}

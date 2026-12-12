@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E10: value 34-34 employees is not written in the excerpt; dropped",
+    "E20: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E42: value -20-120 \u00b0C is not written in the excerpt; dropped",
+    "E46: value 1.5-2 times conventional plastic cost is not written in the excerpt; dropped",
+    "E47: value 5000000-5000000 units is not written in the excerpt; dropped",
+    "E49: value 8000000-8000000 parts is not written in the excerpt; dropped",
+    "E63: value 2025-2025 year is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Shellworks"
+  ],
+  "possible_conflicts": [
+    "S13: The source is for LotusWorks, whereas the supplied company and official-site text concern Shellworks; the businesses appear different, so all observations are scoped unknown.",
+    "S14: The supplied document is for Empower Pharmacy/Empower Pharma, while the official-site text describes Shellworks and VIVOMER; the document appears to concern a different business."
+  ],
+  "missing_information": [
+    "S13: The page states there are 92 jobs, but only 12 distinct open roles are returned due to the 12-role limit. The supplied document excerpt lists 44 role entries across the displayed categories; the remaining roles are not included in the supplied text.",
+    "S13: The document is a LotusWorks job board, while the supplied official-site text describes Shellworks and VIVOMER; no Shellworks-specific hiring or footprint facts can be established from this document.",
+    "S14: The supplied document contains no distinct open job-role titles or locations, so no hiring items can be extracted.",
+    "S14: The document does not establish any travel, headcount, funding, spend, booking value, or other company facts for Shellworks."
+  ]
+}

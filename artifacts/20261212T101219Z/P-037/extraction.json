@@ -1,0 +1,32 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E17: value 1-1 offices is not written in the excerpt; dropped",
+    "E33: value 5-5 mm thickness is not written in the excerpt; dropped",
+    "E49: value 800-800 mm is not written in the excerpt; dropped",
+    "E50: value 400-400 mm is not written in the excerpt; dropped",
+    "S8: the LinkedIn slug matches the lead; scope unknown set to entity"
+  ],
+  "possible_conflicts": [
+    "S12: The supplied document is for Right Formula, while the official_site text describes Creiform Ltd, a design and manufacturing business in Rotherham, South Yorkshire.",
+    "S13: The retrieved job listing is for Right Formula, not Creiform Ltd; the supplied official-site text describes Creiform Ltd as a design and manufacturing business in Rotherham, South Yorkshire.",
+    "S14: The document describes Right Formula LTD, a sports marketing business, whereas the official-site text describes Creiform Ltd as a design and manufacturing business in Rotherham, South Yorkshire."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, funding, travel, travel spend, annual travel booking value, or financial figures are stated.",
+    "S2: No employee headcount, hiring roles, travel activity, travel spend, annual travel booking value, funding, or office count is stated.",
+    "S3: The supplied document is not on creiform.com; observations are scoped unknown as required.",
+    "S3: No open roles, business travel, travel spend, or annual travel booking value are stated.",
+    "S6: The supplied document does not state employee headcount, hiring, staff business travel, funding, spend, or annual travel booking value.",
+    "S6: The incorporation, accounts, and confirmation-statement dates are redacted as [phone].",
+    "S9: No employee headcount, hiring, travel, spend, funding, or annual travel booking value is stated.",
+    "S10: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing figures are stated.",
+    "S11: No employee headcount, hiring roles, travel activity, spend, annual travel booking value, funding, or official filing information is stated.",
+    "S12: The supplied document describes Right Formula, not Creiform Ltd; the scope of all observations is unknown.",
+    "S12: The document contains one distinct open role.",
+    "S14: The supplied job-board document is for Right Formula LTD, not Creiform Ltd, so its role and company facts cannot be attributed to Creiform Ltd. The role location is not stated.",
+    "S14: No numeric headcount, travel, spend, or annual travel booking value is stated."
+  ]
+}

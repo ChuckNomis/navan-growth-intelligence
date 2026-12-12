@@ -1,0 +1,344 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Research summary\n\n- **Identity:** The supplied domain is the official site for Retail Merchant Services (RMS), a UK payments provider serving small businesses. The official site describes card machines, online and phone payments, and same-day settlement (S1\u2013S2). Its LinkedIn company page describes a payment-services and software provider (S7).\n- **Headcount:** LinkedIn extraction did not provide a company-size range. A separate LinkedIn page for \u201cRETAIL MERCHANT SERVICES LIMITED\u201d reports one member, but that is a member count\u2014not a reliable company headcount\u2014and its identity match is less certain (S3). No dependable exact headcount was established.\n- **Locations and travel relevance:** The extracted LinkedIn page identifies Milton Keynes as headquarters (S7). RMS sells mobile payment terminals for businesses operating on the road, at market stalls and festivals (S5); this indicates customer use cases, not evidence that RMS employees travel to those sites. I found no extracted job posting establishing employee fieldwork or client-site travel.\n- **Growth and ownership:** An extracted transaction listing reports Teya\u2019s acquisition of RMS in 2022 (S6). I found no primary-source evidence in this search of current expansion, hiring or funding.\n- **Onboarding/support complexity:** The official site indicates service to small businesses and payment products usable in the UK or Ireland (S1, S5). Evidence gathered does not establish the number of countries served operationally, legal entities, or the complexity of onboarding and support.\n\n**Gaps and caveats:** No verified employee range, current job postings, office footprint beyond Milton Keynes, or primary-source acquisition confirmation was obtained. The separate LinkedIn listing with one member may refer to a different or incomplete company page; it should not be treated as RMS\u2019s headcount.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://retailmerchantservices.co.uk",
+      "status": "ok",
+      "urls": 8
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6089
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+        "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f",
+        "https://jobs.lever.co/idt/b3186dc2-23dc-4f7e-8eb3-ab50c8ffe2c6",
+        "https://job-boards.greenhouse.io/wolt/jobs/8154334",
+        "https://jobs.lever.co/idt/64aaa341-a06d-4f8f-ae27-2af5220105ee"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services number of employees",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk",
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://www.retailmerchantservices.co.uk",
+        "https://retailmerchantservices.co.uk/en/mobile-card-machines"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/about-us"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2867
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services retailmerchantservices.co.uk LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://www.linkedin.com/company/retail-merchant-services-limited",
+        "https://www.tamtam.ai/c/retail-merchant-services",
+        "https://prospeo.io/c/retail-merchant-services-email-format",
+        "https://www.linkedin.com/company/retail-merchandising-services-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/retail-merchant-services-limited",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 248
+    },
+    {
+      "tool": "search",
+      "query": "site:retailmerchantservices.co.uk careers jobs Retail Merchant Services field sales travel client sites",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk",
+        "https://retailmerchantservices.co.uk/en/my-account-end-of-day-banking",
+        "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+        "https://retailmerchantservices.co.uk/en/about-us",
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://apify.com/poised_beardlichen/careers-jobs-lookup",
+      "status": "blocked",
+      "reason": "credentials in URL"
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services jobs careers Greenhouse Lever Ashby Workable Milton Keynes sales",
+      "status": "ok",
+      "urls": [
+        "https://apify.com/pink_comic/ats-jobs-scraper",
+        "https://www.facebook.com/MindlayJobs/videos/these-3-websites-are-not-job-boards-like-naukrigreenhouse-ashby-and-lever-are-at/3069369580072792",
+        "https://apify.com/ryumoon-data/ats-job-board-scraper",
+        "https://apify.com/suresignal/company-careers-job-feed"
+      ],
+      "published_dates": [
+        "Wed, 11 Nov 2026 17:55:06 GMT",
+        "Wed, 11 Nov 2026 15:15:27 GMT",
+        "Mon, 02 Nov 2026 09:54:42 GMT",
+        "Tue, 13 Oct 2026 09:21:39 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:retailmerchantservices.co.uk/en/careers Retail Merchant Services careers jobs",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd Companies House employees Milton Keynes acquisition funding expansion offices",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/retailmerchantservices/__jDr6fEg_43M0Yo7pM52xSFPxYWTRaNxlZpOfnBvgjSc",
+        "https://tracxn.com/d/companies/retail-merchant-services/__jDr6fEg_43M0Yo7pM52xSFPxYWTRaNxlZpOfnBvgjSc",
+        "https://pitchbook.com/profiles/company/171001-99",
+        "https://tavily.com/knowledge/company/AVpTAb0d3CmT",
+        "https://mergr.com/company/retail-merchant-services/ownership"
+      ],
+      "published_dates": [
+        "Mon, 27 Apr 2026 00:00:00 GMT",
+        "Tue, 25 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Teya acquisition 2022 official press release RMS offices Ireland UK",
+      "status": "ok",
+      "urls": [
+        "https://www.mobiletransaction.org/retail-merchant-services-review",
+        "https://mergr.com/transaction/teya-acquires-retail-merchant-services",
+        "https://mergr.com/company/retail-merchant-services/ownership",
+        "https://paymentreview.com/reviews/teya",
+        "https://mergr.com/company/retail-merchant-services"
+      ],
+      "published_dates": [
+        "Fri, 07 Mar 2025 00:20:33 GMT",
+        null,
+        null,
+        "Sun, 13 Sep 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:teya.com \"Retail Merchant Services\" acquisition RMS",
+      "status": "ok",
+      "urls": [
+        "https://teya.com/blog/beginner%E2%80%99s-guide-to-merchant-accounts",
+        "https://www.teya.com/it/blog/beginner%E2%80%99s-guide-to-merchant-accounts",
+        "https://www.teya.com/is/blog/beginner%E2%80%99s-guide-to-merchant-accounts",
+        "https://www.teya.com/legal/rewards-merchant-terms",
+        "https://www.teya.com"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Retail Merchant Services Ltd official careers jobs sales representative UK Ireland",
+      "status": "ok",
+      "urls": [
+        "https://uk.indeed.com/cmp/Retail-Merchant-Services-Limited",
+        "https://www.indeed.com/q-merchant-services-sales-representative-jobs.html",
+        "https://leadiq.com/c/retail-merchant-services/5a1d7ebc2400002400597978/employee-directory?page=5",
+        "https://www.cardandpaymentjobs.com/details/field-sales-representative/107605",
+        "https://www.ziprecruiter.com/Jobs/Merchant-Sales-Representative"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 13 Aug 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.indeed.com/cmp/Retail-Merchant-Services-Limited",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1547
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/mobile-card-machines",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7636
+    },
+    {
+      "tool": "extract",
+      "url": "https://mergr.com/transaction/teya-acquires-retail-merchant-services",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 260
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/retail-merchant-services",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2817
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://retailmerchantservices.co.uk/en/contact-us",
+        "https://retailmerchantservices.co.uk/en/my-account-end-of-day-banking",
+        "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+        "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+        "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f",
+        "https://jobs.lever.co/idt/b3186dc2-23dc-4f7e-8eb3-ab50c8ffe2c6",
+        "https://job-boards.greenhouse.io/wolt/jobs/8154334"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/contact-us",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 638
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/kenwick-park-professional-golf-shop",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 708
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/idt/08562a94-97ea-463f-b474-1e75ea01fe70",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3407
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/idt/bb0fa6cf-b529-4666-9d68-0840b73bd86f",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3837
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/idt/b3186dc2-23dc-4f7e-8eb3-ab50c8ffe2c6",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3006
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8154334",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5651
+    },
+    {
+      "tool": "extract",
+      "url": "https://retailmerchantservices.co.uk/en/my-account-end-of-day-banking",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2233
+    }
+  ]
+}

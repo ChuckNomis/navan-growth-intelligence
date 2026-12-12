@@ -1,0 +1,124 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-gradient-labs.ai-20261212T101358Z",
+  "evidence_bundle_sha256": "89f0d3913083bf30a23cf12559aa2c6a977bf8835c2f9a6c15fb2fa4f97603a6",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $28,000, but there is no direct evidence of Gradient Labs' own annual travel spend or booking volume; company/customer operating metrics and funding do not establish GBV."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E23",
+        "E83",
+        "E84"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Weekly London team meetups describe local commuting/team gatherings rather than annual business travel run rate; conference evidence is a single dated event, so frequency and spend remain unestablished."
+      ]
+    },
+    "growth": {
+      "label": "rapidly_growing",
+      "evidence_ids": [
+        "E95"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The current dated source reports 900% revenue growth over twelve months, an expansion indicator, but the source is company-authored and does not independently corroborate growth."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E102"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "SOC 2 Type II suggests a regulated/security-sensitive operational environment, but evidence of multiple legal entities, countries in the company's own operating footprint, or specialized travel controls is limited."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E14",
+        "E15",
+        "E16",
+        "E22",
+        "E23",
+        "E76",
+        "E79",
+        "E95",
+        "E102"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant entity-level material exists, including dated growth and footprint claims, but travel-spend evidence is absent and several footprint/travel statements are undated or stale; current scoped evidence is insufficient across key dimensions."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E6",
+        "E33",
+        "E58",
+        "E95",
+        "E14",
+        "E15",
+        "E23"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Official/company-page headcount observations exceed the supplied estimate and current revenue growth suggests potential change in needs, but neither establishes travel spend or a definite different tier/follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E6",
+        "E33",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount evidence above the supplied 21 is treated as a correction under the rubric, not a contradiction. No comparable direct current annual travel booking values conflict; missing spend evidence limits the check."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18857,
+    "output_tokens": 490,
+    "latency_ms": 3346,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,106 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-jemprecisionengineeringltd.co.uk-20261212T104924Z",
+  "evidence_bundle_sha256": "8b93208cd988439849bc40374fcd413e965c44f00a6728117fb602dc0ad754e5",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $5,000, but there is no direct current evidence of annual travel spend or booking volume."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E6",
+        "E7"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The single-location machine-shop description and subcontractor network do not establish travel frequency; the supporting website information is undated or stale."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated current evidence supports a 6–12 month growth trajectory; current_hiring reports zero roles."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E5",
+        "E38"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence suggests one UK base, but footprint information is undated or stale and does not establish current entities, countries, or operational requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E6",
+        "E7",
+        "E37"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and limited business/footprint details are available, but material travel-spend, travel-intensity, and current growth evidence is absent or stale; the lead's entity match is uncertain."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Insufficient current evidence to determine whether the baseline tier or follow-up matches likely travel spend, growth, or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The lead's entity match is uncertain, and there is no directly comparable current evidence to check the entered GBV or other lead inputs against."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 4975,
+    "output_tokens": 373,
+    "latency_ms": 2740,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

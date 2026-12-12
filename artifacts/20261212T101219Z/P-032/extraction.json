@@ -1,0 +1,36 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E8: value 1-1 countries is not written in the excerpt; dropped",
+    "E13: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 1626-1626 mm is not written in the excerpt; dropped",
+    "E22: value 1300-1300 mm is not written in the excerpt; dropped",
+    "E23: value 560-560 mm is not written in the excerpt; dropped",
+    "E24: value 762-762 mm is not written in the excerpt; dropped",
+    "E25: value 1270-1270 mm is not written in the excerpt; dropped",
+    "E26: value 350-350 mm is not written in the excerpt; dropped",
+    "E27: value 300-300 mm is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The retrieved job page is for MSL Engineering Ltd., while the supplied official-site text identifies Castlebroom Engineering Limited as a family-owned precision machining business. The job listings therefore appear to describe a different company; all observations are scoped unknown.",
+    "S7: The job board is for Range, while the supplied company and official-site text identify Castlebroom Engineering Limited, a precision machining business. The job-board observations therefore have unknown scope and should not be attributed to Castlebroom.",
+    "S9: The retrieved document is for Flock Safety, while the supplied official-site text describes Castlebroom Engineering Limited; the businesses differ, so observations have unknown scope.",
+    "S11: The supplied page describes a manufacturer serving aerospace, military, automation and semiconductor industries, while the official-site text describes Castlebroom Engineering as a family-owned precision machining business; the page may concern a different company."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office count, funding, travel, travel spend, or annual travel booking value is stated.",
+    "S2: The LinkedIn document is not on the supplied domain and the supplied official-site text describes precision machining, while the LinkedIn document describes production facilities and products; the scope is therefore unknown.",
+    "S2: No staff business-travel information is stated.",
+    "S3: The document does not state employee headcount, hiring, staff business travel, travel spend, annual travel booking value, funding, or office count.",
+    "S6: The page states 22 jobs, but only 20 role listings are present in the supplied document; the remaining 2 roles cannot be extracted. The hiring output is limited to 12 roles.",
+    "S6: The page lists roles in five countries; no sixth country is shown.",
+    "S7: The page lists 54 open positions; only 12 distinct roles are included due to the 12-role limit. Other listed role locations include Bellevue, WA; New York City/New York, NY; and Austin, TX.",
+    "S8: The retrieved page reports no Engineering Manager jobs near New Zealand; it provides no open roles or country-specific footprint evidence.",
+    "S9: The retrieved page lists 12 open positions, all captured. The page is for Flock Jobs, not Castlebroom Engineering Limited; no Castlebroom-specific facts are established.",
+    "S10: The retrieved document contains only a JavaScript requirement message and provides no factual company, hiring, location, headcount, travel, or financial information.",
+    "S11: The supplied page is not on castlebroom.co.uk and describes a different business from the official-site text, so the company identity and scope of the advertised role cannot be established.",
+    "S11: The role title and location are absent; therefore no distinct open role or country footprint can be extracted."
+  ]
+}

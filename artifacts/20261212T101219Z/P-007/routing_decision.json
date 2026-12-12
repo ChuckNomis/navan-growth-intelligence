@@ -1,0 +1,57 @@
+{
+  "decision_id": "decision-lead-P-007-v1",
+  "version": 1,
+  "event_id": "lead-P-007",
+  "company_id": "imubiosciences.com",
+  "baseline_tier": 2,
+  "prior_approved_tier": null,
+  "recommended_tier": 2,
+  "potential_tier": 1,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E13",
+    "E14",
+    "E24",
+    "E25",
+    "E47",
+    "E62",
+    "E29"
+  ],
+  "uncertainties": [
+    "The tier depends on one value within the near band above its threshold."
+  ],
+  "reason_codes": [
+    "QUALIFY_GROWTH",
+    "EMPLOYEE_CRITERION_ONLY",
+    "NEAR_THRESHOLD_ABOVE"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "R08_EMPLOYEE_CRITERION_ONLY",
+    "M05_NEAR_ABOVE_THRESHOLD"
+  ],
+  "provisional": false,
+  "review_triggers": [
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.7",
+  "decided_at": "2026-12-12T10:19:23Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "R06_QUALIFY_GROWTH": [
+      "E13",
+      "E14",
+      "E24",
+      "E25",
+      "E47",
+      "E62"
+    ]
+  }
+}

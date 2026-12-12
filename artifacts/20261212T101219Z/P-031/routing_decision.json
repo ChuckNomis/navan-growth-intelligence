@@ -1,0 +1,48 @@
+{
+  "decision_id": "decision-lead-P-031-v1",
+  "version": 1,
+  "event_id": "lead-P-031",
+  "company_id": "thomas-brown-engineering.co.uk",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": null,
+  "tier_action": "keep",
+  "follow_up_priority": "low",
+  "follow_up_action": "self_service",
+  "misalignment_risk": "unknown",
+  "supporting_evidence_ids": [
+    "E28"
+  ],
+  "uncertainties": [
+    "No current public evidence shows if the company is growing.",
+    "Cited evidence is older than its freshness window."
+  ],
+  "reason_codes": [
+    "GROWTH_UNKNOWN",
+    "STALE_EVIDENCE"
+  ],
+  "rule_ids": [
+    "R10_BASELINE_SUPPORTED",
+    "M02_STALE_EVIDENCE"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.7",
+  "decided_at": "2026-12-12T10:42:05Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "M02_STALE_EVIDENCE": [
+      "E2",
+      "E71"
+    ]
+  }
+}

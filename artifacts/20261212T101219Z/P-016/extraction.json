@@ -1,0 +1,40 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 2-2 GW is not written in the excerpt; dropped",
+    "E5: value 99.9-100 percent is not written in the excerpt; dropped",
+    "E13: value 2-2 times per year is not written in the excerpt; dropped",
+    "E27: value 1-1 countries is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E29: value 1-1 countries is not written in the excerpt; dropped",
+    "E30: value 1-1 countries is not written in the excerpt; dropped",
+    "E54: the count is not next to a headcount word in the excerpt; value dropped",
+    "E56: value 101000-270000 USD is not written in the excerpt; dropped",
+    "E58: value 9-9 USD is not written in the excerpt; dropped",
+    "E59: value 7-7 GBP is not written in the excerpt; dropped",
+    "E60: value 10-10 USD is not written in the excerpt; dropped",
+    "E61: value 8-8 GBP is not written in the excerpt; dropped",
+    "E66: value 2023-2023 year is not written in the excerpt; dropped",
+    "E70: value 2-2 times per year is not written in the excerpt; dropped",
+    "E75: value 25-25 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, open job listings, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S2: The document does not state a numeric headcount, hiring roles, office or country footprint, funding amount, business-travel activity, travel spend, or annual travel booking value.",
+    "S3: No distinct open roles or role locations are listed in the supplied document.",
+    "S3: No employee headcount, office or country footprint, travel budget/T&E figure, or annual travel booking value is stated.",
+    "S4: The page lists 16 open roles; only 12 distinct roles are returned, as limited by the extraction rule.",
+    "S5: No employee headcount, hiring roles, office or country footprint, funding amount, travel activity, travel spend, or annual travel booking value is stated.",
+    "S7: The document states 16 open roles but lists only 8 distinct role entries; the remaining roles and their locations are not provided.",
+    "S7: The document does not state a pay period for the posted salary range.",
+    "S8: The document identifies one Commercial role at Axle Energy, but explicitly says the role has closed; no open roles are listed. It says there are 16 other open roles, but does not provide their titles or locations.",
+    "S10: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no factual company observations or open-role details.",
+    "S11: The document says the company intends to use funds to expand its team, but gives no employee count or hiring roles.",
+    "S11: The document does not state business travel by Axle Energy staff.",
+    "S12: No open job roles or role locations are stated in the supplied document.",
+    "S13: The document does not state a numeric employee headcount, specific open roles or locations, or a numeric value for the stated hundreds of gigawatt hours, millions of pounds, or dozens of markets and clients.",
+    "S14: No numeric headcount, specific open roles, or staff business-travel information is stated."
+  ]
+}

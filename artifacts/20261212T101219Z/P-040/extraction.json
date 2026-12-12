@@ -1,0 +1,38 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 1961-1961 year is not written in the excerpt; dropped",
+    "S2: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "S4: the page does not name Precision Engineers (Pontefract) Ltd; scope set to unknown",
+    "E20: value 3.75-3.75 years is not written in the excerpt; dropped",
+    "E37: the count is not next to a headcount word in the excerpt; value dropped",
+    "E48: value 120000-200000 USD is not written in the excerpt; dropped",
+    "E59: value 5-5 years is not written in the excerpt; dropped",
+    "E60: value 12-12 months is not written in the excerpt; dropped",
+    "E61: value 2-2 roles is not written in the excerpt; dropped",
+    "E66: value 3-3 days per week is not written in the excerpt; dropped",
+    "E68: value 2001-2001 year is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S9: The listing gives two different lower bounds for compensation: $120K in the displayed compensation range and $130,000 in the annual salary range.",
+    "S10: The supplied job posting is for Observable Space, while the supplied official-site text describes Precision Engineers (Pontefract) Ltd; the posting therefore does not establish facts about the named company.",
+    "S12: The supplied Indeed page is a general search-results page and the detailed role is for Coca-Cola HBC, not Precision Engineers (Pontefract) Ltd. The official-site text describes Precision as an engineering business, so the job listing does not establish hiring or footprint for the supplied company.",
+    "S13: The document describes Infinitesima, while the supplied official-site text describes Precision Engineers; the businesses appear different, so observations are scoped unknown."
+  ],
+  "missing_information": [
+    "S2: The LinkedIn document does not establish that the listing is the same business as Precision Engineers (Pontefract) Ltd at precisioneng.co.uk; the supplied official-site text describes Precision but does not confirm the LinkedIn listing's identity.",
+    "S2: No staff travel, hiring, funding, spend, or annual travel booking value is stated.",
+    "S3: The supplied document is not on the supplied company domain; its relationship to the company at precisioneng.co.uk is not established by the document.",
+    "S4: No employee headcount, hiring, business travel, travel spend, annual travel booking value, funding, or revenue figures are stated.",
+    "S5: The document does not state the number of open roles or whether the listing is currently open.",
+    "S5: The predicted salary is obscured and no numeric salary is provided.",
+    "S8: The document is not on the supplied company domain, and the supplied official-site text does not establish that this third-party company profile describes the same business; therefore the observations have unknown scope.",
+    "S8: The document contains redacted or unavailable dates shown as [phone].",
+    "S9: The retrieved job listing is for Fab2, not Precision Engineers (Pontefract) Ltd; no open roles for the supplied company are established by this document.",
+    "S11: The document is a third-party Weekday AI job listing for a client's role, not a listing clearly attributable to Precision Engineers (Pontefract) Ltd; no company-specific open roles or footprint can be established.",
+    "S12: The Indeed search results show more than 12 distinct roles; only the detailed Engineering Placement Student role is fully specified in the supplied document, so the total number of distinct open roles cannot be determined from the supplied text.",
+    "S13: The retrieved job listing is for Infinitesima, not Precision Engineers (Pontefract) Ltd; no matching open roles for the supplied company are established by this document."
+  ]
+}

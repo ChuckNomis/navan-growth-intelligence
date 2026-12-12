@@ -1,0 +1,1057 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Castlebroom Engineering is a family-owned business trading since 1985.",
+    "value": "1985 year",
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "The company provides precision CNC machining, including large-capacity milling and turning, small-batch machined parts, bespoke machine parts, prototype engineering, and custom machined parts.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company supplies a range of industries and provides subcontract machining and breakdown-parts repairs to clients across the UK.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "footprint",
+    "found": "The company serves clients across the UK.",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as CASTLEBROOM ENGINEERING LIMITED.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "The document lists the company industry as Industrial Machinery Manufacturing.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The document lists the company type as Public Company.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "headcount",
+    "found": "The document lists 2 employees.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "The document lists 54 LinkedIn followers.",
+    "value": "54 followers",
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "The description says the business provides products and production work in large and small batches, including one-off products.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "identity",
+    "found": "Companies House identifies the company as CASTLEBROOM ENGINEERING LIMITED, company number 01877409, with active status and private limited company type.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Ipswich, Suffolk, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is manufacture of other fabricated metal products n.e.c.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "official_filing",
+    "found": "The register lists 11 registered charges: 1 outstanding, 0 part satisfied, and 10 satisfied.",
+    "value": "11 registered charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a total exemption full accounts filing made up to 30 September 2025.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists a registration of charge created on 14 April 2026.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists satisfaction of charge 9 in full.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "official_filing",
+    "found": "Companies House filing history lists satisfaction of charge 10 in full.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "Castlebroom Engineering provides precision engineering machining capabilities, including large-capacity milling, turning, and CNC machinery, to support customers across UK precision engineering.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "other",
+    "found": "The Haas VF8 vertical machining centre has stated X, Y, and Z axis dimensions and maximum table weight.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The Doosan DNM 6700 with 4th axis has stated X, Y, and Z axis dimensions and maximum table weight.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The Doosan Puma 4100L Series has a 15-inch chuck, maximum diameter of 560 mm, and maximum length of 2028 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "The Haas VF2 vertical machining centre has stated X, Y, and Z axis dimensions and maximum table weight.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "The Haas VF4 vertical machining centre has stated X, Y, and Z axis dimensions and maximum table weight.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "The Haas ST30 with live tooling has a 10-inch chuck, maximum diameter of 350 mm, and maximum length of 450 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "other",
+    "found": "The Doosan Lynx 2100L Series has an 8-inch chuck, maximum diameter of 300 mm, and maximum length of 510 mm.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "other",
+    "found": "The company lists additional precision engineering machines, including a 36-inch table diameter Lumsden plough grinder, heavy-duty Cincinnati manual milling machines, radial drill, CNC-controlled bandsaw, cylindrical grinder, manual turret milling machine, and manual lathes.",
+    "value": null,
+    "source_url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "hiring",
+    "found": "Open role: Workshop Tig Welder, on-site in Ringport Business Park, County Cork, Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Piping Superintendent, on-site in Kalundborg, Region Zealand, Denmark.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Piping Superintendent, on-site in Dresden, Saxony, Germany.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Piping Superintendent, on-site in Sines, Setubal, Portugal.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Piping Superintendent, on-site in Geel, Flanders, Belgium.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "hiring",
+    "found": "Open role: Line Walker (Mechanical Turnover), on-site in Kalundborg, Region Zealand, Denmark.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "hiring",
+    "found": "Open role: Turnover Lead, on-site in Dresden, Saxony, Germany.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "hiring",
+    "found": "Open role: QA/QC Project Lead, on-site in Ringport Business Park, County Cork, Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "hiring",
+    "found": "Open role: Procurement Manager, on-site in Ringport Business Park, County Cork, Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "hiring",
+    "found": "Open role: Turnover Lead, on-site in Ringport Business Park, County Cork, Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Project Engineer, on-site in Dresden, Saxony, Germany.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "hiring",
+    "found": "Open role: Mechanical Piping Superintendent, on-site in Ringaskiddy, County Cork, Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "footprint",
+    "found": "The job listings include an open role in Ireland.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "The job listings include an open role in Denmark.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "The job listings include an open role in Germany.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "The job listings include an open role in Portugal.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "footprint",
+    "found": "The job listings include an open role in Belgium.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "The job board identifies the company as Range, which is different from Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "hiring",
+    "found": "Range lists 54 open positions.",
+    "value": "54 roles",
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "hiring",
+    "found": "Open role: Associate Creative Director, Marketing Design, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "hiring",
+    "found": "Open role: Principal Product Designer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Product Designer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "hiring",
+    "found": "Open role: Engineering Manager, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior iOS Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior IT Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Security Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "hiring",
+    "found": "Open role: Senior Software Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "hiring",
+    "found": "Open role: Software Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "hiring",
+    "found": "Open role: Software Engineering Intern, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "hiring",
+    "found": "Open role: Staff Engineer, located in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "footprint",
+    "found": "The job board lists an open role in McLean, VA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/range",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "hiring",
+    "found": "Open role: Director of Litigation Legal, located Remote - USA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Deployment Specialist Operations, with listed locations Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Remote - USA; San Francisco, CA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician Operations, located Farmington, NM; Flagstaff, AZ; Pleasant View, CO.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Alameda, CA Operations, located Alameda, CA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Bushyhead, OK Operations, located Bushyhead, OK.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Cleveland, OH Operations, located Cleveland, OH; Akron, OH.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Denver, CO Operations, located Denver, CO; Boulder, CO.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Detriot, MI Operations, located Detroit, MI.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - San Jose, CA Operations, located San Jose, CA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "hiring",
+    "found": "Open role: Field Technician - Selma, CA Operations, located Selma, CA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "hiring",
+    "found": "Open role: Journeyman Electrician Operations, located Seattle, WA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "hiring",
+    "found": "Open role: Benefits Manager People Operations, located Atlanta, GA; Boston, MA.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies open roles in the United States.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "hiring",
+    "found": "A full-time role is advertised, but the job title and location are not stated in the supplied document; the page describes a manufacturer of machined parts and does not match the official-site description of Castlebroom Engineering Limited.",
+    "value": null,
+    "source_url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "spend",
+    "found": "The advertised pay range is $30.00\u2013$35.00 per hour; the document does not identify the role or establish that this is a company travel budget or T&E figure.",
+    "value": "30-35 USD",
+    "source_url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "identity",
+    "found": "The home page of castlebroom.co.uk names Castlebroom Engineering Limited (code check, no model).",
+    "value": null,
+    "source_url": "https://castlebroom.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

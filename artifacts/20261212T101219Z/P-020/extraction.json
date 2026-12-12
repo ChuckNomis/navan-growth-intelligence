@@ -1,0 +1,41 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E6: value 100-100 percent is not written in the excerpt; dropped",
+    "E7: value 0-76 percent is not written in the excerpt; dropped",
+    "E8: value 99-100 percent is not written in the excerpt; dropped",
+    "E9: value 0-2 minutes is not written in the excerpt; dropped",
+    "E10: value 60-80 percent is not written in the excerpt; dropped",
+    "E19: value 151-151 employees is not written in the excerpt; dropped",
+    "E21: value 8-8 cities is not written in the excerpt; dropped",
+    "E22: value 42-42 USD is not written in the excerpt; dropped",
+    "E29: value 42-42 USD is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E57: value 8-8 locations is not written in the excerpt; dropped",
+    "E59: value 99-100 percent is not written in the excerpt; dropped",
+    "E60: value 42-42 USD million is not written in the excerpt; dropped",
+    "E69: value 1001-1001 employees is not written in the excerpt; dropped",
+    "E71: value 1-1 offices is not written in the excerpt; dropped",
+    "E90: value 8-8 locations is not written in the excerpt; dropped",
+    "E101: value 140-140 g CO\u2082 per delivery is not written in the excerpt; dropped",
+    "E102: value 99-100 percent is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S4: The timeline text appears to associate events and years inconsistently in duplicated sections: the Series B expansion is described in one sequence and the year-labeled sequence places the Series B text under 2024 while the multi-site London operating model text appears under 2025."
+  ],
+  "missing_information": [
+    "S1: No open role titles or locations are included in the supplied document, so hiring items cannot be extracted.",
+    "S2: No employee headcount, open roles, staff business-travel activity, travel spend, annual travel booking value, office count, or funding amount is stated.",
+    "S3: No distinct open job roles or role locations are listed in the supplied document; therefore no hiring items can be extracted.",
+    "S3: The document does not state an annual travel booking value or a travel budget.",
+    "S4: The page says \u201cSee open roles\u201d but provides no individual open role titles or locations, so no hiring items can be extracted.",
+    "S4: The page does not state a current employee headcount; the 50-employee statement is a historical milestone.",
+    "S5: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open roles.",
+    "S6: The document says the team has 120+ people, but does not specify an exact headcount.",
+    "S10: The article mentions expansion to new locations in 2024 but does not name the locations or give a count.",
+    "S10: The Series A funding amount is not stated.",
+    "S13: The article says the expansion covered eight new cities and towns but names only seven: Brighton, Bristol, Bath, Bournemouth, Poole, Southampton, and Portsmouth.",
+    "S13: No specific open job titles or locations are provided."
+  ]
+}

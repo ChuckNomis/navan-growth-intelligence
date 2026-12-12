@@ -1,0 +1,109 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-qargo.com-20261212T102252Z",
+  "evidence_bundle_sha256": "ef1f21c2a94e7192d4786579f0de14c157d41e23f0093db57b2164fb3164484e",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E46",
+        "E73",
+        "E79"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E24",
+        "E77",
+        "E25",
+        "E78",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E26",
+        "E25",
+        "E78",
+        "E84",
+        "E11"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E20",
+        "E24",
+        "E26",
+        "E46",
+        "E77",
+        "E79"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E46",
+        "E73",
+        "E79",
+        "E20",
+        "E82"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18492,
+    "output_tokens": 192,
+    "latency_ms": 1742,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

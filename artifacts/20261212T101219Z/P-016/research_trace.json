@@ -1,0 +1,356 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Axle Energy \u2014 axle.energy\n\n- **Identity and business:** The supplied domain is Axle Energy\u2019s official site. Its LinkedIn company page describes a privately held software-development company headquartered in London. The company says it monetises energy flexibility by optimising EVs, batteries and heat pumps in electricity markets.\n- **Headcount:** LinkedIn lists a company-size range of **11\u201350 employees**. This is a range, not an exact headcount.\n- **Locations and hiring:** London is the confirmed headquarters. The official careers page lists roles, and a third-party careers listing points to Axle\u2019s Ashby job board; the extracted Ashby page did not render job details. A third-party listing showed roles associated with France and the Netherlands, but the extracted role page was closed and did not verify current openings or locations. The available evidence does not establish additional offices.\n- **Travel requirements:** The evidence reviewed does not establish routine employee travel, field work or client-site requirements. The business operates in energy markets, but that alone does not demonstrate direct travel needs.\n- **Growth and funding:** The careers listing indicates hiring activity, but its reported count of open roles is third-party data and was not independently confirmed from the job board. A search result reported a $9 million 2024 seed round, but the funding page could not be verified through extraction; treat that as unconfirmed here.\n- **Onboarding and support complexity:** The company\u2019s platform and hiring references suggest international activity, but the evidence does not confirm the number of countries served, legal entities or operating offices.\n\n**Gaps and caveats:** LinkedIn extraction confirmed the company identity, London headquarters and size range. Job-board details, current country-by-country hiring, travel expectations, and funding remain unverified. No material identity doubt surfaced; unrelated \u201cAxel Energy\u201d results were not treated as this company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://axle.energy",
+      "status": "ok",
+      "urls": 15
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3293
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 887
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2218
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6711
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/axle-careers/f618d9c7-00b8-4560-9e45-9c2694d6f7ae",
+        "https://jobs.ashbyhq.com/axle-careers/bf94a411-2627-4fc3-bff9-b8bf35e39702",
+        "https://jobs.ashbyhq.com/axle-careers/177dcddb-7942-4388-8a38-424620ffa41d",
+        "https://jobs.ashbyhq.com/axle-careers/4d0a102b-7086-4af1-a216-bf3d66bcafd1",
+        "https://jobs.ashbyhq.com/axle-careers"
+      ],
+      "published_dates": [
+        "Tue, 20 Oct 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Fri, 16 Jan 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.axle.energy/nl/about",
+        "https://axle.energy/blog/net-zero",
+        "https://axle.energy/careers",
+        "https://www.axle.energy/fr/careers",
+        "https://www.axle.energy/blog/announcing-our-series-a"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Wed, 08 Jul 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.axle.energy/nl/about"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/nl/about",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1512
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy LinkedIn company page axle.energy company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/axle-energy",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk",
+        "https://www.climatetechlist.com/company/axle-energy",
+        "https://www.linkedin.com/company/axel-energy-llc",
+        "https://startupintros.com/orgs/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Mon, 13 Jul 2026 08:16:48 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/axle-energy",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2302
+    },
+    {
+      "tool": "search",
+      "query": "site:axle.energy/jobs OR site:jobs.ashbyhq.com/axle-energy OR site:boards.greenhouse.io Axle Energy jobs field travel customer site",
+      "status": "ok",
+      "urls": [
+        "https://boards.greenhouse.io/axle/jobs/5291640007",
+        "https://boards.greenhouse.io/axle/jobs/5283257007",
+        "https://boards.greenhouse.io/axle/jobs/5295088007",
+        "https://boards.greenhouse.io/axle/jobs/5291647007",
+        "https://boards.greenhouse.io/axle/jobs/5114484007"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Sat, 21 Nov 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy careers jobs London Netherlands role Axle Energy official",
+      "status": "ok",
+      "urls": [
+        "https://www.theantijobboard.com/startups/companies/axle-energy",
+        "https://www.fastaijobs.com/companies/axle-energy",
+        "https://devsunite.com/companies/axle-energy",
+        "https://www.landed.jobs/companies/axle-energy",
+        "https://www.axle.energy/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy funding expansion office hiring 2025 2026 official press release",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/axle-energy",
+        "https://profiles.crustdata.com/company/axle-energy",
+        "https://rejobs.org/en/renewable-energy-jobs/165191-international-expansion-axle-energy-london-united-kingdom",
+        "https://jobs.accel.com/companies/axle-energy-2/jobs/85609557-international-expansion",
+        "https://rolecount.com/companies/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.preqin.com/data/profile/asset/axle-energy-limited/550342",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy raises funding 2024 2025 official Axle Energy press",
+      "status": "ok",
+      "urls": [
+        "https://parsers.vc/startup/axle.energy",
+        "https://www.zoominfo.com/financial/axle-energy/566153996",
+        "https://tavily.com/knowledge/company/4suC3efLcjEk",
+        "https://app.dealroom.co/news/feed/axle-energy-raises-9m-seed-funding"
+      ],
+      "published_dates": [
+        "Thu, 16 Jul 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/qyresearch_axle-energy-secures-9m-in-seed-funding-to-activity-7224970325430525952-5-SA",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy $9m seed August 2024 Axle official blog",
+      "status": "ok",
+      "urls": [
+        "https://app.dealroom.co/news/feed/axle-energy-raises-9m-seed-funding",
+        "https://www.openpr.com/news/3609921/decarbonization-technology-axle-energy-secures-9m-in-seed",
+        "https://app.fundz.net/fundings/axle-energy-funding-round-seed-afc916",
+        "https://seedlist.com/startups/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        "Mon, 05 Aug 2024 07:23:39 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy jobs \"France\" \"Netherlands\" careers commercial role",
+      "status": "ok",
+      "urls": [
+        "https://www.theantijobboard.com/startups/job/commercial-at-axle-energy-f8b6d7c34e58",
+        "https://www.hirebase.org/company/axle-energy/jobs",
+        "https://www.fastaijobs.com/companies/axle-energy",
+        "https://rejobs.org/en/renewable-energy-jobs/employer/axle-energy",
+        "https://www.landed.jobs/companies/axle-energy"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 20 May 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Axle Energy official press release 2024 seed funding Accel energy flexibility platform",
+      "status": "ok",
+      "urls": [
+        "https://app.dealroom.co/news/feed/axle-energy-raises-9m-seed-funding",
+        "https://parsers.vc/startup/axle.energy",
+        "https://startupintros.com/orgs/axle-energy",
+        "https://thebusinessfrontier.com/london-based-axle-energy-raises-e8-3m",
+        "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 16 Jul 2026 00:00:00 GMT",
+        "Mon, 13 Jul 2026 08:16:48 GMT",
+        "Fri, 02 Aug 2024 00:51:49 GMT",
+        "Thu, 01 Aug 2024 08:07:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.landed.jobs/companies/axle-energy",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5424
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.theantijobboard.com/startups/job/commercial-at-axle-energy-f8b6d7c34e58",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 729
+    },
+    {
+      "tool": "extract",
+      "url": "https://app.dealroom.co/news/feed/axle-energy-raises-9m-seed-funding",
+      "source_id": "S9",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/axle-careers",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3069
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.axle.energy/fr/careers",
+        "https://axle.energy/blog/net-zero",
+        "https://www.axle.energy/blog/announcing-our-series-a"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/fr/careers",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3186
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.axle.energy/blog/announcing-our-series-a",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1821
+    },
+    {
+      "tool": "extract",
+      "url": "https://axle.energy/blog/net-zero",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5986
+    }
+  ]
+}

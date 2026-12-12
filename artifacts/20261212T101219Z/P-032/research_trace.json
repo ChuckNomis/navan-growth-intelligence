@@ -1,0 +1,299 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 11,
+  "summary": "### Castlebroom Engineering Limited \u2014 research summary\n\n- **Identity:** The supplied domain, castlebroom.co.uk, is the official site for Castlebroom Engineering Ltd. Companies House identifies **CASTLEBROOM ENGINEERING LIMITED** as an active UK private limited company, company number **01877409**, registered at Unit 10, Farthing Road Industrial Estate, Ipswich. The company and LinkedIn description say it is family-owned and has traded since 1985.\n- **Business and travel relevance:** The company provides precision CNC machining, including milling and turning, and describes serving customers across UK precision engineering. This indicates a manufacturing operation based at its Ipswich site. The pages reviewed did not establish routine employee travel, field work, or client-site duties.\n- **Locations and complexity:** Evidence points to one UK location in Ipswich. No evidence found of overseas offices, multiple countries, or multiple legal entities.\n- **Headcount:** No reliable exact headcount was established. A third-party directory snippet gives an **1\u201310** employee estimate, but it was not extracted and is not primary evidence. The LinkedIn company page was extracted, but the available extract did not provide a company-size range or member count.\n- **Growth and hiring:** No verified evidence of recent expansion, funding, or open roles was found in the searches. The company\u2019s long trading history is established, but does not by itself indicate current growth.\n- **Gaps and identity confidence:** Identity is well supported by the matching domain, company name, and Companies House record. Headcount, current hiring, and travel requirements remain unclear. A search result used a variant legal name (\u201cCapco - Castle Broom Engineering Ltd.\u201d); I found no extracted evidence tying that variant to a separate entity, so I have not treated it as a different company.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://castlebroom.co.uk",
+      "status": "ok",
+      "urls": 4
+    },
+    {
+      "tool": "extract",
+      "url": "https://castlebroom.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1719
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+        "https://jobs.ashbyhq.com/range",
+        "https://jobs.workable.com/search/new-zealand/engineering-manager-jobs",
+        "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+        "https://jobs.ashbyhq.com/spellbrush"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk Castlebroom Engineering Limited about careers locations employees",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited LinkedIn company page",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://www.linkedin.com/company/castlebroom-engineering-limited",
+        "https://www.linkedin.com/company/castlebrow-limited",
+        "https://uk.linkedin.com/company/acutech-precision-engineering-ltd",
+        "https://www.linkedin.com/company/castle-engineering-ltd"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/castlebroom-engineering-limited",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 710
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited jobs careers machinist Ipswich",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9",
+        "https://directory.getsurrey.co.uk/search/ipswich/mechanical-engineering",
+        "https://www.castlebroom.co.uk",
+        "https://www.ape10.com/careers-cnc-machinist-ipswich"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 14 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"CASTLEBROOM ENGINEERING\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/charges",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/officers"
+      ],
+      "published_dates": [
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01877409",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 765
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01877409/filing-history",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2119
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited employees number staff headcount",
+      "status": "ok",
+      "urls": [
+        "https://open.endole.co.uk/insight/company/01877409-castlebroom-engineering-limited",
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://www.linkedin.com/company/castlebroom-engineering-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:castlebroom.co.uk \"careers\" OR \"vacancy\" OR \"job\" Castlebroom Engineering",
+      "status": "ok",
+      "urls": [
+        "https://www.castlebroom.co.uk",
+        "https://www.castlebroom.co.uk/precisionengineeringmachines"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Ipswich expansion investment hiring news",
+      "status": "ok",
+      "urls": [
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://app.sourcima.com/company/castlebroom-engineering/3e771d7d-93e0-4938-8695-6b6c634565a9",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://aybarion.com/c/gb/castlebroom-engineering-limited-gb_ch.01877409",
+        "https://www.approvedbusiness.co.uk/companies/castlebroom-engineering-ltd/reviews"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 14 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.castlebroom.co.uk/precisionengineeringmachines",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1959
+    },
+    {
+      "tool": "search",
+      "query": "Castlebroom Engineering Limited LinkedIn employees 11-50 Ipswich",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0E8C1rZ16pEq",
+        "https://prospeo.io/c/castlebroom-engineering-limited-revenue",
+        "https://www.linkedin.com/company/castlebroom-engineering-limited",
+        "https://tinytax.co.uk/company/castlebroom-engineering-01877409",
+        "https://find-and-update.company-information.service.gov.uk/company/01877409/officers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+        "https://jobs.ashbyhq.com/range",
+        "https://jobs.workable.com/search/new-zealand/engineering-manager-jobs",
+        "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+        "https://jobs.ashbyhq.com/spellbrush",
+        "https://www.ape10.com/careers-cnc-machinist-ipswich"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/company/bwXTNHxEohurBKSu9xhFvQ/jobs-at-msl-engineering",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2847
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/range",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4377
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/search/new-zealand/engineering-manager-jobs",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 303
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/Flock%20Safety?urlHash=w-hH",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1266
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/spellbrush",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.ape10.com/careers-cnc-machinist-ipswich",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 642
+    }
+  ]
+}

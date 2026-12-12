@@ -1,0 +1,45 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E6: value 41-41 employees is not written in the excerpt; dropped",
+    "E9: value 0-98 percent is not written in the excerpt; dropped",
+    "E13: the count is not next to a headcount word in the excerpt; value dropped",
+    "E14: value 1-1 meetings per week is not written in the excerpt; dropped",
+    "E15: value 1-2 meetings per week is not written in the excerpt; dropped",
+    "E16: value 1-1 countries is not written in the excerpt; dropped",
+    "E23: value 1-2 times per week is not written in the excerpt; dropped",
+    "E35: value 26000000-26000000 USD is not written in the excerpt; dropped",
+    "E43: value 80-90 percent is not written in the excerpt; dropped",
+    "E55: value 30-30 times is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E68: value 2023-2023 year is not written in the excerpt; dropped",
+    "E69: value 13-13 USD is not written in the excerpt; dropped",
+    "E79: value 1-1 countries is not written in the excerpt; dropped",
+    "E80: value 1-1 countries is not written in the excerpt; dropped",
+    "E90: value 80-90 percent is not written in the excerpt; dropped",
+    "E94: value 26-26 USD is not written in the excerpt; dropped",
+    "E96: value 32000000-32000000 end users is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S2: Press headlines mention funding amounts, but the about-page narrative only confirms a Series A round and does not state its amount.",
+    "S3: The page gives two different meeting cadences: weekly in central London and once or twice a week in London.",
+    "S6: The document describes New York as an office in the opening summary but as a growing presence in the basic information section.",
+    "S8: The source is an Ashby job-board page, not on gradient-labs.ai. The official-site text describes Gradient Labs as an agent platform for regulated operations, but does not independently establish that this job listing is for the company at the supplied domain; scope is therefore unknown."
+  ],
+  "missing_information": [
+    "S1: The page lists performance metrics and customer outcomes without numerical values, including resolution-rate improvement, conversations handled, handling-time reduction, CSAT, and other results.",
+    "S2: No open roles or staff business-travel requirements are stated.",
+    "S2: The 'At a glance' section lists labels but provides no values.",
+    "S3: No open role titles or locations are provided in the supplied document, despite the 'Open positions' heading.",
+    "S3: The 'At a glance' section lists labels but provides no values for Founded, Humans, AI Agents, or Users helped.",
+    "S4: No open role titles or locations are provided in the supplied document, so distinct hiring items cannot be extracted.",
+    "S4: The 'At a glance' section lists Founded, Humans, AI Agents, and Users helped without values.",
+    "S6: The document states that the company has a New York office in its opening summary, but the basic information section describes a growing presence in New York; it does not state a count of offices.",
+    "S6: The document says funding is $26M raised and that the Series A increased to $26M (2026); it does not clarify whether $26M is total cumulative funding or the Series A amount alone.",
+    "S7: The supplied document is a LinkedIn company page, not on the supplied domain; the official-site text describes a regulated-operations agent harness, but does not establish whether it is the same business as the LinkedIn description.",
+    "S11: The document does not state a specific open role or location for hiring.",
+    "S11: The document does not state a headcount, office count, travel activity, travel spend, or annual travel booking value.",
+    "S13: The document does not state employee headcount, staff travel, travel spend, annual travel booking value, or office count."
+  ]
+}

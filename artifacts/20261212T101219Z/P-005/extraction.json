@@ -1,0 +1,36 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E3: value 20-20 times is not written in the excerpt; dropped",
+    "E10: value 100000000000-100000000000 USD is not written in the excerpt; dropped",
+    "E11: value 25000000-25000000 end-customers is not written in the excerpt; dropped",
+    "E13: value 2-2 offices is not written in the excerpt; dropped",
+    "E15: value 28000000-28000000 USD is not written in the excerpt; dropped",
+    "E32: value 4-4 offices is not written in the excerpt; dropped",
+    "S6: no valid ExtractionResult (limit_turns)",
+    "E39: value 20-20 times is not written in the excerpt; dropped",
+    "E44: value 0-5 minutes is not written in the excerpt; dropped",
+    "E48: value 15-15 minutes is not written in the excerpt; dropped",
+    "E51: value 20-20 times is not written in the excerpt; dropped",
+    "E60: value 20-20 x is not written in the excerpt; dropped",
+    "E68: value 301-3000000000 employees is not written in the excerpt; dropped",
+    "E77: value 211-999999999 employees is not written in the excerpt; dropped",
+    "E80: value 40-999999999 institutions is not written in the excerpt; dropped",
+    "E82: value 3-3 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, company footprint, funding, official filing, staff business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: The page says \u201cLoad More,\u201d so additional open roles may exist beyond the three shown; the total number of roles is not stated.",
+    "S4: The careers page lists 3 open roles; no additional roles are shown.",
+    "S7: No employee headcount, hiring roles, company office/country footprint, funding, official filing, staff business travel, travel spend, or annual travel booking value is stated.",
+    "S8: The document mentions open roles but provides no role titles or locations.",
+    "S8: The document does not state employee headcount, office or country footprint, funding, travel activity, travel spend, or annual travel booking value.",
+    "S10: The supplied document contains no open roles, employee headcount, office or country footprint, staff business-travel information, funding, spend, or annual travel booking value.",
+    "S11: The supplied page content does not include an open role title or location, so no hiring or country-footprint items can be extracted.",
+    "S13: The document does not state a precise total headcount; it says 'over 210'.",
+    "S13: The document does not state the baseline or timing for the planned doubling of the global team.",
+    "S14: The supplied document contains no factual content about FintechOS\u2019s 2018 results despite the URL referring to an announcement of those results. It provides no headcount, hiring roles, footprint, funding, staff travel, spend, or annual travel booking value."
+  ]
+}

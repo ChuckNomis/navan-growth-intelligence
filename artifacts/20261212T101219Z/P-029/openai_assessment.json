@@ -1,0 +1,110 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-agbarr.co.uk-20261212T104037Z",
+  "evidence_bundle_sha256": "5e1e33ee7d684535eeed115768bfcedbc8f8194ef87182f2d694ffdd0715cf1e",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $250,000, but there is no direct, current, scoped evidence of annual travel spend or booking volume to validate or change the band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current evidence establishes travel frequency; the dated event and older operational proxies do not establish a current run rate."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E2",
+        "E12",
+        "E13",
+        "E51",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Available financial growth and acquisition evidence is dated or has unknown freshness and does not establish the next 6–12 months trajectory; there are zero distinct current hiring roles."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E25",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Footprint evidence is dated 2025 and marked stale; it indicates several UK sites and export markets but may not reflect current operations."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E25",
+        "E26",
+        "E63"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and relevant company/footprint information exist, but most material operational evidence is dated or stale, and there is no direct current travel-spend evidence."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E23",
+        "E25",
+        "E26"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company scale and multi-site footprint may imply needs beyond the entered baseline, but headcount and footprint are proxies and do not establish travel spend or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No supported conflict between lead inputs and evidence is apparent; the entered GBV has no comparable direct evidence against which to check it."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 18982,
+    "output_tokens": 400,
+    "latency_ms": 2492,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

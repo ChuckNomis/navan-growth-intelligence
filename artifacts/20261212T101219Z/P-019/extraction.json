@@ -1,0 +1,34 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E11: value 2015-2015 year is not written in the excerpt; dropped",
+    "E19: value 20-20 USD is not written in the excerpt; dropped",
+    "E20: value 1-1 offices is not written in the excerpt; dropped",
+    "E31: value 1-1 countries is not written in the excerpt; dropped",
+    "E32: value 1-1 countries is not written in the excerpt; dropped",
+    "E33: value 1-1 countries is not written in the excerpt; dropped",
+    "S6: no valid ExtractionResult (limit_turns)",
+    "E45: value 40-60 percent is not written in the excerpt; dropped",
+    "E52: value 2015-2015 year is not written in the excerpt; dropped",
+    "E56: value 1000-1000.0001 machine shops is not written in the excerpt; dropped",
+    "E57: value 1000-1000.0001 machine shops is not written in the excerpt; dropped",
+    "E62: value 2015-2015 year is not written in the excerpt; dropped",
+    "E63: value 1-1 offices is not written in the excerpt; dropped",
+    "E70: value 1-4 machines is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No company headcount, hiring, office footprint, funding, official filing, staff business-travel, or annual travel booking value is stated in the supplied document.",
+    "S3: No specific open roles or role locations are listed.",
+    "S3: No employee headcount, office footprint, travel requirements, travel spend, or annual travel booking value is stated.",
+    "S5: The page lists 7 open roles; no additional roles beyond the 12-role limit.",
+    "S7: The document does not provide a business-travel figure, travel budget, or annual travel booking value.",
+    "S7: The document does not provide a monetary funding amount or round details.",
+    "S8: The document contains no distinct open role titles or locations, so no hiring or country-footprint items can be extracted.",
+    "S11: The document does not state a numeric employee headcount, hiring roles, travel activity, funding, spend, or annual travel booking value.",
+    "S11: The customer-reported 70% time saving is not a CloudNC-wide performance measure.",
+    "S12: Plan prices are shown as \u201cTBH per month\u201d; no numeric prices are provided.",
+    "S12: No employee headcount, hiring, staff business travel, office footprint, funding, or annual travel booking value is stated."
+  ]
+}

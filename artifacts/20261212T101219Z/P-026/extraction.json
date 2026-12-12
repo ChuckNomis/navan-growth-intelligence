@@ -1,0 +1,45 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E22: value 29-99 GBP is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E40: value 30-40 card transactions per day is not written in the excerpt; dropped",
+    "E45: value 1001-1001 employees is not written in the excerpt; dropped",
+    "E46: value 21-21 countries is not written in the excerpt; dropped",
+    "E47: value 1500000000-1500000000 USD is not written in the excerpt; dropped",
+    "E49: value 1-1 countries is not written in the excerpt; dropped",
+    "E55: value 1-1 countries is not written in the excerpt; dropped",
+    "E80: value 2-3 working days is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Retail Merchant Services"
+  ],
+  "possible_conflicts": [
+    "S10: The role heading locates the position in Las Vegas, Nevada, while the description says the sales territory is the Los Angeles area.",
+    "S11: The supplied document is for National Retail Solutions Plus and identifies NRS as a subsidiary of IDT Corporation, while the supplied company/domain is Retail Merchant Services; the document appears to describe a different business.",
+    "S13: The supplied document concerns Wolt, while the company and official-site text concern Retail Merchant Services; the document does not establish that these are the same business."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, company office or country footprint, travel by company staff, travel spend, annual travel booking value, or funding amount is stated.",
+    "S2: No employee headcount, hiring, company office footprint, funding, official filing, staff business travel, spend budget, or annual travel booking value is stated.",
+    "S3: The supplied document is not on the supplied company domain, and the available official-site text is insufficient to establish whether this LinkedIn page describes the same business; scope is therefore unknown.",
+    "S3: No travel, travel spend, annual travel booking value, funding, or hiring information is stated.",
+    "S4: No open job listings or distinct open roles are provided in the supplied document.",
+    "S4: No employee headcount, business travel, travel spend, or annual travel booking value is stated.",
+    "S5: No company headcount, hiring, office footprint, funding, annual travel booking value, or travel by the company's own staff is stated.",
+    "S6: The supplied document does not state employee headcount, hiring, company footprint, business travel, funding, spend, or annual travel booking value.",
+    "S7: The supplied document is a LinkedIn page, not on the supplied company domain; the observations are scoped unknown.",
+    "S7: No staff business-travel information, travel spend, annual travel booking value, funding amount, or hiring roles are stated.",
+    "S8: The document does not provide a numeric headcount, hiring information, travel activity, spend, or annual travel booking value.",
+    "S9: The document does not state company headcount, hiring, business travel, funding, spend, or annual travel booking value.",
+    "S10: The supplied job listing is for National Retail Solutions (NRS plus), a division of IDT Corporation, not Retail Merchant Services; the supplied domain's official-site text describes Retail Merchant Services, so the listing's facts cannot be attributed to the supplied company.",
+    "S10: The document contains one distinct open role.",
+    "S11: The document describes National Retail Solutions Plus/NRS and IDT, not Retail Merchant Services at retailmerchantservices.co.uk; no open roles for Retail Merchant Services are established by this document.",
+    "S12: The supplied document is for National Retail Solutions Plus / NRSPlus, not Retail Merchant Services at retailmerchantservices.co.uk; the role and company facts cannot be attributed to the supplied company.",
+    "S12: The document does not state a numeric travel reimbursement budget or amount.",
+    "S12: The document does not state the role's country explicitly; Greater Los Angeles Area is the stated location.",
+    "S13: The page states there are 199 jobs, but only the roles shown in the supplied document can be extracted; it contains more than 12 distinct open roles. Additional roles are omitted due to the 12-role limit.",
+    "S13: The supplied document is a Wolt careers page, not a Retail Merchant Services page; the supplied official-site text describes Retail Merchant Services, so no company-specific hiring or footprint facts for Retail Merchant Services can be established.",
+    "S14: No company headcount, hiring, office footprint, funding, travel, travel spend, or annual travel booking value is stated."
+  ]
+}

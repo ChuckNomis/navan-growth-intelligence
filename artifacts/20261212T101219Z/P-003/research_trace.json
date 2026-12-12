@@ -1,0 +1,358 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Basecamp Research \u2014 research summary\n\n- **Identity:** The supplied domain is the official site for Basecamp Research, a biotechnology/AI company developing AI models and therapeutics. UK Companies House confirms **BASECAMP RESEARCH LTD** is an active private limited company (company no. 12354133), with a registered office in London. This supports the identity match.\n- **Headcount:** LinkedIn\u2019s company page was extractable, but the retrieved text did not show its employee-size range. Its search result showed **73 LinkedIn members** associated with the company; that is a member count, not an official headcount. A third-party estimate reported 74 employees for 2026, but I did not find a primary-source headcount.\n- **Locations and hiring:** Official job postings show on-site roles in **Boston** (science and operations) and **London** (engineering). The official therapeutic-pipeline page says the therapeutics development team is based in Boston. The postings indicate active hiring across both locations.\n- **Business model and travel signals:** The company describes a model built around proprietary biological data, AI-driven protein discovery/design, and therapeutic development. The extracted postings are on-site roles; they do not establish routine fieldwork, client-site visits, or other direct travel requirements.\n- **Growth and funding:** An official company announcement reports a **$140 million Series C** to advance its AI-designed therapeutics pipeline and expand pharmaceutical partnerships. This is evidence of substantial financing and planned growth.\n- **International and operational complexity:** The company says its biological data comes through partnerships in **more than 30 countries**. That indicates international research/data partnerships, but does not establish offices, employees, or legal entities in those countries. The evidence reviewed confirms a UK legal entity and London/Boston work locations; it does not resolve the full legal-entity structure.\n\n**Gaps / caveats:** No primary-source employee total or LinkedIn size range was confirmed, and the reviewed job postings did not specify travel. The 30+ countries refer to data partnerships, not necessarily operating locations. No identity contradiction surfaced.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://basecamp-research.com",
+      "status": "ok",
+      "urls": 13
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 943
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1878
+    },
+    {
+      "tool": "extract",
+      "url": "https://basecamp-research.com/news-research",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7187
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+        "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f",
+        "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+        "https://jobs.ashbyhq.com/basecamp-research/3d2c90e9-8a40-4c0d-a625-a2020c18fa47",
+        "https://jobs.ashbyhq.com/basecamp-research/6c65e830-90d3-4b78-9a02-96a27a4da4ad"
+      ],
+      "published_dates": [
+        "Tue, 13 Oct 2026 00:00:00 GMT",
+        "Thu, 10 Dec 2026 22:00:00 GMT",
+        "Tue, 27 Oct 2026 17:00:00 GMT",
+        "Sat, 28 Nov 2026 08:00:00 GMT",
+        "Sun, 29 Nov 2026 23:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 46
+    },
+    {
+      "tool": "search_result",
+      "url": "http://basecamp-research.com",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.basecamp-research.com/about",
+        "https://basecamp-research.com?p=607",
+        "https://www.basecamp-research.com?ref=intorus.ai",
+        "https://www.basecamp-research.com/news-research/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics"
+      ],
+      "published_dates": [
+        "Sun, 31 Oct 2021 00:00:00 GMT",
+        null,
+        null,
+        "Wed, 23 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/company/basecamp-research-bcr/jobs",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/ \"Basecamp Research\" company",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/basecamp-research-bcr",
+        "https://www.linkedin.com/company/basecamp-consulting-and-solutions-llc",
+        "https://www.linkedin.com/company/basecampventures",
+        "https://www.linkedin.com/company/basecamp-aec"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/basecamp-research-bcr",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3091
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.ashbyhq.com/basecamp-research Basecamp Research jobs location scientist field travel",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+        "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+        "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f",
+        "https://jobs.ashbyhq.com/basecamp-research/3d2c90e9-8a40-4c0d-a625-a2020c18fa47",
+        "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0"
+      ],
+      "published_dates": [
+        "Tue, 13 Oct 2026 00:00:00 GMT",
+        "Tue, 27 Oct 2026 17:00:00 GMT",
+        "Thu, 10 Dec 2026 22:00:00 GMT",
+        "Sat, 28 Nov 2026 08:00:00 GMT",
+        "Sat, 05 Dec 2026 07:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/34860acf-8bd7-44d0-b970-193487828e70",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9064
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/16187f50-e8e0-4201-b219-e07b44edd6c2",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7273
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6206
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/3d2c90e9-8a40-4c0d-a625-a2020c18fa47",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7322
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6265
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research employees headcount LinkedIn company size 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.reveliolabs.com/companies/basecamp-research/employees",
+        "https://uk.linkedin.com/company/basecamp-research-bcr",
+        "https://trueup.io/co/basecamp-research",
+        "https://research.crustdata.com/company/basecamp-research",
+        "https://pitchbook.com/profiles/company/455154-67"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Fri, 11 Dec 2026 00:00:00 GMT",
+        null,
+        "Wed, 23 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research funding Series B expansion Boston office 2025 press release",
+      "status": "ok",
+      "urls": [
+        "https://seedtable.com/companies/basecamp-research/funding-rounds/series-b-2024-10",
+        "https://www.synbiobeta.com/read/basecamp-research-scales-up-with-boston-lab-new-cso-appointment-and-nvidia-powered-ai",
+        "https://www.oneroadmap.io/funded-companies/basecamp-research",
+        "https://startuply.vc/startup/basecamp-research-1efegx",
+        "https://startupintros.com/orgs/basecamp-research"
+      ],
+      "published_dates": [
+        "Wed, 09 Oct 2024 00:00:00 GMT",
+        "Mon, 06 Jan 2025 00:00:00 GMT",
+        "Wed, 23 Sep 2026 00:00:00 GMT",
+        null,
+        "Mon, 13 Jul 2026 08:16:48 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:basecamp-research.com Basecamp Research Boston office lab 2025",
+      "status": "ok",
+      "urls": [
+        "https://basecamp-research.com/about",
+        "https://www.basecamp-research.com/therapeutic-pipeline",
+        "https://www.basecamp-research.com/bcr-therapeutics",
+        "https://www.basecamp-research.com/news-research/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics",
+        "https://www.basecamp-research.com/news-research"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 11 Nov 2025 00:00:00 GMT",
+        null,
+        "Wed, 23 Sep 2026 00:00:00 GMT",
+        "Wed, 23 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.basecamp-research.com/therapeutic-pipeline",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1696
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.basecamp-research.com/news-research/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5700
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/view/people-and-operations-partner-at-basecamp-research-4362360951",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research office London Boston employees 2026 hiring Series C official",
+      "status": "ok",
+      "urls": [
+        "https://www.fastaijobs.com/companies/basecamp-research",
+        "https://jobs.nonlinearproject.com/companies/basecamp-research",
+        "https://mail.mydigifolio.com/news/story/3-biotechs-ramping-up-hiring-series-c-funding-2026",
+        "https://www.biospace.com/job-trends/ramping-up-3-biotechs-growing-their-workforce-after-series-c-raises"
+      ],
+      "published_dates": [
+        "Tue, 13 Oct 2026 00:00:00 GMT",
+        null,
+        "Thu, 19 Nov 2026 07:30:46 GMT",
+        "Thu, 19 Nov 2026 05:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Basecamp Research legal entities countries offices London Boston company registry",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/CkiTX2Vwqrrc",
+        "https://www.leadbay.ai/company/basecamp-research.com",
+        "https://seedtable.com/companies/basecamp-research",
+        "https://www.oneroadmap.io/funded-startups/basecamp-research",
+        "https://www.leadbay.ai/person/aaron-mathias--basecamp-research.com"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 05 Nov 2026 00:00:00 GMT",
+        null,
+        "Tue, 17 Nov 2026 00:00:00 GMT",
+        "Tue, 08 Dec 2026 07:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:find-and-update.company-information.service.gov.uk \"Basecamp Research\"",
+      "status": "ok",
+      "urls": [
+        "https://find-and-update.company-information.service.gov.uk/company/12354133",
+        "https://find-and-update.company-information.service.gov.uk/company/12354133/filing-history",
+        "https://find-and-update.company-information.service.gov.uk/company/12354133/filing-history?page=3",
+        "https://find-and-update.company-information.service.gov.uk/company/12354133/officers",
+        "https://find-and-update.company-information.service.gov.uk/company/12354133/more"
+      ],
+      "published_dates": [
+        "Tue, 13 Oct 2020 00:00:00 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12354133",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 758
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.basecamp-research.com/bcr-therapeutics"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.basecamp-research.com/bcr-therapeutics",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1696
+    }
+  ]
+}

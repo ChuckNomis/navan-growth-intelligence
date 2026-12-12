@@ -1,0 +1,29 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the same text as another copy of this page; not extracted again",
+    "E9: value 1-1 offices is not written in the excerpt; dropped",
+    "E19: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E24: value 2-2 cities is not written in the excerpt; dropped",
+    "E30: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E36: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E37: value 1-1 countries is not written in the excerpt; dropped",
+    "E39: value 1-1 countries is not written in the excerpt; dropped",
+    "E43: value 100000000-100000000 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, business travel, spend, or annual travel booking value is stated.",
+    "S2: No open roles, role locations, employee headcount, office or country footprint, travel requirements, funding, spend, or annual travel booking value are stated.",
+    "S4: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d It provides no verifiable company facts or open-role listings.",
+    "S5: No numeric headcount, hiring, office/country footprint, business travel, travel spend, or annual travel booking value is stated.",
+    "S6: The supplied document does not provide open-role titles or role locations beyond the general reference to the London office.",
+    "S6: The LinkedIn source is not on the supplied company domain, and the document does not establish whether it describes the same business as the official_site text.",
+    "S7: No employee headcount, hiring, business travel, funding, spend, or annual travel booking value is stated.",
+    "S10: The document is on sovereignai.gov.uk, not callosum.com, and the supplied official_site text does not establish that this document is about the company at the supplied domain; scope is therefore unknown.",
+    "S10: No investment amount or date of investment is stated; the announcement date is stated as 16th April 2026.",
+    "S11: The document does not state Callosum's specific investment amount.",
+    "S13: The supplied document is hosted on Ashby rather than callosum.com, so the observations' entity scope cannot be confirmed from the supplied-domain rule."
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "### Research summary \u2014 Dalkia Facilities (`dalkia.co.uk`)\n\n- **Identity:** The domain is Dalkia UK. Companies House identifies **Dalkia Facilities Limited** (company no. 04956673) as an active UK private limited company, with its registered office at 1 Angel Court, London. The official site describes a technical and energy-services business. Its UK brand was formed by bringing together several operations, including Imtech Engineering Services, Inviron, Breathe and SPIE UK; this is a rebrand/consolidation context, not evidence that the domain belongs to a different Dalkia company.\n- **Size:** Dalkia UK\u2019s LinkedIn page was extractable, but the returned page text did not provide a company-size range. Official job postings describe **5,000+ employees**; treat this as a company-stated figure, not a verified legal-entity headcount. A separate official-site search for employee numbers was already performed before this research, as noted in the task.\n- **Locations and operating model:** The company serves facilities, engineering and energy needs for client estates and sites. Extracted postings place roles at Imperial College London\u2019s White City site and the University of Lincoln; other results included Birmingham Business Park. The work is substantially site-based, with engineering, maintenance, commissioning and project responsibilities\u2014evidence of operational travel/site requirements, though not necessarily frequent business trips.\n- **Growth:** Official news reports a new London office at Angel Court and new or extended client work, including a Places for People framework and facilities management for EDF\u2019s operational nuclear fleet, with responsibility beginning 1 July 2025. The rebrand announcement describes strategic growth, but no funding round was established.\n- **Onboarding/support complexity:** Evidence points to a UK-focused operating footprint with multiple client sites and a consolidated brand. The reviewed sources did not establish the number of legal entities or operations across countries.\n\n**Gaps and caveats:** LinkedIn extraction did not yield a usable size range. The available evidence does not establish a precise headcount for Dalkia Facilities Limited, the full office/site footprint, international operating countries, or the number of legal entities. The 5,000+ figure is for Dalkia UK as described in job postings and should not be assumed to be the headcount of the single Companies House entity.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://dalkia.co.uk",
+      "status": "ok",
+      "urls": 21
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 9125
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5200
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2260
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/locations",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 435
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.workable.com/view/hduoSp1uaBJ5cgJvswcKHh/director-of-facilities-in-new-york-at-harlem-children's-zone",
+        "https://jobs.workable.com/company/6JyqQZUmGwoUshVyv6tv95/jobs-at-workman-facilities-management-limited",
+        "https://jobs.workable.com/view/w3yPiA1MKeia4hL2KhYWbo/facilities-manager-in-london-at-workman-facilities-management-limited",
+        "https://jobs.workable.com/company/x3EkJgwLUYYTeDi56upeG2/jobs-at-andron-facilities-management",
+        "https://jobs.workable.com/view/vWha9235rcanYLHMuXzoL1/head-of-facilities---workplace-in-london-at-fora-space-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia Facilities number of employees",
+      "status": "ok",
+      "urls": [
+        "https://dalkia.co.uk/news-insights/dalkia-uk-secures-facilities-management-contract-for-edfs-operational-nuclear-fleet",
+        "https://careers.dalkia.co.uk/jobs/vacancy/facilities-director--0568-rutherglen-links-/585/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/359/description?_channelid=24",
+        "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+        "https://dalkia.co.uk/case-studies/advanced-water-treatment-energy-management-system"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://dalkia.co.uk/news-insights/dalkia-uk-secures-facilities-management-contract-for-edfs-operational-nuclear-fleet"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/dalkia-uk-secures-facilities-management-contract-for-edfs-operational-nuclear-fleet",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2416
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company Dalkia Facilities UK company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/spie-uk",
+        "https://uk.linkedin.com/company/inviron-ltd",
+        "https://uk.linkedin.com/company/dalkia-uk",
+        "https://uk.linkedin.com/company/imtech",
+        "https://www.linkedin.com/company/dalkia"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/dalkia-uk",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3372
+    },
+    {
+      "tool": "search",
+      "query": "site:careers.dalkia.co.uk Dalkia UK jobs engineer travel client sites field service",
+      "status": "ok",
+      "urls": [
+        "https://careers.dalkia.co.uk/jobs/vacancy/building-services-engineer--mechanical-bias-0325-imperial-college-/342/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/mechanical-project-engineer-0447-parklands-/464/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/service-manager-0651-leven-house-/668/description",
+        "https://careers.dalkia.co.uk/jobs/vacancy/electrical-engineer-0574-university-of-lincoln-/591/description"
+      ],
+      "published_dates": [
+        "Wed, 19 Aug 2026 00:00:00 GMT",
+        null,
+        null,
+        null,
+        "Thu, 05 Nov 2026 20:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/building-services-engineer--mechanical-bias-0325-imperial-college-/342/description",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6687
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/hvac-engineer-0181-birmingham-business-park-/198/description",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2449
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/mechanical-project-engineer-0447-parklands-/464/description",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3463
+    },
+    {
+      "tool": "extract",
+      "url": "https://careers.dalkia.co.uk/jobs/vacancy/electrical-engineer-0574-university-of-lincoln-/591/description",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4400
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK acquisition Imtech 2022 rebrand 2023 expansion hiring funding offices news",
+      "status": "ok",
+      "urls": [
+        "https://www.twinfm.com/article/imtech-rebrands-uk-operations-to-dalkia",
+        "https://fmindustry.com/2023/07/10/imtech-rebrands-as-dalkia",
+        "https://news.fmbusinessdaily.com/2023/07/imtech-group-rebrands-to-dalkia",
+        "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+        "https://www.acrjournal.uk/heat-pumps/imtech-group-rebrands-to-dalkia"
+      ],
+      "published_dates": [
+        "Mon, 10 Jul 2023 00:00:00 GMT",
+        "Mon, 10 Jul 2023 10:53:47 GMT",
+        "Mon, 10 Jul 2023 09:55:06 GMT",
+        "Mon, 10 Jul 2023 00:00:00 GMT",
+        "Wed, 19 Jul 2023 11:38:06 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/imtech-group-rebrands-to-dalkia",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1902
+    },
+    {
+      "tool": "search",
+      "query": "site:dalkia.co.uk/news-insights Dalkia UK contract expansion new office hiring 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://dalkia.co.uk/news-insights/dalkia-awarded-contract-under-new-framework-agreement-for-places-for-people",
+        "https://dalkia.co.uk/news-insights/new-london-office-officially-opens-at-angel-court",
+        "https://dalkia.co.uk/news-insights/dalkia-uk-secures-facilities-management-contract-for-edfs-operational-nuclear-fleet",
+        "https://dalkia.co.uk/news-insights/dalkia-uk-supports-the-university-of-lincolns-green-ambitions-with-new-contract-extension",
+        "https://dalkia.co.uk/news-insights/dalkia-wins-new-data-centre-contract-with-atlasedge"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/new-london-office-officially-opens-at-angel-court",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 610
+    },
+    {
+      "tool": "extract",
+      "url": "https://dalkia.co.uk/news-insights/dalkia-awarded-contract-under-new-framework-agreement-for-places-for-people",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2916
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.datalog.co.uk/browse/detail.php/CompanyNumber/04956673/CompanyName/DALKIA+FACILITIES+LIMITED",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Dalkia UK Companies House legal entities Dalkia Facilities Limited company number countries operations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/WixdfGHqUKhh",
+        "https://find-and-update.company-information.service.gov.uk/company/04956673",
+        "https://akta.pro/company-profiles/028t7g2/dalkia-facilities-limited",
+        "https://paymentcheck.co.uk/company-search/04956673/dalkia-facilities-limited"
+      ],
+      "published_dates": [
+        null,
+        "Wed, 09 Dec 2026 00:00:00 GMT",
+        "Fri, 05 Jun 2026 00:00:00 GMT",
+        "Fri, 30 Jan 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04956673",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 869
+    }
+  ]
+}

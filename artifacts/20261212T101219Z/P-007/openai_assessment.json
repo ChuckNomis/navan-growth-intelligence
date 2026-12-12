@@ -1,0 +1,123 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-imubiosciences.com-20261212T101919Z",
+  "evidence_bundle_sha256": "c82eb389e10c7005491e541c6a2b3372333bd361b4f97cf0d3e084495da44423",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $48,000, but no direct, current evidence of annual travel spend or booking volume supports or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E31",
+        "E32"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Conference attendance indicates occasional travel, not a demonstrated ongoing run rate; source dating/freshness is unclear."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E24",
+        "E25",
+        "E47",
+        "E62"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Four distinct current roles support growth hiring; funding and leadership announcements provide supporting expansion context but their publication dates are unclear."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22",
+        "E26",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence establishes a London/UK footprint only; it does not establish operating entities, travel teams, or operational controls needed to classify complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E24",
+        "E25",
+        "E31",
+        "E32",
+        "E43",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring and business/travel proxies exist, but there is no direct current annual travel-spend evidence and key operational dimensions remain unsubstantiated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E24",
+        "E25",
+        "E31",
+        "E32",
+        "E43",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Expansion and occasional conference travel could affect travel/support needs, but evidence does not establish spend sufficient to justify a different baseline tier."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The entered headcount has no dated estimate and the LinkedIn count is 79 (E29), but the rubric treats company-page headcount as a correction rather than contradiction; no direct travel-spend source is available to check the entered GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14939,
+    "output_tokens": 434,
+    "latency_ms": 3643,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,33 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E14: value 1-1 countries is not written in the excerpt; dropped",
+    "E16: value 1-1 countries is not written in the excerpt; dropped",
+    "E21: value 8-8 offices is not written in the excerpt; dropped",
+    "S6: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E26: value 5000-5000 employees is not written in the excerpt; dropped",
+    "E28: value 1-1 offices is not written in the excerpt; dropped",
+    "E30: value 2-2 events is not written in the excerpt; dropped",
+    "E31: value 3-3 promotions is not written in the excerpt; dropped",
+    "E53: value 0-8 % employer contribution matching is not written in the excerpt; dropped",
+    "E54: value 1-1 day is not written in the excerpt; dropped",
+    "S1: the home page and the about pages do not name Dalkia Facilities"
+  ],
+  "possible_conflicts": [
+    "S6: The document gives two different headcount figures: a +5,000-strong team and 1,316 employees."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, business travel, travel spend, annual travel booking value, or funding amount is stated.",
+    "S2: The page contains incomplete numeric statements for employees, revenues, and offices; no values or units are visible in the supplied document.",
+    "S3: The document does not state a specific number of offices.",
+    "S3: The document does not provide employee headcount, hiring roles, business-travel activity, travel spend, or annual travel booking value.",
+    "S5: The employee count is approximate, so no exact numeric value is stated.",
+    "S5: The order-book increase is stated as \u201cover \u00a3200m\u201d; no exact numeric value is stated.",
+    "S6: The document does not establish whether the LinkedIn profile represents the company at the supplied domain dalkia.co.uk.",
+    "S8: The supplied page also contains the separate open role HVAC Engineer, but its location is not stated in the document; the role title and location cannot be extracted together as required.",
+    "S10: The document does not state how many employees Dalkia Facilities has, its travel spend, or annual travel booking value.",
+    "S11: The document does not state a precise employee count for Dalkia Facilities or the UK business.",
+    "S14: The document does not provide a usable incorporation date, accounts dates, or confirmation statement dates; these appear as [phone]."
+  ]
+}

@@ -1,0 +1,1219 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The supplied-domain company is Axle Energy Limited.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "official_filing",
+    "found": "Axle Energy Limited has company number 14633671.",
+    "value": "14633671 company number",
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "growth",
+    "found": "The Axle platform reports 300k live devices connected.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "growth",
+    "found": "The flexibility pool reports 2GW total shiftable load capacity.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The platform reports API uptime greater than 99.9%.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "business_model",
+    "found": "Axle connects EVs, batteries and heat pumps to energy markets through a unified API.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "business_model",
+    "found": "Axle says it earns revenue from electricity markets and shares revenue with users via its payment rails.",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "business_model",
+    "found": "Axle Energy says it connects EVs, heat pumps, solar panels, and batteries to electricity markets to support grid balancing and reduce fossil-fuel use.",
+    "value": null,
+    "source_url": "https://axle.energy/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Axle describes itself as a team working toward a decarbonised energy system.",
+    "value": null,
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "headcount",
+    "found": "Axle describes its teams as small, without stating a headcount.",
+    "value": null,
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "spend",
+    "found": "Axle offers a salary sacrifice of up to \u00a35,000 for a green commute; this is a benefit, not a stated travel budget or T&E figure.",
+    "value": "5000 GBP",
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "spend",
+    "found": "Axle provides a budget for teams to spend time together outside work; no amount is stated.",
+    "value": null,
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The whole team gets together away from the day-to-day twice a year; the document does not specify travel or location.",
+    "value": null,
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "Axle states that employees share in the company as it grows.",
+    "value": null,
+    "source_url": "https://axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Software Engineer role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Solutions Engineer role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Data Science role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Product role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Product Design role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Energy Markets - France (CDD) role in France.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Founders Associate role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Commercial role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open International Expansion role in London.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open International Expansion - Germany role in Germany.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open International Expansion - Netherlands role in Netherlands.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has an open Commercial - France role in France.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "footprint",
+    "found": "Open role location indicates a hiring footprint in the United Kingdom.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "footprint",
+    "found": "Open role location indicates a hiring footprint in France.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "Open role location indicates a hiring footprint in Germany.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "footprint",
+    "found": "Open role location indicates a hiring footprint in the Netherlands.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: growing",
+      "openai support_complexity: medium",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "business_model",
+    "found": "Axle says it builds infrastructure for the decarbonised energy system and provides software to orchestrate it.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "official_filing",
+    "found": "Axle Energy Limited is identified with company number 14633671.",
+    "value": null,
+    "source_url": "https://www.axle.energy/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "Axle Energy describes its mission as decarbonizing the electricity grid.",
+    "value": null,
+    "source_url": "https://www.axle.energy/nl/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "business_model",
+    "found": "Axle says it uses EVs, heat pumps, solar panels, and batteries to balance the electricity grid and connects them to electricity markets.",
+    "value": null,
+    "source_url": "https://www.axle.energy/nl/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "The page names Karl Bach and Archy de Berker under Team.",
+    "value": null,
+    "source_url": "https://www.axle.energy/nl/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "other",
+    "found": "Axle says it is supported by investors in the sector; no investor names are provided in the excerpt.",
+    "value": null,
+    "source_url": "https://www.axle.energy/nl/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "identity",
+    "found": "Axle Energy is described as a company that monetises energy flexibility and optimises EVs, batteries, and heat pumps on electricity markets.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "headcount",
+    "found": "The document reports a current employee count of 36.",
+    "value": "36 employees",
+    "source_url": "https://uk.linkedin.com/company/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 36 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "The document lists London, United Kingdom as the company's headquarters.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "The document identifies the company as privately held.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "hiring",
+    "found": "Axle Energy has 16 open roles.",
+    "value": "16 roles",
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "hiring",
+    "found": "Product Design role in London.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "hiring",
+    "found": "Commercial - France role in France.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "hiring",
+    "found": "International Expansion - France role in France.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "hiring",
+    "found": "International Expansion - Netherlands role in Netherlands.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "hiring",
+    "found": "International Expansion - Germany role in Germany.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "hiring",
+    "found": "International Expansion role in London.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "hiring",
+    "found": "Commercial role in London.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "hiring",
+    "found": "Customer Support role in London.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "footprint",
+    "found": "Open roles are listed in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "footprint",
+    "found": "Open roles are listed in France.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "footprint",
+    "found": "Open roles are listed in the Netherlands.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "Open roles are listed in Germany.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "headcount",
+    "found": "The listed headcount is 35.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "business_model",
+    "found": "Axle Energy provides software connecting residential energy assets to electricity flexibility markets through a unified API.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "spend",
+    "found": "Posted pay range is $101k\u2013$270k; the document describes these as base pay ranges.",
+    "value": null,
+    "source_url": "https://www.landed.jobs/companies/axle-energy",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "identity",
+    "found": "Axle Energy is described as a London, UK-based energy flexibility platform connecting distributed assets with energy markets.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "funding",
+    "found": "Axle Energy raised $9M in seed funding.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "funding",
+    "found": "The funding round was \u00a37M.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "funding",
+    "found": "The round brought the total amount raised by the company to over $10M.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "funding",
+    "found": "The round brought the total amount raised by the company to over \u00a38M.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "business_model",
+    "found": "Axle Energy's software platform helps energy suppliers and manufacturers of flexible assets grow revenue through participation in flexibility markets, create value for customers by paying them for energy, and sell more units.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "growth",
+    "found": "Axle Energy has connected more than 15,000 flexible assets to energy markets.",
+    "value": "15000 flexible assets",
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "growth",
+    "found": "The connected flexible assets total over 85 MW of capacity.",
+    "value": "85 MW",
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "growth",
+    "found": "Axle Energy launched partnerships with SolarEdge, myenergi, Pod Point, and GivEnergy.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "Axle Energy was co-founded in 2023 by Karl Bach and Archy de Berker.",
+    "value": null,
+    "source_url": "https://www.finsmes.com/2024/08/axle-energy-raises-9m-in-seed-funding.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "business_model",
+    "found": "Axle builds software infrastructure for the decarbonized energy system.",
+    "value": null,
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "spend",
+    "found": "Axle offers a salary-sacrifice allowance of up to \u00a35,000 for a green commute.",
+    "value": "5000 GBP",
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "support",
+    "found": "Axle covers 100% of Bupa healthcare from the first day of employment.",
+    "value": "100 percent",
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "travel",
+    "found": "The whole team gets together away from the day-to-day twice a year.",
+    "value": null,
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "spend",
+    "found": "Axle provides teams with a budget to spend time together outside work.",
+    "value": null,
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "support",
+    "found": "Birthing parents receive 16 weeks of full pay and 8 weeks of half pay.",
+    "value": "16 weeks full pay",
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "support",
+    "found": "Non-birthing parents receive 6 weeks of full pay and 7 weeks of half pay.",
+    "value": "6 weeks full pay",
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "support",
+    "found": "Employees share in company ownership as Axle grows.",
+    "value": null,
+    "source_url": "https://www.axle.energy/fr/careers",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "funding",
+    "found": "Axle Energy announced a $25 million Series A funding round led by Energize Capital, with continued participation from existing investors Accel, Picus Capital, and Eka.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "growth",
+    "found": "Axle Energy says it has delivered hundreds of gigawatt hours of flexibility to the grid.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "growth",
+    "found": "Axle Energy says it has earned millions of pounds for consumers.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "business_model",
+    "found": "Device manufacturers, energy suppliers, and fleet operators use Axle Energy\u2019s platform to connect assets to energy markets.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "growth",
+    "found": "Axle Energy says it is integrated into dozens of electricity markets.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "growth",
+    "found": "Axle Energy says dozens of clients have built user propositions on its platform.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "hiring",
+    "found": "Axle Energy says it is hiring across the business.",
+    "value": null,
+    "source_url": "https://www.axle.energy/blog/announcing-our-series-a",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "business_model",
+    "found": "Axle builds software to harness EVs, heat pumps and batteries to provide flexibility.",
+    "value": null,
+    "source_url": "https://axle.energy/blog/net-zero",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "other",
+    "found": "Axle says it orchestrates tens of thousands of devices.",
+    "value": null,
+    "source_url": "https://axle.energy/blog/net-zero",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "hiring",
+    "found": "Axle states that it is hiring, but the document does not identify any open roles.",
+    "value": null,
+    "source_url": "https://axle.energy/blog/net-zero",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "identity",
+    "found": "The home page of axle.energy names Axle Energy (code check, no model).",
+    "value": null,
+    "source_url": "https://axle.energy",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

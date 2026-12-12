@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261212T103709Z",
+  "evidence_bundle_sha256": "7467df5c71ee04534f27dcae697acc28c23b103edef4a7a4591308b344aaf828",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Only entered GBV is $82,000; there is no direct, current, scoped travel-spend or booking-volume evidence to validate or change it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle marks travel evidence missing; international footprint and business model do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated current growth evidence or current hiring roles are provided; historical headcount observations do not establish the next 6–12 months trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E3",
+        "E10",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK/US presence and products deployed in multiple countries, but this does not establish multiple operating entities, staffing footprint, or travel-control needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E27",
+        "E40",
+        "E41",
+        "E42",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint information exists, but travel and growth evidence is missing, much material is undated or stale, and no direct booking-spend evidence supports a baseline change."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E27",
+        "E40",
+        "E41",
+        "E42",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International/service footprint and conflicting age/scope of headcount observations may suggest baseline follow-up needs, but there is no direct evidence that the entered spend band or tier is wrong."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E9",
+        "E14",
+        "E27",
+        "E51"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The under-100 employee statement conflicts with LinkedIn's 172 employees and official April 2024 UK count of 632, while an undated prior statement reports over 700 worldwide. The record lacks enough comparable date/scope details to determine whether these differences are material contradictions or corrections; LinkedIn duplicates are one source."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12037,
+    "output_tokens": 468,
+    "latency_ms": 3306,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,106 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-metsolengineering.co.uk-20261212T104702Z",
+  "evidence_bundle_sha256": "2552b6e6bd8ce3c203d0c1f513b9d1dabbb25dd78dd846ab80187087928dd700",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, scoped annual travel spend or booking volume evidence; entered GBV cannot be independently validated."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel evidence is explicitly missing; industry and operational information do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E13",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Historical establishment and year-on-year equipment investment do not establish a dated 6–12 month trajectory; no current hiring roles."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E12"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One production facility is identified, but country-wide/operational complexity is not sufficiently established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E6",
+        "E12",
+        "E13",
+        "E15"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity and some operational context are supported, but direct travel spend, intensity, and current trajectory evidence are absent."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel spend and intensity evidence are missing, so a mismatch with baseline cannot be assessed."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E2",
+        "E6"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Different entity headcount figures are treated as known minima under the rubric; neither creates a contradiction with the supplied estimate for this purpose."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 7755,
+    "output_tokens": 329,
+    "latency_ms": 2267,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

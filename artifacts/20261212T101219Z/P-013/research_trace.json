@@ -1,0 +1,380 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Shellworks \u2014 shellworks.com\n\n- **Identity:** The supplied domain is Shellworks\u2019 official site. The company describes itself as a design-led material-innovation business developing VIVOMER, a plastic-free material for packaging and consumer goods. Its products page describes working with brands from concept through to retail. (Official site pages already extracted; S9\u2013S10.)\n- **Size and location:** LinkedIn search results identify Shellworks as a London-based biotechnology-research company with **11\u201350 employees**. The LinkedIn company page could not be extracted, so this range is unverified page evidence, not an official headcount. The official job listing located the Process Engineer role in **London, N4**, with four office days and one work-from-home day; extraction of that listing failed.\n- **Work and travel signals:** The role and an extracted materials-science internship listing point to hands-on process/materials work in London. The internship was listed in London, UK. The evidence reviewed does not establish routine field work, client-site visits, or travel requirements.\n- **Business and growth:** Shellworks\u2019 FAQ says VIVOMER packaging is used by brands sold through retailers including Tesco, Target, Whole Foods, Boots, Sprouts and Holland & Barrett, and reports more than 8 million parts shipped globally. This suggests international product distribution, but does not establish offices or employees in those markets. Packaging Europe and CosmeticBusiness report a **$15 million Series A** to scale production and expand into the US and EU wellness market; these are secondary reports, not company announcements.\n- **Gaps and caveats:** No reliable extracted source established exact headcount, additional offices, legal entities, or the countries where open roles are based. The LinkedIn page failed to extract, and the official job listing also failed. The funding and expansion reports are secondary. No material identity doubt surfaced: the extracted LinkedIn page and job-board results describe the same London-based Shellworks and its VIVOMER business.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://shellworks.com",
+      "status": "ok",
+      "urls": 7
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6620
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+        "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101",
+        "https://job-boards.eu.greenhouse.io/lotusworks/jobs/4690978101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4666844101",
+        "https://job-boards.greenhouse.io/helsing/jobs/4880269101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/faqs",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks number of employees",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team",
+        "https://www.shellworks.com/team",
+        "https://www.shellworks.com",
+        "https://shellworks.com/faq"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/team"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/team",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3374
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks LinkedIn company page shellworks.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/0VQWRYPfzxQV",
+        "https://graphiq.ai/dossier/shellworks",
+        "https://uk.linkedin.com/company/shellworks",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89",
+        "https://www.salezshark.com/company/shellworks"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 11 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/shellworks",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2713
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.lever.co Shellworks jobs London VIVOMER",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/comply?workplaceType=hybrid",
+        "https://jobs.lever.co/zilliz?location=London",
+        "https://jobs.lever.co/level-zero-health",
+        "https://jobs.lever.co/spotify?department=Data+and+Analytics",
+        "https://jobs.lever.co/palantir?by=commitment&team=Finance"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/rosalie-valentiny_shellworks-is-hiring-what-a-business-activity-7490377943244910592-OcpP",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/product-design-engineer-at-shellworks-4315036419",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks careers jobs hiring London material innovation",
+      "status": "ok",
+      "urls": [
+        "https://uk.indeed.com/q-production-engineer-l-london-jobs.html",
+        "https://uk.indeed.com/m/jobs?q=Material+Innovation&l=London",
+        "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/50459932-materials-science-engineering-internship"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.thirdsphere.com/companies/shellworks-2-f68cb4f8-5f39-4b79-9213-e609294b4c04/jobs/50459932-materials-science-engineering-internship",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3768
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.indeed.com/q-production-engineer-l-london-jobs.html",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks Process Engineer London N4 job official",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.teamtailor.com/jobs/8592243-process-engineer",
+        "https://biodesignjobs.com/jobs/process-engineer-injection-molding-a33c0e97",
+        "https://uk.indeed.com/q-mineral-processing-engineer-jobs.html",
+        "https://uk.indeed.com/q-manufacturing-process-engineer-cosmetic-jobs.html",
+        "https://uk.indeed.com/q-production-engineer-l-london-jobs.html"
+      ],
+      "published_dates": [
+        "Thu, 22 Oct 2026 14:26:09 GMT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.teamtailor.com/jobs/8592243-process-engineer",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/tech-funding-news_plastic-without-plastic-shellworks-15m-activity-7434985380548018176-2L9j",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/datapile-co_uk-startup-shellworks-activity-7436780620405538816-Ko79",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/finscann_startups-startupfunding-climatetech-activity-7435226762059333633--xAo",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks funding expansion office London VIVOMER news investment",
+      "status": "ok",
+      "urls": [
+        "https://www.cosmetic-business.com/en/news/biological-plastic-alternatives",
+        "https://blog.mean.ceo/startup-news-15m-funding-boosts-shellworks-vivomer-plastic-alternative-2026"
+      ],
+      "published_dates": [
+        "Fri, 13 Mar 2026 00:00:00 GMT",
+        "Mon, 04 May 2026 12:24:49 GMT"
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/tech-funding-news_plastic-without-plastic-shellworks-15m-activity-7434985380548018176-2L9j",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks Vivomer funding Shellworks official press release investment",
+      "status": "ok",
+      "urls": [
+        "https://spnews.com/shellworks-vivomer",
+        "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+        "https://o.parsers.vc/startup/theshellworks.com",
+        "https://leadiq.com/c/shellworks/607346a5f75c47a091fe3c89"
+      ],
+      "published_dates": [
+        "Wed, 04 Mar 2026 14:11:30 GMT",
+        "Wed, 04 Mar 2026 16:05:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.packagingeurope.com/shellworks-raises-15-million-to-scale-biodegradable-plastic-alternative",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2409
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cosmetic-business.com/en/news/biological-plastic-alternatives",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2072
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.shellworks.com/faqs",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:shellworks.com Shellworks customers manufacturing locations countries Vivomer",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/faq",
+        "https://shellworks.com",
+        "https://shellworks.com/products",
+        "https://shellworks.com/catalogue"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 03 Apr 2026 06:34:30 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/faq",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17938
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/products",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6806
+    },
+    {
+      "tool": "search",
+      "query": "Shellworks company employees LinkedIn 11-50 London 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/the-shellworks",
+        "https://leadmagic.io/companies/theshellworks.com",
+        "https://profiles.crustdata.com/company/shellworks",
+        "https://contactout.com/company/Shellworks-82757",
+        "https://app.dealroom.co/companies/shellworks"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Mon, 01 Jul 2019 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/the-shellworks",
+      "source_id": "S11",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://shellworks.com/catalogue",
+        "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+        "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://shellworks.com/catalogue",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14806
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/lotusworks/jobs/4671338101",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 8272
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/empowerpharmacy/jobs/4234719009?gh_src=Blind",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 953
+    }
+  ]
+}

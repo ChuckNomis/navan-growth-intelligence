@@ -1,0 +1,27 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 1-1 country is not written in the excerpt; dropped",
+    "E27: value 1-1 countries is not written in the excerpt; dropped",
+    "E32: value 1600-1600 square metres is not written in the excerpt; dropped",
+    "E33: value 300-300 square metres is not written in the excerpt; dropped",
+    "E71: value 300-300 m\u00b2 is not written in the excerpt; dropped",
+    "E72: value 1600-1600 m\u00b2 is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount is stated.",
+    "S1: No specific open roles or role locations are listed in the supplied document.",
+    "S1: No business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: No distinct open roles or role locations are listed under CURRENT VACANCIES.",
+    "S3: No headcount, office footprint, business-travel, spend, or annual travel booking value is stated.",
+    "S5: No specific current vacancies or distinct open job roles are listed; the CURRENT VACANCIES section contains no role details.",
+    "S5: No employee headcount, travel activity, travel spend, or annual travel booking value is stated.",
+    "S8: The hiring excerpt does not include the role location in the same short passage; the document gives the location separately.",
+    "S8: No numeric headcount, funding, spend, or annual travel booking value is stated.",
+    "S9: Incorporation date and accounts/confirmation statement dates are obscured as [phone] in the supplied document.",
+    "S11: No specific open roles or role locations are provided in the supplied document.",
+    "S11: No employee headcount, office count, travel activity, travel spend, or annual travel booking value is stated."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E5: value 100000000-100000000 data points is not written in the excerpt; dropped",
+    "E10: value 100000000-100000000 datapoints is not written in the excerpt; dropped",
+    "E20: value 100000000-100000000 data points per patient is not written in the excerpt; dropped",
+    "S5: the same text as another copy of this page; not extracted again",
+    "E27: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "S7: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E30: value 1-1 countries is not written in the excerpt; dropped",
+    "E35: value 47000-54000 GBP is not written in the excerpt; dropped",
+    "E36: value 0-15 percent is not written in the excerpt; dropped",
+    "E46: value 100000000-100000000 immune data points is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, travel, travel spend, or annual travel booking value is stated.",
+    "S2: No employee headcount, open roles, office or country footprint, funding amounts, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: The careers page lists 2 distinct open roles; no role locations or country information are stated.",
+    "S4: The article does not state employee headcount, open roles, business-travel activity, travel spend, or annual travel booking value.",
+    "S7: The supplied document is from LinkedIn, not the supplied company domain; the observations' scope is unknown. The document does not state a year for the AACR IO conference dates."
+  ]
+}

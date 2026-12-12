@@ -1,0 +1,996 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Precision Engineers (Pontefract) Ltd is an engineering company providing engineering services and manufacturing machinery and components.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "identity",
+    "found": "The company was established in 1961.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The company is located in Pontefract, West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "business_model",
+    "found": "The company designs and manufactures special purpose machines, jigs, fixtures, gauges and precision tooling assemblies.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "The LinkedIn listing identifies the company as Precisioneng.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "footprint",
+    "found": "The LinkedIn listing gives Pontefract, United Kingdom as headquarters.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The listing categorizes the business under Industrial Machinery Manufacturing.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The listing reports 0 followers.",
+    "value": "0 followers",
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "other",
+    "found": "The listing reports 0 employees under \u201cNow.\u201d",
+    "value": "0 employees",
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "The listing associates the business with engineering, production line repair, manufacturing, bespoke machines, and batch components.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precisioneng",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as PRECISION ENGINEERS(PONTEFRACT)LIMITED.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "headcount",
+    "found": "The LinkedIn page reports a current headcount of 2.",
+    "value": "2 employees",
+    "source_url": "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 2 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "footprint",
+    "found": "The LinkedIn page lists headquarters in West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/precision-engineers-pontefract-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as PRECISION ENGINEERS(PONTEFRACT)LIMITED, company number 00682262.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Pontefract, West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "official_filing",
+    "found": "The company is an active private limited company, incorporated on 1 February 1961.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is manufacture of other special-purpose machinery not elsewhere classified (SIC 28990).",
+    "value": "28990 SIC code",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/00682262",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "hiring",
+    "found": "An open Machining Apprentice role is listed in Pontefract.",
+    "value": null,
+    "source_url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The listed role is located in the United Kingdom.",
+    "value": null,
+    "source_url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "The apprenticeship course is Machining Technician (Level 3) and lasts 3 years and 9 months.",
+    "value": null,
+    "source_url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "other",
+    "found": "The role is scheduled Monday to Friday, 8:30am\u20135pm.",
+    "value": null,
+    "source_url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "A full-time position is offered upon completion of the apprenticeship.",
+    "value": null,
+    "source_url": "https://talents.studysmarter.co.uk/companies/precision-eng-pontefract-ltd/pontefract/machining-apprentice-hands-on-training-to-precision-technician-49806722",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "business_model",
+    "found": "Precision Engineers (Pontefract) Ltd provides small and batch production of components, including one-off and repeat batch production.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "business_model",
+    "found": "The company undertakes the vast majority of its work in-house and uses external specialists for surface treatment, hardening, and powder coating.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "business_model",
+    "found": "The company provides breakdown repair services for production machinery, including measuring damaged parts and producing technical drawings for future reference.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "business_model",
+    "found": "The company provides machine overhaul services, including investigation, manufacturing replacement parts in-house, and retrofitting component upgrades.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The company provides design consultancy, including feasibility research, machinery design, investigations, reports, and conceptual designs.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "business_model",
+    "found": "The company designs special-purpose tooling, jigs, and fixtures, including punch and die sets, press-form tooling, and assembly jigs.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "business_model",
+    "found": "The company undertakes bespoke machinery projects across most sectors of engineering.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/services",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "business_model",
+    "found": "The company lists milling capabilities, including manual and CNC machining, DXF profiling, and hard machining.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "business_model",
+    "found": "The company lists turning capabilities using manual and CNC equipment.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "business_model",
+    "found": "The company lists surface and cylindrical grinding capabilities.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "business_model",
+    "found": "The company lists spark erosion and honing capabilities.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "business_model",
+    "found": "The company lists welding and metal-spray services.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "The company designs and manufactures special-purpose machines, jigs, fixtures, gauges, and precision tooling assemblies.",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk/equipment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as PRECISION ENGINEERS(PONTEFRACT)LIMITED, company number 00682262.",
+    "value": null,
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "headcount",
+    "found": "The document reports 15 employees in the 2025 accounts.",
+    "value": null,
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "footprint",
+    "found": "The document lists the registered office in Pontefract, West Yorkshire, WF8 2JL.",
+    "value": null,
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "The document classifies the company's nature of business as manufacture of other special-purpose machinery not elsewhere classified (SIC 28990).",
+    "value": null,
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "funding",
+    "found": "The document reports shareholders' funds of \u00a31,160,119.",
+    "value": "1160119 GBP",
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "other",
+    "found": "The document reports capital of 94 GBP.",
+    "value": "94 GBP",
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "other",
+    "found": "The document states that the company is controlled by P&M PRECISION HOLDINGS LIMITED.",
+    "value": null,
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "other",
+    "found": "The document reports 2 leasehold property titles in England & Wales.",
+    "value": "2 titles",
+    "source_url": "https://www.companiesintheuk.co.uk/ltd/precision-engineers(pontefract)limited",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "hiring",
+    "found": "Fab2 is advertising an open Senior Mechatronics Engineer, Precision Systems role in Austin.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies Austin as a location for Fab2.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "footprint",
+    "found": "Fab2 states it has labs/offices in Austin, Texas; Lockhart, Texas; and San Francisco, California.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "spend",
+    "found": "The advertised role has an annual salary range of USD 130,000\u2013200,000.",
+    "value": "130000-200000 USD",
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "spend",
+    "found": "The listing also displays a compensation range of USD 120,000\u2013200,000.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "funding",
+    "found": "Fab2 describes itself as an early-stage hardware startup with solid funding.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/Fab2/b8125f35-d000-414e-8cba-c45f4273e5df",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "hiring",
+    "found": "Observable Space has an open Lead CNC Machinist - Precision Prototyping role in Los Angeles, California.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "footprint",
+    "found": "The job posting identifies a Los Angeles, California location for Observable Space.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "spend",
+    "found": "The posting lists estimated base earnings of $50\u2013$65 per hour for the role.",
+    "value": "50-65 USD",
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "other",
+    "found": "The role requires 10 or more years of hands-on CNC machining experience.",
+    "value": "10 years",
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "The role is listed as full time and on-site.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "The posting describes Observable Space as a vertically integrated, high-growth space technology company building precision optics platforms.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/observable-space/7cc953f1-0aa2-4f2f-a604-31287de3e10e",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "hiring",
+    "found": "Weekday AI advertises an Optomechanical Design Engineer contractor role for a client, described as remote with no geographic restrictions.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "other",
+    "found": "The advertised role offers compensation of $90\u2013$155 USD per hour.",
+    "value": "90-155 USD per hour",
+    "source_url": "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "The initial engagement covers 20 part packages, with a production phase to follow.",
+    "value": "20 part packages",
+    "source_url": "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "other",
+    "found": "The role requires at least five years of relevant production engineering experience.",
+    "value": null,
+    "source_url": "https://jobs.workable.com/view/7tiSb9EV9ib2nm1URLk6LY/remote-optomechanical-design-engineer---precision-cnc-parts-in-india-at-weekday-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "hiring",
+    "found": "A Coca-Cola HBC Engineering Placement Student role is listed in Lisburn; the listing describes a 12-month fixed-term university placement.",
+    "value": null,
+    "source_url": "https://uk.indeed.com/q-precision-engineering-jobs.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "hiring",
+    "found": "Coca-Cola HBC is recruiting two undergraduate Engineering Placement Students.",
+    "value": null,
+    "source_url": "https://uk.indeed.com/q-precision-engineering-jobs.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "footprint",
+    "found": "The listed role is located in Lisburn, Northern Ireland.",
+    "value": null,
+    "source_url": "https://uk.indeed.com/q-precision-engineering-jobs.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "hiring",
+    "found": "Infinitesima is advertising an open Senior Technical Support Engineer - Semiconductor Systems role in Abingdon, Oxfordshire (Hybrid).",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "footprint",
+    "found": "The job listing identifies a role location in England, United Kingdom (Abingdon, Oxfordshire).",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "support",
+    "found": "The advertised role offers a salary range of \u00a360,000\u2013\u00a375,000, plus bonus, private healthcare, and share options.",
+    "value": "60000-75000 GBP",
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "other",
+    "found": "The listing states that most employees work onsite three days per week, with some positions requiring greater onsite presence.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "travel",
+    "found": "The recruitment process includes a 2.5-hour face-to-face onsite interview stage.",
+    "value": "2.5 hours",
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "identity",
+    "found": "The job listing identifies Infinitesima as a privately owned company founded in 2001 as a spin-out of the University of Bristol.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "business_model",
+    "found": "Infinitesima says it develops semiconductor metrology technology for chip manufacturers and delivers products to customers around the world.",
+    "value": null,
+    "source_url": "https://job-boards.greenhouse.io/infinitesima/jobs/4869436101?gh_jid=4869436101",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "identity",
+    "found": "The home page of precisioneng.co.uk names Precision Engineers (Pontefract) Ltd (code check, no model).",
+    "value": null,
+    "source_url": "https://precisioneng.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

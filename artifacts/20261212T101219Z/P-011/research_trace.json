@@ -1,0 +1,296 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 8,
+  "extracts": 14,
+  "summary": "## Quantum Motion \u2014 research summary\n\n- **Identity:** The supplied domain belongs to Quantum Motion, a privately held quantum-computing company developing scalable silicon-based quantum processors using CMOS-compatible technology. Its official site and extracted LinkedIn company page align on the company identity. LinkedIn lists **Computer Hardware**, London headquarters, and a **51\u2013200 employee** size range. That is a range, not an exact headcount; the LinkedIn page could not be used to verify a precise employee count.\n- **Locations:** The official contact page lists offices in **London and Oxford, UK; San Sebasti\u00e1n, Spain; and Sydney, Australia**. The careers board also lists roles in **London and San Sebasti\u00e1n**. A job posting describes investment in facilities across London, Sydney, San Sebasti\u00e1n, and Maryland, US, but the extracted contact page did not confirm a Maryland office.\n- **Business model and travel signals:** The company develops quantum-computing hardware and related technology. The reviewed job postings emphasize engineering, research, software, and operations. They establish a multi-location organization, but provide limited direct evidence of routine employee travel, field work, or client-site visits.\n- **Hiring and growth:** The official Personio board showed multiple open roles, including engineering, research, and operations positions. An official resources page reports a **$160 million Series C** and highlights the San Sebasti\u00e1n office opening. These support evidence of funding and geographic expansion.\n- **Onboarding/support complexity:** Operations span at least the UK, Spain, and Australia, with a job posting also referencing Maryland. This suggests cross-country coordination; the sources reviewed do not establish the number of legal entities.\n\n**Gaps and caveats:** No verified exact headcount or legal-entity count was found. The Maryland reference is in a job posting and was not corroborated as an office on the extracted contact page. The LinkedIn size range is the available company-size evidence; its member count should not be treated as official headcount.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://quantummotion.com",
+      "status": "ok",
+      "urls": 18
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2050
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/about",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6238
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2348
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/news",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2437
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.quantummotion.com/careers",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2133
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/queracomputinginc/jobs/5435901008",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/quantum",
+        "https://jobs.lever.co/atomcomputing/58e9354e-1e1d-4305-9f3c-fc87f416a86f",
+        "https://jobs.ashbyhq.com/quantware/738371f8-f19b-493c-ba96-688233073259",
+        "https://jobs.ashbyhq.com/logiqal/210a7281-c090-4c1a-8b99-b45b83dc13f9"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion number of employees",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com?p=3208",
+        "https://quantummotion.com/quantum-motion-and-university-of-pennsylvania-agree-partnership-on-silicon-qubit-research",
+        "https://quantummotion.com?p=1321",
+        "https://quantummotion.com/quantum-motion-selected-by-darpa-to-advance-to-second-phase-of-the-quantum-benchmarking-initiative-project",
+        "https://quantummotion.com/quantum-motion-raises-42-million-investment-round"
+      ],
+      "published_dates": [
+        "Thu, 06 Nov 2025 22:11:46 GMT",
+        "Wed, 08 Nov 2023 10:00:23 GMT",
+        "Mon, 06 Jan 2025 10:11:15 GMT",
+        "Thu, 06 Nov 2025 22:11:46 GMT",
+        "Tue, 21 Feb 2023 00:01:29 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion LinkedIn company page quantummotion.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/quantum-motion-tech",
+        "https://tavily.com/knowledge/company/EvSv74F9KpR1",
+        "https://profiles.crustdata.com/company/quantum-motion",
+        "https://www.tamtam.ai/c/quantum-motion",
+        "https://www.linkedin.com/company/quantum-motion"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/quantum-motion-tech",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2302
+    },
+    {
+      "tool": "search",
+      "query": "site:quantummotion.com/jobs OR site:quantummotion.com/careers Quantum Motion job travel client site field engineer",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/careers",
+        "https://www.quantummotion.com/careers"
+      ],
+      "published_dates": [
+        "Thu, 17 Jul 2025 21:02:02 GMT",
+        "Thu, 17 Jul 2025 21:02:02 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion Technologies Ltd jobs Greenhouse Lever Ashby Workable careers vacancies",
+      "status": "ok",
+      "urls": [
+        "https://jobs.thequantuminsider.com/companies/quantum-motion.html",
+        "https://quantummotion.jobs.personio.com",
+        "https://quantum.jobs/companies/quantum-motion-technologies-3140126",
+        "https://apify.com/mercury_ops/ats-jobs-monitor",
+        "https://quantummotion.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Mon, 26 Oct 2026 18:35:04 GMT",
+        "Thu, 17 Jul 2025 21:02:02 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2010
+    },
+    {
+      "tool": "search",
+      "query": "site:quantummotion.jobs.personio.com/job Quantum Motion \"UK\" \"Spain\" engineer",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.jobs.personio.com/job/2858642",
+        "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+        "https://quantummotion.jobs.personio.com/job/2793608?language=en",
+        "https://quantummotion.jobs.personio.com/job/2693093?language=en",
+        "https://quantummotion.jobs.personio.com/job/2696038"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2858642",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7743
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2257336?language=en",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1436
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2793608?language=en",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1374
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2696038",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6842
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.jobs.personio.com/job/2693093",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4206
+    },
+    {
+      "tool": "search_result",
+      "url": "http://thenextweb.com/news/quantum-motion-160m-eu-scaleup-europe-fund-first-investment",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Quantum Motion quantum computing funding 2024 2025 Series B official press release offices Sydney Maryland San Sebastian",
+      "status": "ok",
+      "urls": [
+        "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc",
+        "https://tavily.com/knowledge/company/EvSv74F9KpR1",
+        "https://app.dealroom.co/companies/quantum_motion",
+        "https://www.cbinsights.com/company/quantum-motion/financials"
+      ],
+      "published_dates": [
+        "Sun, 06 Dec 2026 01:37:18 GMT",
+        null,
+        "Sat, 01 Jul 2017 00:00:00 GMT",
+        "Thu, 03 Sep 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:quantummotion.com Quantum Motion office San Sebastian Maryland Sydney expansion 2025",
+      "status": "ok",
+      "urls": [
+        "https://quantummotion.com/resources",
+        "https://quantummotion.com/about",
+        "https://quantummotion.com/contact",
+        "https://quantummotion.com/quantum-motion-secures-additional-investment-to-accelerate-scalable-silicon-quantum-computing",
+        "https://quantummotion.com/careers"
+      ],
+      "published_dates": [
+        "Thu, 26 Feb 2026 18:46:30 GMT",
+        "Thu, 17 Jul 2025 21:01:32 GMT",
+        "Thu, 17 Jul 2025 21:02:44 GMT",
+        "Thu, 03 Sep 2026 13:00:38 GMT",
+        "Thu, 17 Jul 2025 21:02:02 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/resources",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2118
+    },
+    {
+      "tool": "extract",
+      "url": "https://quantummotion.com/contact",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 377
+    }
+  ]
+}

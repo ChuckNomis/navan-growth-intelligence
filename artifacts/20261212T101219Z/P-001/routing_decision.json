@@ -1,0 +1,57 @@
+{
+  "decision_id": "decision-lead-P-001-v1",
+  "version": 1,
+  "event_id": "lead-P-001",
+  "company_id": "gradient-labs.ai",
+  "baseline_tier": 3,
+  "prior_approved_tier": null,
+  "recommended_tier": 3,
+  "potential_tier": 2,
+  "tier_action": "keep",
+  "follow_up_priority": "medium",
+  "follow_up_action": "sales_qualification",
+  "misalignment_risk": "possible",
+  "supporting_evidence_ids": [
+    "E95",
+    "E102",
+    "E58"
+  ],
+  "uncertainties": [
+    "Cited evidence is older than its freshness window."
+  ],
+  "reason_codes": [
+    "QUALIFY_GROWTH",
+    "HIGH_SUPPORT_NEED",
+    "STALE_EVIDENCE"
+  ],
+  "rule_ids": [
+    "R06_QUALIFY_GROWTH",
+    "R07_HIGH_SUPPORT_NEED",
+    "M02_STALE_EVIDENCE"
+  ],
+  "provisional": true,
+  "review_triggers": [
+    "A verified employee count of 150 or more",
+    "A verified annual GBV of 100000 USD or more",
+    "A verified annual GBV of 500000 USD or more"
+  ],
+  "needs_human_approval": false,
+  "previous_decision_id": null,
+  "authoritative_provider": "openai",
+  "status": "ok",
+  "policy_version": "1.7",
+  "decided_at": "2026-12-12T10:14:03Z",
+  "last_tier_change_at": null,
+  "rule_evidence": {
+    "R06_QUALIFY_GROWTH": [
+      "E95"
+    ],
+    "R07_HIGH_SUPPORT_NEED": [
+      "E102"
+    ],
+    "M02_STALE_EVIDENCE": [
+      "E76",
+      "E79"
+    ]
+  }
+}

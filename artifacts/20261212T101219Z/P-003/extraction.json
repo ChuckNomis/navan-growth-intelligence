@@ -1,0 +1,46 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E2: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E3: value 100-100 T tokens is not written in the excerpt; dropped",
+    "E4: value 28-28 B parameters is not written in the excerpt; dropped",
+    "E12: value 100000000000-100000000000 genes is not written in the excerpt; dropped",
+    "E14: value 140-140 USD is not written in the excerpt; dropped",
+    "E15: value 60-60 USD is not written in the excerpt; dropped",
+    "E18: value 1000000000000-1000000000000 genes is not written in the excerpt; dropped",
+    "E20: value 10-10 times is not written in the excerpt; dropped",
+    "E27: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E28: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E29: value 2-2 cities is not written in the excerpt; dropped",
+    "E31: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E35: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E37: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E41: value 4500-10000 USD is not written in the excerpt; dropped",
+    "E42: value 2-2 offices is not written in the excerpt; dropped",
+    "E43: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E45: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E49: value 140000-230000 USD is not written in the excerpt; dropped",
+    "E50: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E55: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E56: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E66: value 140-140 USD is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S6: The supplied official_site text says the dataset contains over 100 billion novel genes, while this job document says BaseData has over 10 billion genes.",
+    "S7: The supplied document is hosted on Ashby rather than the supplied company domain; the role and company details are presented as Basecamp Research, but the supplied official-site text is truncated and does not independently confirm the job listing.",
+    "S8: The document is hosted on Ashby rather than the supplied company domain. The official-site text describes Basecamp Research's biological AI and therapeutics, consistent with the document, but the scope rule requires unknown for observations from a non-supplied domain."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open roles, office footprint, funding amount, travel activity by company staff, travel spend, or annual travel booking value is stated.",
+    "S2: No specific open roles or role titles are listed in the supplied document.",
+    "S3: The page lists many news, research, and media items, but their linked articles are not included, so details beyond the displayed titles are unavailable.",
+    "S4: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S5: The supplied document is a LinkedIn company page, not on the supplied company domain; the observations are scoped unknown.",
+    "S5: No explicit annual travel booking value or travel spend is stated.",
+    "S11: The document does not state employee headcount, hiring, business travel, travel spend, annual travel booking value, funding, or office count.",
+    "S13: The incorporation date, accounts dates, and confirmation statement dates are obscured as [phone] in the supplied document.",
+    "S13: No headcount, hiring, staff travel, funding, spend, or annual travel booking value is stated.",
+    "S14: No employee headcount, hiring roles, travel by company staff, funding, spend, or annual travel booking value is stated."
+  ]
+}

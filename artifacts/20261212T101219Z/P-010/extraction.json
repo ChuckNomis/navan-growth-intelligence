@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E12: value 6-6 companies is not written in the excerpt; dropped",
+    "E14: value 3-3 members is not written in the excerpt; dropped",
+    "E25: value 1-1 offices is not written in the excerpt; dropped",
+    "E26: value 3-3 offices is not written in the excerpt; dropped",
+    "E28: value 3-3 days per week is not written in the excerpt; dropped",
+    "S6: no valid ExtractionResult (limit_turns)",
+    "E63: value 140-140.1 customers is not written in the excerpt; dropped",
+    "E64: value 4-4 countries is not written in the excerpt; dropped",
+    "E67: value 3000-3000.1 trucks is not written in the excerpt; dropped",
+    "E68: value 35-35.1 GBP million is not written in the excerpt; dropped",
+    "E69: value 200000-200000.1 miles is not written in the excerpt; dropped",
+    "E70: value 20-20.1 minutes per vehicle per day is not written in the excerpt; dropped",
+    "E81: value 3-3 offices is not written in the excerpt; dropped",
+    "E84: value 3-3 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: The document is a customer case study and does not state Qargo\u2019s employee headcount, hiring, office footprint, funding, travel by Qargo staff, spend, or annual travel booking value.",
+    "S13: No open roles or employee headcount are stated in the supplied document.",
+    "S14: No open roles, role locations, employee headcount, company footprint, or other requested company facts are stated in the supplied document."
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "### Balfour Beatty \u2014 research summary\n\n- **Identity:** The supplied domain, **balfourbeatty.com**, is Balfour Beatty plc\u2019s official site. The company describes itself as an international infrastructure group. The LinkedIn company page for Balfour Beatty plc was extracted; it describes the same business and states **27,000 employees**. I did not use the similarly named Balfour Beatty Communities page.\n- **Headcount:** The extracted 2024 annual report also reports **27,000 employees**. LinkedIn\u2019s extracted page gives the same figure, not a company-size range.\n- **Business and travel needs:** The company\u2019s infrastructure and construction work is project-based. Search results for graduate site-engineering and civil-engineering roles indicated travel to project sites, site-based visits and, in some cases, staying away from home. Those job pages could not be extracted, so this is suggestive rather than verified page evidence.\n- **Growth and locations:** An extracted company release says Balfour Beatty plans to grow its UK workforce from about **14,000 to 16,000 over two years**. Another extracted release describes expansion of construction operations into **Richmond and Hampton Roads, Virginia**. The 2024 annual report was extracted, but the available extract did not establish a complete list of operating countries or legal entities.\n- **Gaps and caveats:** I could not verify the job-posting travel details from extracted pages, nor establish the full office footprint, countries of open roles, or legal-entity complexity. No contradiction about the company\u2019s identity emerged.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://balfourbeatty.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4589
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/about-us/leadership",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 17398
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/careers/job-search",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7159
+    },
+    {
+      "tool": "extract",
+      "url": "https://balfourbeatty.com/careers/job-search",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 963
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.eu.greenhouse.io/wunderflats/jobs/4779326101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4703919101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4710007101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4779326101",
+        "https://job-boards.eu.greenhouse.io/wunderflats/jobs/4943791101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 05 Aug 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/about-us",
+        "https://www.balfourbeatty.com/about-us/understanding-balfour-beatty",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-recognised-for-outstanding-support-to-the-armed-forces-community",
+        "https://www.balfourbeatty.com/media/eo0p0h1j/balfour-beatty-annual-report-and-accounts-2023.pdf"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 18 Sep 2015 00:00:00 GMT",
+        "Wed, 23 Sep 2026 00:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/about-us"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/about-us",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4754
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty LinkedIn company page company size locations",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/2856941",
+        "https://graphiq.ai/dossier/balfour-beatty",
+        "https://www.linkedin.com/company/balfour-beatty-plc",
+        "https://uk.linkedin.com/company/balfour-beatty-plc",
+        "https://www.linkedin.com/company/balfour-beatty-us"
+      ],
+      "published_dates": [
+        null,
+        "Mon, 07 Dec 2026 00:00:00 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/balfour-beatty-plc",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2720
+    },
+    {
+      "tool": "search",
+      "query": "site:careers.balfourbeatty.com Balfour Beatty jobs travel site engineer field locations",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search_result",
+      "url": "https://uk.linkedin.com/jobs/view/site-engineer-at-balfour-beatty-plc-4403739384",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty careers jobs site engineer travel job posting official",
+      "status": "ok",
+      "urls": [
+        "https://www.gradcracker.com/hub/92/balfour-beatty/graduate-job/80111/graduate-site-engineer-2026",
+        "https://www.brightnetwork.co.uk/graduate-jobs/balfour-beatty/graduate-civil-engineer-ukcs-cambridge-2026-1",
+        "https://www.glassdoor.co.uk/job-listing/site-engineer-balfour-beatty-JV_IC3313249_KO0,13_KE14,28.htm?jl=1009963377035",
+        "https://talents.studysmarter.co.uk/companies/balfour-beatty-plc/site-engineer-9349072"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com Balfour Beatty annual report 2025 employees countries operations offices",
+      "status": "ok",
+      "urls": [
+        "https://ar25.balfourbeatty.com",
+        "https://ar25.balfourbeatty.com/p/1",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+        "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+        "https://www.balfourbeatty.com/media/w1rdoxrk/2025-full-year-results-presentation-with-appendix.pdf"
+      ],
+      "published_dates": [
+        "Thu, 02 Apr 2026 00:00:00 GMT",
+        "Thu, 02 Apr 2026 00:00:00 GMT",
+        "Wed, 13 Aug 2025 00:00:00 GMT",
+        "Tue, 01 Apr 2025 00:00:00 GMT",
+        "Wed, 11 Mar 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2025-half-year-results",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6661
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 19748
+    },
+    {
+      "tool": "extract",
+      "url": "https://ar25.balfourbeatty.com",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": true,
+      "chars": 20000
+    },
+    {
+      "tool": "search",
+      "query": "site:balfourbeatty.com/media-centre Balfour Beatty new office expansion hiring 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-selected-by-rolls-royce-as-construction-partner-for-expansion-work-in-derby",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-selected-for-over-36-million-268-million-in-projects-in-the-carolinas-us",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-selected-by-rolls-royce-as-its-fissile-construction-partner",
+        "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-expands-operations-into-richmond-and-hampton-roads"
+      ],
+      "published_dates": [
+        "Wed, 23 Sep 2026 00:00:00 GMT",
+        "Fri, 24 May 2024 00:00:00 GMT",
+        "Thu, 21 Nov 2024 00:00:00 GMT",
+        "Tue, 09 Sep 2025 00:00:00 GMT",
+        "Fri, 22 Aug 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-backs-uk-infrastructure-growth-with-workforce-set-to-increase-by-2-000",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4149
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-expands-operations-into-richmond-and-hampton-roads",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4062
+    },
+    {
+      "tool": "search",
+      "query": "site:jobs.balfourbeatty.com Balfour Beatty \"travel\" site engineer careers",
+      "status": "ok",
+      "urls": [],
+      "published_dates": []
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty official careers job posting site based travel locations 2026",
+      "status": "ok",
+      "urls": [
+        "https://scoutify.com/companies/balfour-beatty-balfourbeatty-candidateportalbuildingcivils-en-us",
+        "https://www.gradcracker.com/hub/92/balfour-beatty/graduate-job/80116/graduate-site-engineer-2026",
+        "https://www.hirebase.org/company/balfour-beatty-us",
+        "https://www.brightnetwork.co.uk/graduate-jobs/balfour-beatty/graduate-planner-2026",
+        "https://talents.studysmarter.co.uk/companies/balfour-beatty-plc/environment-sustainability-graduate-derby-2026-13025873"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.gradcracker.com/hub/92/balfour-beatty/graduate-job/80111/graduate-site-engineer-2026",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/balfour-beatty/graduate-civil-engineer-ukcs-cambridge-2026-1",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "http://balfourbeatty.com/media/yx0pn423/balfour-beatty-annual-report-and-accounts-2024.pdf",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "Balfour Beatty annual report 2024 countries UK US Hong Kong legal entities operations",
+      "status": "ok",
+      "urls": [
+        "https://ar24.balfourbeatty.com/our-performance/financial-statements",
+        "https://balfourbeatty.com/ar2024#page=12",
+        "https://www.balfourbeatty.com/media/nfapghki/ct4uij3tukgyyhmenq17-2024-12-31-t01.xhtml",
+        "https://market.us/statistics/manufacturing-industry/balfour-beatty"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 22 Apr 2020 12:50:47 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://ar24.balfourbeatty.com/our-performance/financial-statements",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-retailmerchantservices.co.uk-20261212T103833Z",
+  "evidence_bundle_sha256": "c65a272fc167d0a2211ecd2f68e07df7ab0d172e9037849b00697f2eb86cbef7",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct, scoped evidence of annual travel spend or booking volume; entered GBV is not supported by travel evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Business is payment services, but no evidence describes the company's own travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E29",
+        "E30"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "LinkedIn's 'fast-growing' description is undated and unsupported by dated expansion evidence; current hiring count is zero."
+      ]
+    },
+    "support_complexity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E14",
+        "E31",
+        "E36",
+        "E21"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence provides a UK headquarters/address and mobile products usable in UK or Ireland, but does not establish company operating footprint, legal entities, or onboarding requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E8",
+        "E12",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and business-model evidence is present, but the bundle lacks direct current evidence for travel spend, travel intensity, growth trajectory, and complexity dimensions needed for a tier or follow-up change."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct travel-spend, travel-intensity, or sufficient growth/support evidence establishes whether baseline tier or follow-up is mismatched."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E12",
+        "E35"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No entered employee estimate or other materially conflicting lead input; two different LinkedIn page representations of headcount do not establish a contradiction under the rubric."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 9589,
+    "output_tokens": 384,
+    "latency_ms": 2346,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

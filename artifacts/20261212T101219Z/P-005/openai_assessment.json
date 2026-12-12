@@ -1,0 +1,113 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-fintechos.com-20261212T101818Z",
+  "evidence_bundle_sha256": "68c13f502b6602b2925b5e79a9bb2d914bfdb0905814982f60cd13af73c02a1a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $240,000, but no direct, scoped, current travel-spend or booking-volume evidence validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No evidence establishes actual business-travel frequency or run rate; roles and geographic footprint are only indirect proxies."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Three distinct current roles support growth hiring, but hiring is a short-term signal and does not establish the longer-term trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E69"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Global operations and multiple geographic locations indicate some complexity, but the evidence does not establish legal-entity structure, specific travel controls, or the scope of onboarding needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity is confirmed and there is current hiring and footprint evidence, but travel spend and intensity are missing, while several footprint sources are undated."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Global footprint and current multi-country hiring could imply needs unlike the baseline, but there is no direct evidence of travel spend or travel intensity sufficient to establish a tier mismatch."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No material conflicting lead inputs and evidence are apparent; the historic headcount differs from the estimate but is undated and does not establish a current contradiction."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 16853,
+    "output_tokens": 403,
+    "latency_ms": 2825,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

@@ -1,0 +1,1158 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Creiform Ltd designs and manufactures solutions.",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "The company is located in Rotherham, South Yorkshire, and covers the UK.",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company provides bespoke design, manufacturing, prototype development, and subcontract services across several production methods, on one-off, individual, or small-batch contracts.",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "business_model",
+    "found": "The company offers project-managed design and manufacturing solutions.",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "business_model",
+    "found": "The company provides up-cycling, repurposing, and refurbishment services.",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "identity",
+    "found": "The company is Creiform Ltd.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The company is located in Rotherham, South Yorkshire, UK.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "business_model",
+    "found": "The company provides bespoke design and manufacturing solutions on an individual or project-managed subcontract basis, prototype services, and bespoke products for sale.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "business_model",
+    "found": "The company offers bespoke business merchandise and corporate gifts, including personalised products for events and campaigns.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "The company offers machining, welding and fabrication, 3D printing, resin casting, composite manufacture, laser etching and cutting, and CNC routing and engraving.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "The company offers joinery manufacture to commercial, industrial, domestic and private markets.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "The company provides up-cycling, repurposing, refurbishment and repair projects, as well as project-managed bespoke solutions.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "business_model",
+    "found": "The company can replace unobtainable items using reverse engineering or recreate items from a sample.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The company states it has over 35 years of background in manufacturing, production and project engineering.",
+    "value": null,
+    "source_url": "https://www.creiform.com/about",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "identity",
+    "found": "The LinkedIn page identifies the company as Creiform Ltd.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "headcount",
+    "found": "The page reports a current employee count of 1.",
+    "value": "1 employees",
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: count 1 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "The page lists headquarters in Rotherham, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "business_model",
+    "found": "The company describes bespoke design and manufacturing services, including subcontract industrial/commercial and private/domestic projects.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "business_model",
+    "found": "The listed services include one-off and small-batch machining, fabrication, manufacturing, development, and prototype parts.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "The listed services include 3D printing, CNC routing, engraving, and laser etching.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "business_model",
+    "found": "The page lists up-cycling, repurposing, refurbishment, repair, and in-house manufactured items for sale.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The LinkedIn page reports 240 followers.",
+    "value": "240 followers",
+    "source_url": "https://www.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "identity",
+    "found": "The page identifies the company as Creiform Ltd and states it is registered in England.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "official_filing",
+    "found": "The page states the company number as 12388326.",
+    "value": "12388326 company number",
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "footprint",
+    "found": "The company lists a registered address in Rotherham, England.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "business_model",
+    "found": "Creiform provides subcontract low-volume machining and fabrication, including one-off to small-batch production runs.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The company offers CAD/CAM capability for reverse engineering components and creating drawings or 3D models.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "business_model",
+    "found": "The company describes its customers as ranging from individuals and small businesses to large organisations in several industries.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "other",
+    "found": "The page states a maximum manual turning capacity from bar stock of 25 mm diameter by 500 mm length.",
+    "value": "25 mm diameter",
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "other",
+    "found": "The page states a maximum manual turning capacity from billet of 150 mm diameter.",
+    "value": "150 mm diameter",
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The page states maximum dimensions for small manual milling, boring, and drilling of 500 mm \u00d7 200 mm \u00d7 300 mm.",
+    "value": "500 mm (X dimension)",
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "The page states approximate maximum dimensions for small assemblies and fabrications of 1000 mm \u00d7 1000 mm \u00d7 1000 mm.",
+    "value": "1000 mm (each dimension)",
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "other",
+    "found": "The page states non-structural welding and fabrication capacity in mild steel or aluminium up to approximately 5 mm thickness.",
+    "value": null,
+    "source_url": "https://www.creiform.com/sub-contract-machining-fabrication-engineering-low-volume",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "identity",
+    "found": "Creiform Ltd is based in Rotherham, South Yorkshire.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "footprint",
+    "found": "Creiform Ltd is based in Rotherham, South Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "business_model",
+    "found": "Creiform provides prototype design and manufacturing, including one-off and small-batch manufacturing services for industrial, commercial, and domestic markets.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "Creiform offers project-managed bespoke design and manufacturing solutions using its current capacity and capability.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "business_model",
+    "found": "Creiform offers bespoke and prototype products, including machined and fabricated products, displays, storage, signage, props, and other custom products.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "Creiform states that it designs and manufactures bespoke and unique products in the UK.",
+    "value": null,
+    "source_url": "https://www.creiform.com/bespoke-design-and-manufactured-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as CREIFORM LTD, company number 12388326, with active status and private limited company type.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "footprint",
+    "found": "The company\u2019s registered office is in Rotherham, South Yorkshire, England, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated business activities include manufacturing metal structures and parts, machining, joinery installation, and other engineering activities.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "official_filing",
+    "found": "The document states that the company was incorporated on a date that is redacted in the supplied text.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "official_filing",
+    "found": "The accounting reference date is 30 September.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "official_filing",
+    "found": "The accounts are listed as total exemption full; the last-made-up and next-due dates are redacted in the supplied text.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "official_filing",
+    "found": "The confirmation statement\u2019s last-made-up and next-due dates are redacted in the supplied text.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/12388326",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "identity",
+    "found": "Creiform provides bespoke CNC routing, engraving, carving, and etching services.",
+    "value": null,
+    "source_url": "https://www.creiform.com/cnc-routing-carving-engraving-laser-etching",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "The business is based in Rotherham, UK.",
+    "value": null,
+    "source_url": "https://www.creiform.com/cnc-routing-carving-engraving-laser-etching",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "business_model",
+    "found": "The company offers bespoke CNC designs using various materials.",
+    "value": null,
+    "source_url": "https://www.creiform.com/cnc-routing-carving-engraving-laser-etching",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "business_model",
+    "found": "CNC laser cutting or etching is offered up to 400mm x 400mm in one area, with larger etching areas accommodated.",
+    "value": null,
+    "source_url": "https://www.creiform.com/cnc-routing-carving-engraving-laser-etching",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Creiform Ltd.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "headcount",
+    "found": "The document reports 1 employee.",
+    "value": "1 employees",
+    "source_url": "https://uk.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: count 1 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "footprint",
+    "found": "The document lists headquarters in Rotherham, United Kingdom.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "business_model",
+    "found": "The document describes bespoke design and manufacturing solutions, including sub-contract industrial/commercial and private/domestic projects.",
+    "value": null,
+    "source_url": "https://uk.linkedin.com/company/creiform-ltd",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "identity",
+    "found": "Creiform Ltd provides bespoke 3D printing solutions and components and is based near Rotherham, South Yorkshire.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "business_model",
+    "found": "The company offers bespoke 3D printing, design and manufacture support, including individual or small-batch parts and prototype components.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "business_model",
+    "found": "The company offers individual or small-batch parts, one-off components, kits, prototype parts, and project solutions.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "business_model",
+    "found": "The company can model replacement or obsolete parts using in-house CAD/CAM, from concept or reverse-engineered samples.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "business_model",
+    "found": "The company offers pre-production and development components, functional prototypes, jigs, fixtures, tooling, inspection aids, and production aids.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "business_model",
+    "found": "The company offers bespoke display items, event items, commercial and corporate merchandise, supplier gifts, and lumpy mail solutions.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "business_model",
+    "found": "The company can create assemblies with threaded inserts and provide 3D-printed threaded items for non-structural assemblies.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "business_model",
+    "found": "The company offers commercially available filament materials in commercially available colours, including multicoloured or layered-colour printing.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3dprintingsolutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "identity",
+    "found": "The supplied domain identifies the company as CREIFORM.",
+    "value": null,
+    "source_url": "https://www.creiform.com/contact-creiform-ltd-01226-885064",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "identity",
+    "found": "Creiform Ltd provides bespoke 3D printing solutions and components.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "footprint",
+    "found": "The company is based near Rotherham, South Yorkshire, UK.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "business_model",
+    "found": "The company offers 3D printing, design and manufacture support, including individual and small-batch parts.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "business_model",
+    "found": "The company offers individual or small-batch parts, prototypes, and project solutions.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "business_model",
+    "found": "The company offers CAD/CAM modeling and reverse engineering for replacement or obsolete parts.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "business_model",
+    "found": "The company offers pre-production and development components, functional prototypes, jigs, fixtures, tooling, and inspection and production aids.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "business_model",
+    "found": "The company offers bespoke display items, event items, and commercial or corporate merchandise.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "business_model",
+    "found": "The company can create assemblies with threaded inserts and provide 3D-printed threaded items for non-structural assemblies.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "business_model",
+    "found": "The company can machine, cut, drill, or assemble printed items into finished or part-finished products.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "business_model",
+    "found": "The company offers commercially available filament materials in commercially available colors, including multicolored or layered-color printing.",
+    "value": null,
+    "source_url": "https://www.creiform.com/3d-printing-solutions",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "hiring",
+    "found": "Right Formula has an open Account Manager role in London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "footprint",
+    "found": "The open role is located in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "travel",
+    "found": "The Account Manager role requires international travel.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "other",
+    "found": "The role requires at least 4 years\u2019 experience in specified fields.",
+    "value": "4 years",
+    "source_url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "other",
+    "found": "The role offers an individual training budget of \u00a3500 per annum after successfully passing probation.",
+    "value": "500 GBP",
+    "source_url": "https://jobs.lever.co/rightformula/1bcc9248-a4c8-43c5-b911-f5943e8b1c99",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "hiring",
+    "found": "Right Formula has an open Senior Creative role in London.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9/apply",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "hiring",
+    "found": "Right Formula Ltd has an open Senior Creative role; the document does not state a location.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "footprint",
+    "found": "Right Formula states that it has offices in the UK and the US.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/rightformula/d8a3c56b-ac03-47d1-a2c0-db2ef23852c9",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "identity",
+    "found": "The home page of creiform.com names Creiform Ltd (code check, no model).",
+    "value": null,
+    "source_url": "https://creiform.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

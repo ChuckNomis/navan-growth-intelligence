@@ -1,0 +1,1251 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering Ltd is a sub-contract precision machining company based in Huddersfield, West Yorkshire.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "footprint",
+    "found": "The company is based in Huddersfield, West Yorkshire, England, UK.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "The company provides bespoke precision component manufacturing, including CNC turning and CNC milling.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "other",
+    "found": "The company was established in 1982.",
+    "value": "1982 year",
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The company is an independent, family-run company.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "The company states it is approved to AS9100D and ISO9001:2015 quality standards.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "other",
+    "found": "The company manufactures components and assemblies for automotive, commercial and motorsport industries and states it has done so for over 30 years.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "other",
+    "found": "The company supplies precision-made parts in materials including plastics and exotics for the medical sector.",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "The company is named Thomas Brown Engineering.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "footprint",
+    "found": "The company is located in Huddersfield.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "other",
+    "found": "The company took delivery of its second Citizen Miyano machine, an ANX42SYY CNC.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "support",
+    "found": "The company supports STEM projects at Newsome Academy.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The company welcomed engineering students from St Helen\u2019s College for a visit.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The company was awarded third place in 2023 at the Eaton Smith Business of the Year Awards.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "other",
+    "found": "The company added an Aberlink Extol 520 CNC Coordinate Measuring Machine to its inspection capability.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The team donated TBE tuck shop money to two local charities.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "travel",
+    "found": "Company staff attended the Gemba Summit in Belfast for two days.",
+    "value": "2 days",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/news",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering Limited is an independent, family-run engineering company established in 1982 by Tom Brown.",
+    "value": "1982 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "footprint",
+    "found": "The company operates from premises in Huddersfield, West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "The company manufactures precision-engineered components and offers a total supply chain manufacturing solution.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "business_model",
+    "found": "The company serves clients in the Food & Drink, Aerospace, Oil & Gas, and Pharmaceutical & Medical industries.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "other",
+    "found": "The company states that its Quality Management System is accredited to AS9100D and ISO 9001:2015.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "other",
+    "found": "The company sets aside half an hour each morning for employees to Sort, Sweep and Standardise their work area.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "other",
+    "found": "The company lists a Toyota 1.5-ton counterbalance forklift and a Volkswagen Transporter van with 900 kg payload capacity.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "other",
+    "found": "The plant list states that the company has two CNC Hardinge XR1000 4-axis machines with probing.",
+    "value": "2 machines",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "other",
+    "found": "The plant list states that the company has two Star SW-12RII sliding-head machines.",
+    "value": "2 machines",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/wp-content/uploads/Company-Info-plant-list-12092024_.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "identity",
+    "found": "The company is a subcontract precision machining company based in Huddersfield, West Yorkshire.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "headcount",
+    "found": "LinkedIn lists the company size as 11\u201350 employees.",
+    "value": "11-50 employees",
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: lower bound 11 of 11-50 < 150; the tier stays Tier 3 (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The company is located in Huddersfield, West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "business_model",
+    "found": "The company manufactures precision-made components and provides bespoke precision component manufacturing services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The company states it was established in 1982.",
+    "value": "1982 year",
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "hiring",
+    "found": "The company sought a skilled CNC setter/operator or CNC programmer/setter/operator; the post does not state a location.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "travel",
+    "found": "Tom Brown and Lee Brown attended MACH Exhibition 2026.",
+    "value": "2026 year",
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "other",
+    "found": "The company reports 1,414 followers on LinkedIn.",
+    "value": "1414 followers",
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "other",
+    "found": "The company reports 17 associated LinkedIn members.",
+    "value": "17 members",
+    "source_url": "https://www.linkedin.com/company/thomas-brown-engineering-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering Ltd describes itself as a family-run business.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "support",
+    "found": "The company offers a travel allowance scheme as part of its team policies.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-team",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "identity",
+    "found": "The company presents itself as an engineering business offering precision machining and related services.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "The company focuses on lights-out machining and production.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "other",
+    "found": "The company states that it follows AS9100D and ISO9001:2015 standards.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/contact",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering Ltd provides precision engineering and CNC machining services.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "The company is based in Huddersfield, UK.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: medium",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "The company manufactures components on individual orders, scheduled delivery, or Kanban, and can supply assemblies directly to production lines.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "other",
+    "found": "The company says it can operate many CNC machines in an unmanned \u201clights out\u201d capacity.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "The production manager is described as having recently celebrated 30 years with the company.",
+    "value": "30 years",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/precision-machining",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering Ltd describes itself as a long-established local employer.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "support",
+    "found": "The company sponsors the University of Huddersfield\u2019s Team Hare Formula Student Racing Team and provides technical advice, support, and manufactured parts.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "support",
+    "found": "The company hosts several work experience placements each year for local schools and colleges.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "support",
+    "found": "The company has an active apprenticeship programme to encourage young engineering talent.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "support",
+    "found": "The company sponsors a local school to participate in the annual Race to the Line rocket car challenge.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "support",
+    "found": "The company provides annual support to the charity Circus Starr.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-community",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "travel",
+    "found": "Company staff attended a morning visit and tour at Thomas Broadbent Centrifuges.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "travel",
+    "found": "Tom attended a tour of Thomas Broadbent Centrifuges\u2019 facility.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E54",
+    "evidence_type": "other",
+    "found": "Thomas Broadbent Centrifuges is described as being nearby and as a Huddersfield business success story.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E55",
+    "evidence_type": "other",
+    "found": "Tom completed an apprenticeship at Thomas Broadbent & Sons.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/tom-takes-a-trip-down-memory-lane-as-we-visit-thomas-broadbent-centrifuges",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E56",
+    "evidence_type": "support",
+    "found": "The company says it provides technical support to help solve manufacturing problems and develop precision subcontract solutions.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: support is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E57",
+    "evidence_type": "other",
+    "found": "The company states that it holds ISO9001:2015 and AS9100D quality approvals.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E58",
+    "evidence_type": "other",
+    "found": "The company describes having a fully equipped inspection facility and dedicated staff for inspected, to-drawing parts.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E59",
+    "evidence_type": "other",
+    "found": "The company reports that 100% of respondents in its latest customer survey rated staff helpfulness as excellent.",
+    "value": "100 percent",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E60",
+    "evidence_type": "other",
+    "found": "The company states it has CNC turning capability from 3mm to 450mm.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E61",
+    "evidence_type": "other",
+    "found": "The company states it offers full 5-axis machining, as well as 4-axis vertical and horizontal pallet machines.",
+    "value": "4-5 axes",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E62",
+    "evidence_type": "other",
+    "found": "The company says its continuous-improvement programme is called 2 Second Lean.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E63",
+    "evidence_type": "other",
+    "found": "The company states it is a member of the British Turned Parts Manufacturers Association, Make UK and Make UK Defence.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E64",
+    "evidence_type": "other",
+    "found": "The company states it graduated from the Goldman Sachs 10,000 Small Businesses alumni programme in 2017.",
+    "value": "2017 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/10-reasons-to-buy-from-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E65",
+    "evidence_type": "identity",
+    "found": "The company is registered as THOMAS BROWN ENGINEERING LIMITED, company number 05083015, and is active.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E66",
+    "evidence_type": "official_filing",
+    "found": "The company is a private limited company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E67",
+    "evidence_type": "footprint",
+    "found": "The registered office is in Huddersfield, West Yorkshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E68",
+    "evidence_type": "business_model",
+    "found": "The registered nature of business is manufacture of other general-purpose machinery n.e.c.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E69",
+    "evidence_type": "official_filing",
+    "found": "The register lists one registered charge, which is outstanding.",
+    "value": "1 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/05083015",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E70",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering is a Huddersfield manufacturer and engineering business.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E71",
+    "evidence_type": "growth",
+    "found": "The company\u2019s turnover increased and new jobs were created during its expansion.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E72",
+    "evidence_type": "growth",
+    "found": "Some cycle times were reduced by as much as 20%.",
+    "value": "20 percent",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E73",
+    "evidence_type": "other",
+    "found": "The company recently celebrated its 35th birthday.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E74",
+    "evidence_type": "other",
+    "found": "The company was founded in 1983.",
+    "value": "1983 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E75",
+    "evidence_type": "business_model",
+    "found": "The company supplies customers in the aerospace sector and machines components.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/thomas-brown-engineering-targets-aerospace-sector-with-investment-in-new-cnc-machine-technology",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E76",
+    "evidence_type": "identity",
+    "found": "Thomas Brown Engineering was established in 1982.",
+    "value": "1982 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E77",
+    "evidence_type": "footprint",
+    "found": "The company moved into its current premises at Oldfield Street in 1990.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E78",
+    "evidence_type": "headcount",
+    "found": "The company had two apprentice engineers at its first workshop.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E79",
+    "evidence_type": "footprint",
+    "found": "The manufacturing premises extension increased floor space by 4,000 square feet.",
+    "value": "4000 square feet",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E80",
+    "evidence_type": "growth",
+    "found": "The company celebrated its 40th year in business in 2022.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E81",
+    "evidence_type": "growth",
+    "found": "The company received an Eaton Smith Business of the Year Award placing in 2023.",
+    "value": "2023 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E82",
+    "evidence_type": "business_model",
+    "found": "The company offers subcontract precision machining services to UK industry.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E83",
+    "evidence_type": "other",
+    "found": "The company gained ISO9001 quality approval.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E84",
+    "evidence_type": "other",
+    "found": "The company gained AS9100 aerospace quality approval in 2015.",
+    "value": "2015 year",
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E85",
+    "evidence_type": "other",
+    "found": "The company took delivery of a Brother Speedio multi-tasking machining centre in January 2022.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E86",
+    "evidence_type": "other",
+    "found": "The company took delivery of a Citizen Miyano ABX80 in 2024, increasing capacity and capability for mill/turn components up to 80mm bar size.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E87",
+    "evidence_type": "other",
+    "found": "The company took delivery of a Star SR-32JIII in 2025, for components up to 32mm bar size.",
+    "value": null,
+    "source_url": "https://www.thomas-brown-engineering.co.uk/our-history",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E88",
+    "evidence_type": "identity",
+    "found": "The home page of thomas-brown-engineering.co.uk names Thomas Brown Engineering Ltd (code check, no model).",
+    "value": null,
+    "source_url": "https://thomas-brown-engineering.co.uk",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-ageas.co.uk-20261212T103331Z",
+  "evidence_bundle_sha256": "a158aeb69c77887e5e29233bf8868ff53955980f300065d4036f6127a10f928a",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $140,000, but entity match is uncertain and the bundle contains no direct annual travel-spend or booking-volume evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E25"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK-wide people and four offices are weak footprint proxies; no evidence establishes travel frequency or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E43",
+        "E44",
+        "E58",
+        "E70",
+        "E71"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Integration and business changes are dated 2025 and do not establish the next 6–12 months' trajectory; current hiring count is zero. Employer recognition indicates continuity, not expansion."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E10",
+        "E28",
+        "E31",
+        "E43",
+        "E44",
+        "E58"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence describes Ageas UK and subsidiary/brand structures, while the submitted lead is Ageas Retail and its exact entity match remains uncertain."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "insufficient",
+      "evidence_ids": [
+        "E1",
+        "E7",
+        "E10"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied domain identifies Ageas/Ageas UK but does not confirm the submitted Ageas Retail entity; there is no direct current evidence on the material GBV or travel dimensions."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E7",
+        "E10"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entity identity is uncertain and no direct evidence establishes likely travel spend; the baseline's fit cannot be assessed defensibly."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E1",
+        "E7",
+        "E10"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The supplied lead identifies Ageas Retail, whereas the domain evidence identifies Ageas/Ageas UK; the precise entity scope is unresolved, so contradiction checking is incomplete."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14917,
+    "output_tokens": 425,
+    "latency_ms": 3868,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

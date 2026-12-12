@@ -1,0 +1,119 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-dalkia.co.uk-20261212T103445Z",
+  "evidence_bundle_sha256": "0bb4fe9fe03207313e94d9d2231463879961aae132fe3a26d85c2b98c5bdb979",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct current scoped evidence of annual travel spend or booking volume; entered GBV is not supported or materially contradicted by booking evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E41",
+        "E42",
+        "E49"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence concerns site-based local movements and emergency/on-call duties, not frequency of business travel; no company-wide travel run rate is established."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E47",
+        "E57"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One current hiring role is below the growth-hiring threshold; the London office opening has no date establishing a current 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E16",
+        "E21",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK-wide operations and eight nuclear power-station facilities responsibilities, but does not establish legal-entity structure or required controls."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E16",
+        "E21",
+        "E23",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Company identity and operational footprint evidence exist, but there is no direct current spend evidence and much material has unknown dates; entity match is uncertain."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E21",
+        "E23",
+        "E24",
+        "E47"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Operational scale and complexity may affect the baseline follow-up, but evidence does not establish likely travel spend or a decisive tier change."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E26",
+        "E27",
+        "E37",
+        "E45",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Headcount statements range from 1,316 to 5,000+ to around 20,000, with possible differences in scope, vintage and definition; lead identity is uncertain and the evidence does not clearly resolve comparability."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 14474,
+    "output_tokens": 423,
+    "latency_ms": 3003,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}
