@@ -22,15 +22,23 @@ WINDOWS = {EvidenceType(k): timedelta(days=v) for k, v in _RUBRIC["freshness_day
 
 # A whole number token: not part of a date, a signed value, a decimal fraction or a longer number.
 _NUMBER = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w,\-/]|\.\d)")
+# ADR-025: the headcount words, shared by the count, the range and the maximum: a form that only one of them reads
+# would turn "fewer than 200 skilled employees" or "51 - 200 skilled employees" into a count of 200.
+_STAFF = (r"(?:full[- ]?time\s+|permanent\s+)?(?:(?:highly[- ])?(?:skilled|experienced|qualified|dedicated|talented)\s+)?"
+          r"(?:employees|staff|people|team members|colleagues)\b")
 # A company-size range such as "51-200 employees" or "1,001 to 5,000 staff": the headcount word must follow it.
 # _NUMBER refuses a number next to a hyphen, so dates, signed changes and phone numbers fail closed.
 _RANGE = re.compile(r"(?<![\w.,\-/+])(\d{1,3}(?:,\d{3})+|\d+)\s*(?:-|–|—|−|to)\s*(\d{1,3}(?:,\d{3})+|\d+)"
-                    r"\s+(?:full[- ]?time\s+|permanent\s+)?(?:employees|staff|people)\b", re.IGNORECASE)
+                    r"\s+" + _STAFF, re.IGNORECASE)
 # ADR-015: a single headcount is its number next to a headcount word: "120 employees", "40+ full-time staff",
 # "Employees Now: 117", "headcount of 300". A number elsewhere ("Employees Now: 24 ... 500 followers") fails closed.
-_COUNT = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)\+?\s+(?:full[- ]?time\s+|permanent\s+)?"
-                    r"(?:employees|staff|people|team members|colleagues)\b"
-                    r"|\b(?:employees(?:\s+now)?|headcount|workforce|staff)\s*(?::|\s+of)\s*(\d{1,3}(?:,\d{3})+|\d+)(?![\d,])",
+# ADR-025: also "8 highly skilled employees" and "NUMBER OF EMPLOYEES 27,000". After "number of employees", a year, a
+# range or a row of numbers (a table) fails closed.
+# Read it with _counts only: one space between words, so that long white space cannot make the search slow.
+_COUNT = re.compile(r"(?<![\w.,\-/])(\d{1,3}(?:,\d{3})+|\d+)\+?\s+" + _STAFF +
+                    r"|\bnumber of employees ?:? ?(?:(?:more than|over) )?(?!(?:19|20)\d\d\b)"
+                    r"(\d{1,3}(?:,\d{3})+|\d+)(?![\d,]|\.\d|\s*(?:[-–—−/]|to\b)|\s+\d)"
+                    r"|(?<!number of )\b(?:employees(?:\s+now)?|headcount|workforce|staff)\s*(?::|\s+of)\s*(\d{1,3}(?:,\d{3})+|\d+)(?![\d,])",
                     re.IGNORECASE)
 
 
@@ -61,13 +69,17 @@ def value_in_excerpt(value: Decimal, excerpt: str) -> bool:
 def count_in_excerpt(value: Decimal, excerpt: str) -> bool:
     """The single headcount is written next to a headcount word in the excerpt (ADR-015). Fail closed.
     A count of 0 ("Employees Now: 0") is an empty page, not a company size."""
-    return value > 0 and any(Decimal((a or b).replace(",", "")) == value for a, b in _COUNT.findall(excerpt))
+    return value > 0 and value in _counts(excerpt)
+
+
+def _counts(excerpt: str) -> set[Decimal]:
+    return {Decimal("".join(groups).replace(",", "")) for groups in _COUNT.findall(" ".join(excerpt.split()))}  # One group matches.
 
 
 def excerpt_count(excerpt: str) -> Decimal | None:
     """The one headcount written in the excerpt ("grown to 120+ people"), or None if there is none or more than one."""
     maximums = {number for number, _ in upper_bounds(excerpt)}  # ADR-020: "fewer than 100 employees" is not a count.
-    found = {Decimal((a or b).replace(",", "")) for a, b in _COUNT.findall(excerpt)} - maximums
+    found = _counts(excerpt) - maximums
     # The same checks as a model value: written as a whole number (not 200.5, not a date), not one end of a range.
     found = {n for n in found if n > 0 and value_in_excerpt(n, excerpt) and not inside_a_range(n, excerpt)}
     return found.pop() if len(found) == 1 else None
@@ -77,7 +89,7 @@ def excerpt_count(excerpt: str) -> Decimal | None:
 # "No fewer than" and "not less than" are minimums: a "no" or "not" before the words cancels the match.
 _UPPER = re.compile(r"(?<!\bno\s)(?<!\bnot\s)\b(fewer\s+than|less\s+than|under|below|up\s+to|no\s+more\s+than)\s+"
                     r"(\d{1,3}(?:,\d{3})+|\d+)(?![\d,]|\.\d)\s+"
-                    r"(?:full[- ]?time\s+|permanent\s+)?(?:employees|staff|people|team members|colleagues)\b", re.IGNORECASE)
+                    + _STAFF, re.IGNORECASE)
 
 
 def upper_bounds(excerpt: str) -> list[tuple[Decimal, Decimal]]:

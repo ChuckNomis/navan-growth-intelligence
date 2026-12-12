@@ -26,7 +26,13 @@ MAX_EXTRACTS = 14  # Counted in URLs, not in calls.
 MAX_SEED_PAGES = 6  # The home page, one page of each SEED_KINDS kind, and the www or apex copy of the careers page (ADR-022).
 # ADR-019: job boards whose first path segment is the company slug. The board root lists the open roles.
 JOB_BOARDS = ("greenhouse.io", "lever.co", "ashbyhq.com", "workable.com")
+# ADR-025: job boards whose first host label is the company slug, and the path of the page that lists the roles.
+TENANT_BOARDS = {"jobs.personio.com": "", "jobs.personio.de": "", "teamtailor.com": "/jobs"}
+BOARD_DOMAINS = [*JOB_BOARDS, "personio.com", "personio.de", "teamtailor.com"]  # The job search is limited to these.
 MAX_JOB_BOARDS = 2  # Board roots that the job step extracts, from the MAX_EXTRACTS budget.
+MAX_BOARD_JOBS = 4  # ADR-025: single job pages that the job step extracts when a board root has no text.
+RESERVED_EXTRACTS = 3  # The job step leaves these for the employee count step, the LinkedIn page and the agent.
+MIN_BOARD_CHARS = 100  # "You need to enable JavaScript to run this app." is 46 characters (P-020).
 MAP_LIMIT = 60  # URLs that the site map returns. shortcut: one level deep; a large site can hide a page.
 # The site map step picks the shortest official path whose segment starts with one of these words.
 SEED_KINDS = {"about": ("about", "company", "who-we-are", "our-story"), "careers": ("careers", "jobs", "join"),
@@ -120,7 +126,7 @@ def source_type(url: str, domain: str) -> SourceType:
         return SourceType.COMPANY_REGISTRY
     if (host == "linkedin.com" or host.endswith(".linkedin.com")) and path.startswith("/company/"):
         return SourceType.COMPANY_PAGE
-    if any(k in host or k in path for k in ("careers", "jobs", "greenhouse.io", "lever.co", "ashbyhq", "workable")):
+    if any(k in host or k in path for k in ("careers", "jobs", "greenhouse.io", "lever.co", "ashbyhq", "workable", "teamtailor.com")):
         return SourceType.JOB_POSTING
     if on_domain(url, domain):
         return SourceType.PRESS_RELEASE if any(k in path for k in ("/press", "/news")) else SourceType.OFFICIAL_SITE
@@ -170,6 +176,8 @@ def job_listing(url: str, domain: str) -> bool:
         return False
     if any(host == b or host.endswith("." + b) for b in JOB_BOARDS):
         return len(segments) == 1
+    if (tenant := host.partition(".")[2]) in TENANT_BOARDS:
+        return segments in ([], ["jobs"]) if TENANT_BOARDS[tenant] else not segments
     if not on_domain(url, domain):
         return False
     return segments[-1] in (_JOB_SEGMENTS | {"openings"}) - {"job", "vacancy"} if segments else host.split(".")[0] in ("careers", "jobs")
@@ -208,17 +216,25 @@ def linked_company_page(url: str, domain: str, company_name: str) -> bool:
 
 def job_board(url: str, domain: str, company_name: str) -> str | None:
     """ADR-019: the board root of a job board page whose slug is the domain or the company name, else None.
+    ADR-025: on Personio and Teamtailor the slug is the first host label, not the first path segment.
     shortcut: a slug match, as linked_company_page; a same-name company with the same slug passes."""
     parts = urlsplit(url)
     host = (parts.hostname or "").lower()
-    if parts.scheme != "https" or not any(host == b or host.endswith("." + b) for b in JOB_BOARDS):
+    label, _, tenant = host.partition(".")
+    if parts.scheme != "https":
         return None
-    slug = parts.path.strip("/").split("/")[0]  # Not decoded: "%23" or "%2F" must not change the tenant.
+    if tenant in TENANT_BOARDS:
+        slug, root = label, f"https://{host}{TENANT_BOARDS[tenant]}"
+    elif any(host == b or host.endswith("." + b) for b in JOB_BOARDS):
+        slug = parts.path.strip("/").split("/")[0]  # Not decoded: "%23" or "%2F" must not change the tenant.
+        root = f"https://{host}/{slug}"
+    else:
+        return None
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", slug):
         return None
     key = _key(slug)
     if key and key in {_key(domain), _key(domain.split(".")[0]), _key(company_name)}:
-        return f"https://{host}/{slug}"
+        return root
     return None
 
 
@@ -308,17 +324,31 @@ class ResearchSession:
 
     def jobs(self, company_name: str) -> list[dict]:
         """ADR-019: one search on the job boards, then extract the board root of this company (its open roles and
-        their places). Uses the search and extract budgets. Returns the extract results."""
+        their places). Uses the search and extract budgets. Returns the extract results.
+
+        ADR-025: a board root can fail or have no text (Ashby needs JavaScript). Then the single job pages of that
+        board from the same search are extracted, at most MAX_BOARD_JOBS."""
         with self._lock:
             if self.blocked_reason or self._over_time():
                 return []
-            response = self._search(f"{company_name} jobs", include_domains=list(JOB_BOARDS))
-            boards = [b for r in response.get("results", []) if (b := job_board(r["url"], self.domain, company_name))]
+            response = self._search(f"{company_name} jobs", include_domains=BOARD_DOMAINS)
+            found = [(r["url"], b) for r in response.get("results", [])
+                     if (b := job_board(r["url"], self.domain, company_name))]
+            boards = [b for _, b in found]
             boards = list(dict.fromkeys(boards))[:MAX_JOB_BOARDS]
             if not boards:
                 return []
             self.trace.append({"tool": "jobs", "status": "ok", "urls": boards})
-            return self._extract(boards).get("results", [])
+            out = self._extract(boards).get("results", [])
+            with_text = {s.url for s in self.sources if len(self.contents.get(s.source_id, "")) >= MIN_BOARD_CHARS}
+            tried = {_page_key(s.url) for s in self.sources}
+            jobs = {_page_key(u): u for u, b in found if b in boards and b not in with_text and _page_key(u) not in tried
+                    and not urlsplit(u).path.rstrip("/").endswith("/apply")}
+            picks = list(jobs.values())[:max(min(MAX_BOARD_JOBS, MAX_EXTRACTS - self.extracts - RESERVED_EXTRACTS), 0)]
+            if picks:
+                self.trace.append({"tool": "board_jobs", "status": "ok", "urls": picks})
+                out += self._extract(picks).get("results", [])
+            return out
 
     def headcount(self, company_name: str) -> list[dict]:
         """ADR-024: one search on the official domain for the employee count, then extract the first result. The
@@ -335,9 +365,10 @@ class ResearchSession:
             self.trace.append({"tool": "headcount", "status": "ok", "urls": urls})
             return self._extract(urls).get("results", [])
 
-    def fill(self) -> list[dict]:
+    def fill(self, company_name: str) -> list[dict]:
         """After the agent (ADR-015): extract the search results that nobody extracted, up to the remaining extract
-        budget. Official pages first, then one LinkedIn company page, then job boards. Other sites are left out."""
+        budget. Official pages first, then one LinkedIn company page, then this company's job boards. Other sites are
+        left out, also the job pages of other companies (ADR-025: 32 pages in 8 rows of run 20261212T101219Z)."""
         with self._lock:
             if self.blocked_reason or self._over_time():
                 return []
@@ -354,7 +385,7 @@ class ResearchSession:
                 elif kind == SourceType.COMPANY_PAGE and not has_linkedin:
                     ranked.append((2, url))
                     has_linkedin = True  # One only: a search can also give the page of a company with a similar name.
-                elif kind == SourceType.JOB_POSTING:
+                elif job_board(url, self.domain, company_name):
                     ranked.append((3, url))
             picks = [url for _, url in sorted(ranked, key=lambda r: r[0])][:max(MAX_EXTRACTS - self.extracts, 0)]
             if not picks:

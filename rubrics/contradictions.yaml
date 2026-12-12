@@ -1,5 +1,5 @@
 id: contradictions
-version: '1.4'  # 1.4 (ADR-018): two headcounts that differ are not a contradiction; the largest known minimum wins. 1.3 (ADR-014): also a company page member count. 1.1: a dated official value that replaces an estimate is a correction. 1.2 (ADR-013): also an undated official headcount or a company page size range.
+version: '1.5'  # 1.5 (ADR-025): missing evidence is not a reason for unknown. 1.4 (ADR-018): two headcounts that differ are not a contradiction; the largest known minimum wins. 1.3 (ADR-014): also a company page member count. 1.1: a dated official value that replaces an estimate is a correction. 1.2 (ADR-013): also an undated official headcount or a company page size range.
 status: proposed  # Calibrate on the development split. Not Navan policy.
 applies_to: initial_assessment
 question: Do the lead inputs and the evidence contradict each other?
@@ -9,8 +9,9 @@ constraints:
   - A dated, current, official value that replaces an undated estimate is a correction, not a contradiction.
   - For headcount, an official count (dated or not), a company page member count ("Employees Now") or a company page size range that differs from the supplied estimate is a correction, not a contradiction. Use the lower bound of a range as a known minimum.
   - Two headcounts of this company that differ (official, company page member count or size range, also on different sides of 150) are not a contradiction. Each is a known minimum, and the code uses the largest. A headcount of another entity, group or scope can still be a contradiction.
+  - Missing evidence is not a contradiction, and it is not a reason for unknown. When entity_match is confirmed, and no item disagrees with a lead input or with another item (after the corrections above), use none_detected, also when no item gives travel spend, booking volume or a date.
 choices:
   none_detected: No contradiction found.
   minor: A contradiction exists, but it cannot change the tier or the follow-up.
   material: Comparable current sources disagree, and the difference can change the tier or the follow-up, for example two current annual booking values on different sides of $100,000.
-  unknown: The evidence is not sufficient to check for contradictions.
+  unknown: The entity is not confirmed, or items disagree and their scope or date is not clear enough to decide if it is a contradiction.

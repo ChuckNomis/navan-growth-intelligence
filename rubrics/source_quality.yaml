@@ -1,5 +1,6 @@
 id: source_quality
-version: '1.6'
+version: '1.7'
+# 1.7 (2026-12-12, ADR-025): more written forms of a headcount count, and the roles of the company's own job board.
 # 1.6 (2026-12-12, ADR-024): a page that lists the open roles gets no publication date from a search.
 # 1.5 (2026-12-12, ADR-020): a growth item has a 180-day window (it was always unknown).
 # 1.4 (2026-12-11, ADR-019): a live job page is current hiring evidence, observed open on its retrieval date.
@@ -35,4 +36,5 @@ rules:
   - A filed U.K. average employee count (Companies Act 2006 s.411) is direct_primary for the legal entity and its financial year (docs/research.md S12).
   - A hiring item from a job page (source type job_posting, not a press or news host or path) is current hiring evidence, observed open on its retrieval date (ADR-019). It is not a publication date: published_at and the freshness label stay unknown. A closed, expired or filled role does not count.
   - A page that lists the open roles (the careers page or a job board root) gets no publication date from a search: that is the date of the page, not of its roles (ADR-024). A labelled date in the page text and the date of a single job page count.
+  - A job board is the company's when its slug is the domain or the company name and one of its pages names the company. Then its roles and their places are entity scope (ADR-025).
   - If the scope (parent, subsidiary, brand, local entity) is not clear, mark the item weak_unknown and send the entity for review. Do not merge.

@@ -21,13 +21,15 @@ from navan_growth.domain.enums import (
 from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
-from navan_growth.research.tools import ResearchSession, _page_key, about_page, linked_company_page
+from navan_growth.research.tools import ResearchSession, _page_key, about_page, job_board, linked_company_page
 from navan_growth.research.validation import (
     HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
 
 PROMPT = Path(__file__).resolve().parents[3] / "prompts" / "evidence_extraction.md"
-LIMITS = {"turns": 2, "structured_output_attempts": 2, "total_tokens": 20000}  # One page, one bounded retry.
+ROLE_FACTS = (EvidenceType.HIRING, EvidenceType.FOOTPRINT)  # ADR-025: the only facts that the job board check covers.
+# One page, one bounded retry. ADR-025: 2 turns and 20,000 tokens stopped 23 page extractions before a result.
+LIMITS = {"turns": 3, "structured_output_attempts": 2, "total_tokens": 30_000}
 DEADLINE_S = 60
 MAX_OUTPUT_TOKENS = 3000  # ADR-020: 2,000 cut 11 job pages (run 20261211T155824Z); the prompt also caps the roles.
 # docs/architecture.md §10, raised by ADR-013. Pages after the budget are skipped.
@@ -140,6 +142,15 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
     official = " ".join(session.contents[home.source_id].split())[:OFFICIAL_CHARS] if home else "not retrieved"
     official = re.sub(r"</?\s*(official_site|document)\s*>", " ", official, flags=re.IGNORECASE)  # Data cannot close its tag.
     names = _names(lead)
+
+    def names_company(source: SourceDocument) -> bool:
+        return any(re.search(_name_pattern(n), normalize_text(session.contents[source.source_id])) for n in names)
+
+    def board(source: SourceDocument) -> str | None:
+        return job_board(source.url, lead.canonical_domain, lead.lead.company_name)
+
+    # ADR-025: a job board is the company's when its slug matches and one of its pages names the company.
+    own_boards = {board(s) for s in pages if board(s) and names_company(s)}
     for source in pages:
         # The date is in the key: the phone mask hides an ISO date in the text.
         copy = (_page_key(source.url), source.published_at, normalize_text(session.contents[source.source_id]))
@@ -158,7 +169,8 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
                   + ("" if on_domain else f"<official_site>\n{official}\n</official_site>\n")
                   + f"<document>\n{text}\n</document>")
         # An off-domain page that does not name the company is not about it (a job board of a same-word company).
-        named = on_domain or any(re.search(_name_pattern(n), normalize_text(text)) for n in names)
+        own_board = board(source) in own_boards
+        named = on_domain or names_company(source)
         # ADR-018: the LinkedIn page of the lead by its URL slug. Its Tavily text has no website link to compare.
         linked = linked_company_page(source.url, lead.canonical_domain, lead.lead.company_name)
         try:
@@ -182,12 +194,16 @@ def extract_evidence(lead: NormalizedLead, session: ResearchSession, as_of: date
         missing += [f"{source.source_id}: {m}" for m in out.missing_information]
         if linked and any(o.scope == EntityScope.UNKNOWN for o in out.observations):
             warnings.append(f"{source.source_id}: the LinkedIn slug matches the lead; scope unknown set to entity")
-        elif not named and any(o.scope == EntityScope.ENTITY for o in out.observations):
+        elif not named and any(o.scope == EntityScope.ENTITY and not (own_board and o.evidence_type in ROLE_FACTS)
+                               for o in out.observations):
             warnings.append(f"{source.source_id}: the page does not name {lead.lead.company_name}; scope set to unknown")
+        if own_board and any(o.scope == EntityScope.UNKNOWN and o.evidence_type in ROLE_FACTS for o in out.observations):
+            warnings.append(f"{source.source_id}: the job board is the company's; scope unknown of its roles set to entity")
         for obs in out.observations:
-            if linked and obs.scope == EntityScope.UNKNOWN:
+            own = linked or own_board and obs.evidence_type in ROLE_FACTS
+            if own and obs.scope == EntityScope.UNKNOWN:
                 obs = obs.model_copy(update={"scope": EntityScope.ENTITY})
-            elif not named and not linked and obs.scope == EntityScope.ENTITY:
+            elif not named and not own and obs.scope == EntityScope.ENTITY:
                 obs = obs.model_copy(update={"scope": EntityScope.UNKNOWN})
             item, notes = to_evidence(obs, source, text, f"E{len(evidence) + 1}", as_of)
             evidence.append(item)

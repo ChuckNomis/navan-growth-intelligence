@@ -76,12 +76,12 @@ def run_research(lead: NormalizedLead, session: ResearchSession,
         agent = agent_factory(system, session)
         result = run_with_deadline(lambda: agent.invoke_async(task, limits=LIMITS), DEADLINE_S)
     except Exception as error:
-        session.fill()  # ADR-015: the search results already found still give pages.
+        session.fill(lead.lead.company_name)  # ADR-015: the search results already found still give pages.
         session.close()  # A tool thread that still runs after the deadline records nothing more.
         status = error_status(error).value
         return ResearchOutcome(session, StageStatus.DEGRADED if session.contents else StageStatus.FAILED, None,
                                version, warnings=[scrub(f"research agent {status}: {type(error).__name__}: {error}")])
-    session.fill()  # ADR-015: code extracts the search results that the agent did not extract.
+    session.fill(lead.lead.company_name)  # ADR-015: code extracts the search results that the agent did not extract.
     session.close()
     tokens = result.metrics.accumulated_usage
     usage = Usage(input_tokens=tokens.get("inputTokens"), output_tokens=tokens.get("outputTokens"))

@@ -133,8 +133,11 @@ def current_roles(verified: list, lead: NormalizedLead) -> dict:
     run 20261211T211119Z: five current roles, the model saw two). A role is current when its item is fresh or was
     observed open on a live job page. Entity scope only: a parent's roles are not this company's growth. Only a role
     from a job page counts, never a closed one, and its first line must look like a title, not a hiring statement.
-    shortcut: the first excerpt line is the role key. One title in two cities counts once; one role in two wordings
-    counts twice (P-010: 'Regional Marketing Specialist (Chicago)'). Add a model dedupe step if counts near 3 matter.
+    ADR-025: one role on two pages can have two wordings ('Corporate Counsel', 'Corporate Counsel Legal • London',
+    P-007). A title that starts with a title of another page, or the other way, is the same role. Titles of one page
+    stay separate. The page with the most roles goes first.
+    shortcut: the first excerpt line is the role key. One title in two cities counts once, and two roles on two pages
+    where one title starts with the other count once: too low, not too high. Other wordings still count twice.
     The title test is a shape check (short, no sentence end); a short slogan on a careers page can still pass.
     ADR-022: of the www and apex copies of one page, only the copy with the most roles counts."""
     pages: dict[str, dict[str, str]] = {}  # URL -> title -> the first evidence ID.
@@ -144,7 +147,8 @@ def current_roles(verified: list, lead: NormalizedLead) -> dict:
                 and not _NOT_OPEN.search(e.excerpt)
                 and effective_scope(e, domain, name) == EntityScope.ENTITY
                 and (e.freshness == Freshness.CURRENT or observed_open(e, domain, name))):
-            title = " ".join(next((line for line in e.excerpt.splitlines() if line.strip()), "").lower().split())
+            title = next((line for line in e.excerpt.splitlines() if line.strip()), "").replace("\\", "").lstrip("#* \t")
+            title = " ".join(title.lower().split())
             if title and len(title) <= 80 and not title.endswith((".", "!", "?")):
                 pages.setdefault(e.source_url, {}).setdefault(title, e.evidence_id)
     best: dict[str, dict[str, str]] = {}
@@ -152,10 +156,16 @@ def current_roles(verified: list, lead: NormalizedLead) -> dict:
         key = url.replace("://www.", "://", 1)  # The query stays: ?page=2 lists other roles.
         best[key] = max(best.get(key, {}), titles, key=len)
     roles: dict[str, str] = {}
-    for titles in best.values():
-        for title, evidence_id in titles.items():
-            roles.setdefault(title, evidence_id)
-    return {"distinct_current_roles": len(roles), "evidence_ids": list(roles.values())}
+    for titles in sorted(best.values(), key=len, reverse=True):
+        roles |= {t: i for t, i in titles.items() if not any(_same_role(t, r) for r in roles)}
+    return {"distinct_current_roles": len(roles), "evidence_ids": [e.evidence_id for e in verified
+                                                                   if e.evidence_id in roles.values()]}
+
+
+def _same_role(a: str, b: str) -> bool:
+    """The shorter title is the start of the longer one, at the end of a word."""
+    short, long = sorted((a, b), key=len)
+    return long.startswith(short) and not long[len(short):len(short) + 1].isalnum()
 
 
 def growth_problem(assessments: Assessments, lead: NormalizedLead, bundle: EvidenceBundle) -> str | None:

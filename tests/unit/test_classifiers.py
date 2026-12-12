@@ -282,3 +282,14 @@ def test_the_classifier_gets_the_code_count_of_distinct_current_roles():
                                                 .model_dump_json())
     hiring = json.loads(render_input(LEAD, bundle))["evidence_bundle"]["current_hiring"]
     assert hiring == {"distinct_current_roles": 3, "evidence_ids": ["E2", "E4", "E11"]}
+
+
+def test_one_role_with_two_wordings_on_two_pages_counts_once():
+    """ADR-025, P-007 in run 20261212T101219Z. SYNTHETIC: two titles of one page stay separate."""
+    base = BUNDLE.evidence[1].model_copy(update={"evidence_type": EvidenceType.HIRING})
+    careers, board = "https://example.com/careers", "https://jobs.ashbyhq.com/example"
+    rows = [("E2", board, "Corporate Counsel Legal • London"), ("E3", careers, "## Corporate Counsel\nHybrid"),
+            ("E4", careers, "Software Engineer\nUK"), ("E5", careers, "Software Engineer - Strategy\nUK"),
+            ("E6", board, "Software Engineering Manager\nUK")]
+    items = [base.model_copy(update={"evidence_id": i, "source_url": u, "excerpt": x}) for i, u, x in rows]
+    assert current_roles(items, LEAD) == {"distinct_current_roles": 4, "evidence_ids": ["E3", "E4", "E5", "E6"]}

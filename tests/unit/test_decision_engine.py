@@ -687,7 +687,19 @@ def test_a_headcount_without_a_value_uses_the_one_count_in_its_excerpt():
 @pytest.mark.parametrize("excerpt, count", [("grown to 120+ people", 120), ("Employees\nNow: 176", 176),
                                             ("from 50 employees to 200 employees", None), ("a staff of over 700", None),
                                             ("Employees Now: 0", None), ("Headcount: 200.5 employees", None),
-                                            ("Headcount: 2026/11/01", None), ("51-200 employees", None)])
+                                            ("Headcount: 2026/11/01", None), ("51-200 employees", None),
+                                            # ADR-025: P-021, P-036, P-005, then a table, a year and a range.
+                                            ("NUMBER OF EMPLOYEES 27,000", 27000), ("We employ 8 highly skilled employees", 8),
+                                            ("Number of employees More than 300", 300),
+                                            ("Number of employees 2025 2024 27,000", None), ("Number of employees 5 1,200", None),
+                                            ("Number of employees 2025", None), ("Number of employees: 51-200", None),
+                                            ("Number of employees 51 – 200", None), ("Number of employees 51 to 200", None),
+                                            ("Number of employees fewer than 100", None),
+                                            # Codex review of ADR-025: a maximum, a range and the colon forms.
+                                            ("fewer than 200 highly skilled employees", None),
+                                            ("51 - 200 highly skilled employees", None), ("51 - 200 team members", None),
+                                            ("NUMBER OF EMPLOYEES: 2025", None), ("Number of employees: 5 1,200", None),
+                                            ("Number of\nemployees: 1,200", 1200)])
 def test_excerpt_count(excerpt, count):
     from decimal import Decimal
     from navan_growth.research.validation import excerpt_count
@@ -741,3 +753,24 @@ def test_the_classifier_sees_and_may_cite_a_linked_linkedin_item_of_unknown_scop
     assert [(e["evidence_id"], e["scope"]) for e in rendered] == [("E9", "entity")]
     d = run(gbv="18000.00", emp=None, evidence=[item], cite={"evidence_sufficiency": ["E9"]})
     assert "R01_DEGRADED_FALLBACK" not in d.rule_ids and d.rule_ids[0] == "R05_HEADCOUNT_CROSSING"
+
+
+@pytest.mark.parametrize("excerpt, value, rule", [
+    ("We have fewer than 200 highly skilled employees", 200, None),
+    ("We have 51 - 200 highly skilled employees", 200, None),
+    ("We have 200 highly skilled employees", 200, "R05_HEADCOUNT_CROSSING"),
+])
+def test_a_maximum_or_a_range_end_is_no_upgrade(excerpt, value, rule):
+    """Codex review of ADR-025. SYNTHETIC: with the value of the model, and without it."""
+    item = ev("E9", "headcount", excerpt=excerpt)
+    for v in ({"low": str(value), "high": str(value), "unit": "employees", "period": None}, None):
+        d = run(gbv="47000.00", emp=24, evidence=[item | {"value": v}])
+        assert ("R05_HEADCOUNT_CROSSING" in d.rule_ids) == (rule is not None)
+
+
+def test_long_white_space_does_not_slow_the_count():
+    import time
+    from navan_growth.research.validation import excerpt_count
+    start = time.perf_counter()
+    assert excerpt_count("number of employees" + " " * 50_000 + "x") is None
+    assert time.perf_counter() - start < 2

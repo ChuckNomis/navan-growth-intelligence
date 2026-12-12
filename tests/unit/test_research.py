@@ -141,7 +141,7 @@ def test_run_research_ok_and_failure_keeps_pages():
     s = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
     assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
-    assert outcome.prompt_version == "1.5" and outcome.usage.input_tokens == 10
+    assert outcome.prompt_version == "1.6" and outcome.usage.input_tokens == 10
     s2 = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
     assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
@@ -533,7 +533,7 @@ def test_the_search_trace_keeps_the_tavily_date_of_each_result():
 
 def test_the_extraction_prompt_caps_the_roles_of_a_job_page():
     text = (Path(__file__).resolve().parents[2] / "prompts" / "evidence_extraction.md").read_text(encoding="utf-8")
-    assert "version: '1.4'" in text and "at most 12 roles" in text and "at most 6 countries" in text
+    assert "version: '1.5'" in text and "at most 12 roles" in text and "at most 6 countries" in text
 
 
 @pytest.mark.parametrize("home", [
@@ -603,11 +603,11 @@ def test_fill_extracts_official_then_one_linkedin_then_job_boards():
     s = session(FOUND)
     s.search("q")
     s.extract(["https://example.com/about"])
-    s.fill()
+    s.fill("Example Travel Co")
     assert s.client.extract_calls[-1] == ["https://example.com/team", "https://www.linkedin.com/company/example",
                                           "https://boards.greenhouse.io/example/jobs/1"]
     assert any(t["tool"] == "fill" for t in s.trace)
-    assert s.fill() == [] and len(s.client.extract_calls) == 2  # Nothing is left to fill.
+    assert s.fill("Example Travel Co") == [] and len(s.client.extract_calls) == 2  # Nothing is left to fill.
 
 
 def test_fill_skips_linkedin_when_one_was_tried_and_keeps_the_budget():
@@ -615,17 +615,17 @@ def test_fill_skips_linkedin_when_one_was_tried_and_keeps_the_budget():
     s.search("q")
     s.extract(["https://www.linkedin.com/company/example"])
     s.extracts = tools.MAX_EXTRACTS - 1
-    s.fill()
+    s.fill("Example Travel Co")
     assert s.client.extract_calls[-1] == ["https://example.com/about"] and s.extracts == tools.MAX_EXTRACTS  # A seed kind first.
     s.close()
-    assert s.fill() == []
+    assert s.fill("Example Travel Co") == []
 
 
 def test_run_research_fills_after_the_agent_also_on_an_error():
     for error in (None, RuntimeError("boom")):
         s = session(FOUND)
         run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess, error))
-        assert "https://boards.greenhouse.io/example/jobs/1" in s.client.extract_calls[-1]
+        assert s.client.extract_calls[-1] == ["https://www.linkedin.com/company/example"]  # The job step read the job page.
         assert "https://news.example.org/story" not in {src.url for src in s.sources}
 
 
@@ -633,7 +633,7 @@ def test_fill_skips_a_second_linkedin_page_after_a_failed_one():
     s = session(FOUND | {"https://www.linkedin.com/company/example": ""})  # The first LinkedIn page fails (login wall).
     s.search("q")
     s.extract(["https://www.linkedin.com/company/example"])
-    s.fill()
+    s.fill("Example Travel Co")
     assert "https://www.linkedin.com/company/example-other" not in s.client.extract_calls[-1]
     assert "https://example.com/team" in s.client.extract_calls[-1]
 
@@ -664,7 +664,7 @@ def test_fill_skips_page_copies_and_files_and_takes_seed_kinds_first():
     s = session(pages)
     s.search("q")
     s.extract(["https://example.com/about"])
-    s.fill()
+    s.fill("Example Travel Co")
     assert s.client.extract_calls[-1] == ["https://www.example.com/careers", "https://example.com/guides/x"]
 
 
@@ -682,7 +682,7 @@ def test_page_key_keeps_the_path_case_and_files_with_an_end_slash_are_skipped():
                  "https://example.com/llms-full.txt/": "Text."})
     s.search("q")
     s.extract(["https://example.com/Careers"])  # Fails: an empty page.
-    s.fill()
+    s.fill("Example Travel Co")
     assert s.client.extract_calls[-1] == ["https://example.com/careers"]
 
 
@@ -829,7 +829,7 @@ def test_job_board_root_by_the_company_slug(url, root):
 def test_jobs_step_searches_once_and_extracts_the_board_root():
     """ADR-019. SYNTHETIC pages: one board of this company, one of another company."""
     s = session({"https://job-boards.greenhouse.io/example/jobs/1": "Data Analyst, London",
-                 "https://job-boards.greenhouse.io/example": "Open roles: Data Analyst, London, UK; Engineer, Berlin, Germany",
+                 "https://job-boards.greenhouse.io/example": "Open roles: Data Analyst, London, UK; Engineer, Berlin, Germany" + " " * 100 + ".",
                  "https://jobs.lever.co/other/2": "Other company role"})
     out = s.jobs("Example Ltd")
     assert s.client.search_calls == 1
@@ -930,3 +930,61 @@ def test_a_labelled_date_on_a_careers_page_still_counts():
     s = session({"https://example.com/careers": "Data Analyst\nLondon\nDate posted: 2024-01-01"})
     s.extract(["https://example.com/careers"])
     assert s.sources[0].published_at == date(2024, 1, 1)
+
+
+# ADR-025: job boards by host label, empty boards, other companies' jobs, the scope of the own board. SYNTHETIC.
+
+
+@pytest.mark.parametrize("url, root, listing", [
+    ("https://example.jobs.personio.com/job/12?language=en", "https://example.jobs.personio.com", False),
+    ("https://example.jobs.personio.de", "https://example.jobs.personio.de", True),
+    ("https://example.teamtailor.com/jobs/34-engineer", "https://example.teamtailor.com/jobs", False),
+    ("https://example.teamtailor.com/jobs", "https://example.teamtailor.com/jobs", True),
+    ("https://other.jobs.personio.com/job/12", None, False), ("https://example.personio.com/job/1", None, False),
+    ("https://www.teamtailor.com/example", None, False), ("https://evil.example.teamtailor.com/jobs", None, False),
+])
+def test_a_board_on_the_company_host_label(url, root, listing):
+    assert tools.job_board(url, "example.com", "Example Ltd") == root
+    assert tools.job_listing(url, "example.com") == listing
+    if root:
+        assert tools.source_type(url, "example.com") == SourceType.JOB_POSTING
+
+
+def test_an_empty_board_page_gives_the_single_job_pages():
+    """P-020: the Ashby board page needs JavaScript."""
+    root = "https://jobs.ashbyhq.com/example"
+    jobs = {f"{root}/{i}": f"Role {i} at Example" for i in range(6)}
+    s = session({root: "You need to enable JavaScript to run this app.", f"{root}/0/apply": "Form",
+                 "https://jobs.ashbyhq.com/other/1": "Other"} | jobs)
+    s.jobs("Example Ltd")
+    assert s.client.extract_calls == [[root], list(jobs)[:tools.MAX_BOARD_JOBS]]
+    full = session({root: "Engineer, London. " * 10} | jobs)
+    full.jobs("Example Ltd")
+    assert full.client.extract_calls == [[root]]
+    late = session({root: ""} | jobs)
+    late.extracts = tools.MAX_EXTRACTS - tools.RESERVED_EXTRACTS - 2
+    late.jobs("Example Ltd")
+    assert late.extracts == tools.MAX_EXTRACTS - tools.RESERVED_EXTRACTS
+
+
+def test_fill_leaves_the_jobs_of_other_companies_out():
+    s = session({"https://jobs.lever.co/other/1": "Other.", "https://jobs.lever.co/example/2": "Own."})
+    s.search("q")
+    s.fill("Example Ltd")
+    assert s.client.extract_calls == [["https://jobs.lever.co/example/2"]]
+
+
+@pytest.mark.parametrize("model_scope", [EntityScope.UNKNOWN, EntityScope.ENTITY])
+@pytest.mark.parametrize("job_text, scope", [("Engineer at Example Travel Co", EntityScope.ENTITY),
+                                             ("Engineer at Othercorp", EntityScope.UNKNOWN)])
+def test_the_roles_of_the_own_board_are_entity_scope(job_text, scope, model_scope):
+    """P-011: the Personio board does not name the company, but a job page on it does."""
+    root = "https://example.jobs.personio.com"
+    s = session({root: "Data Analyst London", root + "/job/1": job_text})
+    s.extract([root, root + "/job/1"])
+    found = [ExtractionResult(observations=[
+        ExtractedObservation(source_id="S1", evidence_type=kind, observation="o", supporting_excerpt="Data Analyst London",
+                             scope=model_scope) for kind in (EvidenceType.HIRING, EvidenceType.FOOTPRINT, EvidenceType.TRAVEL)]),
+             ExtractionResult(observations=[])]
+    outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(found.pop(0)))
+    assert [e.scope for e in outcome.evidence[:3]] == [scope, scope, EntityScope.UNKNOWN]  # The root names no company.
