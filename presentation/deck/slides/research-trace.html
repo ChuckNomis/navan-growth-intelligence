@@ -9,10 +9,10 @@
 <tr><td>5</td><td><b class="hot">Agent</b></td><td>“Attio funding Series B 2025 official press release office New York San Francisco”</td><td>PR Newswire release, 26 August 2025</td><td><b>E91</b> “$52 million in Series B funding”</td></tr>
 <tr><td>6</td><td><b class="hot">Agent</b></td><td>“Attio employees headcount LinkedIn 51-200 2025 company size”</td><td>Other copy of the LinkedIn page</td><td><b>E99</b> “51-200 employees”</td></tr>
 </table>
-<p class="small">With the home page, this is 14 pages: the full page budget. The run made 104 quotes, and all 104 are on their pages.</p>
+<p class="small">With the home page, this is 14 pages: the full page budget. So the fill step added nothing.</p>
 <div class="row" style="gap:48px">
-<p class="small grow" style="width:100px"><b class="out">How the AI steps share the work.</b> The agent sees 300 characters of each page and selects the next one. A second LLM step then reads the full page and copies facts in a fixed format.</p>
-<p class="small grow" style="width:100px"><b class="out">A real weak point.</b> The agent wrote “no reliable exact headcount” in its summary. The second step found the counts on the full pages. The decision uses the checked quotes, not the summary.</p>
+<p class="small grow" style="width:100px"><b class="out">How to read it.</b> The trace stores each query, result URL and opened page. It does not store the search previews or the agent’s reasons. The last column comes from the extraction stage, not from the agent.</p>
+<p class="small grow" style="width:100px"><b class="out">Which count did the rule use?</b> Each count is a known minimum, and the largest one wins: E29, read as 200. E36 and E44 also pass the limit of 150. The range in E99 crosses the limit: alone, it gives a sales call, not a new tier.</p>
 </div>
-<p class="foot">File: artifacts/20261212T113430Z/P-002/research_trace.json. Limits in code: 10 searches, 14 pages, 24 turns, 120,000 tokens, 4 minutes. Prompt: prompts/research.md, version 1.6.</p><div class="pageno"></div>
+<p class="foot">File: {{L:artifacts/20261212T113430Z/P-002/research_trace.json|research_trace.json}} in the Attio run. Limits, calls and tokens: <a href="{{S:execution}}">slide {{N:execution}}</a>. Prompt: <a href="{{S:prompt-research}}">slide {{N:prompt-research}}</a>.</p><div class="pageno"></div>
 </section>

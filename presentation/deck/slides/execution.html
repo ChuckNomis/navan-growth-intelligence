@@ -1,0 +1,20 @@
+<section id="execution" style="padding:84px 128px 120px; gap:24px">
+<h2>Appendix: calls, tokens and limits in the Attio run</h2>
+<table class="data" style="line-height:1.24">
+<tr><th style="width:17%">Stage</th><th style="width:27%">What ran</th><th style="width:12%">Tokens in</th><th style="width:11%">Tokens out</th><th style="width:33%">Limits for each company, in code</th></tr>
+<tr><td><b class="blue">Initial research</b></td><td>Code: site map, 2 searches, 7 pages</td><td>No LLM</td><td></td><td rowspan="3">10 searches and 14 pages, shared by these three stages. Agent: 24 turns, 120,000 tokens, 240 seconds.</td></tr>
+<tr><td><b class="hot">AI 1. Agent</b></td><td>4 searches, 7 pages. Turns: not stored.</td><td>26,688</td><td>635</td></tr>
+<tr><td><b class="blue">Fill step</b></td><td>Code: 0 pages, the budget was used</td><td>No LLM</td><td></td></tr>
+<tr><td><b class="hot">AI 2. Extraction</b></td><td>14 calls, one per page, before retries</td><td>31,916</td><td>6,873</td><td>Per page: 2 attempts, 3,000 output tokens, 60 seconds. All pages: 100,000 tokens in, 24,000 out.</td></tr>
+<tr><td><b class="blue">Validation</b></td><td>Code: 104 quotes, 15 values removed</td><td>No LLM</td><td></td><td>One hash for the complete bundle</td></tr>
+<tr><td><b class="hot">AI 3. Assessment</b></td><td>1 call before retries, 4.0 seconds</td><td>22,463</td><td>505</td><td>2 attempts, 100,000 tokens, 60 seconds</td></tr>
+<tr><td><b class="dim">Jev, shadow</b></td><td>The same seven questions, 0.8 seconds</td><td>24,654</td><td>326</td><td>30 seconds. A failure changes no decision.</td></tr>
+<tr><td><b class="blue">Rules</b></td><td>Code, also for the reassessment</td><td>No LLM</td><td></td><td>The same input gives the same decision</td></tr>
+</table>
+<div class="row" style="gap:44px">
+<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Model settings</h3><p class="small">Agent and extraction: temperature 0, reasoning off. The agent makes one tool call at a time. Assessment: low reasoning effort, because it needs judgment.</p></div>
+<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Recorded for each run</h3><p class="small">Queries, URLs, quotes, hashes, models, prompt and rubric versions, tokens. 72 seconds in total. Cost: not measured.</p></div>
+<div class="col grow case" style="gap:6px"><h3 class="hot" style="font-size:30px">Possible next, not built</h3><p class="small">Extract pages in parallel, with a limit. Cache evidence. Use a smaller extraction model. Measure quality, time and cost before a change.</p></div>
+</div>
+<p class="foot" style="bottom:44px">Model IDs in {{L:artifacts/20261212T113430Z/P-002/manifest.json|manifest.json}}: gpt-6-luna for the three AI stages, jev-latest for the shadow. Limits: {{L:src/navan_growth/research/agent.py|agent.py}}, {{L:src/navan_growth/research/tools.py|tools.py}}, {{L:src/navan_growth/research/extraction.py|extraction.py}}.</p><div class="pageno" style="bottom:44px"></div>
+</section>

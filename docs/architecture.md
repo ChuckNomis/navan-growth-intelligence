@@ -26,10 +26,11 @@ flowchart TD
     D -->|stream| P[EventBridge Pipe: outbox records only]
     P -.->|not delivered| Q1[SQS dead-letter queue]
     P --> E[EventBridge bus]
-    E --> F[Step Functions Standard: check event status and load]
+    E -->|new lead| F[Step Functions Standard: check event status and load]
     F --> G{Fresh evidence in cache?}
     G -->|no| H[Strands research on AgentCore Runtime, Tavily]
-    H --> J[Guardrail, excerpt, ID and entity checks]
+    H --> X[Bedrock extraction: one call for each page]
+    X --> J[Schema, excerpt, number and entity checks]
     J --> I[(S3: frozen EvidenceBundle)]
     G -->|yes| K[Bedrock classifier]
     I --> K
@@ -39,19 +40,23 @@ flowchart TD
     M -->|conditional write: v2, v3+ and outbox| D
     E --> C[CRM Lambda: one open task]
     C --> R[AE review in the CRM]
-    R -->|authenticated answer and reason| G1
-    S[Product use and sales outcomes] --> T[Feedback Lambda: join by company]
-    T <--> E
-    T --> I
+    R -->|authenticated answer and reason| T
+    S[Product use and sales outcomes] --> T[Reassessment Lambda: effective tier and rules, no LLM]
+    T -->|new version and outbox| D
+    T -.->|optional: refresh old evidence| E
+    T --> O[(S3: sales answers and outcomes)]
+    O -.-> N
     I -.-> N
 ```
 
+- Activity after signup does not start the research workflow. A separate Lambda runs the reassessment rules (ADR-029).
+- Bedrock Guardrails screen the page text in a separate call before the research agent or the extraction LLM reads it.
 - The sync path makes no network call to Tavily or a model. It reads only the form, the cache and the deterministic rules.
 - The enrichment path is asynchronous. It never blocks the signup.
 - The policy engine is the only part that sets the tier, the tier action and the follow-up.
 - The intake does not publish an event itself. The stream of the saved outbox record is the only trigger (ADR-028).
 - The recommended tier and the effective tier are separate fields. Only an approved review answer changes the effective tier.
-- The same design, as slides: `presentation/deck/slides/production.html` and `workflow.html`.
+- The same design, as slides: `presentation/deck/slides/production.html` and `state-machine.html`.
 
 ## 3. Synchronous and asynchronous paths
 
@@ -106,6 +111,8 @@ flowchart LR
 The local CLI and the Lambda handlers call the same functions in `src/navan_growth/`. The handlers are thin wrappers (ADR-006).
 
 ## 5. Step Functions workflow (PoC, Phase 4)
+
+**Superseded (2026-12-12):** this table is the first Phase 4 plan, and it is not built. The current design is in section 2, ADR-028 and ADR-029: research on AgentCore Runtime, a separate extraction stage, and the outbox stream in place of the Emit task.
 
 | State | Type | Retry | Catch |
 |---|---|---|---|
@@ -192,7 +199,7 @@ The system always returns a decision. When a part fails, the decision is the bas
 
 ## 10. Budgets (proposals, not measurements)
 
-These are caps for Phase 3. Measure the real values and replace this table with the measurements.
+These are caps for Phase 3. Measure the real values and replace this table with the measurements. The current limits are in the code: 10 searches, 14 pages and 240 seconds for research, 100,000 input tokens for extraction (ADR-013, ADR-015).
 
 | Item | Proposed cap | Basis |
 |---|---|---|

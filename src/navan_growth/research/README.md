@@ -109,7 +109,7 @@ Code made 2 searches and got 7 pages. Then the agent made 4 searches and got 7 m
 | Growth | "Attio funding Series B 2025 official press release office New York San Francisco" | Press release |
 | Headcount | "Attio employees headcount LinkedIn 51-200 2025 company size" | Second copy of the LinkedIn page |
 
-The last search contains "51-200", the size range on the LinkedIn page. This shows how a result can guide the next search. The run does not store the reasons of the agent, so the "Goal" column is an interpretation.
+The last search contains "51-200", the LinkedIn size range. The prompt and the task do not contain it, so this shows an adaptive search. The run does not store the search snippets or the reasons of the agent, so the "Goal" column is an interpretation.
 
 After the agent stops, code extracts useful search results that the agent did not open. In this run the page budget was used, so the fill step added nothing.
 
@@ -137,7 +137,7 @@ This is one of the 36 facts from the Attio careers page, with the field names of
 - **Better proof.** Code cannot check a free summary well. It can compare a literal quote with the page.
 - **Easier correction.** If a fact is missing, we can see which step failed: the search or the extraction.
 
-In the Attio run, the summary of the agent says "No reliable exact headcount". The extraction found "190+ team members" on the careers page that the agent opened.
+In the Attio run, the summary of the agent says "No reliable exact headcount". The extraction found "190+ team members" on the careers page that the agent opened. The sentence starts at character 547 of that page, and the preview of the agent ends at character 300.
 
 ## 4. Code checks each fact
 

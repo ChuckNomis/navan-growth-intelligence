@@ -1,5 +1,27 @@
 # Deck changelog
 
+## 2026-12-12: how the AI stages work, and why
+
+Source: the revision brief "Make the AI engineering visible". No new experiment, model call, rule change or deployment.
+
+**Structure.** 20 main slides (was 19) and 30 appendix slides, with the divider (was 28).
+
+- `flow`, `agent`, `evidence` (new) and `assess` replace the three AI slides. `flow` shows the three AI stages and the code between them. `agent` shows the Strands loop, its context and its controls. `evidence` shows why extraction is a separate call. `assess` shows the input, the seven labels, the real output and the rule result.
+- `production` and `state-machine` show the three AI stages apart. Activity after signup has its own workflow with rules only (ADR-029).
+- New appendix slides: `execution` (calls, tokens and limits of the Attio run) and `prompt-research` (the research and extraction prompts, and the extraction schema).
+- `research-trace` has no text that `evidence` repeats.
+
+**Facts found in this revision.**
+
+| Fact | Source |
+|---|---|
+| "190+ team members." starts at character 547 of the Attio careers page. The agent preview ends at character 300 | The local raw page `S9.txt` (not in the repository), `SNIPPET_CHARS` in `tools.py` |
+| The first LinkedIn page that the agent opened does not have the range "51-200". The trace stores no search previews, so the slide does not say where the agent saw it | The local raw page `S8.txt`, `research_trace.json` |
+| Code removed 15 values in the Attio run, and 4 items with an unclear company did not go to the assessment | `extraction.json`, `evidence.json` |
+| The run does not store the number of agent turns, retries or the cost | `manifest.json` |
+
+`build.py` also stops when the Attio figures or the prompt quotes do not agree with the stored files.
+
 ## 2026-12-12: simpler slides and the post-signup rules
 
 Source: the revision brief "Deck simplification and post-signup revision". No new experiment, model call, rule change or deployment.

@@ -106,3 +106,14 @@ th { text-align:left; color:#14233B; }
 .failcard h3 { font-size:32px; }
 .failcard ~ .step { padding:14px 22px; gap:0px; }
 .grow2 { flex:1.35; }
+.legend { font-size:24px; line-height:1.2; font-weight:600; color:var(--k); display:flex; align-items:center; gap:10px; white-space:nowrap; }
+.legend::before { content:""; width:22px; height:22px; border-radius:5px; background:var(--k); }
+.bx.bluecard { border-color:#24558F; }
+.strip { margin:auto -14px 0px; padding:9px 14px; background:#14233B; color:#FDFCFA; font-size:24px; line-height:1.2; font-weight:600; border-radius:0px 0px 9px 9px; }
+.chk { padding:14px 16px; width:100px; }
+.chk .small { line-height:1.28; }
+.labels { width:100%; font-size:26px; line-height:1.2; }
+.labels td { padding:6px 0px; }
+.labels td:last-child { text-align:right; color:#14233B; }
+.labels .hot { color:#B9431A; }
+.labels .dim { color:#5A6779; }

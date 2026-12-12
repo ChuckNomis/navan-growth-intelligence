@@ -16,9 +16,9 @@ DIST, PDF = HERE / "dist", HERE / "navan-growth-deck.pdf"
 URL = "https://claude.ai/artifact/JjjwuDpbPDfVdMjdEM5v14"
 BROWSERS = ["C:/Program Files/Google/Chrome/Application/chrome.exe",
             "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"]
-MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "assess", "process", "improvements", "evaluation", "reassess",
+MAIN = ["cover", "problem", "results", "attio", "quantum", "flow", "agent", "evidence", "assess", "process", "improvements", "evaluation", "reassess",
         "signup", "production", "reliability", "golden", "feedback", "next", "close"]
-APPENDIX = ["appendix", "attio-trace", "research-trace", "tavily", "contract", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
+APPENDIX = ["appendix", "attio-trace", "research-trace", "execution", "tavily", "prompt-research", "contract", "prompt-full", "rules", "signals", "all-leads-1", "all-leads-2", "all-leads-3",
             "workload", "method", "devlog", "models", "healf", "cases", "signup-rules", "signup-all", "accuracy", "eval-design", "component-evals",
             "state-machine", "controls", "aws-why", "pilot", "roadmap-more", "sources"]
 ORDER = MAIN + APPENDIX
@@ -142,6 +142,26 @@ def check_figures(final, analysis):
     for limit in ("min_bookings: 10", "min_travelers: 3", "decline_pct: -20", "growth_pct: 40", "cooldown_days_between_tier_changes: 30",
                   "gbv_pct_below: 10 ", "employees_pct_below: 10 "):
         assert f"  {limit}" in policy, limit
+    check_attio_run()
+
+
+def check_attio_run():
+    """The figures of the stored Attio run and the prompt quotes on "agent", "evidence", "execution" and "prompt-research"."""
+    run = HERE.parent / "artifacts/20261212T113430Z/P-002"
+    trace, extraction, bundle, manifest = (json.loads((run / f"{name}.json").read_text(encoding="utf-8"))
+                                           for name in ("research_trace", "extraction", "evidence", "manifest"))
+    items, pages = bundle["evidence"], [t for t in trace["trace"] if t["tool"] == "extract"]
+    assert (trace["searches"], len(pages), next(t["chars"] for t in pages if t["source_id"] == "S9")) == (6, 14, 4669)
+    assert "No reliable exact headcount" in trace["summary"]
+    assert (len(items), sum(e["validation_status"] == "verified" for e in items), sum(e["scope"] == "unknown" for e in items)) == (104, 104, 4)
+    assert sum("dropped" in w for w in extraction["warnings"]) == 15
+    tokens = {k: (u["input_tokens"], u["output_tokens"]) for k, u in manifest["usage"].items()}
+    assert tokens == {"research": (26688, 635), "extraction": (31916, 6873), "classify_openai": (22463, 505), "classify_jev": (24654, 326)}
+    slide_text = (HERE / "deck/slides/prompt-research.html").read_text(encoding="utf-8")
+    prompts = "".join((HERE.parent / f"prompts/{name}.md").read_text(encoding="utf-8") for name in ("research", "evidence_extraction"))
+    for quote in re.findall(r"“(.+?)”", slide_text):
+        for part in filter(None, (p.strip(" ;") for p in quote.split("…"))):
+            assert part in prompts, part
 
 
 def main():
@@ -156,7 +176,7 @@ def main():
     def fill(text, link):
         text = re.sub(r"\{\{I:(\w+) (\d+) (\d+) (\d+)\}\}", lambda m: icon(*m.groups()), text)
         text = re.sub(r"\{\{L:([^|}]+)\|([^}]+)\}\}", lambda m: repo_link(m[1], m[2]), text)
-        text = text.replace("{{A}}", ARROW).replace("{{DOTS}}", dots())
+        text = text.replace("{{A}}", ARROW).replace("{{AL}}", ARROW.replace("#37455A", "#F7F6F2")).replace("{{DOTS}}", dots())
         text = text.replace("{{COMMIT}}", f"{REPO_URL}/commit/").replace("{{REPOTEXT}}", REPO_URL.removeprefix("https://")).replace("{{REPO}}", REPO_URL)
         text = text.replace("{{RESULTDOTS}}", circles(["#B9431A"] * 3 + ["#D98A66"] * 2 + ["#24558F"] * 7 + ["o#A9B4C2"] * 31, 8, 76))
         text = text.replace("{{COVERDOTS}}", circles(["#F0906A"] * 5 + ["#8FB4DE"] * 7 + ["o#5A6779"] * 31, 8, 64))

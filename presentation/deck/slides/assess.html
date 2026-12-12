@@ -1,21 +1,36 @@
-<section id="assess" style="padding:80px 128px 120px; gap:30px">
-<h2>Structured AI outputs turn evidence into decisions</h2>
-<p class="lead" style="font-size:32px"><b>A structured output</b> is a model answer in a fixed schema, so code can validate it before use.</p>
+<section id="assess" class="tint" style="padding:64px 128px 112px; gap:22px">
+<h2>Structured AI assessment. Deterministic decision.</h2>
 <div class="row lane">
-<div class="card grow case bxdark" style="gap:14px; padding:26px 26px"><p class="tag-light">1. Validated evidence</p><h3 class="on" style="color:#FDFCFA">Quantum Motion</h3><p class="small" style="color:#FDFCFA"><b>E11</b> “110+ Team Members”</p><p class="small" style="color:#FDFCFA"><b>E24</b> “Senior DevOps Engineer London, UK, San Sebastián, ES”</p></div>
-<div class="arrowbox">{{A}}</div>
-<div class="card hotcard grow case" style="gap:14px; padding:26px 26px"><p class="tag-ai">2. Prompt excerpt</p><p class="small">“…answer each versioned rubric question independently.”</p><p class="small">“…cite only the evidence IDs from the bundle…”</p><p class="small"><b class="out">“Do not assign a tier.”</b></p></div>
-<div class="arrowbox">{{A}}</div>
-<div class="card hotcard" style="width:430px; gap:14px; padding:26px 26px"><p class="tag-ai">3. Structured output example</p><p class="mono" style="line-height:1.42">"growth": {<br>&#160;"label": <b>"growing"</b>,<br>&#160;"evidence_ids":<br>&#160;&#160;["E24", "E25", …]}<br>"travel_intensity": {<br>&#160;"label": <b>"unknown"</b>, …}<br>"evidence_sufficiency": {<br>&#160;"label": <b>"partial"</b>, …}</p></div>
-<div class="arrowbox">{{A}}</div>
-<div class="card grow case" style="gap:14px; padding:26px 26px; border-color:#24558F"><p class="tag">4. Validate, then decide</p><p class="small">Pydantic checks the schema. Code checks the evidence IDs.</p><p class="small">Then deterministic rules decide:</p><h3>Keep Tier 3</h3><h3>Recommend sales qualification</h3></div>
+<div class="col" style="width:330px; gap:16px">
+<div class="card bxdark" style="gap:8px; padding:20px 22px; flex:1"><p class="tag-light">Input: Quantum Motion</p><p class="small" style="line-height:1.3; color:#F7F6F2"><b>Signup data:</b> name, domain, entered GBV, size estimate</p><p class="small" style="line-height:1.3; color:#F7F6F2"><b>Validated evidence,</b> with IDs:<br><b>E24</b> “Senior DevOps Engineer London, UK, San Sebastián, ES”</p></div>
+<div class="card" style="gap:6px; padding:16px 22px; border:2px dashed #B9431A"><p class="tag-ai">Not in the input</p><p class="small" style="line-height:1.28"><b class="out">Existing tier:</b> it would anchor the answer</p><p class="small" style="line-height:1.28"><b class="out">Activity after signup:</b> it is future data</p></div>
 </div>
-<div class="row rule" style="gap:44px; padding-top:28px">
-<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Predictable schema</h3><p class="small">Each label comes from a fixed list. An extra field is refused.</p></div>
-<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Explicit “unknown”</h3><p class="small">The model can abstain. It does not have to guess.</p></div>
-<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Traceable answers</h3><p class="small">A cited evidence ID must exist in the stored evidence.</p></div>
-<div class="col grow case" style="gap:6px"><h3 style="font-size:30px">Safe fallback</h3><p class="small">After a failed retry, the current tier stays.</p></div>
+<div class="arrowbox" style="width:50px">{{A}}</div>
+<div class="card hotcard" style="width:476px; gap:8px; padding:20px 22px"><p class="tag-ai">AI 3. One LLM call, seven questions</p><table class="labels">
+<tr><td>Annual GBV band</td><td><b class="dim">unknown</b></td></tr>
+<tr><td>Travel intensity</td><td><b class="dim">unknown</b></td></tr>
+<tr><td>Growth</td><td><b class="hot">growing</b></td></tr>
+<tr><td>Support complexity</td><td><b class="hot">high</b></td></tr>
+<tr><td style="white-space:nowrap">Evidence sufficiency</td><td><b>partial</b></td></tr>
+<tr><td>Misalignment risk</td><td><b>possible</b></td></tr>
+<tr><td>Contradictions</td><td style="white-space:nowrap"><b>none detected</b></td></tr>
+</table>
+<p class="small" style="line-height:1.28">Each question has a versioned rubric with its permitted labels. No search tools.</p></div>
+<div class="arrowbox" style="width:50px">{{A}}</div>
+<div class="card hotcard" style="width:420px; gap:8px; padding:20px 22px"><p class="tag-ai">Real structured output, excerpt</p><p class="mono" style="line-height:1.36">"growth": {<br>&#160;"label": <b class="hot">"growing"</b>,<br>&#160;"evidence_ids":<br>&#160;&#160;["E24", "E25", …]},<br>"travel_intensity": {<br>&#160;"label": <b class="hot">"unknown"</b>,<br>&#160;"uncertainty": [<br>&#160;&#160;"Multiple international<br>&#160;&#160;sites imply possible<br>&#160;&#160;inter-office travel but<br>&#160;&#160;do not establish<br>&#160;&#160;employee travel<br>&#160;&#160;frequency; …"]}</p></div>
+<div class="arrowbox" style="width:50px">{{A}}</div>
+<div class="col grow" style="gap:16px; width:100px">
+<div class="card" style="gap:6px; padding:18px 20px; border-color:#24558F"><p class="tag">Code: validate</p><p class="small" style="line-height:1.28">Pydantic: labels, fields. Then: does each cited ID exist?</p></div>
+<div class="card" style="gap:8px; padding:18px 20px; border-color:#24558F; flex:1"><p class="tag">Code: decide</p><p class="small" style="line-height:1.28">No verified number passes a tier limit:</p><h3 style="font-size:30px">Keep Tier 3</h3><p class="small" style="line-height:1.28">“Growing” is a reason to ask:</p><h3 style="font-size:30px">Sales call</h3></div>
 </div>
-<p class="foot" style="bottom:44px">Excerpt: 3 of the 7 assessments. Schema: <a href="{{S:contract}}">slide {{N:contract}}</a>. Full prompt: <a href="{{S:prompt-full}}">slide {{N:prompt-full}}</a>. Comparison with a second model, Jev: <a href="{{S:evaluation}}">slide {{N:evaluation}}</a>.</p><div class="pageno" style="bottom:44px"></div>
-<aside>This is the second AI box. The model does not write an opinion. It completes a fixed, typed schema. Follow the real Quantum Motion case. One: the evidence that passed validation, each item with an ID. Two: the prompt. It asks seven questions with predefined labels, it asks for evidence IDs, and it says: do not assign a tier. Three: a part of the real answer. The company is growing, with job openings as evidence. Travel intensity is unknown, because offices in several countries do not show how much people travel. Four: Pydantic, a Python validation library, checks the schema, and code checks that each cited ID exists. Then the rules decide. No verified number passes a tier limit, so Tier 3 stays. Growth is a reason for sales qualification. One technical detail: Strands sends the Pydantic schema to the model as a tool definition. I do not use the native strict mode of the provider, so the guarantee comes from the validation after the answer. If validation fails, the model gets one more try. Then the current tier stays, and the report says why.</aside>
+</div>
+<div class="row mid" style="gap:20px; border:2px dashed #6F7C8F; border-radius:12px; padding:14px 24px"><p class="small" style="line-height:1.3"><b class="hot">TypeSafe Jev</b>, a second model, answers the same questions from the same evidence. For evaluation only: <a href="{{S:evaluation}}">slide {{N:evaluation}}</a>.</p></div>
+<div class="row" style="gap:40px">
+<div class="col grow case" style="gap:4px"><p class="strong">Why labels, not a tier?</p><p class="small" style="line-height:1.3">A rule can change with no change to a prompt or a model.</p></div>
+<div class="col grow case" style="gap:4px"><p class="strong">Uncertainty is explicit</p><p class="small" style="line-height:1.3">The model can abstain with the label “unknown”.</p></div>
+<div class="col grow case" style="gap:4px"><p class="strong">Safe fallback</p><p class="small" style="line-height:1.3">Invalid output after one retry: the baseline tier stays.</p></div>
+<div class="col grow case" style="gap:4px"><p class="strong">The limit</p><p class="small" style="line-height:1.3">A valid structure does not prove correct reasoning.</p></div>
+</div>
+<p class="foot" style="bottom:36px">Schema: <a href="{{S:contract}}">slide {{N:contract}}</a>. Full prompt: <a href="{{S:prompt-full}}">slide {{N:prompt-full}}</a>. Routing rules: <a href="{{S:rules}}">slide {{N:rules}}</a>. A tier change also needs approval by a person.</p><div class="pageno" style="bottom:36px"></div>
+<aside>This slide opens AI stage three. The input is the signup data and the validated evidence, each item with an ID. Two things are not in the input on purpose. The existing tier is out, because the model would tend to agree with it. Activity after signup is out, because it did not exist at signup, and it would leak the future into the first decision. The LLM answers seven questions. Each question has a versioned rubric file with the permitted labels, the constraints and some guidance. The labels on the slide are the real answers for Quantum Motion. The next box is a part of the real output: growing, with job openings as evidence, and travel intensity unknown, with a reason. Offices in several countries do not show how much people travel. Strands sends the Pydantic schema to the model as a tool definition. I do not use the provider's native strict mode, so the guarantee comes from the validation after the answer. Code then checks that each cited evidence ID exists in the frozen bundle. One more check protects growth: if the model says growing from job openings only, code needs at least three distinct current roles, or it sets the label to unknown. Then the rules decide. No verified number passes a tier limit, so Tier 3 stays. Growth gives a sales qualification call. It is a reason to ask, not proof of travel spend. If the output is invalid after one retry, the baseline tier stays and the decision records the reason. Jev answers the same questions from the same evidence, but in shadow mode. And a limit: a valid structure does not prove correct reasoning. That is why the evaluation slides come next.</aside>
 </section>

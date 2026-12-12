@@ -331,3 +331,10 @@ Each ADR has a status, the context, the decision and the consequences.
   8. *Page text goes through Bedrock Guardrails in a separate call* (ApplyGuardrail) before the research model reads it, because the built-in prompt attack filter does not check tool results.
 - **Sources (read on 2026-12-12):** AWS documentation on DynamoDB transactions, EventBridge Pipes (DynamoDB source and targets), Step Functions quotas and workflow types, AgentCore limits and evaluation types, and ApplyGuardrail. The links are on the slide `aws-why`.
 - **Open points:** The documentation page on Pipes targets says that a custom event bus is not supported as a pipe target, so the design uses the default bus. Check this, the Region, the models, the quotas and the cost before a build.
+
+## ADR-029: Reassessment after signup is a separate workflow (design only)
+
+- **Status:** Proposed (2026-12-12). Nothing is deployed (ADR-012 stays). It replaces one part of ADR-028 item 2: new activity does not start the research workflow.
+- **Context:** In ADR-028, a new lead and new activity started the same workflow. Each activity event could then start the research agent and the LLM calls again. The reassessment rules in the PoC (`feedback/reassessment.py`) need no LLM and no research.
+- **Decision:** Product activity and CRM answers go to a reassessment Lambda. It loads the effective tier and the decision at signup, runs the same rules and saves a new decision version with an outbox record. A refresh of old evidence is optional and goes through the normal workflow. The background workflow keeps three separate AI stages: research (Strands on AgentCore Runtime), extraction (one Bedrock call for each page) and assessment (one Bedrock call).
+- **Consequence:** The cost of one activity event does not include a model call. A headcount that changed after signup is found only by a refresh.
