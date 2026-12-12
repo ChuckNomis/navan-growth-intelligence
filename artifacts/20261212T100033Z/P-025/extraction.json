@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 2-2 countries is not written in the excerpt; dropped",
+    "E9: value 1-1 countries is not written in the excerpt; dropped",
+    "E18: the count is not next to a headcount word in the excerpt; value dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E30: value 1-1 countries is not written in the excerpt; dropped",
+    "E40: value 1-1 offices is not written in the excerpt; dropped",
+    "E41: value 1-1 offices is not written in the excerpt; dropped",
+    "E51: value 2000000-2000000 patients is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S2: The document title identifies BIONICAL SOLUTIONS LIMITED, while the overview and approval identify Bionical Solutions Group Limited; the statement also says it reflects the Group's current scope."
+  ],
+  "missing_information": [
+    "S5: The document is from LinkedIn, not the supplied company domain, and official_site text was not retrieved; company/domain identity and whether the reported facts apply to Bionical Solutions at bionical.com cannot be verified.",
+    "S9: The incorporation date, accounts dates, confirmation statement dates, and previous-name end date are redacted as [phone].",
+    "S10: The supplied document is a Companies House filing for BIONICAL SOLUTIONS GROUP LIMITED, while the supplied company/domain is Bionical Solutions at bionical.com; official-site text was not retrieved, so the relationship and entity scope cannot be confirmed.",
+    "S10: Incorporation date and several filing dates are redacted as [phone].",
+    "S11: No employee headcount, hiring roles, travel requirements or activity, funding, annual travel booking value, or travel and expense budget is stated.",
+    "S13: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing information is stated."
+  ]
+}

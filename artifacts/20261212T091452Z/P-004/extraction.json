@@ -1,0 +1,26 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the same text as another copy of this page; not extracted again",
+    "E7: value 1-1 countries is not written in the excerpt; dropped",
+    "E16: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E22: value 4-4 times is not written in the excerpt; dropped",
+    "E30: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E35: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E40: value 100000000-100000000 USD is not written in the excerpt; dropped",
+    "E44: value 10.25-10.25 USD is not written in the excerpt; dropped",
+    "E48: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No employee headcount, hiring roles, office or country footprint, funding, travel, spend, or annual travel booking value is stated.",
+    "S2: No open roles, employee headcount, office or country locations, travel requirements, funding, or spending figures are stated.",
+    "S4: The retrieved document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S5: The supplied document is a LinkedIn page, not on callosum.com; the official-site text is insufficient to establish that the LinkedIn page describes the same business, so observations are scoped unknown.",
+    "S5: No specific open role titles or locations are provided beyond London office hiring.",
+    "S5: No funding amount or terms are stated.",
+    "S8: No employee headcount, specific open roles, staff business-travel activity, office count, or annual travel booking value is stated.",
+    "S12: No employee headcount, hiring, business-travel, funding, spend, or annual travel booking value is stated."
+  ]
+}

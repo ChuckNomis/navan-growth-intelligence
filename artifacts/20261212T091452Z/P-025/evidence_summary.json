@@ -1,0 +1,600 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "headcount",
+    "found": "The document reports 172 employees.",
+    "value": "172 employees",
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "yes: count 172 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "The company description says team members are based across the UK and US.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "business_model",
+    "found": "The description characterizes the company as an in-house digital solutions team serving the healthcare and pharma industry.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "other",
+    "found": "The LinkedIn listing classifies the industry as Marketing Services.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "other",
+    "found": "The LinkedIn listing states that the company is privately held.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The listing gives the headquarters as Willington, Derbyshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "identity",
+    "found": "Bionical Health Ltd is described as a division of Bionical Solutions and is rebranded as Health Outcomes (Clinical).",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "identity",
+    "found": "Bionical Solutions is described as a provider of technology-enabled engagement and healthcare services to pharmaceutical, biotech, healthcare companies, and the NHS.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "identity",
+    "found": "Bionical Solutions is described as an international provider of technology-enabled engagement and healthcare services.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "business_model",
+    "found": "The company provides education and support to healthcare professionals and patients and delivers personalised experiences using human interactions and technology.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "other",
+    "found": "Gareth Williams was appointed CEO of Bionical Health Ltd.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "Bionical Solutions decided to demerge its Multi-Channel Engagement (Commercial) and Health Outcomes (Clinical) divisions into separate legal and operating entities within the parent company; the demerger was stated to complete on 1 August 2024.",
+    "value": null,
+    "source_url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "hiring",
+    "found": "A Biologics Community Nurse role was listed, but the job is now closed.",
+    "value": null,
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "travel",
+    "found": "The role requires travel to cover a region and deliver care to patients in their homes.",
+    "value": null,
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The role's stated salary range is \u00a335,000 to \u00a339,800 a year, with a car allowance.",
+    "value": "35000-39800 GBP",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Bionical Solutions and describes its services as personalised customer and patient experiences through omnichannel, digital, and patient support solutions.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "footprint",
+    "found": "The document describes services as UK and global.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "other",
+    "found": "The document states that a digital familial mapping tool was rolled out in over 30 countries.",
+    "value": "30 countries",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "other",
+    "found": "The document states that an iOS and Android app is deployed to over 35 countries to date.",
+    "value": "35 countries",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "growth",
+    "found": "The document reports nearly 225,000 engagement opportunities between sales representatives and HCPs for MED Select.",
+    "value": "225000 engagement opportunities",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "growth",
+    "found": "The document reports marketing resources produced and delivered for over 2 million patients.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "growth",
+    "found": "The document reports that MED Select has been used by over 14,000 pharmaceutical representatives.",
+    "value": "14000 representatives",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "The document reports that MED Select has been deployed by over 30 pharmaceutical companies.",
+    "value": "30 companies",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "growth",
+    "found": "The document reports that MED Select has been used by 12 of the top 20 pharmaceutical companies.",
+    "value": "12 companies",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "growth",
+    "found": "The document reports that more than 1,200 different HCPs use MED Select educational materials.",
+    "value": "1200 HCPs",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "growth",
+    "found": "The document reports that more than 40,000 patients received educational material.",
+    "value": "40000 patients",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "growth",
+    "found": "The document reports that 84% of HCPs said they would be more likely to engage with representatives offering MED Select.",
+    "value": "84 percent",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "growth",
+    "found": "The document reports that 87% of KAMs agreed MED Select helped facilitate an insightful, patient-focused call.",
+    "value": "87 percent",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "business_model",
+    "found": "The document describes Bionical's offerings as omnichannel operations, digital technology solutions, and health outcomes services.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "business_model",
+    "found": "The document describes nurse-led services including in-home support, on-site community and hospital services, virtual wards, and in-clinic nurse services.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "The document states that the company is ISO 9001 and 27001 accredited.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Clinical Solutions Manager, United States; full-time and remote.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "travel",
+    "found": "The role requires general travel of 40\u201350%, with possible periods above 50% for customer implementations.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "spend",
+    "found": "The role's listed total compensation is $120,000\u2013$140,000 per year.",
+    "value": "120000-140000 USD",
+    "source_url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "The document states that the company has offices in Golden, Colorado and Redwood City, California.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "BioIntelliSense describes a solution comprising wearables, gateways, applications, data services, and a clinical intelligence system for continuous monitoring.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "hiring",
+    "found": "Open Clinical Solutions Manager role located in Alaska.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "footprint",
+    "found": "The job posting identifies Alaska as a location where the role must be located or the candidate must relocate.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "spend",
+    "found": "The role lists total compensation of USD 120,000\u2013170,000 per year.",
+    "value": "120000-170000 USD",
+    "source_url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: spend is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "travel",
+    "found": "The role requires willingness and ability to travel up to 35\u201350% as needed.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: travel is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "footprint",
+    "found": "The posting states the company has offices in Golden, Colorado and Redwood City, California.",
+    "value": null,
+    "source_url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

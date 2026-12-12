@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261212T100212Z",
+  "evidence_bundle_sha256": "116d0f8a6edeeaa981f214ee5d2f94b7135a2f9943e27f4a3b2caf61b0b11848",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $82,000; bundle contains no direct current booking/spend evidence to corroborate or change that band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel frequency or requirements; international footprint and client services are not sufficient to establish travel intensity."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of expansion or contraction; zero current roles reported."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E44",
+        "E45"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Country deployments are product reach and do not establish operating footprint; several operational entities or distributed field operations are not evidenced."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4",
+        "E8",
+        "E17",
+        "E18",
+        "E24",
+        "E44"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Relevant company and footprint evidence exists, but material travel and growth evidence is missing; headcount/footprint sources are stale, proxy or have differing scope."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E8",
+        "E18",
+        "E24",
+        "E44"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence suggests potential scale and international scope but does not establish spend, travel needs or current operating complexity sufficiently to determine a different tier."
+      ]
+    },
+    "contradictions": {
+      "label": "material",
+      "evidence_ids": [
+        "E4",
+        "E8",
+        "E18",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current statement says fewer than 100 employees while older sources report 632 UK employees and over 700 worldwide; scope/date may explain some differences. The 85 estimate also differs, but is undated and not a current comparable observation."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 10536,
+    "output_tokens": 397,
+    "latency_ms": 4035,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

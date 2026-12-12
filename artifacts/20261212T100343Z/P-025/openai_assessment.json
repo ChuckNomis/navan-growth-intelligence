@@ -1,0 +1,122 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261212T100503Z",
+  "evidence_bundle_sha256": "3630fbd455d6a5254fd14d57c9bd1595592b95ed5bebe6bf5c21eed6f678e90b",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $82,000, but no direct, current booking or travel-spend evidence validates or contradicts it."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle explicitly lacks travel evidence; business model and footprint do not establish travel frequency."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated current evidence demonstrates growth or decline; historical, undated product deployment claims and the stale 2024 description do not establish a 6–12 month trajectory."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E15",
+        "E51",
+        "E52"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates UK/US operations and UK/global services, but does not establish legal-entity structure or operational travel requirements."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E5",
+        "E6",
+        "E15",
+        "E16",
+        "E18",
+        "E28",
+        "E51",
+        "E52",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and some entity/footprint information are supported, but material current travel and booking evidence is absent, and key footprint/product claims lack clear dates."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E15",
+        "E16",
+        "E28",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "UK/US and global-market signals, plus differing headcount material, may affect assumptions, but there is no direct travel-spend or travel-frequency evidence sufficient to establish a different tier or follow-up."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E3",
+        "E4",
+        "E8",
+        "E44",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The official statement says fewer than 100 employees while company-page member counts report 172 and an April 2024 company report gives 632 UK employees. This may reflect date/scope changes or different counts; the record does not clarify. Under the headcount-specific rule, differing counts of this company are not themselves contradictions, and they do not establish a contradiction in travel spend."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 12758,
+    "output_tokens": 477,
+    "latency_ms": 3887,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

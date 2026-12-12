@@ -21,7 +21,7 @@ from navan_growth.domain.enums import (
 from navan_growth.domain.schemas import (
     Evidence, EvidenceBundle, ExtractedObservation, ExtractionResult, NormalizedLead, SourceDocument, Usage,
 )
-from navan_growth.research.tools import ResearchSession, _page_key, linked_company_page
+from navan_growth.research.tools import ResearchSession, _page_key, about_page, linked_company_page
 from navan_growth.research.validation import (
     HEADCOUNT_WORDS, count_in_excerpt, freshness, range_in_excerpt, usd_in_excerpt, value_in_excerpt,
 )
@@ -232,28 +232,33 @@ def _name_pattern(name: str) -> str:
 
 def home_identity(lead: NormalizedLead, session: ResearchSession, evidence_id: str,
                   as_of: datetime) -> tuple[Evidence | None, str | None]:
-    """The entity check by code (ADR-013): a verified identity item when the home page of the supplied domain names
-    the company. No model call. A parked page, or a page that names another company (a redirect), gives no item.
+    """The entity check by code (ADR-013): a verified identity item when the home page of the supplied domain, or its
+    about page (ADR-024: a home page can show the name as a picture only), names the company. No model call.
+    A parked page, or a page that names another company (a redirect), gives no item.
     shortcut: a name match on the page text; a short common name can match by chance. The review flow checks it.
     """
     source = next((s for s in session.sources if s.url == session.home_url
                    and s.retrieval_status == RetrievalStatus.OK), None)
     if source is None:
         return None, "home page not retrieved: no entity check by code" if session.home_url else None
-    text = session.contents[source.source_id]
-    if _PARKED.search(normalize_text(text)):
+    if _PARKED.search(normalize_text(session.contents[source.source_id])):
         return None, f"{source.source_id}: the home page is a parked or for-sale page"
-    for name in sorted(_names(lead), key=len, reverse=True):
+    about = [s for s in session.sources if s.retrieval_status == RetrievalStatus.OK and s.scope == EntityScope.ENTITY
+             and s.source_type == SourceType.OFFICIAL_SITE and s is not source and about_page(s.url)]
+    checks = [(s, n) for s in [source, *about] for n in sorted(_names(lead), key=len, reverse=True)]
+    for page, name in checks:
+        text = session.contents[page.source_id]
         if match := re.search(_name_pattern(name), text, re.IGNORECASE):
             excerpt = " ".join(text[max(0, match.start() - 80):match.end() + 120].split())
-            obs = ExtractedObservation(source_id=source.source_id, evidence_type=EvidenceType.IDENTITY,
-                                       observation=f"The home page of {lead.canonical_domain} names "
+            where = "home" if page is source else "about"
+            obs = ExtractedObservation(source_id=page.source_id, evidence_type=EvidenceType.IDENTITY,
+                                       observation=f"The {where} page of {lead.canonical_domain} names "
                                                    f"{lead.lead.company_name} (code check, no model).",
                                        supporting_excerpt=excerpt, scope=EntityScope.ENTITY)
-            item, _ = to_evidence(obs, source, text, evidence_id, as_of)
+            item, _ = to_evidence(obs, page, text, evidence_id, as_of)
             if item.validation_status == ValidationStatus.VERIFIED:
                 return item, None
-    return None, f"{source.source_id}: the home page does not name {lead.lead.company_name}"
+    return None, f"{source.source_id}: the home page and the about pages do not name {lead.lead.company_name}"
 
 
 def entity_match(lead: NormalizedLead, bundle: EvidenceBundle) -> EntityMatch:

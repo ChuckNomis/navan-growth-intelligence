@@ -1,0 +1,754 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Bionical provides digital and technology-enabled services to life sciences and healthcare organisations.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Bionical operates as a service-led digital organisation focused on digital platforms, technology-enabled engagement solutions, and associated professional services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "footprint",
+    "found": "Bionical operates primarily in the UK and the US.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "headcount",
+    "found": "Bionical employs fewer than 100 employees.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai contradictions: material"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "business_model",
+    "found": "Bionical's supply chains are primarily limited to IT services, software, professional services, facilities, and general business support services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "official_filing",
+    "found": "The statement is made pursuant to section 54(1) of the Modern Slavery Act 2015 and constitutes the Group's statement for financial year 2025.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "official_filing",
+    "found": "The statement was approved on 11 February 2026.",
+    "value": "11 February 2026",
+    "source_url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "headcount",
+    "found": "Bionical Solutions Limited employed 632 employees in the UK in April 2024.",
+    "value": "632 employees",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: material"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "yes: count 632 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "footprint",
+    "found": "Bionical Solutions employed staff in the UK.",
+    "value": null,
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "other",
+    "found": "The workforce was 86% female and 14% male in April 2024.",
+    "value": null,
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "other",
+    "found": "The median hourly pay gap was 10.40% skewed towards female employees.",
+    "value": "10.4 percent",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "other",
+    "found": "The mean hourly pay gap was 2.43% skewed towards male employees.",
+    "value": "2.43 percent",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "other",
+    "found": "The median bonus gap was 5.66% skewed towards male employees.",
+    "value": "5.66 percent",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The mean bonus gap was 40.19% skewed towards male employees.",
+    "value": "40.19 percent",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "other",
+    "found": "25% of female employees and 51% of male employees received a bonus.",
+    "value": null,
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "other",
+    "found": "The report states that 3 of the 4 highest-value bonuses were paid to men.",
+    "value": "3 bonuses",
+    "source_url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "identity",
+    "found": "Bionical Solutions Group Limited identifies itself as Bionical and provides clinical, commercial, and digital services to life sciences companies in the UK and US.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "headcount",
+    "found": "Bionical reports a staff of over 700 worldwide at the time of publication.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: material"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "business_model",
+    "found": "Bionical describes its business as organized into three areas: Clinical, Digital, and Commercial, providing patient-support, technology, and outsourced sales services.",
+    "value": "3 business areas",
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "business_model",
+    "found": "Bionical states it is a services provider rather than a goods provider, with supply chains limited to general business support goods and services.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "official_filing",
+    "found": "The statement is made pursuant to section 54(1) of the Modern Slavery Act 2015 and covers the financial year ending 30 September 2023.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "official_filing",
+    "found": "The statement was approved by the Joint CEOs of Bionical Solutions Group Limited on 4 December 2023 and is to be reviewed annually.",
+    "value": null,
+    "source_url": "https://www.bionical.com/modern-slavery-statement.pdf",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "identity",
+    "found": "The LinkedIn document identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "headcount",
+    "found": "The LinkedIn document reports 172 employees for the described company.",
+    "value": "172 employees",
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible",
+      "openai contradictions: material"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "yes: count 172 >= 150 (Tier 3 to Tier 2; needs human approval and the evidence gates) (the largest known minimum wins, ADR-018)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "footprint",
+    "found": "The described team has members based across the UK and US.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "footprint",
+    "found": "The LinkedIn document lists headquarters in Willington, Derbyshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "business_model",
+    "found": "The described team provides digital solutions for the healthcare and pharma industry, including customized engagement programs and bespoke solutions.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/bionical-limited",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as BIONICAL SOLUTIONS LIMITED, company number 04313379.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company status as Active and type as Private Limited Company.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "footprint",
+    "found": "The registered office address is in England, United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "other",
+    "found": "The company\u2019s stated nature of business includes information technology service activities and other human health activities.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "other",
+    "found": "The document lists NORTH 51 LIMITED as a previous company name.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/04313379",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as BIONICAL SOLUTIONS GROUP LIMITED, a private limited company, company number 11662879.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "official_filing",
+    "found": "Companies House register lists the company as active and gives its registered office address in Willington, Derbyshire, England.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "business_model",
+    "found": "The company\u2019s stated nature of business is activities of other holding companies n.e.c. (SIC 64209).",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "The registered office is in England; the country of origin is the United Kingdom.",
+    "value": null,
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "other",
+    "found": "The register records one registered charge, which is outstanding.",
+    "value": "1 charges",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/11662879",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "identity",
+    "found": "The website identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://www.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "business_model",
+    "found": "Bionical describes providing digital solutions that personalize customer and patient experiences.",
+    "value": null,
+    "source_url": "https://www.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "footprint",
+    "found": "The company lists a UK headquarters in Derbyshire, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "footprint",
+    "found": "The company lists a US headquarters in Flemington, New Jersey, United States.",
+    "value": null,
+    "source_url": "https://www.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "identity",
+    "found": "The document identifies the company as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "business_model",
+    "found": "Bionical Solutions describes itself as providing omnichannel, digital, and patient support solutions that personalize customer and patient experiences.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "footprint",
+    "found": "The document states that a digital application has been deployed in over 35 countries.",
+    "value": "35 countries",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high",
+      "openai evidence_sufficiency: partial",
+      "openai misalignment_risk: possible"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "other",
+    "found": "The document states that a familial mapping tool was rolled out in over 30 countries.",
+    "value": "30 countries",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: high"
+    ],
+    "used_by_decision": true,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "other",
+    "found": "The document reports more than 40,000 patients received educational material in one active UK program.",
+    "value": "40000 patients",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "other",
+    "found": "The document reports more than 1,200 different HCPs use MED Select educational materials.",
+    "value": "1200 HCPs",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "other",
+    "found": "The document reports 84% of HCPs said they would be more likely to engage with reps offering MED Select.",
+    "value": "84 percent",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "other",
+    "found": "The document reports that MED Select has been used by 12 of the top 20 pharmaceutical companies.",
+    "value": "12 companies",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E50",
+    "evidence_type": "other",
+    "found": "The document reports nearly 225,000 engagement opportunities between sales representatives and HCPs.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E51",
+    "evidence_type": "other",
+    "found": "The document reports marketing resources were produced and delivered for over 2 million patients.",
+    "value": null,
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E52",
+    "evidence_type": "other",
+    "found": "The document reports MED Select was used by over 14,000 pharmaceutical representatives.",
+    "value": "14000 representatives",
+    "source_url": "https://creds.bionical.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E53",
+    "evidence_type": "identity",
+    "found": "The page identifies the service as Bionical Solutions.",
+    "value": null,
+    "source_url": "https://uk-api.bionical.com/forgotpassword",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

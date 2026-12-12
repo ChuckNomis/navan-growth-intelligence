@@ -1,0 +1,135 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-cloudnc.com-20261212T092436Z",
+  "evidence_bundle_sha256": "547f0ade667227ddb57717932061fa4e9c9a8d28e024ca5b368f62dff6030219",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $44,000, but there is no current, scoped direct evidence of annual travel spend or booking volume; proxies cannot establish a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "One reported conference attendance is occasional, not evidence of a travel run rate; no direct evidence of frequent travel or limited travel."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current hiring indicates expansion across multiple countries, but does not establish that the growth is rapid."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E5",
+        "E8",
+        "E9",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E23",
+        "E24"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence indicates operations across several countries and regulated-sector manufacturing/customer contexts; scope and practical onboarding requirements are not fully established."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E26",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle contains relevant company and current hiring evidence, but lacks direct current evidence on annual travel spend and travel intensity; several footprint items are inferred from hiring locations."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E26",
+        "E36"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Hiring and footprint suggest possible differences in growth or support needs, but evidence does not establish a different travel-spend tier."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle reports no conflicts, but there is no current direct travel-spend evidence to compare with the entered GBV; historical or undated items do not resolve that check."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 17237,
+    "output_tokens": 457,
+    "latency_ms": 2722,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

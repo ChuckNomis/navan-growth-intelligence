@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E20: the count is not next to a headcount word in the excerpt; value dropped",
+    "E21: the excerpt does not name the headcount fact; value dropped",
+    "E35: value 2000000-2000000 patients is not written in the excerpt; dropped",
+    "E41: the count is not next to a headcount word in the excerpt; value dropped",
+    "E49: value 40-50 % is not written in the excerpt; dropped",
+    "E50: value 40-50 % is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S2: The document title identifies the statement as 2026, while the approval text says it is the statement for financial year 2025.",
+    "S11: The source describes BioIntelliSense, not Bionical Solutions, and is hosted on a BioIntelliSense Lever job-board URL."
+  ],
+  "missing_information": [
+    "S3: The supplied document is from LinkedIn, not the supplied company domain, and official_site text was not retrieved; the relationship between this LinkedIn page and the company at bionical.com cannot be verified.",
+    "S8: The document does not state company employee headcount, open roles, staff business travel, travel spend, annual travel booking value, funding, or office count.",
+    "S10: No headcount, hiring, footprint, funding, travel, growth, support, business model, spend, booking GBV, or official filing information is stated.",
+    "S11: The supplied document is a BioIntelliSense job listing, while the named company and supplied domain are Bionical Solutions and bionical.com; no official-site text was provided to verify whether they are related. The role and company facts therefore have unknown scope."
+  ]
+}

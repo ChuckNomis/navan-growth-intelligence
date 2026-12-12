@@ -1,0 +1,312 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 7,
+  "extracts": 14,
+  "summary": "### NexGen Cloud \u2014 research summary\n\n- **Identity and business:** The supplied domain belongs to NexGen Cloud, a UK-owned AI cloud and infrastructure company founded in 2020. Its official site describes a full-stack AI cloud platform; a job posting identifies Hyperstack as its self-serve, on-demand platform for AI, HPC and compute-heavy workloads. The business serves enterprise customers and AI teams.\n- **Headcount:** LinkedIn\u2019s company page was extracted, but the available extract did not provide a headcount. Search results showed a **51\u2013200 employee** range, but that snippet is not extracted evidence, so I cannot verify or report it as a finding.\n- **Locations and operating footprint:** The company announced a new London headquarters and hiring plans in an official news post. Data Center Dynamics reported that NexGen Cloud brought its second European cloud region online in Oulu, Finland. This indicates infrastructure across at least the UK and Finland, but does not establish the full office or legal-entity footprint.\n- **Travel requirements:** An extracted Deployment Engineer \u2013 Datacentre posting requires willingness to travel internationally about **50%** of the time, with trips potentially short-notice and lasting days to weeks. This is direct evidence of substantial travel for at least some infrastructure roles.\n- **Growth and funding:** NexGen Cloud\u2019s official announcement says it raised **$45 million in Series A funding** in April 2025 to support global expansion and European sovereign AI infrastructure. Its London HQ announcement also describes ambitious hiring plans.\n- **Onboarding/support complexity:** The company\u2019s sovereign cloud positioning and infrastructure in multiple European countries suggest cross-border operational complexity. The sources reviewed did not establish the number of countries with employees, offices, or legal entities.\n\n**Gaps and caveats:** The LinkedIn page extract did not expose company-size details; the full office and legal-entity footprint remains unclear. The evidence supports the identity as NexGen Cloud at nexgencloud.com, with no material identity conflict found.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.nexgencloud.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "search",
+      "query": "nexgencloud.com about careers locations",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/careers",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.nexgencloud.com/jobs/detail",
+        "https://www.nexgencloud.com/culture",
+        "https://www.nexgencloud.com/contact"
+      ],
+      "published_dates": [
+        "Wed, 27 Nov 2024 00:00:00 GMT",
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Thu, 12 Feb 2026 00:00:00 GMT",
+        "Wed, 19 Nov 2025 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7996
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/careers",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 14935
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5741
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11753
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/nexgencloud?error=true",
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/4678513101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4839505101",
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4770506101",
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/4873745101"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "jobs",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/nexgencloud",
+        "https://job-boards.eu.greenhouse.io/nexgencloud"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1280
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3770
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud LinkedIn company page company size industry locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/slvyQdqyU6uM",
+        "https://www.tamtam.ai/c/nexgen-cloud",
+        "https://uk.linkedin.com/company/nexgencloud",
+        "https://www.linkedin.com/company/nexgen-cloud",
+        "https://www.linkedin.com/company/nex-gen-cloud-incorporated"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/nexgencloud",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1725
+    },
+    {
+      "tool": "search",
+      "query": "site:nexgencloud.com NexGen Cloud locations offices data centre Europe US Singapore hiring expansion funding",
+      "status": "ok",
+      "urls": [
+        "https://nexgencloud.com/about",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+        "https://www.nexgencloud.com/news/nexgen-clouds-1-billion-ai-supercloud-to-turbocharge-ai-in-europe",
+        "https://www.nexgencloud.com/hubfs/channel%20partners%20info%20pack%20-%20NexGen%20Cloud.pdf"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 19 May 2026 09:03:26 GMT",
+        "Tue, 08 Apr 2025 04:00:00 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://nexgencloud.com/about",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 7392
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-cloud-secures-45-million-in-series-a-funding-to-expand-sovereign-ai-infrastructure-in-europe",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2637
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/news/nexgen-clouds-1-billion-ai-supercloud-to-turbocharge-ai-in-europe",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3883
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4785041101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4834834101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/nexgencloud/jobs/4837797101",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:job-boards.greenhouse.io/nexgencloud NexGen Cloud jobs location remote London Netherlands Germany",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.greenhouse.io/nexgencloud/jobs/4774324101",
+        "https://job-boards.greenhouse.io/nexgencloud"
+      ],
+      "published_dates": [
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.greenhouse.io/nexgencloud/jobs/4774324101",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1698
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/comparethecloud-net_nexgen-cloud-opens-city-of-london-headquarters-activity-7462517585834635264-geff",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud office locations data centres countries official NexGen Cloud 2025 Europe expansion",
+      "status": "ok",
+      "urls": [
+        "https://graphiq.ai/dossier/nexgen-cloud-headquarters-office-locations",
+        "https://www.datacenterdynamics.com/en/news/nexgen-cloud-hires-nscales-dan-thomas-as-chief-infrastructure-officer",
+        "https://www.nexgencloud.com/news/nexgen-cloud-continues-uk-commitment-with-new-london-hq-executive-appointments-and-ambitious-hiring-plans",
+        "https://www.cbinsights.com/company/nexgen-cloud"
+      ],
+      "published_dates": [
+        null,
+        "Thu, 19 Nov 2026 00:00:00 GMT",
+        "Tue, 19 May 2026 09:03:26 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.datacenterdynamics.com/en/news/nexgen-cloud-hires-nscales-dan-thomas-as-chief-infrastructure-officer",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4292
+    },
+    {
+      "tool": "search",
+      "query": "NexGen Cloud job posting travel customer site field work careers NexGen Cloud",
+      "status": "ok",
+      "urls": [
+        "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/5044278101",
+        "https://builtin.com/company/nexgen-cloud/jobs",
+        "https://www.nexgencloud.com/careers?hsLang=en-us",
+        "https://www.landed.jobs/companies/nexgen-cloud",
+        "https://www.nexgencloud.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Sat, 05 Dec 2026 12:00:00 GMT",
+        "Wed, 27 Nov 2024 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://job-boards.eu.greenhouse.io/nexgencloud/jobs/5044278101",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2902
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.nexgencloud.com/jobs/detail"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.nexgencloud.com/jobs/detail",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 327
+    }
+  ]
+}

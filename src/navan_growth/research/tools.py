@@ -149,6 +149,32 @@ def job_page(url: str, domain: str, company_name: str) -> bool:
                                        or any(s in _JOB_SEGMENTS for s in segments))
 
 
+# Exact names: "company-acquisition" is an article about another company, not the company's own about page.
+_ABOUT_SEGMENTS = {"about", "about-us", "company", "our-company", "who-we-are", "our-story"}
+
+
+def about_page(url: str) -> bool:
+    """ADR-024: the path ends with an about name and has no story segment (blog, news, press)."""
+    segments = [s for s in unquote(urlsplit(url).path).lower().split("/") if s]
+    return bool(segments) and segments[-1] in _ABOUT_SEGMENTS and not any(s.startswith(_STORY_SEGMENTS) for s in segments)
+
+
+def job_listing(url: str, domain: str) -> bool:
+    """ADR-024: an official page or a job board root that lists the open roles. The date that a search gives for it
+    is the date of the page, not of its roles, so it is not used. A labelled date in the page text still
+    counts. A URL with a query can be one role: not a listing."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    segments = [s for s in unquote(parts.path).lower().split("/") if s]
+    if parts.query or any(s.startswith(_STORY_SEGMENTS) for s in segments):
+        return False
+    if any(host == b or host.endswith("." + b) for b in JOB_BOARDS):
+        return len(segments) == 1
+    if not on_domain(url, domain):
+        return False
+    return segments[-1] in (_JOB_SEGMENTS | {"openings"}) - {"job", "vacancy"} if segments else host.split(".")[0] in ("careers", "jobs")
+
+
 def observed_open(e, domain: str, company_name: str) -> date | None:
     """ADR-019: a verified hiring item from a live job page of this company is current hiring evidence, observed
     open on its retrieval date. It is not a publication date: published_at and the freshness label stay unknown.
@@ -294,6 +320,21 @@ class ResearchSession:
             self.trace.append({"tool": "jobs", "status": "ok", "urls": boards})
             return self._extract(boards).get("results", [])
 
+    def headcount(self, company_name: str) -> list[dict]:
+        """ADR-024: one search on the official domain for the employee count, then extract the first result. The
+        agent finds a statement with a count in some runs only (P-025). Uses the search and extract budgets.
+        shortcut: the first result only; it can be a page without a count."""
+        with self._lock:
+            if self.blocked_reason or self._over_time():
+                return []
+            response = self._search(f"{company_name} number of employees", include_domains=[self.domain])
+            urls = [r["url"] for r in response.get("results", []) if on_domain(r["url"], self.domain)][:1]
+            tried = {_page_key(s.url) for s in self.sources}
+            if not urls or _page_key(urls[0]) in tried:
+                return []
+            self.trace.append({"tool": "headcount", "status": "ok", "urls": urls})
+            return self._extract(urls).get("results", [])
+
     def fill(self) -> list[dict]:
         """After the agent (ADR-015): extract the search results that nobody extracted, up to the remaining extract
         budget. Official pages first, then one LinkedIn company page, then job boards. Other sites are left out."""
@@ -413,6 +454,8 @@ class ResearchSession:
         """A page that the site map step retrieved before any search gets the date that a later search gives."""
         published = _date(meta.get("published_date"))
         for i, s in enumerate(self.sources):
+            if job_listing(s.url, self.domain):
+                continue  # The stored page decides: a search alias (?utm_source=x) must not add the date again.
             if _page_key(s.url) == _page_key(url) and s.published_at is None and published is not None and published <= s.retrieved_at.date():
                 self.sources[i] = s.model_copy(update={"published_at": published})
 
@@ -422,7 +465,8 @@ class ResearchSession:
         meta = self._seen.get(url, {})
         ok = status == RetrievalStatus.OK
         retrieved = self.now()
-        published = _date(meta.get("published_date"))
+        # ADR-024: P-009, the search date 2024-11-27 of the careers page made 12 open roles stale.
+        published = None if job_listing(url, self.domain) else _date(meta.get("published_date"))
         if published is not None and published > retrieved.date():
             published = None  # A future date is not known yet.
         if published is None and ok:  # Before redaction: the phone mask hides an ISO date. Only the date is kept.

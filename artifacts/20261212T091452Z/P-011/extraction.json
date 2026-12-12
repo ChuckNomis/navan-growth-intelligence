@@ -1,0 +1,43 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E9: value 1-1 offices is not written in the excerpt; dropped",
+    "E10: value 1-1 offices is not written in the excerpt; dropped",
+    "E11: value 1-1 offices is not written in the excerpt; dropped",
+    "E21: value 160-160 USD is not written in the excerpt; dropped",
+    "E22: value 1-1 countries is not written in the excerpt; dropped",
+    "E24: value 100-100 x is not written in the excerpt; dropped",
+    "E25: value 1000-1000 x is not written in the excerpt; dropped",
+    "E35: value 1-1 countries is not written in the excerpt; dropped",
+    "E40: value 1-1 years is not written in the excerpt; dropped",
+    "E42: the excerpt does not name the headcount fact; value dropped",
+    "E49: value 2-2 offices is not written in the excerpt; dropped",
+    "E50: value 4-4 countries/regions is not written in the excerpt; dropped",
+    "E51: value 160-160 USD is not written in the excerpt; dropped",
+    "E53: value 1-1 countries is not written in the excerpt; dropped",
+    "E56: value 160000000-160000000 USD is not written in the excerpt; dropped",
+    "E57: value 1-1 offices is not written in the excerpt; dropped",
+    "E58: value 1-1 countries is not written in the excerpt; dropped",
+    "E74: value 1-1 countries is not written in the excerpt; dropped",
+    "E75: value 1-1 countries is not written in the excerpt; dropped",
+    "E76: value 1-1 countries is not written in the excerpt; dropped",
+    "E77: value 1-1 countries is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [
+    "S7: The apprenticeship duration is stated as 60 months, while the phase descriptions list months 1\u201318, 18\u201321, and 22\u201324+, which do not clearly reconcile with 60 months."
+  ],
+  "missing_information": [
+    "S2: The document lists four office locations, but the footprint observations above include only the three locations with explicit country names; the London and Oxford entries both identify the UK.",
+    "S2: The team list is not explicitly stated to be a complete headcount; the count of 111 is based on the names listed.",
+    "S3: The document ends with \u201cOur Vacancies /\u201d but provides no individual open role titles or locations.",
+    "S5: The document does not list distinct open roles, so no hiring items can be extracted.",
+    "S5: The document does not specify the exact headcount; \u201c110+\u201d is a lower-bound expression.",
+    "S7: No distinct open role is identified: the 2026 internship positions and 2025/2026 apprenticeship cohort are explicitly closed. The Quantum Engineer programme is described, but the page does not explicitly state whether that role is currently open.",
+    "S7: The page lists four internship hubs, but does not establish that these are company offices or locations of open roles.",
+    "S9: The document does not state the funding round's date or period.",
+    "S9: The document does not provide staff travel, headcount, hiring, or office-count information.",
+    "S14: The document lists 20 open roles; only 12 hiring items are included due to the per-page limit. Additional roles include Senior Quantum Engineer - Quantum Processors; Senior Quantum Engineer - Quantum-Classical Circuits; Senior IC Validation Engineer; Electronics Technician; Lead Engineer, 3D Integration & Advanced Packaging; Senior Electrical Characterisation Engineer; QEC and Algorithms Scientist; Quantum Theory Internship Programme 2027.",
+    "S14: The document does not state employee headcount, travel activity, travel spend, or annual travel booking value."
+  ]
+}

@@ -63,6 +63,8 @@ def run_research(lead: NormalizedLead, session: ResearchSession,
     version, system = load_prompt(PROMPT)
     seeded = session.seed()  # Code, not the agent, retrieves the official pages (ADR-013).
     seeded += session.jobs(lead.lead.company_name)  # ADR-019: the company's job board, by code. Before the guard.
+    if not session.blocked_reason:
+        seeded += session.headcount(lead.lead.company_name)  # ADR-024: the official employee count, by code.
     if session.blocked_reason:  # A credential or quota error: no model call.
         session.close()
         return ResearchOutcome(session, StageStatus.FAILED, None, version, warnings=[f"research blocked: {session.blocked_reason}"])

@@ -1,0 +1,345 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Bionical Solutions \u2014 bionical.com\n\n- **Identity:** The LinkedIn company page identifies Bionical Solutions as a healthcare- and pharma-focused digital solutions business, with team members in the UK and US. The company\u2019s public materials describe technology-enabled engagement and healthcare services for pharmaceutical, biotech, healthcare and NHS clients. The official site extraction failed, so the company description and addresses are supported by extracted LinkedIn and other public pages rather than a successful extraction of the main site.\n- **Headcount:** LinkedIn extraction did not provide a company-size range or a reliable employee count. Third-party search results conflict: one reports a 51\u2013200 range, while another claims 703 employees. Neither was verified from an extracted primary source, so headcount remains uncertain.\n- **Offices and locations:** Public search results list UK headquarters in Willington, Derbyshire, and US headquarters in Flemington, New Jersey. The extracted LinkedIn page supports a UK-and-US workforce, but the official address pages could not be extracted.\n- **Business model and travel:** An extracted NHS job advert for a Biologics Community Nurse describes patient-care work in a community setting, indicating that at least some roles involve work beyond a central office. Bionical\u2019s extracted credentials material describes face-to-face and virtual nurse-led services, including in-home services. This supports direct travel requirements for some clinical roles, but does not establish how widespread travel is across the company.\n- **Growth and complexity:** A 2024 PR Newswire announcement, extracted successfully, reports the appointment of a CEO for Bionical Health. I found no verified evidence in the retrieved sources of funding, office expansion, or a broader hiring surge. Evidence supports operations or staff in two countries, but does not establish the number of legal entities or the full country footprint.\n\n**Gaps and caveats:** The main official site and several official pages failed extraction; the careers page also failed, and no current company job postings were verified. LinkedIn extraction succeeded, but did not expose the size range. Headcount therefore remains unresolved, and the third-party figures should not be treated as confirmed.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://bionical.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.bionical.com",
+      "status": "ok",
+      "urls": 9
+    },
+    {
+      "tool": "extract",
+      "url": "https://bionical.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+        "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+        "https://jobs.workable.com/view/9uuxasYF15UtgUUrW2wVRy/hybrid-presales-engineer---apac-in-kuala-lumpur-at-innovatrics",
+        "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2?src=LinkedIn&urlHash=lxPU",
+        "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com Bionical Solutions about locations careers jobs countries",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://bionical.com",
+        "https://www.bionical.com",
+        "https://www.bionical.com/whats-new",
+        "https://www.bionical.com/get-in-touch"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Sun, 05 Apr 2026 13:16:16 GMT",
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are/our-code-of-conduct",
+      "source_id": "S2",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions LinkedIn company page company size industry locations",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://www.linkedin.com/company/bionical-limited",
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://data-surfer.com/company/bionical-solutions-687251",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/bionical-limited",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3700
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com/careers Bionical Solutions jobs careers",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/careers"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/careers",
+      "source_id": "S4",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_careersatbionical-recruiting-healthcare-activity-7054467659844706304-SNXM",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/bionical-limited_job-bionical-activity-7078018775609942016-Dw5u",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs careers hiring 2025 2026 official job postings",
+      "status": "ok",
+      "urls": [
+        "https://employmenthero.com/uk/jobs/organisations/mkvbcffxn4",
+        "https://www.ziprecruiter.com/e/Bionical-What-are-Bionical-jobs",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339/employee-directory"
+      ],
+      "published_dates": [
+        null,
+        "Tue, 02 Jun 2026 00:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions expansion office acquisition funding news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.owler.com/company/bionical",
+        "https://pitchbook.com/profiles/company/125238-61",
+        "https://hrtoday.in/bionical-solutions-appoints-gareth-williams-as-ceo-of-bionical-health-ltd",
+        "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+        "https://app.fundz.net/executives/bionical-solutions-hired-27a2"
+      ],
+      "published_dates": [
+        null,
+        null,
+        "Thu, 20 Jun 2024 19:50:36 GMT",
+        "Wed, 19 Jun 2024 07:30:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3166
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com \"countries\" Bionical Solutions global offices legal entities",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://www.bionical.com",
+        "https://bionical.com",
+        "https://www.bionical.com/get-in-touch",
+        "https://www.bionical.com/what-we-do/engagement-platforms"
+      ],
+      "published_dates": [
+        null,
+        "Sun, 05 Apr 2026 13:16:16 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/what-we-do/engagement-platforms",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/get-in-touch",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/in/[redacted]",
+      "status": "blocked",
+      "reason": "personal profile"
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions field based travel job posting nurse patient support UK US",
+      "status": "ok",
+      "urls": [
+        "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+        "https://creds.bionical.com",
+        "https://www.ziprecruiter.com/e/Bionical-What-are-Bionical-jobs",
+        "https://uk.indeed.com/cmp/Bionical-Solutions/reviews?fjobcat=mednurse"
+      ],
+      "published_dates": [
+        "Fri, 24 Nov 2023 00:00:00 GMT",
+        null,
+        "Tue, 02 Jun 2026 00:00:00 GMT",
+        "Thu, 03 Apr 2025 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0393-23-0054",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1540
+    },
+    {
+      "tool": "extract",
+      "url": "https://creds.bionical.com",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13254
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/bionical-limited \"Company size\" Bionical Solutions",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/bionical-limited"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions company employees headcount 2025 official LinkedIn 51-200",
+      "status": "ok",
+      "urls": [
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339",
+        "https://uk.globaldatabase.com/company/bionical-solutions-limited",
+        "https://www.linkedin.com/company/bionical-limited",
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://data-surfer.com/company/bionical-solutions-687251"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/whats-new",
+        "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+        "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+        "https://jobs.workable.com/view/9uuxasYF15UtgUUrW2wVRy/hybrid-presales-engineer---apac-in-kuala-lumpur-at-innovatrics",
+        "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2?src=LinkedIn&urlHash=lxPU"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5889
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6288
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/whats-new",
+      "source_id": "S12",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.workable.com/view/9uuxasYF15UtgUUrW2wVRy/hybrid-presales-engineer---apac-in-kuala-lumpur-at-innovatrics",
+      "source_id": "S13",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2?src=LinkedIn&urlHash=lxPU",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "404 page not found",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

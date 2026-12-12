@@ -1,0 +1,693 @@
+[
+  {
+    "evidence_id": "E1",
+    "evidence_type": "identity",
+    "found": "Callosum describes itself as an Intelligent Systems Company.",
+    "value": null,
+    "source_url": "https://callosum.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E2",
+    "evidence_type": "business_model",
+    "found": "Callosum builds infrastructure for heterogeneous chips and intelligence to co-evolve.",
+    "value": null,
+    "source_url": "https://callosum.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E3",
+    "evidence_type": "business_model",
+    "found": "Callosum offers APIs for tailored inference, optimizing models and hardware together.",
+    "value": null,
+    "source_url": "https://callosum.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E4",
+    "evidence_type": "identity",
+    "found": "Callosum presents itself as a place for scientists and engineers to solve difficult problems.",
+    "value": null,
+    "source_url": "https://callosum.com/join-us",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E5",
+    "evidence_type": "identity",
+    "found": "The LinkedIn company page identifies the company as Callosum.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "excerpt_mismatch",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: excerpt_mismatch, not verified"
+  },
+  {
+    "evidence_id": "E6",
+    "evidence_type": "headcount",
+    "found": "The page reports 38 employees.",
+    "value": "38 employees",
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: not an official count, or a LinkedIn company-page count or range, with its number in the excerpt and entity scope"
+  },
+  {
+    "evidence_id": "E7",
+    "evidence_type": "footprint",
+    "found": "The page lists headquarters in London, United Kingdom.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E8",
+    "evidence_type": "hiring",
+    "found": "A recent post says Callosum is hiring for its London office, but does not identify any open role.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E9",
+    "evidence_type": "funding",
+    "found": "A recent post references an article about Plural investing in Callosum; no funding amount is stated.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E10",
+    "evidence_type": "business_model",
+    "found": "The company describes itself as building infrastructure where heterogeneous chips and intelligence co-evolve.",
+    "value": null,
+    "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E11",
+    "evidence_type": "identity",
+    "found": "Callosum describes itself as an Intelligent Systems Company at the intersection of frontier AI and compute.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/introducing-callosum",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E12",
+    "evidence_type": "business_model",
+    "found": "Callosum co-evolves chips and intelligence together and builds systems for AI teams and chip makers.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/introducing-callosum",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E13",
+    "evidence_type": "funding",
+    "found": "Callosum raised $10.25 million in pre-seed funding.",
+    "value": "10.25 USD",
+    "source_url": "https://www.callosum.com/blog/introducing-callosum",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E14",
+    "evidence_type": "other",
+    "found": "The pre-seed round was led by Plural and included 22 investors.",
+    "value": "22 investors",
+    "source_url": "https://www.callosum.com/blog/introducing-callosum",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E15",
+    "evidence_type": "other",
+    "found": "Callosum says its founding team has experience across named universities and companies.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/introducing-callosum",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E16",
+    "evidence_type": "funding",
+    "found": "Callosum reports $10.25M in funding, led by Plural, with support from ARIA and the Sov AI Fund.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/sov-ai-investment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E17",
+    "evidence_type": "footprint",
+    "found": "Callosum is described as London-based.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/sov-ai-investment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E18",
+    "evidence_type": "business_model",
+    "found": "Callosum says it is building infrastructure for Heterogeneous Intelligence, where different models run across diverse chip architectures as a unified system.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/sov-ai-investment",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E19",
+    "evidence_type": "identity",
+    "found": "Callosum is described as an AI infrastructure company.",
+    "value": null,
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E20",
+    "evidence_type": "funding",
+    "found": "Callosum announced a $100 million seed financing.",
+    "value": "100 USD",
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E21",
+    "evidence_type": "funding",
+    "found": "Callosum previously raised a $10.25 million pre-seed round.",
+    "value": "10.25 USD",
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E22",
+    "evidence_type": "growth",
+    "found": "The platform ran 4x faster on complex agentic workloads in financial services versus the stated comparison.",
+    "value": null,
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E23",
+    "evidence_type": "growth",
+    "found": "The platform cut compute costs by 70% on the stated workloads versus the stated comparison.",
+    "value": "70 percent",
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E24",
+    "evidence_type": "growth",
+    "found": "The platform improved task success rates by 10% on the stated workloads versus the stated comparison.",
+    "value": "10 percent",
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: growth is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E25",
+    "evidence_type": "business_model",
+    "found": "Callosum offers an orchestration platform that decomposes AI workloads and distributes tasks to suitable models and processors.",
+    "value": null,
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E26",
+    "evidence_type": "business_model",
+    "found": "Callosum's first product is a family of APIs for developers to adopt frontier AI hardware without rewriting applications.",
+    "value": null,
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E27",
+    "evidence_type": "hiring",
+    "found": "Callosum plans to expand the team.",
+    "value": null,
+    "source_url": "https://albion.vc/spotlight/news/callosum-raises-100m-seed-round-to-build-the-intelligent-systems-layer-for-the-heterogeneous-era-of-ai",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E28",
+    "evidence_type": "hiring",
+    "found": "Open application for Intelligent Systems Engineer; this is a general interest form, not a specific role.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E29",
+    "evidence_type": "footprint",
+    "found": "The role listing is located in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E30",
+    "evidence_type": "funding",
+    "found": "Callosum states it raised $100M in its latest funding round.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E31",
+    "evidence_type": "footprint",
+    "found": "Callosum says its engineers and scientists are based in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E32",
+    "evidence_type": "business_model",
+    "found": "Callosum builds software orchestration infrastructure for heterogeneous compute across the full stack.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/49df3034-21c5-47da-b63f-22bf1ab7b893",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E33",
+    "evidence_type": "hiring",
+    "found": "Open role: Systems Simulation & Performance Modelling - Member of Technical Staff, located in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai growth: unknown",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E34",
+    "evidence_type": "footprint",
+    "found": "The open role is located in London, indicating a company footprint in the United Kingdom.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E35",
+    "evidence_type": "funding",
+    "found": "Callosum states that it raised $100M in its latest funding round.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai contradictions: none_detected"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E36",
+    "evidence_type": "footprint",
+    "found": "Callosum says its engineers and scientists are based in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E37",
+    "evidence_type": "business_model",
+    "found": "Callosum says it builds software orchestration infrastructure for heterogeneous compute and AI systems.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E38",
+    "evidence_type": "other",
+    "found": "The role is full time and on-site in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/ad91c6a1-91d2-4ea1-9086-6dec238e617d",
+    "reliability": "indirect_proxy",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: other is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E39",
+    "evidence_type": "identity",
+    "found": "Callosum is described as an Intelligent Systems Company building infrastructure for next-generation artificial intelligence.",
+    "value": null,
+    "source_url": "https://www.cooley.com/news/coverage/2026/2026-08-20-callosum-announces-$100-million-seed-to-redefine-how-humanity-computes",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E40",
+    "evidence_type": "funding",
+    "found": "Callosum announced a $100 million Seed round.",
+    "value": null,
+    "source_url": "https://www.cooley.com/news/coverage/2026/2026-08-20-callosum-announces-$100-million-seed-to-redefine-how-humanity-computes",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E41",
+    "evidence_type": "identity",
+    "found": "Callosum Technologies Ltd is identified as the company governing the Callosum website and related services.",
+    "value": null,
+    "source_url": "https://www.callosum.com/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E42",
+    "evidence_type": "official_filing",
+    "found": "Callosum Technologies Ltd is registered in England and Wales.",
+    "value": null,
+    "source_url": "https://www.callosum.com/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: official_filing is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E43",
+    "evidence_type": "footprint",
+    "found": "Callosum Technologies Ltd lists its registered office in London, England.",
+    "value": null,
+    "source_url": "https://www.callosum.com/terms-of-service",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "openai travel_intensity: unknown",
+      "openai support_complexity: low",
+      "openai evidence_sufficiency: partial"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E44",
+    "evidence_type": "funding",
+    "found": "Callosum raised $10.25 million in funding.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: funding is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E45",
+    "evidence_type": "identity",
+    "found": "Callosum is described as a London startup.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E46",
+    "evidence_type": "business_model",
+    "found": "Callosum is building software that routes AI workloads across different chip types.",
+    "value": null,
+    "source_url": "https://www.callosum.com/blog/callosum-raises-10-million-in-funding",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: business_model is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E47",
+    "evidence_type": "hiring",
+    "found": "Open role: Heterogeneous Compute Orchestration - Member of Technical Staff, located in London.",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/2e9b3645-074e-48bf-9edb-c04efdfd95d7/application",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: hiring is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E48",
+    "evidence_type": "footprint",
+    "found": "The open role is located in the United Kingdom (London).",
+    "value": null,
+    "source_url": "https://jobs.ashbyhq.com/callosum/2e9b3645-074e-48bf-9edb-c04efdfd95d7/application",
+    "reliability": "weak_unknown",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: footprint is not a tier input (only headcount and annual booking GBV are)"
+  },
+  {
+    "evidence_id": "E49",
+    "evidence_type": "identity",
+    "found": "The home page of callosum.com names Callosum (code check, no model).",
+    "value": null,
+    "source_url": "https://callosum.com",
+    "reliability": "direct_primary",
+    "validation_status": "verified",
+    "cited_by": [
+      "not cited"
+    ],
+    "used_by_decision": false,
+    "can_change_tier": "no: identity is not a tier input (only headcount and annual booking GBV are)"
+  }
+]

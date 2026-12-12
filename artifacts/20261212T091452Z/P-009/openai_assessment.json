@@ -1,0 +1,105 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-nexgencloud.com-20261212T092106Z",
+  "evidence_bundle_sha256": "e71cd75371376816b8aac03d6478cc467fe42f8101456e998b629ba4c8e640ba",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $460,000, but no direct, current, scoped travel-spend or booking-volume evidence supports or contradicts that amount."
+      ]
+    },
+    "travel_intensity": {
+      "label": "high",
+      "evidence_ids": [
+        "E167"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E154",
+        "E157",
+        "E163"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E167",
+        "E168",
+        "E122"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": []
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E154",
+        "E157",
+        "E166",
+        "E167",
+        "E122"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "There is current relevant evidence for growth and field travel, but no direct evidence establishing current annual travel spend or complete travel-program/support scope."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E167",
+        "E154",
+        "E157"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Travel needs indicate a different follow-up may be warranted, but spend evidence is insufficient to establish a different baseline tier."
+      ]
+    },
+    "contradictions": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The bundle reports no conflicts, but lacks directly comparable annual travel-spend evidence to check the entered GBV against."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 24002,
+    "output_tokens": 298,
+    "latency_ms": 2126,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

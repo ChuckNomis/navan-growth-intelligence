@@ -1,0 +1,20 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E22: value 2000000-2000000 patients is not written in the excerpt; dropped",
+    "E34: value 40-50 % is not written in the excerpt; dropped",
+    "E41: value 35-50 percent is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [
+    "S10: The job posting identifies BioIntelliSense, not Bionical Solutions. The supplied domain is bionical.com, while the job URL is on jobs.lever.co/biointellisense; observations therefore have unknown scope.",
+    "S11: The supplied domain is bionical.com, but the retrieved job posting is hosted on jobs.lever.co/biointellisense and describes BioIntelliSense. The observations therefore have unknown entity scope."
+  ],
+  "missing_information": [
+    "S3: The supplied document is a LinkedIn page, not on the supplied company domain, and official_site text was not retrieved; the company identity and scope cannot be verified against the official site.",
+    "S10: The document is for BioIntelliSense, while the supplied company is Bionical Solutions; the official site text was not retrieved, so the relationship cannot be verified.",
+    "S11: The supplied document is for BioIntelliSense, not Bionical Solutions; no official-site text was provided to establish whether the businesses are related."
+  ]
+}

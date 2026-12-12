@@ -1,0 +1,24 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E3: value 2-2 countries is not written in the excerpt; dropped",
+    "E4: value 0-99 employees is not written in the excerpt; dropped",
+    "S3: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E21: value 2000000-2000000 patients is not written in the excerpt; dropped",
+    "E32: value 3-3 businesses is not written in the excerpt; dropped",
+    "S11: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E45: value 2-2 countries is not written in the excerpt; dropped",
+    "E46: value 1-1 countries is not written in the excerpt; dropped",
+    "E55: value 1-1 countries is not written in the excerpt; dropped",
+    "home page not retrieved: no entity check by code"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S3: The supplied document is from LinkedIn, not the supplied company domain, and official_site text was not retrieved; company identity and the scope of the reported facts cannot be verified against the official site.",
+    "S4: The document does not state employee headcount, hiring/open roles, business travel, travel spend, annual travel booking value, funding, or office count.",
+    "S8: The document does not state employee headcount, open roles, staff business travel, office count, funding, travel spend, or annual travel booking value.",
+    "S11: The supplied document is a LinkedIn company page, not on the supplied domain, and official_site text was not retrieved; company/domain identity and scope cannot be verified.",
+    "S13: The report does not state a total annual travel booking value, travel spend, or staff business-travel volume."
+  ]
+}

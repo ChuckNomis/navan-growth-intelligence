@@ -1,0 +1,37 @@
+{
+  "prompt_version": "1.4",
+  "status": "degraded",
+  "warnings": [
+    "E8: value 1-1 offices is not written in the excerpt; dropped",
+    "E9: value 1-1 offices is not written in the excerpt; dropped",
+    "E11: value 2015-2015 year is not written in the excerpt; dropped",
+    "E12: value 20-20 USD is not written in the excerpt; dropped",
+    "E13: value 1-1 offices is not written in the excerpt; dropped",
+    "E35: value 40-60 percent is not written in the excerpt; dropped",
+    "E40: value 45-45 USD is not written in the excerpt; dropped",
+    "E61: value 71-71 employees is not written in the excerpt; dropped",
+    "E62: value 10-20 employees is not written in the excerpt; dropped",
+    "E63: value 11-11 GBP is not written in the excerpt; dropped",
+    "E75: value 15-16 machines is not written in the excerpt; dropped",
+    "S14: no valid ExtractionResult (limit_turns)"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S2: No employee headcount, business-travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: No distinct open roles or role locations are listed in the supplied document.",
+    "S3: No employee headcount, office or country footprint, staff business-travel requirements, travel spend, or annual travel booking value is stated.",
+    "S4: The document does not state the funding currency or period.",
+    "S4: The document does not provide employee headcount, staff travel, travel spend, or annual travel booking value.",
+    "S6: The page lists 101 associated members, but does not state this as company headcount.",
+    "S6: No annual travel booking value or travel spend is stated.",
+    "S6: No distinct open job roles are provided.",
+    "S7: The page refers to current opportunities and includes repeated \u201cSee job description & apply\u201d links, but the supplied document does not provide role titles or locations, so distinct open roles and country footprints cannot be extracted.",
+    "S8: The document does not state the currency for the $45M funding amount, so USD is not explicitly confirmed.",
+    "S8: No funding date, headcount, hiring, footprint, business travel, travel spend, or annual travel booking value is stated.",
+    "S11: The document does not state a numeric office count or country count.",
+    "S12: The document does not state a precise employee count; it says more than 70.",
+    "S12: The document does not state a precise funding total; it says more than \u00a311M.",
+    "S13: No numeric funding amounts are stated.",
+    "S13: No employee headcount is stated."
+  ]
+}

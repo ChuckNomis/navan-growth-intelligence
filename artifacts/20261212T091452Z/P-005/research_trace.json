@@ -1,0 +1,345 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "searches": 9,
+  "extracts": 14,
+  "summary": "## FintechOS \u2014 research summary\n\n- **Identity and business:** The supplied domain, **fintechos.com**, is FintechOS\u2019s official site. The company describes its product as an AI platform for financial product operations, serving banks, insurers, credit unions and building societies. Its software runs above existing core systems to help customers build, launch and manage financial products. The LinkedIn company page describes the company as founded in 2017 and privately held. [S1, S5, S8]\n- **Headcount and locations:** LinkedIn identifies London as headquarters and lists offices in New York, Bucharest and Amsterdam. Its extracted page did not provide a verifiable employee-size range; a search result showed **222 \u201cEmployees Now,\u201d** which is a LinkedIn member count, not an official headcount. An older company boilerplate says FintechOS employed **more than 350 people** across those four offices, so the available figures are dated and not directly comparable. [S5, S8]\n- **Travel requirements:** The business sells to financial institutions and its careers material describes Customer Success work with customers on implementation, adoption and outcomes. A retrieved customer-success leadership posting describes responsibility for US customers and teams including forward-deployed consultants. This supports customer-facing delivery work, but the extracted evidence does **not** explicitly require travel or specify travel frequency. [S3, S11]\n- **Growth:** A May 2024 investor announcement says a funding round would support global expansion and wider access to core modernization. The company\u2019s older boilerplate reports deployment in more than 20 markets across four continents. These indicate international reach and expansion intent, but do not establish current hiring volume or current growth rate. [S8, S10]\n- **Onboarding and support complexity:** Serving financial institutions across multiple markets, with offices in four cities and customer-success/implementation responsibilities, suggests cross-border customer and delivery complexity. The official privacy statement names at least **FINTECH OS SRL** and **FINTECHOS TECHNOLOGY UK LTD**; the evidence reviewed does not establish the full set of legal entities or countries of operation. [S5, S11, S12]\n\n**Gaps and caveats:** The LinkedIn page was extracted, but its employee-size range was not available in the extracted text. The older \u201cmore than 350\u201d figure and the search-result member count of 222 are different kinds of measures and may reflect different dates; neither establishes current headcount. I found no extracted job posting that explicitly states travel requirements, and no complete, current list of legal entities or operating countries. No identity doubt surfaced: the evidence consistently points to FintechOS at the supplied domain.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://fintechos.com",
+      "status": "ok",
+      "urls": 20
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com",
+      "source_id": "S1",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11514
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/about-us",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3709
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4522
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.fintechos.com/careers",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4166
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/financialtechnologypartners",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search_result",
+      "url": "http://job-boards.greenhouse.io/oneethos",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.ashbyhq.com/possible-finance",
+        "https://jobs.ashbyhq.com/fin",
+        "https://job-boards.greenhouse.io/xapo61/jobs/7996968003"
+      ],
+      "published_dates": [
+        "Thu, 18 Jun 2026 00:00:00 GMT",
+        "Tue, 18 Nov 2025 00:00:00 GMT",
+        "Tue, 29 Sep 2026 11:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company page fintechos.com company size locations",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/09/Teo-Blidarus-CEO-FintechOS.pdf",
+        "https://www.linkedin.com/company/fintechos",
+        "https://fr.linkedin.com/company/fintechos",
+        "https://uk.linkedin.com/company/fintechos",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/fintechos",
+      "source_id": "S5",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 2987
+    },
+    {
+      "tool": "search_result",
+      "url": "http://www.fintechos.com/careers",
+      "status": "blocked",
+      "reason": "not https"
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com/careers FintechOS jobs travel client site field customer success 2026",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechos.com/careers",
+        "https://fintechos.com/careers",
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/careers/opening/digital-business-analyst"
+      ],
+      "published_dates": [
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 25 Mar 2026 11:03:28 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT",
+        "Wed, 11 Mar 2026 14:45:59 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/opening/digital-business-analyst",
+      "source_id": "S6",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11215
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/jobs/fintechos-jobs-worldwide",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS open jobs careers 2025 2026 job postings location hiring",
+      "status": "ok",
+      "urls": [
+        "https://scoutify.com/companies/fintechos",
+        "https://thecspulse.com/companies/fintechos",
+        "https://bebee.com/gb/companies/fintechos",
+        "https://fintechos.com/careers"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Wed, 25 Mar 2026 11:03:28 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:fintechos.com \"offices\" FintechOS London Bucharest Amsterdam New York 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/press-release/fintechos-platform-pwc-microsoft-news",
+        "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+        "https://info.fintechos.com/hubfs/customer-case-studies/fintechos-admiral-case-study.pdf",
+        "https://fintechos.com/press-release/over-1000-banking-and-insurance-leaders-will-join-fintechos-leap-to-discuss-tech-innovation-in-financial-services",
+        "https://fintechos.com/wp-content/uploads/2021/04/FintechOS_Boilerplate_20210416.pdf"
+      ],
+      "published_dates": [
+        "Tue, 31 May 2022 09:03:26 GMT",
+        null,
+        null,
+        "Tue, 21 Sep 2021 06:45:26 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/fintechos-platform-pwc-microsoft-news",
+      "source_id": "S7",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 12432
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2022/01/Fintechos-boilerplate-en-2022.09.13.pdf",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 933
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/press-release/over-1000-banking-and-insurance-leaders-will-join-fintechos-leap-to-discuss-tech-innovation-in-financial-services",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13987
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS funding Series C 2024 2025 expansion hiring official press release",
+      "status": "ok",
+      "urls": [
+        "https://www.cipiopartners.com/news/2024-05-30-cipio-partners-invests-in-fintechos",
+        "https://businesstalksweekly.com/fintechos-raises-60-million-to-expand-financial-product-management-platform",
+        "https://www.paymentsdive.com/ex/mpt/news/fintechos-raises-14m-to-fund-expansion-into-europe-us-southeast-asia",
+        "https://www.romania-insider.com/romanian-fintechos-secures-funding-accelerate-global-expansion-2024?amp=",
+        "https://www.fintechfutures.com/venture-capital-funding/fintechos-28m-equity-debt-investment"
+      ],
+      "published_dates": [
+        "Thu, 30 May 2024 00:00:00 GMT",
+        "Mon, 03 Jun 2024 06:37:04 GMT",
+        null,
+        "Thu, 30 May 2024 09:16:18 GMT",
+        "Tue, 22 Sep 2026 06:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.cipiopartners.com/news/2024-05-30-cipio-partners-invests-in-fintechos",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4506
+    },
+    {
+      "tool": "search_result",
+      "url": "https://www.linkedin.com/posts/fintechos_newhires-welcometotheteam-teamfintechos-activity-7326529822380195841-kQWp",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS LinkedIn company employees 201-500 locations London Bucharest extracted page",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/wp-content/uploads/2022/09/Teo-Blidarus-CEO-FintechOS.pdf",
+        "https://www.linkedin.com/company/fintechos",
+        "https://www.zoominfo.com/pic/fintechos/452296489",
+        "https://nl.linkedin.com/company/fintechos"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search_result",
+      "url": "https://ro.linkedin.com/jobs/view/customer-success-manager-at-fintechos-2559455800",
+      "status": "blocked",
+      "reason": "not a LinkedIn company page"
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS job \"travel\" customer success implementation job location 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.fintechcareers.com/jobs/page/9?filter-title=Head+of+Customer+Success",
+        "https://builtin.com/job/vice-president-customer-success-solutions/12184677",
+        "https://huntukvisasponsors.com/job/head-of-customer-success-enterprise-fintech-saas-at-fintechos-t7wlcgr6sl0p",
+        "https://www.ziprecruiter.com/c/fintech-os-srl/Job/Vice-President,-Customer-Success-&-Solutions/-in-New-York,NY?jid=83e254c60a72ea6e"
+      ],
+      "published_dates": [
+        "Sat, 08 Feb 2025 00:05:59 GMT",
+        "Tue, 10 Nov 2026 00:00:00 GMT",
+        "Sat, 05 Dec 2026 16:00:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://builtin.com/job/vice-president-customer-success-solutions/12184677",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11336
+    },
+    {
+      "tool": "search",
+      "query": "FintechOS legal entities countries subsidiaries company registry FintechOS SRL UK US",
+      "status": "ok",
+      "urls": [
+        "https://tracxn.com/d/companies/fintechos/___bIdiqfH1qyHy9mYOzCK8zTEHBM7n_Y8jEwKiQ5_R1s",
+        "https://fintechos.com/privacy-policy",
+        "https://find-and-update.company-information.service.gov.uk/company/11857916/persons-with-significant-control",
+        "https://tavily.com/knowledge/company/AgunaULgAob8",
+        "https://golden.com/wiki/FintechOS-EA9GJNY"
+      ],
+      "published_dates": [
+        "Wed, 18 Nov 2026 00:00:00 GMT",
+        "Wed, 01 Apr 2026 12:11:37 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/privacy-policy",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13047
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://fintechos.com/careers/openings",
+        "https://fintechos.com/wp-content/uploads/2022/09/Teo-Blidarus-CEO-FintechOS.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/careers/openings",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 11200
+    },
+    {
+      "tool": "extract",
+      "url": "https://fintechos.com/wp-content/uploads/2022/09/Teo-Blidarus-CEO-FintechOS.pdf",
+      "source_id": "S14",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 1695
+    }
+  ]
+}

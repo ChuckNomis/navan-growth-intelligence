@@ -1,0 +1,49 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E14: value 140-140 USD is not written in the excerpt; dropped",
+    "E15: value 60-60 USD is not written in the excerpt; dropped",
+    "E18: value 1000000000000-1000000000000 genes is not written in the excerpt; dropped",
+    "E23: value 110000-165000 USD is not written in the excerpt; dropped",
+    "E24: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E27: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E30: value 140000-220000 USD is not written in the excerpt; dropped",
+    "E31: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E34: value 10-10 billion genes is not written in the excerpt; dropped",
+    "E36: value 4500-10000 USD is not written in the excerpt; dropped",
+    "E37: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E38: value 2-2 offices is not written in the excerpt; dropped",
+    "E39: value 2-2 countries is not written in the excerpt; dropped",
+    "E41: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E44: value 140000-230000 USD is not written in the excerpt; dropped",
+    "E45: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E46: value 2-2 offices is not written in the excerpt; dropped",
+    "E53: value 140000000-140000000 USD is not written in the excerpt; dropped",
+    "E66: value 140-140 USD is not written in the excerpt; dropped",
+    "E72: value 10000000000-10000000000 genes is not written in the excerpt; dropped",
+    "E73: value 1000000-1000000 species is not written in the excerpt; dropped",
+    "E74: value 1000-1000 fold is not written in the excerpt; dropped",
+    "E75: value 100000000-100000000 species is not written in the excerpt; dropped",
+    "S1: the home page does not name Basecamp Research"
+  ],
+  "possible_conflicts": [
+    "S6: The job listing is hosted on Ashby rather than the supplied company domain; the supplied official_site text describes Basecamp Research, but the document's company identity and claims cannot be confirmed as being about the supplied-domain entity. Therefore all scopes are unknown.",
+    "S7: The job-board document is not on the supplied company domain; its company identity and claims are consistent with the supplied official_site text, but the official_site excerpt does not independently confirm the job listing or the funding, office, and dataset details.",
+    "S8: The official_site text says Basecamp Research has discovered over 100 billion novel genes, while this document describes BaseData as containing over 10B genes; these may refer to different measures or dataset descriptions.",
+    "S10: The supplied official_site text says the dataset contains over 100 billion novel genes, while this job posting says the Trillion Gene Atlas has over 10B genes collected through partnerships. These may refer to different datasets or measures.",
+    "S14: The document identifies Companies House as an executive agency and describes its company-registration functions; this differs from the Basecamp Research description in official_site. Per scope rules, facts in this document would have unknown scope and are not attributable to Basecamp Research."
+  ],
+  "missing_information": [
+    "S1: No employee headcount, open roles, staff business-travel activity, office locations, funding amount, or annual travel booking value is stated.",
+    "S2: No specific open roles or role locations are provided.",
+    "S2: No employee headcount, travel activity, travel spend, or annual travel booking value is stated.",
+    "S3: The document is a news and research listing and does not provide employee headcount, staff travel, hiring, office footprint, annual travel booking value, or travel and expense budget.",
+    "S4: The supplied document contains only \u201cYou need to enable JavaScript to run this app.\u201d and provides no extractable company facts or open-role listings.",
+    "S9: No other open roles are listed in the supplied document.",
+    "S13: The document contains unlabeled metric values for public-data concentration, database annual growth, Trillion Gene Atlas growth on the current BaseData corpus, and ABS agreements; their values are not stated in the supplied text.",
+    "S13: The document mentions scientists trained but does not state the number of scientists.",
+    "S14: The supplied document is about Companies House, not Basecamp Research; it provides no factual observations about Basecamp Research.",
+    "S14: No Basecamp Research headcount, hiring, footprint, funding, travel, spend, booking value, or business-model facts are stated in the supplied document."
+  ]
+}

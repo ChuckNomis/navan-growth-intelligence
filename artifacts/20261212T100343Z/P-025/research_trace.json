@@ -1,0 +1,345 @@
+{
+  "prompt_version": "1.5",
+  "status": "ok",
+  "searches": 10,
+  "extracts": 14,
+  "summary": "## Bionical Solutions \u2014 research summary\n\n- **Identity:** The supplied domain, **bionical.com**, corresponds to Bionical Solutions, a healthcare-focused digital and services business. Its LinkedIn company page describes an in-house digital solutions team serving healthcare and pharma, with team members in the UK and US. The official site lists UK and US headquarters. The homepage extraction was limited, so the company description is supported mainly by the extracted LinkedIn page and a company credentials presentation.\n- **Locations:** The official site identifies headquarters in **Willington, Derbyshire, UK**, and **Flemington, New Jersey, US**. The extracted LinkedIn description also confirms teams in both countries.\n- **Headcount:** LinkedIn extraction did not expose a company-size range or employee count. A third-party search result suggested **51\u2013200 employees**, but that was not an extracted primary source, so it should be treated as unverified rather than a confirmed headcount.\n- **Business model and travel relevance:** The company describes technology-enabled engagement and healthcare services for pharmaceutical, biotech, healthcare companies and the NHS. Its credentials material mentions omnichannel, digital and patient-support solutions, including remote and hybrid roles. This suggests some work may be remote or digital; the evidence gathered does **not** establish how much employee travel, field work or client-site work is required.\n- **Growth and organizational change:** An extracted June 2024 PR Newswire release reports the appointment of a CEO of **Bionical Health** and refers to a demerger of business divisions. Other search results surfaced leadership appointments, but the extracted pages did not provide clear evidence of office expansion, funding or hiring scale.\n- **Onboarding/support complexity:** Evidence confirms operations in at least the UK and US. I found no extracted evidence establishing the number of countries served, legal entities, or the countries of current open roles.\n\n**Gaps and caveats:** No job postings or role-country evidence were verified, and no reliable primary-source headcount was established. The LinkedIn page extraction succeeded but did not provide the size range. The 2024 Bionical Health demerger reference could indicate a related organizational distinction; this summary treats **Bionical Solutions** as the company associated with the supplied domain and does not attribute separate Bionical Health details as its headcount or footprint.",
+  "warnings": [],
+  "trace": [
+    {
+      "tool": "map",
+      "url": "https://bionical.com",
+      "status": "ok",
+      "urls": 0
+    },
+    {
+      "tool": "map",
+      "url": "https://www.bionical.com",
+      "status": "ok",
+      "urls": 9
+    },
+    {
+      "tool": "extract",
+      "url": "https://bionical.com",
+      "source_id": "S1",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions jobs",
+      "status": "ok",
+      "urls": [
+        "https://jobs.lever.co/biointellisense/6326206d-c76a-4886-a89e-3b9c967b56fd",
+        "https://jobs.lever.co/biointellisense/7a7b5728-a49d-47b2-9d1d-8273108c968c",
+        "https://jobs.workable.com/view/9uuxasYF15UtgUUrW2wVRy/hybrid-presales-engineer---apac-in-kuala-lumpur-at-innovatrics",
+        "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2?src=LinkedIn&urlHash=lxPU",
+        "https://jobs.ashbyhq.com/niantic-spatial/0e999010-0450-455a-ad09-9b3dbd4a05f2"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions number of employees",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+        "https://www.bionical.com/gender-pay-report-2024.pdf",
+        "https://creds.bionical.com",
+        "https://www.bionical.com",
+        "https://www.bionical.com/we-are-bionical"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        "Sun, 05 Apr 2026 13:16:16 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "headcount",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/modern-slavery-statement-2026.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/modern-slavery-statement-2026.pdf",
+      "source_id": "S2",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3269
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com Bionical Solutions about employees locations careers jobs",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://www.bionical.com/we-are-bionical",
+        "https://bionical.com",
+        "https://www.bionical.com",
+        "https://www.bionical.com/whats-new"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 04 Sep 2026 14:44:44 GMT",
+        null,
+        "Sun, 05 Apr 2026 13:16:16 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions LinkedIn company page bionical.com company size",
+      "status": "ok",
+      "urls": [
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://www.linkedin.com/company/bionical-limited",
+        "https://data-surfer.com/company/bionical-solutions-687251",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.linkedin.com/company/bionical-limited",
+      "source_id": "S3",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3700
+    },
+    {
+      "tool": "search",
+      "query": "site:linkedin.com/company/bionical-limited \"employees\" Bionical Solutions company size",
+      "status": "ok",
+      "urls": [
+        "https://www.linkedin.com/company/bionical-limited"
+      ],
+      "published_dates": [
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions careers jobs site:jobs.lever.co OR site:boards.greenhouse.io OR site:jobs.ashbyhq.com OR site:apply.workable.com",
+      "status": "ok",
+      "urls": [
+        "https://www.ziprecruiter.com/e/Bionical-What-are-Bionical-jobs",
+        "https://ftp.cbyc.co.uk/companies/bionical-solutions",
+        "https://employmenthero.com/uk/jobs/organisations/mkvbcffxn4",
+        "https://www.bionical.com",
+        "https://bionicalhealth.com/work-for-us"
+      ],
+      "published_dates": [
+        "Tue, 02 Jun 2026 00:00:00 GMT",
+        null,
+        null,
+        "Sun, 05 Apr 2026 13:16:16 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:bionical.com careers jobs Bionical Solutions vacancies",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/our-code-of-conduct",
+        "https://www.bionical.com/we-are-bionical",
+        "https://www.bionical.com/get-in-touch",
+        "https://creds.bionical.com",
+        "https://www.bionical.com/who-we-are/people"
+      ],
+      "published_dates": [
+        null,
+        "Fri, 04 Sep 2026 14:44:44 GMT",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://creds.bionical.com",
+      "source_id": "S4",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 13254
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are/our-code-of-conduct",
+      "source_id": "S5",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/we-are-bionical",
+      "source_id": "S6",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/get-in-touch",
+      "source_id": "S7",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions office expansion hiring funding news 2024 2025",
+      "status": "ok",
+      "urls": [
+        "https://www.owler.com/company/bionical",
+        "https://app.fundz.net/executives/bionical-solutions-hired-e0c7",
+        "https://www.clodura.ai/directory/company/bionical-solutions",
+        "https://tavily.com/knowledge/company/NyrhEZ5L3hGM",
+        "https://tracxn.com/d/companies/bionical/__DZOOb9YHiEzwDWPjmosmKGzB-0SEri7CtixJ1wzuIPo"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        "Sat, 07 Nov 2026 00:00:00 GMT"
+      ]
+    },
+    {
+      "tool": "search",
+      "query": "site:prnewswire.com Bionical Solutions appoints CTO 2024 Bionical office expansion",
+      "status": "ok",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/bionical-solutions-appoints-chief-technology-officer-to-create-innovative-data-products-and-software-for-the-digital-business-302074796.html",
+        "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+        "https://www.prnewswire.com/news-releases/tom-tacon-appointed-business-unit-director-of-bionical-virtual-engagement-302183785.html",
+        "https://www.prnewswire.com/news-releases/bionical-solutions-shortlisted-as-a-finalist-for-the-hsj-partnership-awards-2021-301267545.html",
+        "https://www.prnewswire.com/news/bionical-solutions"
+      ],
+      "published_dates": [
+        "Thu, 29 Feb 2024 08:30:00 GMT",
+        "Wed, 19 Jun 2024 07:30:00 GMT",
+        "Thu, 27 Jun 2024 07:30:00 GMT",
+        "Tue, 13 Apr 2021 11:23:00 GMT",
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/gareth-williams-appointed-ceo-of-bionical-health-302176102.html",
+      "source_id": "S8",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3166
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/bionical-solutions-appoints-chief-technology-officer-to-create-innovative-data-products-and-software-for-the-digital-business-302074796.html",
+      "source_id": "S9",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 5307
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.prnewswire.com/news-releases/tom-tacon-appointed-business-unit-director-of-bionical-virtual-engagement-302183785.html",
+      "source_id": "S10",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 4965
+    },
+    {
+      "tool": "search",
+      "query": "Bionical Solutions number employees 2025 LinkedIn 51-200 201-500",
+      "status": "ok",
+      "urls": [
+        "https://uk.linkedin.com/company/bionical-limited",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339/employee-directory?page=2",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339",
+        "https://leadiq.com/c/bionical-solutions/5a1d7f2e24000024005a6339/email-format",
+        "https://uk.globaldatabase.com/company/bionical-solutions-limited"
+      ],
+      "published_dates": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://uk.linkedin.com/company/bionical-limited",
+      "source_id": "S11",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3700
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com",
+      "source_id": "S12",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 6951
+    },
+    {
+      "tool": "fill",
+      "status": "ok",
+      "urls": [
+        "https://www.bionical.com/who-we-are/people",
+        "https://www.bionical.com/gender-pay-report-2024.pdf"
+      ]
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/gender-pay-report-2024.pdf",
+      "source_id": "S13",
+      "status": "ok",
+      "reason": null,
+      "truncated": false,
+      "chars": 3456
+    },
+    {
+      "tool": "extract",
+      "url": "https://www.bionical.com/who-we-are/people",
+      "source_id": "S14",
+      "status": "failed",
+      "reason": "Failed to fetch url",
+      "truncated": false,
+      "chars": 0
+    }
+  ]
+}

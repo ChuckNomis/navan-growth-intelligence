@@ -271,3 +271,14 @@ Each ADR has a status, the context, the decision and the consequences.
   4. *After the Codex review* (gpt-6.1-sol, high; one finding, accepted). The "Why" section shows the unknown growth label and the model's note for R10.
   5. The LinkedIn page choice does not change. In the stored live runs of the development rows, it changed no tier; only R12 on P-019 comes and goes (114 employees, or the range 51-200). Code that guesses a page from the company name can select another company with the same name, and a wrong large count can give a wrong upgrade.
 - **Consequences:** Known limit: R12 can change between runs for a company with two LinkedIn pages. The holdout rows were not examined.
+
+## ADR-024: An employee count search, the about page as an identity check, and no search date for a page that lists roles
+
+- **Status:** Accepted (2026-12-12). The candidate approved the three changes after the live run `20261212T091452Z` (8 development rows).
+- **Context:** P-025 went from review to upgrade, because the agent did not find the 2026 statement "fewer than 100 employees"; only LinkedIn (172) was left. P-003 got R02: its home page text does not contain the company name, and the result then depended on the quote that the model selected. P-009: the search dated the careers page 2024-11-27, so 12 open roles were stale.
+- **Decisions:**
+  1. After the job board step, code makes one search, "<company name> number of employees", limited to the official domain, and extracts the first result (`ResearchSession.headcount`, research prompt v1.5). If that page is already extracted, nothing more is read.
+  2. The identity check by code (`home_identity`) also reads the extracted about pages of the official domain. A news page does not count. A parked home page still gives no identity.
+  3. A page that lists the open roles (the careers page or a job board root) gets no publication date from a search (`job_listing`, source_quality v1.6), so its roles are "observed open" (ADR-019). The date of a single job page still counts. A URL with a query can be one role, so it keeps its date.
+  4. *After the Codex review* (gpt-6.1-sol, high; three findings, all accepted). An about page must have an exact about name and no story segment: `/blog/company-acquisition` could confirm an acquired company. A search alias of a listing page does not add the date again. A labelled date in the text of a listing page still counts, because a careers URL can show one role.
+- **Consequences:** One search and at most one page of each row's fixed budgets go to the employee count, so the agent has less. The count search makes the statement more probable, not certain: only the first result is read. Other facts on a careers page (growth, footprint) also lose the search date and get unknown freshness. An about page that names a company which its owner acquired can still confirm that company (a name match, not an ownership check).

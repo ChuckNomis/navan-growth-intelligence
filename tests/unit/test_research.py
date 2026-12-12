@@ -141,7 +141,7 @@ def test_run_research_ok_and_failure_keeps_pages():
     s = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s, lambda system, sess: FakeResearchAgent(sess))
     assert outcome.status == StageStatus.OK and outcome.summary == "Summary: synthetic."
-    assert outcome.prompt_version == "1.4" and outcome.usage.input_tokens == 10
+    assert outcome.prompt_version == "1.5" and outcome.usage.input_tokens == 10
     s2 = session({"https://example.com/about": "Example Ltd is a company."})
     outcome = run_research(LEAD, s2, lambda system, sess: FakeResearchAgent(sess, RuntimeError("boom")))
     assert outcome.status == StageStatus.DEGRADED and s2.contents  # The page retrieved before the error stays.
@@ -441,9 +441,9 @@ def test_a_failed_first_copy_leaves_the_second_copy():
 
 def test_copies_with_different_dates_are_both_read():
     """Codex review of ADR-022. SYNTHETIC: the phone mask makes the two texts the same."""
-    s = session({"https://example.com/careers": "Published: 2026-01-01\nEngineer",
-                 "https://www.example.com/careers": "Published: 2026-12-01\nEngineer"})
-    s.extract(["https://example.com/careers", "https://www.example.com/careers"])
+    s = session({"https://example.com/careers/engineer": "Published: 2026-01-01\nEngineer",
+                 "https://www.example.com/careers/engineer": "Published: 2026-12-01\nEngineer"})
+    s.extract(["https://example.com/careers/engineer", "https://www.example.com/careers/engineer"])
     assert [x.published_at for x in s.sources] == [date(2026, 1, 1), date(2026, 12, 1)]
     asked = []
     extract_evidence(LEAD, s, AT, lambda system: (asked.append(1), FakeExtractor(ExtractionResult(observations=[])))[1])
@@ -852,3 +852,81 @@ def test_a_quota_error_in_the_jobs_step_starts_no_research_model():
     started = []
     outcome = run_research(LEAD, s, lambda system, sess: started.append(1) or FakeResearchAgent(sess))
     assert outcome.status == StageStatus.FAILED and not started
+
+
+# ADR-024: the employee count search, the about page as an identity check, listing pages without a date. SYNTHETIC.
+
+
+def test_the_headcount_step_reads_the_first_official_result_once():
+    s = session({"https://example.com/statement.pdf": "Example employs fewer than 100 employees.", "https://example.com/x": "X"})
+    asked = []
+    search = s.client.search
+    s.client.search = lambda query, **kw: asked.append((query, kw.get("include_domains"))) or search(query, **kw)
+    out = s.headcount("Example Ltd")
+    assert asked == [("Example Ltd number of employees", ["example.com"])]
+    assert s.client.extract_calls == [["https://example.com/statement.pdf"]] and [r["status"] for r in out] == ["ok"]
+    assert s.headcount("Example Ltd") == [] and len(s.client.extract_calls) == 1  # Already extracted: no second page.
+
+
+def test_the_headcount_step_ignores_other_sites():
+    s = session({"https://other.example.org/example-ltd-employees": "Example Ltd has 900 employees."})
+    assert s.headcount("Example Ltd") == [] and s.client.extract_calls == []
+
+
+@pytest.mark.parametrize("home, about, confirmed", [
+    ("Discover our story", "Example Travel Co plans trips for teams.", True),   # P-003: the home page has the name as a picture.
+    ("Discover our story", "We plan trips for teams.", False),
+    ("example.com is for sale! Buy this domain today.", "Example Travel Co plans trips.", False),  # Parked.
+])
+def test_the_about_page_can_confirm_the_entity(home, about, confirmed):
+    s = session({"https://example.com": home, "https://example.com/about": about,
+                 "https://example.com/news/deal": "Example Travel Co signed a deal."})  # News does not count.
+    s.seed()
+    outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(ExtractionResult(observations=[])))
+    bundle = build_bundle(LEAD, outcome.evidence, ResearchCompleteness.COMPLETE, AT, "synthetic", None)
+    assert (entity_match(LEAD, bundle) == EntityMatch.CONFIRMED) == confirmed
+    if confirmed:
+        assert outcome.evidence[-1].source_url == "https://example.com/about"
+
+
+@pytest.mark.parametrize("url, listing", [
+    ("https://example.com/careers", True), ("https://www.example.com/en/careers/openings/", True),
+    ("https://careers.example.com", True), ("https://job-boards.greenhouse.io/example", True),
+    ("https://example.com/careers/data-analyst", False), ("https://example.com/careers?gh_jid=12", False),
+    ("https://job-boards.greenhouse.io/example/jobs/1", False), ("https://example.com/blog/careers", False),
+    ("https://example.com/about", False), ("https://other.example.org/careers", False),
+])
+def test_a_page_that_lists_roles_has_no_publication_date(url, listing):
+    """P-009, run 20261212T091452Z: the search dated the careers page 2024-11-27, so 12 open roles were stale."""
+    s = session({url: "Data Analyst\nLondon"})
+    s.search("q")  # FakeTavily dates each result 2026-11-01.
+    s.extract([url])
+    s.search("q")  # A later search does not add the date again.
+    assert tools.job_listing(url, "example.com") == listing
+    assert s.sources[0].published_at == (None if listing else date(2026, 11, 1))
+
+
+def test_an_article_about_an_acquisition_does_not_confirm_the_entity():
+    """Codex review of ADR-024. SYNTHETIC."""
+    s = session({"https://example.com": "Welcome to Othercorp.",
+                 "https://example.com/blog/company-acquisition": "Othercorp acquired Example Travel Co in 2020."})
+    s.seed()
+    s.extract(["https://example.com/blog/company-acquisition"])
+    outcome = extract_evidence(LEAD, s, AT, lambda system: FakeExtractor(ExtractionResult(observations=[])))
+    assert len(s.contents) == 2 and not outcome.evidence
+
+
+def test_a_search_alias_does_not_date_a_listing_page_again():
+    """Codex review of ADR-024. SYNTHETIC."""
+    s = session({"https://example.com/careers": "Data Analyst\nLondon"})
+    s.extract(["https://example.com/careers"])
+    s.client.pages = {"https://example.com/careers?utm_source=x": "Careers"}
+    s.search("q")
+    assert s.sources[0].published_at is None
+
+
+def test_a_labelled_date_on_a_careers_page_still_counts():
+    """Codex review of ADR-024. SYNTHETIC: the careers URL shows one old role."""
+    s = session({"https://example.com/careers": "Data Analyst\nLondon\nDate posted: 2024-01-01"})
+    s.extract(["https://example.com/careers"])
+    assert s.sources[0].published_at == date(2024, 1, 1)

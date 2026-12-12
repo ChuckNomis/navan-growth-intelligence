@@ -1,0 +1,37 @@
+{
+  "prompt_version": "1.4",
+  "status": "ok",
+  "warnings": [
+    "E4: value 20-20 times is not written in the excerpt; dropped",
+    "E12: value 100000000000-100000000000 USD is not written in the excerpt; dropped",
+    "E13: value 25000000-25000000 end-customers is not written in the excerpt; dropped",
+    "E14: value 2-2 offices is not written in the excerpt; dropped",
+    "E15: value 28000000-28000000 USD is not written in the excerpt; dropped",
+    "E28: value 1-1 countries is not written in the excerpt; dropped",
+    "E29: value 1-1 countries is not written in the excerpt; dropped",
+    "S5: the LinkedIn slug matches the lead; scope unknown set to entity",
+    "E39: value 2017-2017 year is not written in the excerpt; dropped",
+    "E42: value 20-20 x is not written in the excerpt; dropped",
+    "E51: value 4-4 offices is not written in the excerpt; dropped",
+    "E64: the excerpt does not name the headcount fact; value dropped",
+    "E68: value 3-3 offices is not written in the excerpt; dropped",
+    "E74: value 4-4 countries is not written in the excerpt; dropped",
+    "E84: value 4-4 offices is not written in the excerpt; dropped"
+  ],
+  "possible_conflicts": [],
+  "missing_information": [
+    "S1: No company headcount, hiring roles, office or country footprint, funding, business travel, travel spend, or annual travel booking value is stated.",
+    "S3: The page lists 3 distinct open roles; no additional roles are shown in the supplied document.",
+    "S4: The page states that it is growing and has more offices and people every year, but gives no numeric headcount or office count.",
+    "S4: The page contains 3 distinct open roles; no additional roles are shown in the supplied document.",
+    "S5: The supplied LinkedIn document is not on the supplied domain, and the official-site text does not establish whether the LinkedIn page describes the same entity; therefore observations are scoped unknown.",
+    "S5: No open roles or staff business-travel figures are stated in the document.",
+    "S6: The supplied document contains no open job roles, employee headcount, company office or country footprint, staff business-travel information, travel budget, or annual travel booking value.",
+    "S7: The document does not state FintechOS headcount, hiring, office or country footprint, funding, staff business travel, travel spend, or annual travel booking value.",
+    "S10: The document does not state a numeric employee headcount or business-travel activity.",
+    "S11: The job listing excerpt does not state a role location, so the hiring location and country footprint cannot be established.",
+    "S11: No employee headcount, funding, travel spend, or annual travel booking value is stated.",
+    "S12: The document does not state employee headcount, hiring, staff business travel, travel spend, annual travel booking value, funding, or revenue.",
+    "S13: The supplied document contains no careers openings or distinct open roles, employee headcount, company office/country footprint, funding, travel, spend, or annual travel booking value."
+  ]
+}

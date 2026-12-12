@@ -1,0 +1,114 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-quantummotion.com-20261212T092248Z",
+  "evidence_bundle_sha256": "0c378dadf6c06b805f4981b8afd2211f18463ca75f0e7a42c1ea0bd985844755",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of current annual travel spend or booking volume; entered $42,000 is not materially contradicted by the evidence."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "A role based in London labs does not establish frequency or overall travel run rate."
+      ]
+    },
+    "growth": {
+      "label": "growing",
+      "evidence_ids": [
+        "E49",
+        "E50"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current company announcement describes new offices and operations across multiple regions; no distinct current roles or second independent fast-expansion source."
+      ]
+    },
+    "support_complexity": {
+      "label": "high",
+      "evidence_ids": [
+        "E49",
+        "E50",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Evidence supports a multi-country, distributed operation, but does not establish legal-entity structure or detailed travel-control needs."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E49",
+        "E50",
+        "E54",
+        "E39"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Current and scoped footprint evidence exists, but there is no direct travel-spend evidence and limited current evidence for travel needs and growth."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E49",
+        "E50",
+        "E54"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "The multi-country footprint could imply different onboarding/support needs, but evidence does not show that the baseline tier is wrong."
+      ]
+    },
+    "contradictions": {
+      "label": "none_detected",
+      "evidence_ids": [
+        "E3",
+        "E46",
+        "E51",
+        "E56"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No conflicting entered lead inputs are evidenced; repeated $160 million funding announcements are not conflicting travel-spend values."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 13800,
+    "output_tokens": 363,
+    "latency_ms": 2758,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}

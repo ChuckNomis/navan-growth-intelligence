@@ -1,5 +1,6 @@
 id: source_quality
-version: '1.5'
+version: '1.6'
+# 1.6 (2026-12-12, ADR-024): a page that lists the open roles gets no publication date from a search.
 # 1.5 (2026-12-12, ADR-020): a growth item has a 180-day window (it was always unknown).
 # 1.4 (2026-12-11, ADR-019): a live job page is current hiring evidence, observed open on its retrieval date.
 # 1.3 (2026-12-11, ADR-014): the LinkedIn company page member count is the headcount found when no official value exists.
@@ -33,4 +34,5 @@ rules:
   - Do not use the midpoint of a range as a verified count. The lower bound of a company page size range is a known minimum (ADR-013). When the official site gives no headcount, the company page member count ("Employees Now") is the headcount found (ADR-014). Cite it as a company page value, not an official count.
   - A filed U.K. average employee count (Companies Act 2006 s.411) is direct_primary for the legal entity and its financial year (docs/research.md S12).
   - A hiring item from a job page (source type job_posting, not a press or news host or path) is current hiring evidence, observed open on its retrieval date (ADR-019). It is not a publication date: published_at and the freshness label stay unknown. A closed, expired or filled role does not count.
+  - A page that lists the open roles (the careers page or a job board root) gets no publication date from a search: that is the date of the page, not of its roles (ADR-024). A labelled date in the page text and the date of a single job page count.
   - If the scope (parent, subsidiary, brand, local entity) is not clear, mark the item weak_unknown and send the entity for review. Do not merge.

@@ -1,0 +1,115 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-6-luna",
+  "model_version": null,
+  "rubric_versions": {
+    "contradictions": "1.4",
+    "evidence_sufficiency": "1.0",
+    "gbv_band": "1.1",
+    "growth": "1.4",
+    "misalignment_risk": "1.0",
+    "support_complexity": "1.0",
+    "travel_intensity": "1.0"
+  },
+  "prompt_version": "1.0",
+  "evidence_bundle_id": "bundle-bionical.com-20261212T100338Z",
+  "evidence_bundle_sha256": "a0b5896a2d9e118da32dbbf1c05b33138345e9ee10de479c3046982f1775747f",
+  "status": "ok",
+  "assessments": {
+    "gbv_band": {
+      "label": "under_100k",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Entered GBV is $82,000, but no direct current evidence of booking volume or travel spend validates it or supports a different band."
+      ]
+    },
+    "travel_intensity": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No direct evidence of travel frequency, travel requirements, or travel-dependent operations."
+      ]
+    },
+    "growth": {
+      "label": "unknown",
+      "evidence_ids": [],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "No dated evidence of recent or projected expansion or contraction; the hiring count is zero."
+      ]
+    },
+    "support_complexity": {
+      "label": "medium",
+      "evidence_ids": [
+        "E3",
+        "E9"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Sources indicate UK and US presence, but do not establish the nature or scale of operational complexity."
+      ]
+    },
+    "evidence_sufficiency": {
+      "label": "partial",
+      "evidence_ids": [
+        "E1",
+        "E3",
+        "E4",
+        "E6",
+        "E8",
+        "E19",
+        "E31",
+        "E32",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Identity and footprint are evidenced, but current scoped travel-spend, travel intensity and growth evidence are absent; workforce figures vary in date and scope and are not sufficient to establish travel spend."
+      ]
+    },
+    "misalignment_risk": {
+      "label": "possible",
+      "evidence_ids": [
+        "E3",
+        "E9",
+        "E31",
+        "E32",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "International footprint and historical scale may imply needs beyond the baseline, but evidence does not establish current travel spend or support needs."
+      ]
+    },
+    "contradictions": {
+      "label": "minor",
+      "evidence_ids": [
+        "E4",
+        "E8",
+        "E19",
+        "E41"
+      ],
+      "provider_confidence": null,
+      "probabilities": null,
+      "uncertainty": [
+        "Workforce statements differ substantially. Some may reflect different reporting dates or workforce scope, but the 2024 UK count (E19) and undated/unspecified worldwide counts are not directly comparable; these differences do not establish or change GBV."
+      ]
+    }
+  },
+  "warnings": [],
+  "usage": {
+    "input_tokens": 10110,
+    "output_tokens": 402,
+    "latency_ms": 3349,
+    "cost_usd": null
+  },
+  "explanation_ref": null
+}
