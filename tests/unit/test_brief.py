@@ -107,3 +107,14 @@ def test_why_shows_the_labels_that_raise_the_priority_near_a_limit():
     rules = why(DECISION | {"rule_ids": ["R10_BASELINE_SUPPORTED", "M01_NEAR_THRESHOLD"], "rule_evidence": {}},
                 results, {"evidence": []}, {})
     assert [lab["name"] for lab in rules[1]["labels"]] == ["Travel intensity"] and rules[1]["form_only"]
+
+
+def test_why_says_that_growth_is_not_known():
+    """ADR-023."""
+    r10 = DECISION | {"rule_ids": ["R10_BASELINE_SUPPORTED"], "rule_evidence": {}}
+    text = lambda codes: why(r10 | {"reason_codes": codes}, {}, {"evidence": []}, {})[0]["meaning"]  # noqa: E731
+    assert text(["GROWTH_UNKNOWN"]).endswith("Growth is not known.") and "Growth" not in text([])
+    for label, shown in (("unknown", True), ("stable", False)):  # The model's note is the reason (Codex review).
+        results = {"openai": {"assessments": {"growth": {"label": label, "evidence_ids": [], "uncertainty": ["No dates."]}}}}
+        labels = why(r10, results, {"evidence": []}, {})[0]["labels"]
+        assert [(x["name"], x["note"]) for x in labels] == ([("Growth", ["No dates."])] if shown else [])

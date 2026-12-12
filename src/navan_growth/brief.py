@@ -27,6 +27,7 @@ REASON = {
     "STALE_EVIDENCE": "Some of the evidence is old.",
     "CONFLICTING_EVIDENCE": "Some sources do not agree with each other.",
     "QUALIFY_GROWTH": "Signs of growth or of much travel show that the company can become a larger account.",
+    "GROWTH_UNKNOWN": "We found no current public evidence that shows if the company is growing.",
     "QUALIFIED_GBV_CROSSING": "A verified travel spend puts the company in a different tier.",
     "QUALIFIED_DOWNWARD_CROSSING": "A verified number puts the company in a lower tier. A person must review it.",
     "HEADCOUNT_CROSSING": "A verified employee count puts the company in a different tier.",
@@ -167,7 +168,7 @@ RULE_LABELS = {"R03_MATERIAL_CONFLICT": ("contradictions",),
                "R05_HEADCOUNT_CROSSING": ("evidence_sufficiency", "contradictions"),
                "R11_QUALIFIED_DOWNWARD_CROSSING": ("evidence_sufficiency", "contradictions"),
                "R06_QUALIFY_GROWTH": ("growth", "travel_intensity"), "R07_HIGH_SUPPORT_NEED": ("support_complexity",),
-               "R09_MISSING_DATA": ("evidence_sufficiency",), "R10_BASELINE_SUPPORTED": ("evidence_sufficiency",),
+               "R09_MISSING_DATA": ("evidence_sufficiency",), "R10_BASELINE_SUPPORTED": ("evidence_sufficiency", "growth"),
                "M01_NEAR_THRESHOLD": ("travel_intensity", "growth")}
 FORM_ONLY = {"R08_EMPLOYEE_CRITERION_ONLY", "M01_NEAR_THRESHOLD", "M03_TIER_DISCREPANCY", "M05_NEAR_ABOVE_THRESHOLD"}
 LABEL = {"growth": "Growth", "travel_intensity": "Travel intensity", "support_complexity": "Support complexity",
@@ -184,6 +185,8 @@ def _labels(rule: str, main: dict) -> list[dict]:
         if rule == "R06_QUALIFY_GROWTH" and not (dim == "growth" and a["label"] in ("growing", "rapidly_growing")
                                                 or dim == "travel_intensity" and a["label"] == "high"):
             continue
+        if rule == "R10_BASELINE_SUPPORTED" and dim == "growth" and a["label"] != "unknown":
+            continue  # ADR-023: R10 reads growth only when it is unknown.
         if rule == "M01_NEAR_THRESHOLD" and not (dim == "growth" and a["label"] == "rapidly_growing"
                                                 or dim == "travel_intensity" and a["label"] == "high"):
             continue
@@ -202,6 +205,9 @@ def why(decision: dict, results: dict, bundle: dict | None, effects: dict[str, s
     per_rule = decision.get("rule_evidence")
     out = []
     for n, rule in enumerate(decision["rule_ids"]):
+        meaning = RULE.get(rule, rule)
+        if rule == "R10_BASELINE_SUPPORTED" and "GROWTH_UNKNOWN" in decision["reason_codes"]:
+            meaning += " Growth is not known."
         labels = _labels(rule, main)
         if per_rule is not None:  # A new run: the decision says what each rule used.
             ids = per_rule.get(rule, [])
@@ -210,7 +216,7 @@ def why(decision: dict, results: dict, bundle: dict | None, effects: dict[str, s
         else:
             ids = []
         out.append({
-            "rule": rule, "decides": n == 0, "meaning": RULE.get(rule, rule), "labels": labels,
+            "rule": rule, "decides": n == 0, "meaning": meaning, "labels": labels,
             "recorded": per_rule is not None or rule in ("R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED"),
             "form_only": rule in FORM_ONLY,
             "evidence": [{"id": i, "topic": TOPIC.get(e["evidence_type"], e["evidence_type"]),

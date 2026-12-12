@@ -281,6 +281,24 @@ def test_r10_supported_baseline_uses_the_default_follow_up():
         FollowUpAction.ONBOARDING_ASSIST, False, MisalignmentRisk.UNLIKELY)
 
 
+@pytest.mark.parametrize("gbv, supplied, known", [("300000.00", 2, False), ("47000.00", 3, False), ("620000.00", 1, True)])
+def test_r10_with_unknown_growth_says_so(gbv, supplied, known):
+    """ADR-023 (P-019, run 20261211T234602Z). Tier 1 cannot go higher, so unknown growth does not matter there."""
+    d = run(gbv=gbv, emp=24, supplied=supplied, labels={"growth": "unknown"})
+    plain = run(gbv=gbv, emp=24, supplied=supplied)
+    assert d.rule_ids == plain.rule_ids == ["R10_BASELINE_SUPPORTED"]
+    assert d.misalignment_risk == (MisalignmentRisk.UNLIKELY if known else MisalignmentRisk.UNKNOWN)
+    assert d.reason_codes == ([] if known else [ReasonCode.GROWTH_UNKNOWN]) and bool(d.uncertainties) != known
+    changed = {"misalignment_risk", "reason_codes", "uncertainties"}  # Not the tier, the follow-up or provisional.
+    assert d.model_dump(exclude=changed) == plain.model_dump(exclude=changed)
+
+
+def test_r10_near_a_limit_keeps_the_possible_risk():
+    d = run(gbv="475000.00", emp=24, supplied=2, labels={"growth": "unknown"})  # P-023-shaped.
+    assert d.rule_ids == ["R10_BASELINE_SUPPORTED", "M01_NEAR_THRESHOLD"]
+    assert d.misalignment_risk == MisalignmentRisk.POSSIBLE and ReasonCode.GROWTH_UNKNOWN in d.reason_codes
+
+
 def test_m01_raises_priority_one_level():
     d = run(gbv="300000.00", emp=140, supplied=2, labels={"travel_intensity": "high"})
     assert d.rule_ids[0] == "R06_QUALIFY_GROWTH" and d.follow_up_priority == FollowUpPriority.HIGH

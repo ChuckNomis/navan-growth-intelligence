@@ -259,3 +259,15 @@ Each ADR has a status, the context, the decision and the consequences.
   2. If two copies of a page have the same text and the same publication date, the extraction stage reads one of them and records a warning.
   3. *After the Codex review* (gpt-6.1-sol, high; four findings, all accepted). A careers page that is the "about" pick (`/company/careers`) also gets its second copy. The publication date is part of the copy check, because the phone mask hides an ISO date. A copy is skipped only after a valid result of the first copy. `current_roles` counts only the copy with the most roles, because one role can have two wordings on the two copies.
 - **Consequences:** At most one more page extract in the site map step, so the agent has one less. No policy, rubric or prompt change. The agent still selects its own searches, so other differences between runs can remain.
+
+## ADR-023: A supported baseline with unknown growth says so, and the LinkedIn page choice stays
+
+- **Status:** Accepted (2026-12-12). The candidate approved both points after the live batch `20261211T234602Z`.
+- **Context:** 8 rows got R10 in that batch. All 8 had growth `unknown`, and 7 had the misalignment risk `unlikely`. A reader can think that the system examined growth and found none. Separately, some companies have more than one LinkedIn page, and the agent selects which one to read.
+- **Decisions:**
+  1. Policy v1.7: R10 on a Tier 2 or Tier 3 baseline with growth `unknown` adds the reason code `GROWTH_UNKNOWN`. It gives an uncertainty, the risk `unknown` in place of `unlikely`, and the text "Growth is not known." in the report. A risk of `possible` (near a limit) stays.
+  2. Tier 1 is left out: it has no higher tier, so unknown growth does not matter for it (the same limit as R06).
+  3. It does not set `provisional`. Growth was `unknown` in 23 of 28 rows, so almost all rows would be provisional and the flag would have no meaning. The tier and the follow-up do not change.
+  4. *After the Codex review* (gpt-6.1-sol, high; one finding, accepted). The "Why" section shows the unknown growth label and the model's note for R10.
+  5. The LinkedIn page choice does not change. In the stored live runs of the development rows, it changed no tier; only R12 on P-019 comes and goes (114 employees, or the range 51-200). Code that guesses a page from the company name can select another company with the same name, and a wrong large count can give a wrong upgrade.
+- **Consequences:** Known limit: R12 can change between runs for a company with two LinkedIn pages. The holdout rows were not examined.

@@ -85,6 +85,7 @@ _UNCERTAINTY_TEXT = {
     ReasonCode.STALE_EVIDENCE: "Cited evidence is older than its freshness window.",
     ReasonCode.PROVIDER_UNAVAILABLE: "No valid classifier result. The decision is the baseline.",
     ReasonCode.TIER_DISCREPANCY: "The supplied tier differs from the computed baseline.",
+    ReasonCode.GROWTH_UNKNOWN: "No current public evidence shows if the company is growing.",
     ReasonCode.HEADCOUNT_RANGE_SPANS_THRESHOLD: "A cited headcount range spans the 150-employee threshold.",
 }
 
@@ -397,7 +398,9 @@ def _rules(
         missing = [c for c in base.reason_codes if c in (ReasonCode.MISSING_GBV, ReasonCode.MISSING_HEADCOUNT)]
         out.append(Outcome("R09_MISSING_DATA", missing, action=FollowUpAction.RESEARCH_REVIEW))
     if not out:
-        out.append(Outcome("R10_BASELINE_SUPPORTED", []))
+        # ADR-023: unknown growth is not "no growth". Tier 1 cannot go higher, so it needs no note (as R06).
+        unknown = a is not None and a.growth.label == Growth.UNKNOWN and tier != Tier.SLG
+        out.append(Outcome("R10_BASELINE_SUPPORTED", [ReasonCode.GROWTH_UNKNOWN] if unknown else []))
     return sorted(out, key=lambda o: INITIAL_RULE_ORDER.index(o.rule_id))
 
 
@@ -477,7 +480,7 @@ def decide(
     elif ids & {"R02_ENTITY_UNCERTAIN", "R12_HEADCOUNT_RANGE_SPANS", "R06_QUALIFY_GROWTH", "R07_HIGH_SUPPORT_NEED", "R08_EMPLOYEE_CRITERION_ONLY"} \
             or {ReasonCode.NEAR_THRESHOLD, ReasonCode.NEAR_THRESHOLD_ABOVE, ReasonCode.TIER_DISCREPANCY} & set(codes):
         risk = MisalignmentRisk.POSSIBLE
-    elif "R09_MISSING_DATA" in ids:
+    elif "R09_MISSING_DATA" in ids or ReasonCode.GROWTH_UNKNOWN in codes:
         risk = MisalignmentRisk.UNKNOWN
     else:
         risk = MisalignmentRisk.UNLIKELY

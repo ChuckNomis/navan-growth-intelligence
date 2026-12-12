@@ -1,5 +1,8 @@
 id: routing_policy
-version: '1.6'
+version: '1.7'
+# 1.7 (2026-12-12, ADR-023, candidate decision after the live batch 20261211T234602Z): R10 on a Tier 2 or Tier 3
+#   baseline with unknown growth adds GROWTH_UNKNOWN, and the misalignment risk is unknown, not unlikely. The tier,
+#   the follow-up and provisional do not change.
 # 1.6 (2026-12-12, ADR-020, candidate decision after live run 20261211T224146Z): a headcount source of the company
 #   that sets a maximum below 150 ("fewer than 100 employees") against a winning count of 150 or more is an R03 conflict
 #   by code, whatever the contradictions label says. A maximum is never a count or a known minimum.
@@ -177,7 +180,7 @@ initial_rules:
     tier_action: keep
     recommended_tier: baseline
     follow_up: {priority: low, action: default_follow_up_by_tier}
-    reason_codes: []
+    reason_codes: [GROWTH_UNKNOWN]  # Only when baseline in [2, 3] AND growth == unknown. Else none. It does not set provisional.
 
 # Modifiers apply after the rule. They add reason codes or raise the priority one level. They never change the tier.
 modifiers:
